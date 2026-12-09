@@ -31,8 +31,10 @@ Credit isn't required, but they deserve it.
 
 - `recipes.json`: how each sound is made (see [Recipes](#recipes)).
 - `pack/`: the pack as it ships. `phazite_soundkit` writes the sounds and `sources.json`; `README.txt` and `LICENSE.txt` are written by hand.
-- `tools/download-sources.sh`: downloads the sounds the recipes take, from the pinned commits and files.
-- `tools/check-pack.ps1`: checks that every sound in `pack/` is listed in `sources.json` as CC0, with its sources. CI runs it on every push.
+- `piano/`: Phazite Grand Piano, a pack of its own: its `Grand Piano.sfz`, `README.txt`, `LICENSE.txt` and `sources.json` as they ship, and `recipe.json`, which names the source's archive and each recording taken from it (see [The Grand Piano](#the-grand-piano)). Its recordings aren't committed.
+- `tools/download-sources.sh`: downloads the sounds the recipes take, and the piano's source, from the pinned commits and files.
+- `tools/make-sfz.pl`, `tools/make-sources.pl`: write the piano's SFZ and `sources.json` from its source.
+- `tools/check-pack.ps1`: checks that every sound in `pack/` (or in another pack's folder) is listed in `sources.json` as CC0 (or, outside Phazite Sounds, in the public domain), with its sources. CI runs it on every push.
 
 Everything in this repository is CC0 1.0: the sounds, the recipes and the scripts.
 
@@ -94,7 +96,29 @@ Phazite downloads one version of the pack, pinned by its address, size and SHA-2
 1. Raise `version` and set `date` in `recipes.json`, render the pack and commit.
 2. Zip it: `phazite_soundkit --zip pack Phazite-Sounds-<version>.zip`. It prints the zip's size and SHA-256. The same pack always makes the same zip.
 3. Tag the commit `v<version>`, and publish a GitHub release of that tag with the zip attached. Never replace a released zip: the Phazite versions that pin it would refuse it.
-4. In Phazite, pin the new zip's address, size and SHA-256 in `src/model/SoundPack.cpp`.
+4. In Phazite, pin the new zip's address, size and SHA-256 in `SoundPack::getPinnedRelease()` (`src/services/SoundPack.cpp`).
+
+## The Grand Piano
+
+Phazite Grand Piano is a pack of its own, downloaded when the user picks Phazite's preset Grand Piano or asks for it in
+Help > Phazite Sounds: a grand piano, Steinway samples that Akai released into the public domain, as the Splendid
+Grand Piano (by kinwie, with string resonance by Peter Eastman) maps it, in Phazite's own SFZ (`piano/`). Its
+recordings are committed nowhere: `piano/recipe.json` names the source's archive and every file taken.
+
+1. Download the source: `sh tools/download-sources.sh <an empty folder outside this repository>`; it checks the
+   archive's SHA-256.
+2. Make the pack into a folder outside the repository, `<out>/Phazite Grand Piano/`: copy `piano/README.txt`,
+   `piano/LICENSE.txt`, `piano/Grand Piano.sfz` and `piano/sources.json` there, and every file `piano/recipe.json`
+   lists under "taken" from the archive's folder into its `Samples/`, unchanged (each must match its SHA-256).
+   If the mapping changes, `perl tools/make-sfz.pl` and `perl tools/make-sources.pl` write the SFZ and `sources.json`
+   again from the source (each prints its usage), and the pack's version goes up.
+3. Check it: `tools\check-pack.ps1 "<out>\Phazite Grand Piano"`.
+4. Zip it: `phazite_soundkit --zip "<out>/Phazite Grand Piano" Phazite-Grand-Piano-<version>.zip`. It prints the
+   zip's size and SHA-256; the same pack always makes the same zip.
+5. Tag the commit `grand-piano-v<version>` and publish a GitHub release of that tag with the zip attached. Never
+   replace a released zip.
+6. In Phazite, pin the zip's address, size and SHA-256 in `SoundPack::getGrandPianoRelease()`
+   (`src/services/SoundPack.cpp`).
 
 ## Committing
 

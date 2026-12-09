@@ -1,0 +1,476 @@
+// Grand Piano, Phazite Grand Piano 1's instrument.
+//
+// Derived from the Splendid Grand Piano SFZ instrument, https://github.com/sfzinstruments/SplendidGrandPiano at commit
+// 1c595d827b7fd7f0be3134aaed0f90b3662a09cf: Steinway recordings Akai released into the public domain, fixed, converted to
+// FLAC and mapped by kinwie, with string resonance by Peter Eastman. The recordings in Samples/ are its own, unchanged.
+//
+// This file is Phazite's own, written in the SFZ that Phazite reads: the same keys, roots, starts, volumes, pans and
+// release times, and its envelope and its velocity tracking at its controllers' starting values: amp_veltrack=100, so
+// that a note's level follows its velocity squared and the layer its recording, as the original plays at its start (its
+// recordings are about as loud in every layer). Its fifth layer (the softest recordings through a filter, for velocities
+// 1 to 40) and its half-pedalling are left out: the softest recordings play from velocity 1 to 67. Each key is a region
+// of its own in a group of its own that it cuts as it starts again, so that a key sounds once at a time, as the
+// original's note_polyphony=1 has it. Public domain: CC0 1.0 (LICENSE.txt).
+
+<control>
+default_path=Samples/
+
+<global>
+ampeg_attack=0.0005
+ampeg_sustain=0
+amp_veltrack=100
+
+// PP, velocities 1 to 67
+<group>
+lovel=1
+hivel=67
+<region> lokey=21 hikey=21 pitch_keycenter=23 group=21 off_by=21 ampeg_hold=7.0079 ampeg_decay=70.079 ampeg_release=1.3 sample=PP B-1.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 group=22 off_by=22 ampeg_hold=6.9606 ampeg_decay=69.606 ampeg_release=1.3 sample=PP B-1.flac
+<region> lokey=23 hikey=23 pitch_keycenter=23 group=23 off_by=23 ampeg_hold=6.9134 ampeg_decay=69.134 ampeg_release=1.3 sample=PP B-1.flac
+<region> lokey=24 hikey=24 pitch_keycenter=23 group=24 off_by=24 ampeg_hold=6.8661 ampeg_decay=68.661 ampeg_release=1.3 sample=PP B-1.flac
+<region> lokey=25 hikey=25 pitch_keycenter=27 group=25 off_by=25 ampeg_hold=6.8189 ampeg_decay=68.189 ampeg_release=1.2 sample=PP D#0.flac
+<region> lokey=26 hikey=26 pitch_keycenter=27 group=26 off_by=26 ampeg_hold=6.7717 ampeg_decay=67.717 ampeg_release=1.2 sample=PP D#0.flac
+<region> lokey=27 hikey=27 pitch_keycenter=27 group=27 off_by=27 ampeg_hold=6.7244 ampeg_decay=67.244 ampeg_release=1.2 sample=PP D#0.flac
+<region> lokey=28 hikey=28 pitch_keycenter=29 group=28 off_by=28 ampeg_hold=6.6772 ampeg_decay=66.772 ampeg_release=1.1 sample=PP F0.flac
+<region> lokey=29 hikey=29 pitch_keycenter=29 group=29 off_by=29 ampeg_hold=6.6299 ampeg_decay=66.299 ampeg_release=1.1 sample=PP F0.flac
+<region> lokey=30 hikey=30 pitch_keycenter=29 group=30 off_by=30 ampeg_hold=6.5827 ampeg_decay=65.827 ampeg_release=1.1 sample=PP F0.flac
+<region> lokey=31 hikey=31 pitch_keycenter=31 group=31 off_by=31 ampeg_hold=6.5354 ampeg_decay=65.354 ampeg_release=1 sample=PP G0.flac
+<region> lokey=32 hikey=32 pitch_keycenter=31 group=32 off_by=32 ampeg_hold=6.4882 ampeg_decay=64.882 ampeg_release=1 sample=PP G0.flac
+<region> lokey=33 hikey=33 pitch_keycenter=33 group=33 off_by=33 ampeg_hold=6.4409 ampeg_decay=64.409 ampeg_release=0.9 sample=PP A0.flac
+<region> lokey=34 hikey=34 pitch_keycenter=33 group=34 off_by=34 ampeg_hold=6.3937 ampeg_decay=63.937 ampeg_release=0.9 sample=PP A0.flac
+<region> lokey=35 hikey=35 pitch_keycenter=35 group=35 off_by=35 ampeg_hold=6.3465 ampeg_decay=63.465 ampeg_release=0.8 offset=618 sample=PP B0.flac
+<region> lokey=36 hikey=36 pitch_keycenter=37 group=36 off_by=36 ampeg_hold=6.2992 ampeg_decay=62.992 ampeg_release=0.701 volume=1 sample=PP C#1.flac
+<region> lokey=37 hikey=37 pitch_keycenter=37 group=37 off_by=37 ampeg_hold=6.2520 ampeg_decay=62.520 ampeg_release=0.701 volume=1 sample=PP C#1.flac
+<region> lokey=38 hikey=38 pitch_keycenter=38 group=38 off_by=38 ampeg_hold=6.2047 ampeg_decay=62.047 ampeg_release=0.701 offset=1046 sample=PP D1.flac
+<region> lokey=39 hikey=39 pitch_keycenter=38 group=39 off_by=39 ampeg_hold=6.1575 ampeg_decay=61.575 ampeg_release=0.701 offset=1046 sample=PP D1.flac
+<region> lokey=40 hikey=40 pitch_keycenter=40 group=40 off_by=40 ampeg_hold=6.1102 ampeg_decay=61.102 ampeg_release=0.701 sample=PP E1.flac
+<region> lokey=41 hikey=41 pitch_keycenter=41 group=41 off_by=41 ampeg_hold=6.0630 ampeg_decay=60.630 ampeg_release=0.701 sample=PP F1.flac
+<region> lokey=42 hikey=42 pitch_keycenter=43 group=42 off_by=42 ampeg_hold=6.0157 ampeg_decay=60.157 ampeg_release=0.701 sample=PP G1.flac
+<region> lokey=43 hikey=43 pitch_keycenter=43 group=43 off_by=43 ampeg_hold=5.9685 ampeg_decay=59.685 ampeg_release=0.701 sample=PP G1.flac
+<region> lokey=44 hikey=44 pitch_keycenter=43 group=44 off_by=44 ampeg_hold=5.9213 ampeg_decay=59.213 ampeg_release=0.701 sample=PP G1.flac
+<region> lokey=45 hikey=45 pitch_keycenter=45 group=45 off_by=45 ampeg_hold=5.8740 ampeg_decay=58.740 ampeg_release=0.701 sample=PP A1.flac
+<region> lokey=46 hikey=46 pitch_keycenter=45 group=46 off_by=46 ampeg_hold=5.8268 ampeg_decay=58.268 ampeg_release=0.701 sample=PP A1.flac
+<region> lokey=47 hikey=47 pitch_keycenter=47 group=47 off_by=47 ampeg_hold=5.7795 ampeg_decay=57.795 ampeg_release=0.701 sample=PP B1.flac
+<region> lokey=48 hikey=48 pitch_keycenter=48 group=48 off_by=48 ampeg_hold=5.7323 ampeg_decay=57.323 ampeg_release=0.701 sample=PP C2.flac
+<region> lokey=49 hikey=49 pitch_keycenter=48 group=49 off_by=49 ampeg_hold=5.6850 ampeg_decay=56.850 ampeg_release=0.701 sample=PP C2.flac
+<region> lokey=50 hikey=50 pitch_keycenter=50 group=50 off_by=50 ampeg_hold=5.6378 ampeg_decay=56.378 ampeg_release=0.701 sample=PP D2.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 group=51 off_by=51 ampeg_hold=5.5906 ampeg_decay=55.906 ampeg_release=0.701 sample=PP E2.flac
+<region> lokey=52 hikey=52 pitch_keycenter=52 group=52 off_by=52 ampeg_hold=5.5433 ampeg_decay=55.433 ampeg_release=0.701 sample=PP E2.flac
+<region> lokey=53 hikey=53 pitch_keycenter=53 group=53 off_by=53 ampeg_hold=5.4961 ampeg_decay=54.961 ampeg_release=0.701 sample=PP F2.flac
+<region> lokey=54 hikey=54 pitch_keycenter=53 group=54 off_by=54 ampeg_hold=5.4488 ampeg_decay=54.488 ampeg_release=0.701 sample=PP F2.flac
+<region> lokey=55 hikey=55 pitch_keycenter=55 group=55 off_by=55 ampeg_hold=5.4016 ampeg_decay=54.016 ampeg_release=0.701 sample=PP G2.flac
+<region> lokey=56 hikey=56 pitch_keycenter=56 group=56 off_by=56 ampeg_hold=5.3543 ampeg_decay=53.543 ampeg_release=0.701 sample=PP G#2.flac
+<region> lokey=57 hikey=57 pitch_keycenter=57 group=57 off_by=57 ampeg_hold=5.3071 ampeg_decay=53.071 ampeg_release=0.701 sample=PP A2.flac
+<region> lokey=58 hikey=58 pitch_keycenter=58 group=58 off_by=58 ampeg_hold=5.2598 ampeg_decay=52.598 ampeg_release=0.701 sample=PP A#2.flac
+<region> lokey=59 hikey=59 pitch_keycenter=59 group=59 off_by=59 ampeg_hold=5.2126 ampeg_decay=52.126 ampeg_release=0.701 sample=PP B2.flac
+<region> lokey=60 hikey=60 pitch_keycenter=60 group=60 off_by=60 ampeg_hold=5.1654 ampeg_decay=51.654 ampeg_release=0.701 sample=PP C3.flac
+<region> lokey=61 hikey=61 pitch_keycenter=60 group=61 off_by=61 ampeg_hold=5.1181 ampeg_decay=51.181 ampeg_release=0.701 sample=PP C3.flac
+<region> lokey=62 hikey=62 pitch_keycenter=62 group=62 off_by=62 ampeg_hold=5.0709 ampeg_decay=50.709 ampeg_release=0.701 sample=PP D3.flac
+<region> lokey=63 hikey=63 pitch_keycenter=62 group=63 off_by=63 ampeg_hold=5.0236 ampeg_decay=50.236 ampeg_release=0.701 sample=PP D3.flac
+<region> lokey=64 hikey=64 pitch_keycenter=64 group=64 off_by=64 ampeg_hold=4.9764 ampeg_decay=49.764 ampeg_release=0.701 sample=PP E3.flac
+<region> lokey=65 hikey=65 pitch_keycenter=65 group=65 off_by=65 ampeg_hold=4.9291 ampeg_decay=49.291 ampeg_release=0.701 sample=PP F3.flac
+<region> lokey=66 hikey=66 pitch_keycenter=65 group=66 off_by=66 ampeg_hold=4.8819 ampeg_decay=48.819 ampeg_release=0.701 sample=PP F3.flac
+<region> lokey=67 hikey=67 pitch_keycenter=67 group=67 off_by=67 ampeg_hold=4.8346 ampeg_decay=48.346 ampeg_release=0.701 sample=PP G3.flac
+<region> lokey=68 hikey=68 pitch_keycenter=67 group=68 off_by=68 ampeg_hold=4.7874 ampeg_decay=47.874 ampeg_release=0.701 sample=PP G3.flac
+<region> lokey=69 hikey=69 pitch_keycenter=69 group=69 off_by=69 ampeg_hold=4.7402 ampeg_decay=47.402 ampeg_release=0.701 sample=PP A3.flac
+<region> lokey=70 hikey=70 pitch_keycenter=71 group=70 off_by=70 ampeg_hold=4.6929 ampeg_decay=46.929 ampeg_release=0.701 sample=PP B3.flac
+<region> lokey=71 hikey=71 pitch_keycenter=71 group=71 off_by=71 ampeg_hold=4.6457 ampeg_decay=46.457 ampeg_release=0.701 sample=PP B3.flac
+<region> lokey=72 hikey=72 pitch_keycenter=72 group=72 off_by=72 ampeg_hold=4.5984 ampeg_decay=45.984 ampeg_release=0.701 sample=PP C4.flac
+<region> lokey=73 hikey=73 pitch_keycenter=72 group=73 off_by=73 ampeg_hold=4.5512 ampeg_decay=45.512 ampeg_release=0.701 sample=PP C4.flac
+<region> lokey=74 hikey=74 pitch_keycenter=74 group=74 off_by=74 ampeg_hold=4.5039 ampeg_decay=45.039 ampeg_release=0.701 sample=PP D4.flac
+<region> lokey=75 hikey=75 pitch_keycenter=74 group=75 off_by=75 ampeg_hold=4.4567 ampeg_decay=44.567 ampeg_release=0.701 sample=PP D4.flac
+<region> lokey=76 hikey=76 pitch_keycenter=76 group=76 off_by=76 ampeg_hold=4.4094 ampeg_decay=44.094 ampeg_release=0.701 sample=PP E4.flac
+<region> lokey=77 hikey=77 pitch_keycenter=77 group=77 off_by=77 ampeg_hold=4.3622 ampeg_decay=43.622 ampeg_release=0.701 sample=PP F4.flac
+<region> lokey=78 hikey=78 pitch_keycenter=77 group=78 off_by=78 ampeg_hold=4.3150 ampeg_decay=43.150 ampeg_release=0.701 sample=PP F4.flac
+<region> lokey=79 hikey=79 pitch_keycenter=79 group=79 off_by=79 ampeg_hold=4.2677 ampeg_decay=42.677 ampeg_release=0.701 sample=PP G4.flac
+<region> lokey=80 hikey=80 pitch_keycenter=80 group=80 off_by=80 ampeg_hold=4.2205 ampeg_decay=42.205 ampeg_release=0.701 sample=PP G#4.flac
+<region> lokey=81 hikey=81 pitch_keycenter=81 group=81 off_by=81 ampeg_hold=4.1732 ampeg_decay=41.732 ampeg_release=0.701 sample=PP A4.flac
+<region> lokey=82 hikey=82 pitch_keycenter=82 group=82 off_by=82 ampeg_hold=4.1260 ampeg_decay=41.260 ampeg_release=0.701 sample=PP A#4.flac
+<region> lokey=83 hikey=83 pitch_keycenter=83 group=83 off_by=83 ampeg_hold=4.0787 ampeg_decay=40.787 ampeg_release=0.701 sample=PP B4.flac
+<region> lokey=84 hikey=84 pitch_keycenter=85 group=84 off_by=84 ampeg_hold=4.0315 ampeg_decay=40.315 ampeg_release=0.8 sample=PP C#5.flac
+<region> lokey=85 hikey=85 pitch_keycenter=85 group=85 off_by=85 ampeg_hold=3.9843 ampeg_decay=39.843 ampeg_release=0.8 sample=PP C#5.flac
+<region> lokey=86 hikey=86 pitch_keycenter=86 group=86 off_by=86 ampeg_hold=3.9370 ampeg_decay=39.370 ampeg_release=0.9 sample=PP D5.flac
+<region> lokey=87 hikey=87 pitch_keycenter=87 group=87 off_by=87 ampeg_hold=3.8898 ampeg_decay=38.898 ampeg_release=1 sample=PP D#5.flac
+<region> lokey=88 hikey=88 pitch_keycenter=89 group=88 off_by=88 ampeg_hold=3.8425 ampeg_decay=38.425 ampeg_release=1.1 sample=PP F5.flac
+<region> lokey=89 hikey=89 pitch_keycenter=89 group=89 off_by=89 ampeg_hold=3.7953 ampeg_decay=37.953 ampeg_release=1.1 sample=PP F5.flac
+<region> lokey=90 hikey=90 pitch_keycenter=90 group=90 off_by=90 ampeg_hold=3.7480 ampeg_decay=37.480 ampeg_release=1.3 pan=-40 sample=PP F#5.flac
+<region> lokey=91 hikey=91 pitch_keycenter=91 group=91 off_by=91 ampeg_hold=3.7008 ampeg_decay=37.008 ampeg_release=10.7 offset=135 pan=-30 sample=PP G5.flac
+<region> lokey=92 hikey=92 pitch_keycenter=92 group=92 off_by=92 ampeg_hold=3.6535 ampeg_decay=36.535 ampeg_release=10.7 pan=-30 sample=PP G#5.flac
+<region> lokey=93 hikey=93 pitch_keycenter=93 group=93 off_by=93 ampeg_hold=3.6063 ampeg_decay=36.063 ampeg_release=10.7 pan=-45 sample=PP A5.flac
+<region> lokey=94 hikey=94 pitch_keycenter=94 group=94 off_by=94 ampeg_hold=3.5591 ampeg_decay=35.591 ampeg_release=10.7 pan=-45 sample=PP A#5.flac
+<region> lokey=95 hikey=95 pitch_keycenter=95 group=95 off_by=95 ampeg_hold=3.5118 ampeg_decay=35.118 ampeg_release=10.7 offset=324 sample=PP B5.flac
+<region> lokey=96 hikey=96 pitch_keycenter=96 group=96 off_by=96 ampeg_hold=3.4646 ampeg_decay=34.646 ampeg_release=10.7 offset=57 sample=PP C6.flac
+<region> lokey=97 hikey=97 pitch_keycenter=97 group=97 off_by=97 ampeg_hold=3.4173 ampeg_decay=34.173 ampeg_release=10.7 offset=265 sample=PP C#6.flac
+<region> lokey=98 hikey=98 pitch_keycenter=98 group=98 off_by=98 ampeg_hold=3.3701 ampeg_decay=33.701 ampeg_release=10.7 sample=PP D6.flac
+<region> lokey=99 hikey=99 pitch_keycenter=99 group=99 off_by=99 ampeg_hold=3.3228 ampeg_decay=33.228 ampeg_release=10.7 sample=PP D#6.flac
+<region> lokey=100 hikey=100 pitch_keycenter=100 group=100 off_by=100 ampeg_hold=3.2756 ampeg_decay=32.756 ampeg_release=10.7 sample=PP E6.flac
+<region> lokey=101 hikey=101 pitch_keycenter=101 group=101 off_by=101 ampeg_hold=3.2283 ampeg_decay=32.283 ampeg_release=10.7 sample=PP F6.flac
+<region> lokey=102 hikey=102 pitch_keycenter=102 group=102 off_by=102 ampeg_hold=3.1811 ampeg_decay=31.811 ampeg_release=10.7 sample=PP F#6.flac
+<region> lokey=103 hikey=103 pitch_keycenter=103 group=103 off_by=103 ampeg_hold=3.1339 ampeg_decay=31.339 ampeg_release=10.7 sample=PP G6.flac
+<region> lokey=104 hikey=104 pitch_keycenter=104 group=104 off_by=104 ampeg_hold=3.0866 ampeg_decay=30.866 ampeg_release=10.7 sample=PP G#6.flac
+<region> lokey=105 hikey=105 pitch_keycenter=105 group=105 off_by=105 ampeg_hold=3.0394 ampeg_decay=30.394 ampeg_release=10.7 offset=146 sample=PP A6.flac
+<region> lokey=106 hikey=106 pitch_keycenter=106 group=106 off_by=106 ampeg_hold=2.9921 ampeg_decay=29.921 ampeg_release=10.7 sample=PP A#6.flac
+<region> lokey=107 hikey=107 pitch_keycenter=107 group=107 off_by=107 ampeg_hold=2.9449 ampeg_decay=29.449 ampeg_release=10.7 sample=PP B6.flac
+<region> lokey=108 hikey=108 pitch_keycenter=108 group=108 off_by=108 ampeg_hold=2.8976 ampeg_decay=28.976 ampeg_release=10.7 sample=PP C7.flac
+
+// MP, velocities 68 to 84
+<group>
+lovel=68
+hivel=84
+<region> lokey=21 hikey=21 pitch_keycenter=23 group=21 off_by=21 ampeg_hold=7.0079 ampeg_decay=70.079 ampeg_release=1.3 sample=Mp B-1.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 group=22 off_by=22 ampeg_hold=6.9606 ampeg_decay=69.606 ampeg_release=1.3 sample=Mp B-1.flac
+<region> lokey=23 hikey=23 pitch_keycenter=23 group=23 off_by=23 ampeg_hold=6.9134 ampeg_decay=69.134 ampeg_release=1.3 sample=Mp B-1.flac
+<region> lokey=24 hikey=24 pitch_keycenter=23 group=24 off_by=24 ampeg_hold=6.8661 ampeg_decay=68.661 ampeg_release=1.3 sample=Mp B-1.flac
+<region> lokey=25 hikey=25 pitch_keycenter=27 group=25 off_by=25 ampeg_hold=6.8189 ampeg_decay=68.189 ampeg_release=1.2 sample=Mp D#0.flac
+<region> lokey=26 hikey=26 pitch_keycenter=27 group=26 off_by=26 ampeg_hold=6.7717 ampeg_decay=67.717 ampeg_release=1.2 sample=Mp D#0.flac
+<region> lokey=27 hikey=27 pitch_keycenter=27 group=27 off_by=27 ampeg_hold=6.7244 ampeg_decay=67.244 ampeg_release=1.2 sample=Mp D#0.flac
+<region> lokey=28 hikey=28 pitch_keycenter=29 group=28 off_by=28 ampeg_hold=6.6772 ampeg_decay=66.772 ampeg_release=1.1 sample=Mp F0.flac
+<region> lokey=29 hikey=29 pitch_keycenter=29 group=29 off_by=29 ampeg_hold=6.6299 ampeg_decay=66.299 ampeg_release=1.1 sample=Mp F0.flac
+<region> lokey=30 hikey=30 pitch_keycenter=29 group=30 off_by=30 ampeg_hold=6.5827 ampeg_decay=65.827 ampeg_release=1.1 sample=Mp F0.flac
+<region> lokey=31 hikey=31 pitch_keycenter=31 group=31 off_by=31 ampeg_hold=6.5354 ampeg_decay=65.354 ampeg_release=1 sample=Mp G0.flac
+<region> lokey=32 hikey=32 pitch_keycenter=31 group=32 off_by=32 ampeg_hold=6.4882 ampeg_decay=64.882 ampeg_release=1 sample=Mp G0.flac
+<region> lokey=33 hikey=33 pitch_keycenter=33 group=33 off_by=33 ampeg_hold=6.4409 ampeg_decay=64.409 ampeg_release=0.9 sample=Mp A0.flac
+<region> lokey=34 hikey=34 pitch_keycenter=33 group=34 off_by=34 ampeg_hold=6.3937 ampeg_decay=63.937 ampeg_release=0.9 sample=Mp A0.flac
+<region> lokey=35 hikey=35 pitch_keycenter=35 group=35 off_by=35 ampeg_hold=6.3465 ampeg_decay=63.465 ampeg_release=0.8 sample=Mp B0.flac
+<region> lokey=36 hikey=36 pitch_keycenter=37 group=36 off_by=36 ampeg_hold=6.2992 ampeg_decay=62.992 ampeg_release=0.701 sample=Mp C#1.flac
+<region> lokey=37 hikey=37 pitch_keycenter=37 group=37 off_by=37 ampeg_hold=6.2520 ampeg_decay=62.520 ampeg_release=0.701 sample=Mp C#1.flac
+<region> lokey=38 hikey=38 pitch_keycenter=38 group=38 off_by=38 ampeg_hold=6.2047 ampeg_decay=62.047 ampeg_release=0.701 sample=Mp D1.flac
+<region> lokey=39 hikey=39 pitch_keycenter=38 group=39 off_by=39 ampeg_hold=6.1575 ampeg_decay=61.575 ampeg_release=0.701 sample=Mp D1.flac
+<region> lokey=40 hikey=40 pitch_keycenter=40 group=40 off_by=40 ampeg_hold=6.1102 ampeg_decay=61.102 ampeg_release=0.701 sample=Mp E1.flac
+<region> lokey=41 hikey=41 pitch_keycenter=41 group=41 off_by=41 ampeg_hold=6.0630 ampeg_decay=60.630 ampeg_release=0.701 sample=Mp F1.flac
+<region> lokey=42 hikey=42 pitch_keycenter=43 group=42 off_by=42 ampeg_hold=6.0157 ampeg_decay=60.157 ampeg_release=0.701 sample=Mp G1.flac
+<region> lokey=43 hikey=43 pitch_keycenter=43 group=43 off_by=43 ampeg_hold=5.9685 ampeg_decay=59.685 ampeg_release=0.701 sample=Mp G1.flac
+<region> lokey=44 hikey=44 pitch_keycenter=43 group=44 off_by=44 ampeg_hold=5.9213 ampeg_decay=59.213 ampeg_release=0.701 sample=Mp G1.flac
+<region> lokey=45 hikey=45 pitch_keycenter=45 group=45 off_by=45 ampeg_hold=5.8740 ampeg_decay=58.740 ampeg_release=0.701 sample=Mp A1.flac
+<region> lokey=46 hikey=46 pitch_keycenter=45 group=46 off_by=46 ampeg_hold=5.8268 ampeg_decay=58.268 ampeg_release=0.701 sample=Mp A1.flac
+<region> lokey=47 hikey=47 pitch_keycenter=47 group=47 off_by=47 ampeg_hold=5.7795 ampeg_decay=57.795 ampeg_release=0.701 sample=Mp B1.flac
+<region> lokey=48 hikey=48 pitch_keycenter=48 group=48 off_by=48 ampeg_hold=5.7323 ampeg_decay=57.323 ampeg_release=0.701 sample=Mp C2.flac
+<region> lokey=49 hikey=49 pitch_keycenter=48 group=49 off_by=49 ampeg_hold=5.6850 ampeg_decay=56.850 ampeg_release=0.701 sample=Mp C2.flac
+<region> lokey=50 hikey=50 pitch_keycenter=50 group=50 off_by=50 ampeg_hold=5.6378 ampeg_decay=56.378 ampeg_release=0.701 sample=Mp D2.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 group=51 off_by=51 ampeg_hold=5.5906 ampeg_decay=55.906 ampeg_release=0.701 sample=Mp E2.flac
+<region> lokey=52 hikey=52 pitch_keycenter=52 group=52 off_by=52 ampeg_hold=5.5433 ampeg_decay=55.433 ampeg_release=0.701 sample=Mp E2.flac
+<region> lokey=53 hikey=53 pitch_keycenter=53 group=53 off_by=53 ampeg_hold=5.4961 ampeg_decay=54.961 ampeg_release=0.701 sample=Mp F2.flac
+<region> lokey=54 hikey=54 pitch_keycenter=53 group=54 off_by=54 ampeg_hold=5.4488 ampeg_decay=54.488 ampeg_release=0.701 sample=Mp F2.flac
+<region> lokey=55 hikey=55 pitch_keycenter=55 group=55 off_by=55 ampeg_hold=5.4016 ampeg_decay=54.016 ampeg_release=0.701 sample=Mp G2.flac
+<region> lokey=56 hikey=56 pitch_keycenter=56 group=56 off_by=56 ampeg_hold=5.3543 ampeg_decay=53.543 ampeg_release=0.701 sample=Mp G#2.flac
+<region> lokey=57 hikey=57 pitch_keycenter=57 group=57 off_by=57 ampeg_hold=5.3071 ampeg_decay=53.071 ampeg_release=0.701 sample=Mp A2.flac
+<region> lokey=58 hikey=58 pitch_keycenter=58 group=58 off_by=58 ampeg_hold=5.2598 ampeg_decay=52.598 ampeg_release=0.701 sample=Mp A#2.flac
+<region> lokey=59 hikey=59 pitch_keycenter=59 group=59 off_by=59 ampeg_hold=5.2126 ampeg_decay=52.126 ampeg_release=0.701 sample=Mp B2.flac
+<region> lokey=60 hikey=60 pitch_keycenter=60 group=60 off_by=60 ampeg_hold=5.1654 ampeg_decay=51.654 ampeg_release=0.701 sample=Mp C3.flac
+<region> lokey=61 hikey=61 pitch_keycenter=60 group=61 off_by=61 ampeg_hold=5.1181 ampeg_decay=51.181 ampeg_release=0.701 sample=Mp C3.flac
+<region> lokey=62 hikey=62 pitch_keycenter=62 group=62 off_by=62 ampeg_hold=5.0709 ampeg_decay=50.709 ampeg_release=0.701 offset=11 sample=Mp D3.flac
+<region> lokey=63 hikey=63 pitch_keycenter=62 group=63 off_by=63 ampeg_hold=5.0236 ampeg_decay=50.236 ampeg_release=0.701 offset=11 sample=Mp D3.flac
+<region> lokey=64 hikey=64 pitch_keycenter=64 group=64 off_by=64 ampeg_hold=4.9764 ampeg_decay=49.764 ampeg_release=0.701 sample=Mp E3.flac
+<region> lokey=65 hikey=65 pitch_keycenter=65 group=65 off_by=65 ampeg_hold=4.9291 ampeg_decay=49.291 ampeg_release=0.701 sample=Mp F3.flac
+<region> lokey=66 hikey=66 pitch_keycenter=65 group=66 off_by=66 ampeg_hold=4.8819 ampeg_decay=48.819 ampeg_release=0.701 sample=Mp F3.flac
+<region> lokey=67 hikey=67 pitch_keycenter=67 group=67 off_by=67 ampeg_hold=4.8346 ampeg_decay=48.346 ampeg_release=0.701 sample=Mp G3.flac
+<region> lokey=68 hikey=68 pitch_keycenter=67 group=68 off_by=68 ampeg_hold=4.7874 ampeg_decay=47.874 ampeg_release=0.701 sample=Mp G3.flac
+<region> lokey=69 hikey=69 pitch_keycenter=69 group=69 off_by=69 ampeg_hold=4.7402 ampeg_decay=47.402 ampeg_release=0.701 sample=Mp A3.flac
+<region> lokey=70 hikey=70 pitch_keycenter=71 group=70 off_by=70 ampeg_hold=4.6929 ampeg_decay=46.929 ampeg_release=0.701 sample=Mp B3.flac
+<region> lokey=71 hikey=71 pitch_keycenter=71 group=71 off_by=71 ampeg_hold=4.6457 ampeg_decay=46.457 ampeg_release=0.701 sample=Mp B3.flac
+<region> lokey=72 hikey=72 pitch_keycenter=72 group=72 off_by=72 ampeg_hold=4.5984 ampeg_decay=45.984 ampeg_release=0.701 sample=Mp C4.flac
+<region> lokey=73 hikey=73 pitch_keycenter=72 group=73 off_by=73 ampeg_hold=4.5512 ampeg_decay=45.512 ampeg_release=0.701 sample=Mp C4.flac
+<region> lokey=74 hikey=74 pitch_keycenter=74 group=74 off_by=74 ampeg_hold=4.5039 ampeg_decay=45.039 ampeg_release=0.701 sample=Mp D4.flac
+<region> lokey=75 hikey=75 pitch_keycenter=74 group=75 off_by=75 ampeg_hold=4.4567 ampeg_decay=44.567 ampeg_release=0.701 sample=Mp D4.flac
+<region> lokey=76 hikey=76 pitch_keycenter=76 group=76 off_by=76 ampeg_hold=4.4094 ampeg_decay=44.094 ampeg_release=0.701 sample=Mp E4.flac
+<region> lokey=77 hikey=77 pitch_keycenter=77 group=77 off_by=77 ampeg_hold=4.3622 ampeg_decay=43.622 ampeg_release=0.701 sample=Mp F4.flac
+<region> lokey=78 hikey=78 pitch_keycenter=77 group=78 off_by=78 ampeg_hold=4.3150 ampeg_decay=43.150 ampeg_release=0.701 sample=Mp F4.flac
+<region> lokey=79 hikey=79 pitch_keycenter=79 group=79 off_by=79 ampeg_hold=4.2677 ampeg_decay=42.677 ampeg_release=0.701 sample=Mp G4.flac
+<region> lokey=80 hikey=80 pitch_keycenter=80 group=80 off_by=80 ampeg_hold=4.2205 ampeg_decay=42.205 ampeg_release=0.701 sample=Mp G#4.flac
+<region> lokey=81 hikey=81 pitch_keycenter=81 group=81 off_by=81 ampeg_hold=4.1732 ampeg_decay=41.732 ampeg_release=0.701 sample=Mp A4.flac
+<region> lokey=82 hikey=82 pitch_keycenter=82 group=82 off_by=82 ampeg_hold=4.1260 ampeg_decay=41.260 ampeg_release=0.701 sample=Mp A#4.flac
+<region> lokey=83 hikey=83 pitch_keycenter=83 group=83 off_by=83 ampeg_hold=4.0787 ampeg_decay=40.787 ampeg_release=0.701 sample=Mp B4.flac
+<region> lokey=84 hikey=84 pitch_keycenter=85 group=84 off_by=84 ampeg_hold=4.0315 ampeg_decay=40.315 ampeg_release=0.8 sample=Mp C#5.flac
+<region> lokey=85 hikey=85 pitch_keycenter=85 group=85 off_by=85 ampeg_hold=3.9843 ampeg_decay=39.843 ampeg_release=0.8 sample=Mp C#5.flac
+<region> lokey=86 hikey=86 pitch_keycenter=86 group=86 off_by=86 ampeg_hold=3.9370 ampeg_decay=39.370 ampeg_release=0.9 sample=Mp D5.flac
+<region> lokey=87 hikey=87 pitch_keycenter=87 group=87 off_by=87 ampeg_hold=3.8898 ampeg_decay=38.898 ampeg_release=1 sample=Mp D#5.flac
+<region> lokey=88 hikey=88 pitch_keycenter=88 group=88 off_by=88 ampeg_hold=3.8425 ampeg_decay=38.425 ampeg_release=1.1 sample=Mp E5.flac
+<region> lokey=89 hikey=89 pitch_keycenter=89 group=89 off_by=89 ampeg_hold=3.7953 ampeg_decay=37.953 ampeg_release=1.2 sample=Mp F5.flac
+<region> lokey=90 hikey=90 pitch_keycenter=90 group=90 off_by=90 ampeg_hold=3.7480 ampeg_decay=37.480 ampeg_release=1.3 sample=Mp F#5.flac
+<region> lokey=91 hikey=91 pitch_keycenter=91 group=91 off_by=91 ampeg_hold=3.7008 ampeg_decay=37.008 ampeg_release=10.7 sample=Mp G5.flac
+<region> lokey=92 hikey=92 pitch_keycenter=92 group=92 off_by=92 ampeg_hold=3.6535 ampeg_decay=36.535 ampeg_release=10.7 sample=Mp G#5.flac
+<region> lokey=93 hikey=93 pitch_keycenter=93 group=93 off_by=93 ampeg_hold=3.6063 ampeg_decay=36.063 ampeg_release=10.7 sample=Mp A5.flac
+<region> lokey=94 hikey=94 pitch_keycenter=94 group=94 off_by=94 ampeg_hold=3.5591 ampeg_decay=35.591 ampeg_release=10.7 sample=Mp A#5.flac
+<region> lokey=95 hikey=95 pitch_keycenter=95 group=95 off_by=95 ampeg_hold=3.5118 ampeg_decay=35.118 ampeg_release=10.7 sample=Mp B5.flac
+<region> lokey=96 hikey=96 pitch_keycenter=96 group=96 off_by=96 ampeg_hold=3.4646 ampeg_decay=34.646 ampeg_release=10.7 sample=Mp C6.flac
+<region> lokey=97 hikey=97 pitch_keycenter=97 group=97 off_by=97 ampeg_hold=3.4173 ampeg_decay=34.173 ampeg_release=10.7 sample=Mp C#6.flac
+<region> lokey=98 hikey=98 pitch_keycenter=98 group=98 off_by=98 ampeg_hold=3.3701 ampeg_decay=33.701 ampeg_release=10.7 sample=Mp D6.flac
+<region> lokey=99 hikey=99 pitch_keycenter=99 group=99 off_by=99 ampeg_hold=3.3228 ampeg_decay=33.228 ampeg_release=10.7 sample=Mp D#6.flac
+<region> lokey=100 hikey=100 pitch_keycenter=100 group=100 off_by=100 ampeg_hold=3.2756 ampeg_decay=32.756 ampeg_release=10.7 sample=PP E6.flac
+<region> lokey=101 hikey=101 pitch_keycenter=101 group=101 off_by=101 ampeg_hold=3.2283 ampeg_decay=32.283 ampeg_release=10.7 sample=Mp F6.flac
+<region> lokey=102 hikey=102 pitch_keycenter=102 group=102 off_by=102 ampeg_hold=3.1811 ampeg_decay=31.811 ampeg_release=10.7 sample=Mp F#6.flac
+<region> lokey=103 hikey=103 pitch_keycenter=103 group=103 off_by=103 ampeg_hold=3.1339 ampeg_decay=31.339 ampeg_release=10.7 sample=Mp G6.flac
+<region> lokey=104 hikey=104 pitch_keycenter=104 group=104 off_by=104 ampeg_hold=3.0866 ampeg_decay=30.866 ampeg_release=10.7 sample=Mp G#6.flac
+<region> lokey=105 hikey=105 pitch_keycenter=105 group=105 off_by=105 ampeg_hold=3.0394 ampeg_decay=30.394 ampeg_release=10.7 sample=Mp A6.flac
+<region> lokey=106 hikey=106 pitch_keycenter=106 group=106 off_by=106 ampeg_hold=2.9921 ampeg_decay=29.921 ampeg_release=10.7 sample=Mp A#6.flac
+<region> lokey=107 hikey=107 pitch_keycenter=107 group=107 off_by=107 ampeg_hold=2.9449 ampeg_decay=29.449 ampeg_release=10.7 sample=PP B6.flac
+<region> lokey=108 hikey=108 pitch_keycenter=108 group=108 off_by=108 ampeg_hold=2.8976 ampeg_decay=28.976 ampeg_release=10.7 sample=PP C7.flac
+
+// MF, velocities 85 to 100
+<group>
+lovel=85
+hivel=100
+<region> lokey=21 hikey=21 pitch_keycenter=23 group=21 off_by=21 ampeg_hold=7.0079 ampeg_decay=70.079 ampeg_release=1.3 sample=Mf B-1.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 group=22 off_by=22 ampeg_hold=6.9606 ampeg_decay=69.606 ampeg_release=1.3 sample=Mf B-1.flac
+<region> lokey=23 hikey=23 pitch_keycenter=23 group=23 off_by=23 ampeg_hold=6.9134 ampeg_decay=69.134 ampeg_release=1.3 sample=Mf B-1.flac
+<region> lokey=24 hikey=24 pitch_keycenter=23 group=24 off_by=24 ampeg_hold=6.8661 ampeg_decay=68.661 ampeg_release=1.3 sample=Mf B-1.flac
+<region> lokey=25 hikey=25 pitch_keycenter=27 group=25 off_by=25 ampeg_hold=6.8189 ampeg_decay=68.189 ampeg_release=1.2 sample=Mf D#0.flac
+<region> lokey=26 hikey=26 pitch_keycenter=27 group=26 off_by=26 ampeg_hold=6.7717 ampeg_decay=67.717 ampeg_release=1.2 sample=Mf D#0.flac
+<region> lokey=27 hikey=27 pitch_keycenter=27 group=27 off_by=27 ampeg_hold=6.7244 ampeg_decay=67.244 ampeg_release=1.2 sample=Mf D#0.flac
+<region> lokey=28 hikey=28 pitch_keycenter=29 group=28 off_by=28 ampeg_hold=6.6772 ampeg_decay=66.772 ampeg_release=1.1 sample=Mf F0.flac
+<region> lokey=29 hikey=29 pitch_keycenter=29 group=29 off_by=29 ampeg_hold=6.6299 ampeg_decay=66.299 ampeg_release=1.1 sample=Mf F0.flac
+<region> lokey=30 hikey=30 pitch_keycenter=29 group=30 off_by=30 ampeg_hold=6.5827 ampeg_decay=65.827 ampeg_release=1.1 sample=Mf F0.flac
+<region> lokey=31 hikey=31 pitch_keycenter=31 group=31 off_by=31 ampeg_hold=6.5354 ampeg_decay=65.354 ampeg_release=1 sample=Mf G0.flac
+<region> lokey=32 hikey=32 pitch_keycenter=31 group=32 off_by=32 ampeg_hold=6.4882 ampeg_decay=64.882 ampeg_release=1 sample=Mf G0.flac
+<region> lokey=33 hikey=33 pitch_keycenter=33 group=33 off_by=33 ampeg_hold=6.4409 ampeg_decay=64.409 ampeg_release=0.9 sample=Mf A0.flac
+<region> lokey=34 hikey=34 pitch_keycenter=33 group=34 off_by=34 ampeg_hold=6.3937 ampeg_decay=63.937 ampeg_release=0.9 sample=Mf A0.flac
+<region> lokey=35 hikey=35 pitch_keycenter=35 group=35 off_by=35 ampeg_hold=6.3465 ampeg_decay=63.465 ampeg_release=0.8 sample=Mf B0.flac
+<region> lokey=36 hikey=36 pitch_keycenter=37 group=36 off_by=36 ampeg_hold=6.2992 ampeg_decay=62.992 ampeg_release=0.701 sample=MF C#1.flac
+<region> lokey=37 hikey=37 pitch_keycenter=37 group=37 off_by=37 ampeg_hold=6.2520 ampeg_decay=62.520 ampeg_release=0.701 sample=MF C#1.flac
+<region> lokey=38 hikey=38 pitch_keycenter=38 group=38 off_by=38 ampeg_hold=6.2047 ampeg_decay=62.047 ampeg_release=0.701 sample=MF D1.flac
+<region> lokey=39 hikey=39 pitch_keycenter=38 group=39 off_by=39 ampeg_hold=6.1575 ampeg_decay=61.575 ampeg_release=0.701 sample=MF D1.flac
+<region> lokey=40 hikey=40 pitch_keycenter=40 group=40 off_by=40 ampeg_hold=6.1102 ampeg_decay=61.102 ampeg_release=0.701 sample=MF E1.flac
+<region> lokey=41 hikey=41 pitch_keycenter=41 group=41 off_by=41 ampeg_hold=6.0630 ampeg_decay=60.630 ampeg_release=0.701 sample=MF F1.flac
+<region> lokey=42 hikey=42 pitch_keycenter=43 group=42 off_by=42 ampeg_hold=6.0157 ampeg_decay=60.157 ampeg_release=0.701 sample=MF G1.flac
+<region> lokey=43 hikey=43 pitch_keycenter=43 group=43 off_by=43 ampeg_hold=5.9685 ampeg_decay=59.685 ampeg_release=0.701 sample=MF G1.flac
+<region> lokey=44 hikey=44 pitch_keycenter=43 group=44 off_by=44 ampeg_hold=5.9213 ampeg_decay=59.213 ampeg_release=0.701 sample=MF G1.flac
+<region> lokey=45 hikey=45 pitch_keycenter=45 group=45 off_by=45 ampeg_hold=5.8740 ampeg_decay=58.740 ampeg_release=0.701 sample=MF A1.flac
+<region> lokey=46 hikey=46 pitch_keycenter=45 group=46 off_by=46 ampeg_hold=5.8268 ampeg_decay=58.268 ampeg_release=0.701 sample=MF A1.flac
+<region> lokey=47 hikey=47 pitch_keycenter=47 group=47 off_by=47 ampeg_hold=5.7795 ampeg_decay=57.795 ampeg_release=0.701 sample=MF B1.flac
+<region> lokey=48 hikey=48 pitch_keycenter=48 group=48 off_by=48 ampeg_hold=5.7323 ampeg_decay=57.323 ampeg_release=0.701 sample=MF C2.flac
+<region> lokey=49 hikey=49 pitch_keycenter=48 group=49 off_by=49 ampeg_hold=5.6850 ampeg_decay=56.850 ampeg_release=0.701 sample=MF C2.flac
+<region> lokey=50 hikey=50 pitch_keycenter=50 group=50 off_by=50 ampeg_hold=5.6378 ampeg_decay=56.378 ampeg_release=0.701 sample=MF D2.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 group=51 off_by=51 ampeg_hold=5.5906 ampeg_decay=55.906 ampeg_release=0.701 sample=MF E2.flac
+<region> lokey=52 hikey=52 pitch_keycenter=52 group=52 off_by=52 ampeg_hold=5.5433 ampeg_decay=55.433 ampeg_release=0.701 sample=MF E2.flac
+<region> lokey=53 hikey=53 pitch_keycenter=53 group=53 off_by=53 ampeg_hold=5.4961 ampeg_decay=54.961 ampeg_release=0.701 sample=MF F2.flac
+<region> lokey=54 hikey=54 pitch_keycenter=53 group=54 off_by=54 ampeg_hold=5.4488 ampeg_decay=54.488 ampeg_release=0.701 sample=MF F2.flac
+<region> lokey=55 hikey=55 pitch_keycenter=55 group=55 off_by=55 ampeg_hold=5.4016 ampeg_decay=54.016 ampeg_release=0.701 sample=MF G2.flac
+<region> lokey=56 hikey=56 pitch_keycenter=56 group=56 off_by=56 ampeg_hold=5.3543 ampeg_decay=53.543 ampeg_release=0.701 sample=MF G#2.flac
+<region> lokey=57 hikey=57 pitch_keycenter=57 group=57 off_by=57 ampeg_hold=5.3071 ampeg_decay=53.071 ampeg_release=0.701 sample=MF A2.flac
+<region> lokey=58 hikey=58 pitch_keycenter=58 group=58 off_by=58 ampeg_hold=5.2598 ampeg_decay=52.598 ampeg_release=0.701 sample=MF A#2.flac
+<region> lokey=59 hikey=59 pitch_keycenter=59 group=59 off_by=59 ampeg_hold=5.2126 ampeg_decay=52.126 ampeg_release=0.701 sample=MF B2.flac
+<region> lokey=60 hikey=60 pitch_keycenter=60 group=60 off_by=60 ampeg_hold=5.1654 ampeg_decay=51.654 ampeg_release=0.701 sample=MF C3.flac
+<region> lokey=61 hikey=61 pitch_keycenter=60 group=61 off_by=61 ampeg_hold=5.1181 ampeg_decay=51.181 ampeg_release=0.701 sample=MF C3.flac
+<region> lokey=62 hikey=62 pitch_keycenter=62 group=62 off_by=62 ampeg_hold=5.0709 ampeg_decay=50.709 ampeg_release=0.701 sample=MF D3.flac
+<region> lokey=63 hikey=63 pitch_keycenter=62 group=63 off_by=63 ampeg_hold=5.0236 ampeg_decay=50.236 ampeg_release=0.701 sample=MF D3.flac
+<region> lokey=64 hikey=64 pitch_keycenter=64 group=64 off_by=64 ampeg_hold=4.9764 ampeg_decay=49.764 ampeg_release=0.701 sample=MF E3.flac
+<region> lokey=65 hikey=65 pitch_keycenter=65 group=65 off_by=65 ampeg_hold=4.9291 ampeg_decay=49.291 ampeg_release=0.701 sample=MF F3.flac
+<region> lokey=66 hikey=66 pitch_keycenter=65 group=66 off_by=66 ampeg_hold=4.8819 ampeg_decay=48.819 ampeg_release=0.701 sample=MF F3.flac
+<region> lokey=67 hikey=67 pitch_keycenter=67 group=67 off_by=67 ampeg_hold=4.8346 ampeg_decay=48.346 ampeg_release=0.701 sample=MF G3.flac
+<region> lokey=68 hikey=68 pitch_keycenter=67 group=68 off_by=68 ampeg_hold=4.7874 ampeg_decay=47.874 ampeg_release=0.701 sample=MF G3.flac
+<region> lokey=69 hikey=69 pitch_keycenter=69 group=69 off_by=69 ampeg_hold=4.7402 ampeg_decay=47.402 ampeg_release=0.701 sample=MF A3.flac
+<region> lokey=70 hikey=70 pitch_keycenter=71 group=70 off_by=70 ampeg_hold=4.6929 ampeg_decay=46.929 ampeg_release=0.701 sample=MF B3.flac
+<region> lokey=71 hikey=71 pitch_keycenter=71 group=71 off_by=71 ampeg_hold=4.6457 ampeg_decay=46.457 ampeg_release=0.701 sample=MF B3.flac
+<region> lokey=72 hikey=72 pitch_keycenter=72 group=72 off_by=72 ampeg_hold=4.5984 ampeg_decay=45.984 ampeg_release=0.701 sample=MF C4.flac
+<region> lokey=73 hikey=73 pitch_keycenter=72 group=73 off_by=73 ampeg_hold=4.5512 ampeg_decay=45.512 ampeg_release=0.701 sample=MF C4.flac
+<region> lokey=74 hikey=74 pitch_keycenter=74 group=74 off_by=74 ampeg_hold=4.5039 ampeg_decay=45.039 ampeg_release=0.701 sample=Mf D4.flac
+<region> lokey=75 hikey=75 pitch_keycenter=74 group=75 off_by=75 ampeg_hold=4.4567 ampeg_decay=44.567 ampeg_release=0.701 sample=Mf D4.flac
+<region> lokey=76 hikey=76 pitch_keycenter=76 group=76 off_by=76 ampeg_hold=4.4094 ampeg_decay=44.094 ampeg_release=0.701 sample=Mf E4.flac
+<region> lokey=77 hikey=77 pitch_keycenter=77 group=77 off_by=77 ampeg_hold=4.3622 ampeg_decay=43.622 ampeg_release=0.701 sample=Mf F4.flac
+<region> lokey=78 hikey=78 pitch_keycenter=77 group=78 off_by=78 ampeg_hold=4.3150 ampeg_decay=43.150 ampeg_release=0.701 sample=Mf F4.flac
+<region> lokey=79 hikey=79 pitch_keycenter=79 group=79 off_by=79 ampeg_hold=4.2677 ampeg_decay=42.677 ampeg_release=0.701 sample=Mf G4.flac
+<region> lokey=80 hikey=80 pitch_keycenter=80 group=80 off_by=80 ampeg_hold=4.2205 ampeg_decay=42.205 ampeg_release=0.701 sample=Mf G#4.flac
+<region> lokey=81 hikey=81 pitch_keycenter=81 group=81 off_by=81 ampeg_hold=4.1732 ampeg_decay=41.732 ampeg_release=0.701 sample=Mf A4.flac
+<region> lokey=82 hikey=82 pitch_keycenter=82 group=82 off_by=82 ampeg_hold=4.1260 ampeg_decay=41.260 ampeg_release=0.701 sample=Mf A#4.flac
+<region> lokey=83 hikey=83 pitch_keycenter=83 group=83 off_by=83 ampeg_hold=4.0787 ampeg_decay=40.787 ampeg_release=0.701 sample=Mf B4.flac
+<region> lokey=84 hikey=84 pitch_keycenter=85 group=84 off_by=84 ampeg_hold=4.0315 ampeg_decay=40.315 ampeg_release=0.8 sample=Mf C#5.flac
+<region> lokey=85 hikey=85 pitch_keycenter=85 group=85 off_by=85 ampeg_hold=3.9843 ampeg_decay=39.843 ampeg_release=0.8 sample=Mf C#5.flac
+<region> lokey=86 hikey=86 pitch_keycenter=86 group=86 off_by=86 ampeg_hold=3.9370 ampeg_decay=39.370 ampeg_release=0.9 sample=Mf D5.flac
+<region> lokey=87 hikey=87 pitch_keycenter=87 group=87 off_by=87 ampeg_hold=3.8898 ampeg_decay=38.898 ampeg_release=1 sample=Mf D#5.flac
+<region> lokey=88 hikey=88 pitch_keycenter=88 group=88 off_by=88 ampeg_hold=3.8425 ampeg_decay=38.425 ampeg_release=1.1 sample=Mf E5.flac
+<region> lokey=89 hikey=89 pitch_keycenter=89 group=89 off_by=89 ampeg_hold=3.7953 ampeg_decay=37.953 ampeg_release=1.2 sample=Mf F5.flac
+<region> lokey=90 hikey=90 pitch_keycenter=90 group=90 off_by=90 ampeg_hold=3.7480 ampeg_decay=37.480 ampeg_release=1.3 sample=Mf F#5.flac
+<region> lokey=91 hikey=91 pitch_keycenter=91 group=91 off_by=91 ampeg_hold=3.7008 ampeg_decay=37.008 ampeg_release=10.7 sample=Mf G5.flac
+<region> lokey=92 hikey=92 pitch_keycenter=92 group=92 off_by=92 ampeg_hold=3.6535 ampeg_decay=36.535 ampeg_release=10.7 sample=Mf G#5.flac
+<region> lokey=93 hikey=93 pitch_keycenter=93 group=93 off_by=93 ampeg_hold=3.6063 ampeg_decay=36.063 ampeg_release=10.7 sample=Mf A5.flac
+<region> lokey=94 hikey=94 pitch_keycenter=94 group=94 off_by=94 ampeg_hold=3.5591 ampeg_decay=35.591 ampeg_release=10.7 sample=Mf A#5.flac
+<region> lokey=95 hikey=95 pitch_keycenter=95 group=95 off_by=95 ampeg_hold=3.5118 ampeg_decay=35.118 ampeg_release=10.7 sample=Mf B5.flac
+<region> lokey=96 hikey=96 pitch_keycenter=96 group=96 off_by=96 ampeg_hold=3.4646 ampeg_decay=34.646 ampeg_release=10.7 sample=Mf C6.flac
+<region> lokey=97 hikey=97 pitch_keycenter=97 group=97 off_by=97 ampeg_hold=3.4173 ampeg_decay=34.173 ampeg_release=10.7 sample=Mf C#6.flac
+<region> lokey=98 hikey=98 pitch_keycenter=98 group=98 off_by=98 ampeg_hold=3.3701 ampeg_decay=33.701 ampeg_release=10.7 sample=Mf D6.flac
+<region> lokey=99 hikey=99 pitch_keycenter=99 group=99 off_by=99 ampeg_hold=3.3228 ampeg_decay=33.228 ampeg_release=10.7 sample=Mf D#6.flac
+<region> lokey=100 hikey=100 pitch_keycenter=100 group=100 off_by=100 ampeg_hold=3.2756 ampeg_decay=32.756 ampeg_release=10.7 sample=Mf E6.flac
+<region> lokey=101 hikey=101 pitch_keycenter=101 group=101 off_by=101 ampeg_hold=3.2283 ampeg_decay=32.283 ampeg_release=10.7 sample=Mf F6.flac
+<region> lokey=102 hikey=102 pitch_keycenter=102 group=102 off_by=102 ampeg_hold=3.1811 ampeg_decay=31.811 ampeg_release=10.7 sample=Mf F#6.flac
+<region> lokey=103 hikey=103 pitch_keycenter=103 group=103 off_by=103 ampeg_hold=3.1339 ampeg_decay=31.339 ampeg_release=10.7 sample=Mf G6.flac
+<region> lokey=104 hikey=104 pitch_keycenter=104 group=104 off_by=104 ampeg_hold=3.0866 ampeg_decay=30.866 ampeg_release=10.7 sample=Mf G#6.flac
+<region> lokey=105 hikey=105 pitch_keycenter=105 group=105 off_by=105 ampeg_hold=3.0394 ampeg_decay=30.394 ampeg_release=10.7 sample=Mf A6.flac
+<region> lokey=106 hikey=106 pitch_keycenter=106 group=106 off_by=106 ampeg_hold=2.9921 ampeg_decay=29.921 ampeg_release=10.7 sample=Mf A#6.flac
+<region> lokey=107 hikey=107 pitch_keycenter=107 group=107 off_by=107 ampeg_hold=2.9449 ampeg_decay=29.449 ampeg_release=10.7 sample=Mf B6.flac
+<region> lokey=108 hikey=108 pitch_keycenter=108 group=108 off_by=108 ampeg_hold=2.8976 ampeg_decay=28.976 ampeg_release=10.7 sample=Mf C7.flac
+
+// FF, velocities 101 to 127
+<group>
+lovel=101
+hivel=127
+<region> lokey=21 hikey=21 pitch_keycenter=23 group=21 off_by=21 ampeg_hold=7.0079 ampeg_decay=70.079 ampeg_release=1.3 sample=FF B-1.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 group=22 off_by=22 ampeg_hold=6.9606 ampeg_decay=69.606 ampeg_release=1.3 sample=FF B-1.flac
+<region> lokey=23 hikey=23 pitch_keycenter=23 group=23 off_by=23 ampeg_hold=6.9134 ampeg_decay=69.134 ampeg_release=1.3 sample=FF B-1.flac
+<region> lokey=24 hikey=24 pitch_keycenter=23 group=24 off_by=24 ampeg_hold=6.8661 ampeg_decay=68.661 ampeg_release=1.3 sample=FF B-1.flac
+<region> lokey=25 hikey=25 pitch_keycenter=27 group=25 off_by=25 ampeg_hold=6.8189 ampeg_decay=68.189 ampeg_release=1.2 sample=FF D#0.flac
+<region> lokey=26 hikey=26 pitch_keycenter=27 group=26 off_by=26 ampeg_hold=6.7717 ampeg_decay=67.717 ampeg_release=1.2 sample=FF D#0.flac
+<region> lokey=27 hikey=27 pitch_keycenter=27 group=27 off_by=27 ampeg_hold=6.7244 ampeg_decay=67.244 ampeg_release=1.2 sample=FF D#0.flac
+<region> lokey=28 hikey=28 pitch_keycenter=29 group=28 off_by=28 ampeg_hold=6.6772 ampeg_decay=66.772 ampeg_release=1.1 sample=FF F0.flac
+<region> lokey=29 hikey=29 pitch_keycenter=29 group=29 off_by=29 ampeg_hold=6.6299 ampeg_decay=66.299 ampeg_release=1.1 sample=FF F0.flac
+<region> lokey=30 hikey=30 pitch_keycenter=29 group=30 off_by=30 ampeg_hold=6.5827 ampeg_decay=65.827 ampeg_release=1.1 sample=FF F0.flac
+<region> lokey=31 hikey=31 pitch_keycenter=31 group=31 off_by=31 ampeg_hold=6.5354 ampeg_decay=65.354 ampeg_release=1 sample=FF G0.flac
+<region> lokey=32 hikey=32 pitch_keycenter=31 group=32 off_by=32 ampeg_hold=6.4882 ampeg_decay=64.882 ampeg_release=1 sample=FF G0.flac
+<region> lokey=33 hikey=33 pitch_keycenter=33 group=33 off_by=33 ampeg_hold=6.4409 ampeg_decay=64.409 ampeg_release=0.9 sample=FF A0.flac
+<region> lokey=34 hikey=34 pitch_keycenter=33 group=34 off_by=34 ampeg_hold=6.3937 ampeg_decay=63.937 ampeg_release=0.9 sample=FF A0.flac
+<region> lokey=35 hikey=35 pitch_keycenter=35 group=35 off_by=35 ampeg_hold=6.3465 ampeg_decay=63.465 ampeg_release=0.8 sample=FF B0.flac
+<region> lokey=36 hikey=36 pitch_keycenter=37 group=36 off_by=36 ampeg_hold=6.2992 ampeg_decay=62.992 ampeg_release=0.701 sample=FF C#1.flac
+<region> lokey=37 hikey=37 pitch_keycenter=37 group=37 off_by=37 ampeg_hold=6.2520 ampeg_decay=62.520 ampeg_release=0.701 sample=FF C#1.flac
+<region> lokey=38 hikey=38 pitch_keycenter=38 group=38 off_by=38 ampeg_hold=6.2047 ampeg_decay=62.047 ampeg_release=0.701 sample=FF D1.flac
+<region> lokey=39 hikey=39 pitch_keycenter=38 group=39 off_by=39 ampeg_hold=6.1575 ampeg_decay=61.575 ampeg_release=0.701 sample=FF D1.flac
+<region> lokey=40 hikey=40 pitch_keycenter=40 group=40 off_by=40 ampeg_hold=6.1102 ampeg_decay=61.102 ampeg_release=0.701 sample=FF E1.flac
+<region> lokey=41 hikey=41 pitch_keycenter=41 group=41 off_by=41 ampeg_hold=6.0630 ampeg_decay=60.630 ampeg_release=0.701 sample=FF F1.flac
+<region> lokey=42 hikey=42 pitch_keycenter=43 group=42 off_by=42 ampeg_hold=6.0157 ampeg_decay=60.157 ampeg_release=0.701 offset=100 sample=FF G1.flac
+<region> lokey=43 hikey=43 pitch_keycenter=43 group=43 off_by=43 ampeg_hold=5.9685 ampeg_decay=59.685 ampeg_release=0.701 offset=100 sample=FF G1.flac
+<region> lokey=44 hikey=44 pitch_keycenter=43 group=44 off_by=44 ampeg_hold=5.9213 ampeg_decay=59.213 ampeg_release=0.701 offset=100 sample=FF G1.flac
+<region> lokey=45 hikey=45 pitch_keycenter=45 group=45 off_by=45 ampeg_hold=5.8740 ampeg_decay=58.740 ampeg_release=0.701 sample=FF A1.flac
+<region> lokey=46 hikey=46 pitch_keycenter=45 group=46 off_by=46 ampeg_hold=5.8268 ampeg_decay=58.268 ampeg_release=0.701 sample=FF A1.flac
+<region> lokey=47 hikey=47 pitch_keycenter=47 group=47 off_by=47 ampeg_hold=5.7795 ampeg_decay=57.795 ampeg_release=0.701 sample=FF B1.flac
+<region> lokey=48 hikey=48 pitch_keycenter=48 group=48 off_by=48 ampeg_hold=5.7323 ampeg_decay=57.323 ampeg_release=0.701 sample=FF C2.flac
+<region> lokey=49 hikey=49 pitch_keycenter=48 group=49 off_by=49 ampeg_hold=5.6850 ampeg_decay=56.850 ampeg_release=0.701 sample=FF C2.flac
+<region> lokey=50 hikey=50 pitch_keycenter=50 group=50 off_by=50 ampeg_hold=5.6378 ampeg_decay=56.378 ampeg_release=0.701 sample=FF D2.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 group=51 off_by=51 ampeg_hold=5.5906 ampeg_decay=55.906 ampeg_release=0.701 sample=FF E2.flac
+<region> lokey=52 hikey=52 pitch_keycenter=52 group=52 off_by=52 ampeg_hold=5.5433 ampeg_decay=55.433 ampeg_release=0.701 sample=FF E2.flac
+<region> lokey=53 hikey=53 pitch_keycenter=53 group=53 off_by=53 ampeg_hold=5.4961 ampeg_decay=54.961 ampeg_release=0.701 sample=FF F2.flac
+<region> lokey=54 hikey=54 pitch_keycenter=53 group=54 off_by=54 ampeg_hold=5.4488 ampeg_decay=54.488 ampeg_release=0.701 sample=FF F2.flac
+<region> lokey=55 hikey=55 pitch_keycenter=55 group=55 off_by=55 ampeg_hold=5.4016 ampeg_decay=54.016 ampeg_release=0.701 sample=FF G2.flac
+<region> lokey=56 hikey=56 pitch_keycenter=56 group=56 off_by=56 ampeg_hold=5.3543 ampeg_decay=53.543 ampeg_release=0.701 sample=FF G#2.flac
+<region> lokey=57 hikey=57 pitch_keycenter=57 group=57 off_by=57 ampeg_hold=5.3071 ampeg_decay=53.071 ampeg_release=0.701 sample=FF A2.flac
+<region> lokey=58 hikey=58 pitch_keycenter=58 group=58 off_by=58 ampeg_hold=5.2598 ampeg_decay=52.598 ampeg_release=0.701 sample=FF A#2.flac
+<region> lokey=59 hikey=59 pitch_keycenter=59 group=59 off_by=59 ampeg_hold=5.2126 ampeg_decay=52.126 ampeg_release=0.701 sample=FF B2.flac
+<region> lokey=60 hikey=60 pitch_keycenter=60 group=60 off_by=60 ampeg_hold=5.1654 ampeg_decay=51.654 ampeg_release=0.701 offset=325 sample=FF C3.flac
+<region> lokey=61 hikey=61 pitch_keycenter=60 group=61 off_by=61 ampeg_hold=5.1181 ampeg_decay=51.181 ampeg_release=0.701 offset=325 sample=FF C3.flac
+<region> lokey=62 hikey=62 pitch_keycenter=62 group=62 off_by=62 ampeg_hold=5.0709 ampeg_decay=50.709 ampeg_release=0.701 sample=FF D3.flac
+<region> lokey=63 hikey=63 pitch_keycenter=62 group=63 off_by=63 ampeg_hold=5.0236 ampeg_decay=50.236 ampeg_release=0.701 sample=FF D3.flac
+<region> lokey=64 hikey=64 pitch_keycenter=64 group=64 off_by=64 ampeg_hold=4.9764 ampeg_decay=49.764 ampeg_release=0.701 sample=FF E3.flac
+<region> lokey=65 hikey=65 pitch_keycenter=65 group=65 off_by=65 ampeg_hold=4.9291 ampeg_decay=49.291 ampeg_release=0.701 sample=FF F3.flac
+<region> lokey=66 hikey=66 pitch_keycenter=65 group=66 off_by=66 ampeg_hold=4.8819 ampeg_decay=48.819 ampeg_release=0.701 sample=FF F3.flac
+<region> lokey=67 hikey=67 pitch_keycenter=67 group=67 off_by=67 ampeg_hold=4.8346 ampeg_decay=48.346 ampeg_release=0.701 sample=FF G3.flac
+<region> lokey=68 hikey=68 pitch_keycenter=67 group=68 off_by=68 ampeg_hold=4.7874 ampeg_decay=47.874 ampeg_release=0.701 sample=FF G3.flac
+<region> lokey=69 hikey=69 pitch_keycenter=69 group=69 off_by=69 ampeg_hold=4.7402 ampeg_decay=47.402 ampeg_release=0.701 sample=FF A3.flac
+<region> lokey=70 hikey=70 pitch_keycenter=71 group=70 off_by=70 ampeg_hold=4.6929 ampeg_decay=46.929 ampeg_release=0.701 sample=FF B3.flac
+<region> lokey=71 hikey=71 pitch_keycenter=71 group=71 off_by=71 ampeg_hold=4.6457 ampeg_decay=46.457 ampeg_release=0.701 sample=FF B3.flac
+<region> lokey=72 hikey=72 pitch_keycenter=72 group=72 off_by=72 ampeg_hold=4.5984 ampeg_decay=45.984 ampeg_release=0.701 sample=FF C4.flac
+<region> lokey=73 hikey=73 pitch_keycenter=72 group=73 off_by=73 ampeg_hold=4.5512 ampeg_decay=45.512 ampeg_release=0.701 sample=FF C4.flac
+<region> lokey=74 hikey=74 pitch_keycenter=74 group=74 off_by=74 ampeg_hold=4.5039 ampeg_decay=45.039 ampeg_release=0.701 sample=FF D4.flac
+<region> lokey=75 hikey=75 pitch_keycenter=74 group=75 off_by=75 ampeg_hold=4.4567 ampeg_decay=44.567 ampeg_release=0.701 sample=FF D4.flac
+<region> lokey=76 hikey=76 pitch_keycenter=76 group=76 off_by=76 ampeg_hold=4.4094 ampeg_decay=44.094 ampeg_release=0.701 sample=FF E4.flac
+<region> lokey=77 hikey=77 pitch_keycenter=77 group=77 off_by=77 ampeg_hold=4.3622 ampeg_decay=43.622 ampeg_release=0.701 sample=FF F4.flac
+<region> lokey=78 hikey=78 pitch_keycenter=77 group=78 off_by=78 ampeg_hold=4.3150 ampeg_decay=43.150 ampeg_release=0.701 sample=FF F4.flac
+<region> lokey=79 hikey=79 pitch_keycenter=79 group=79 off_by=79 ampeg_hold=4.2677 ampeg_decay=42.677 ampeg_release=0.701 sample=FF G4.flac
+<region> lokey=80 hikey=80 pitch_keycenter=80 group=80 off_by=80 ampeg_hold=4.2205 ampeg_decay=42.205 ampeg_release=0.701 sample=FF G#4.flac
+<region> lokey=81 hikey=81 pitch_keycenter=81 group=81 off_by=81 ampeg_hold=4.1732 ampeg_decay=41.732 ampeg_release=0.701 sample=FF A4.flac
+<region> lokey=82 hikey=82 pitch_keycenter=82 group=82 off_by=82 ampeg_hold=4.1260 ampeg_decay=41.260 ampeg_release=0.701 sample=FF A#4.flac
+<region> lokey=83 hikey=83 pitch_keycenter=83 group=83 off_by=83 ampeg_hold=4.0787 ampeg_decay=40.787 ampeg_release=0.701 sample=FF B4.flac
+<region> lokey=84 hikey=84 pitch_keycenter=85 group=84 off_by=84 ampeg_hold=4.0315 ampeg_decay=40.315 ampeg_release=0.9 sample=FF C#5.flac
+<region> lokey=85 hikey=85 pitch_keycenter=85 group=85 off_by=85 ampeg_hold=3.9843 ampeg_decay=39.843 ampeg_release=0.9 sample=FF C#5.flac
+<region> lokey=86 hikey=86 pitch_keycenter=86 group=86 off_by=86 ampeg_hold=3.9370 ampeg_decay=39.370 ampeg_release=1.1 sample=FF D5.flac
+<region> lokey=87 hikey=87 pitch_keycenter=86 group=87 off_by=87 ampeg_hold=3.8898 ampeg_decay=38.898 ampeg_release=1.1 sample=FF D5.flac
+<region> lokey=88 hikey=88 pitch_keycenter=88 group=88 off_by=88 ampeg_hold=3.8425 ampeg_decay=38.425 ampeg_release=1.2 sample=FF E5.flac
+<region> lokey=89 hikey=89 pitch_keycenter=89 group=89 off_by=89 ampeg_hold=3.7953 ampeg_decay=37.953 ampeg_release=1.3 sample=FF F5.flac
+<region> lokey=90 hikey=90 pitch_keycenter=89 group=90 off_by=90 ampeg_hold=3.7480 ampeg_decay=37.480 ampeg_release=1.3 sample=FF F5.flac
+<region> lokey=91 hikey=91 pitch_keycenter=91 group=91 off_by=91 ampeg_hold=3.7008 ampeg_decay=37.008 ampeg_release=10.7 sample=FF G5.flac
+<region> lokey=92 hikey=92 pitch_keycenter=91 group=92 off_by=92 ampeg_hold=3.6535 ampeg_decay=36.535 ampeg_release=10.7 sample=FF G5.flac
+<region> lokey=93 hikey=93 pitch_keycenter=93 group=93 off_by=93 ampeg_hold=3.6063 ampeg_decay=36.063 ampeg_release=10.7 sample=FF A5.flac
+<region> lokey=94 hikey=94 pitch_keycenter=93 group=94 off_by=94 ampeg_hold=3.5591 ampeg_decay=35.591 ampeg_release=10.7 sample=FF A5.flac
+<region> lokey=95 hikey=95 pitch_keycenter=95 group=95 off_by=95 ampeg_hold=3.5118 ampeg_decay=35.118 ampeg_release=10.7 sample=Mf B5.flac
+<region> lokey=96 hikey=96 pitch_keycenter=96 group=96 off_by=96 ampeg_hold=3.4646 ampeg_decay=34.646 ampeg_release=10.7 sample=Mf C6.flac
+<region> lokey=97 hikey=97 pitch_keycenter=96 group=97 off_by=97 ampeg_hold=3.4173 ampeg_decay=34.173 ampeg_release=10.7 sample=Mf C6.flac
+<region> lokey=98 hikey=98 pitch_keycenter=97 group=98 off_by=98 ampeg_hold=3.3701 ampeg_decay=33.701 ampeg_release=10.7 sample=Mf C#6.flac
+<region> lokey=99 hikey=99 pitch_keycenter=98 group=99 off_by=99 ampeg_hold=3.3228 ampeg_decay=33.228 ampeg_release=10.7 sample=Mf D6.flac
+<region> lokey=100 hikey=100 pitch_keycenter=99 group=100 off_by=100 ampeg_hold=3.2756 ampeg_decay=32.756 ampeg_release=10.7 sample=Mf D#6.flac
+<region> lokey=101 hikey=101 pitch_keycenter=100 group=101 off_by=101 ampeg_hold=3.2283 ampeg_decay=32.283 ampeg_release=10.7 sample=Mf E6.flac
+<region> lokey=102 hikey=102 pitch_keycenter=102 group=102 off_by=102 ampeg_hold=3.1811 ampeg_decay=31.811 ampeg_release=10.7 sample=Mf F#6.flac
+<region> lokey=103 hikey=103 pitch_keycenter=103 group=103 off_by=103 ampeg_hold=3.1339 ampeg_decay=31.339 ampeg_release=10.7 sample=Mf G6.flac
+<region> lokey=104 hikey=104 pitch_keycenter=104 group=104 off_by=104 ampeg_hold=3.0866 ampeg_decay=30.866 ampeg_release=10.7 sample=Mf G#6.flac
+<region> lokey=105 hikey=105 pitch_keycenter=105 group=105 off_by=105 ampeg_hold=3.0394 ampeg_decay=30.394 ampeg_release=10.7 sample=Mf A6.flac
+<region> lokey=106 hikey=106 pitch_keycenter=106 group=106 off_by=106 ampeg_hold=2.9921 ampeg_decay=29.921 ampeg_release=10.7 sample=Mf A#6.flac
+<region> lokey=107 hikey=107 pitch_keycenter=107 group=107 off_by=107 ampeg_hold=2.9449 ampeg_decay=29.449 ampeg_release=10.7 sample=Mf B6.flac
+<region> lokey=108 hikey=108 pitch_keycenter=108 group=108 off_by=108 ampeg_hold=2.8976 ampeg_decay=28.976 ampeg_release=10.7 sample=Mf C7.flac
+
+// The strings' resonance, while the sustain pedal is down
+<group>
+locc64=64
+hicc64=127
+volume=-11
+ampeg_attack=0.1
+<region> lokey=21 hikey=21 pitch_keycenter=33 group=1021 off_by=1021 ampeg_hold=7.0079 ampeg_decay=70.079 ampeg_release=0.701 sample=PP A0.flac
+<region> lokey=22 hikey=22 pitch_keycenter=33 group=1022 off_by=1022 ampeg_hold=6.9606 ampeg_decay=69.606 ampeg_release=0.701 sample=PP A0.flac
+<region> lokey=23 hikey=23 pitch_keycenter=35 group=1023 off_by=1023 ampeg_hold=6.9134 ampeg_decay=69.134 ampeg_release=0.701 offset=618 sample=PP B0.flac
+<region> lokey=24 hikey=24 pitch_keycenter=37 group=1024 off_by=1024 ampeg_hold=6.8661 ampeg_decay=68.661 ampeg_release=0.701 sample=PP C#1.flac
+<region> lokey=25 hikey=25 pitch_keycenter=37 group=1025 off_by=1025 ampeg_hold=6.8189 ampeg_decay=68.189 ampeg_release=0.701 sample=PP C#1.flac
+<region> lokey=26 hikey=26 pitch_keycenter=38 group=1026 off_by=1026 ampeg_hold=6.7717 ampeg_decay=67.717 ampeg_release=0.701 offset=1046 sample=PP D1.flac
+<region> lokey=27 hikey=27 pitch_keycenter=38 group=1027 off_by=1027 ampeg_hold=6.7244 ampeg_decay=67.244 ampeg_release=0.701 offset=1046 sample=PP D1.flac
+<region> lokey=28 hikey=28 pitch_keycenter=40 group=1028 off_by=1028 ampeg_hold=6.6772 ampeg_decay=66.772 ampeg_release=0.701 sample=PP E1.flac
+<region> lokey=29 hikey=29 pitch_keycenter=41 group=1029 off_by=1029 ampeg_hold=6.6299 ampeg_decay=66.299 ampeg_release=0.701 sample=PP F1.flac
+<region> lokey=30 hikey=30 pitch_keycenter=43 group=1030 off_by=1030 ampeg_hold=6.5827 ampeg_decay=65.827 ampeg_release=0.701 sample=PP G1.flac
+<region> lokey=31 hikey=31 pitch_keycenter=43 group=1031 off_by=1031 ampeg_hold=6.5354 ampeg_decay=65.354 ampeg_release=0.701 sample=PP G1.flac
+<region> lokey=32 hikey=32 pitch_keycenter=43 group=1032 off_by=1032 ampeg_hold=6.4882 ampeg_decay=64.882 ampeg_release=0.701 sample=PP G1.flac
+<region> lokey=33 hikey=33 pitch_keycenter=45 group=1033 off_by=1033 ampeg_hold=6.4409 ampeg_decay=64.409 ampeg_release=0.701 sample=PP A1.flac
+<region> lokey=34 hikey=34 pitch_keycenter=45 group=1034 off_by=1034 ampeg_hold=6.3937 ampeg_decay=63.937 ampeg_release=0.701 sample=PP A1.flac
+<region> lokey=35 hikey=35 pitch_keycenter=47 group=1035 off_by=1035 ampeg_hold=6.3465 ampeg_decay=63.465 ampeg_release=0.701 sample=PP B1.flac
+<region> lokey=36 hikey=36 pitch_keycenter=48 group=1036 off_by=1036 ampeg_hold=6.2992 ampeg_decay=62.992 ampeg_release=0.701 sample=PP C2.flac
+<region> lokey=37 hikey=37 pitch_keycenter=48 group=1037 off_by=1037 ampeg_hold=6.2520 ampeg_decay=62.520 ampeg_release=0.701 sample=PP C2.flac
+<region> lokey=38 hikey=38 pitch_keycenter=50 group=1038 off_by=1038 ampeg_hold=6.2047 ampeg_decay=62.047 ampeg_release=0.701 sample=PP D2.flac
+<region> lokey=39 hikey=39 pitch_keycenter=52 group=1039 off_by=1039 ampeg_hold=6.1575 ampeg_decay=61.575 ampeg_release=0.701 sample=PP E2.flac
+<region> lokey=40 hikey=40 pitch_keycenter=52 group=1040 off_by=1040 ampeg_hold=6.1102 ampeg_decay=61.102 ampeg_release=0.701 sample=PP E2.flac
+<region> lokey=41 hikey=41 pitch_keycenter=53 group=1041 off_by=1041 ampeg_hold=6.0630 ampeg_decay=60.630 ampeg_release=0.701 sample=PP F2.flac
+<region> lokey=42 hikey=42 pitch_keycenter=53 group=1042 off_by=1042 ampeg_hold=6.0157 ampeg_decay=60.157 ampeg_release=0.701 sample=PP F2.flac
+<region> lokey=43 hikey=43 pitch_keycenter=55 group=1043 off_by=1043 ampeg_hold=5.9685 ampeg_decay=59.685 ampeg_release=0.701 sample=PP G2.flac
+<region> lokey=44 hikey=44 pitch_keycenter=56 group=1044 off_by=1044 ampeg_hold=5.9213 ampeg_decay=59.213 ampeg_release=0.701 sample=PP G#2.flac
+<region> lokey=45 hikey=45 pitch_keycenter=57 group=1045 off_by=1045 ampeg_hold=5.8740 ampeg_decay=58.740 ampeg_release=0.701 sample=PP A2.flac
+<region> lokey=46 hikey=46 pitch_keycenter=58 group=1046 off_by=1046 ampeg_hold=5.8268 ampeg_decay=58.268 ampeg_release=0.701 sample=PP A#2.flac
+<region> lokey=47 hikey=47 pitch_keycenter=59 group=1047 off_by=1047 ampeg_hold=5.7795 ampeg_decay=57.795 ampeg_release=0.701 sample=PP B2.flac
+<region> lokey=48 hikey=48 pitch_keycenter=60 group=1048 off_by=1048 ampeg_hold=5.7323 ampeg_decay=57.323 ampeg_release=0.701 sample=PP C3.flac
+<region> lokey=49 hikey=49 pitch_keycenter=60 group=1049 off_by=1049 ampeg_hold=5.6850 ampeg_decay=56.850 ampeg_release=0.701 sample=PP C3.flac
+<region> lokey=50 hikey=50 pitch_keycenter=62 group=1050 off_by=1050 ampeg_hold=5.6378 ampeg_decay=56.378 ampeg_release=0.701 sample=PP D3.flac
+<region> lokey=51 hikey=51 pitch_keycenter=62 group=1051 off_by=1051 ampeg_hold=5.5906 ampeg_decay=55.906 ampeg_release=0.701 sample=PP D3.flac
+<region> lokey=52 hikey=52 pitch_keycenter=64 group=1052 off_by=1052 ampeg_hold=5.5433 ampeg_decay=55.433 ampeg_release=0.701 sample=PP E3.flac
+<region> lokey=53 hikey=53 pitch_keycenter=65 group=1053 off_by=1053 ampeg_hold=5.4961 ampeg_decay=54.961 ampeg_release=0.701 sample=PP F3.flac
+<region> lokey=54 hikey=54 pitch_keycenter=65 group=1054 off_by=1054 ampeg_hold=5.4488 ampeg_decay=54.488 ampeg_release=0.701 sample=PP F3.flac
+<region> lokey=55 hikey=55 pitch_keycenter=67 group=1055 off_by=1055 ampeg_hold=5.4016 ampeg_decay=54.016 ampeg_release=0.701 sample=PP G3.flac
+<region> lokey=56 hikey=56 pitch_keycenter=67 group=1056 off_by=1056 ampeg_hold=5.3543 ampeg_decay=53.543 ampeg_release=0.701 sample=PP G3.flac
+<region> lokey=57 hikey=57 pitch_keycenter=69 group=1057 off_by=1057 ampeg_hold=5.3071 ampeg_decay=53.071 ampeg_release=0.701 sample=PP A3.flac
+<region> lokey=58 hikey=58 pitch_keycenter=71 group=1058 off_by=1058 ampeg_hold=5.2598 ampeg_decay=52.598 ampeg_release=0.701 sample=PP B3.flac
+<region> lokey=59 hikey=59 pitch_keycenter=71 group=1059 off_by=1059 ampeg_hold=5.2126 ampeg_decay=52.126 ampeg_release=0.701 sample=PP B3.flac
+<region> lokey=60 hikey=60 pitch_keycenter=72 group=1060 off_by=1060 ampeg_hold=5.1654 ampeg_decay=51.654 ampeg_release=0.701 sample=PP C4.flac
+<region> lokey=61 hikey=61 pitch_keycenter=72 group=1061 off_by=1061 ampeg_hold=5.1181 ampeg_decay=51.181 ampeg_release=0.701 sample=PP C4.flac
+<region> lokey=62 hikey=62 pitch_keycenter=74 group=1062 off_by=1062 ampeg_hold=5.0709 ampeg_decay=50.709 ampeg_release=0.701 sample=PP D4.flac
+<region> lokey=63 hikey=63 pitch_keycenter=74 group=1063 off_by=1063 ampeg_hold=5.0236 ampeg_decay=50.236 ampeg_release=0.701 sample=PP D4.flac
+<region> lokey=64 hikey=64 pitch_keycenter=76 group=1064 off_by=1064 ampeg_hold=4.9764 ampeg_decay=49.764 ampeg_release=0.701 sample=PP E4.flac
+<region> lokey=65 hikey=65 pitch_keycenter=77 group=1065 off_by=1065 ampeg_hold=4.9291 ampeg_decay=49.291 ampeg_release=0.701 sample=PP F4.flac
+<region> lokey=66 hikey=66 pitch_keycenter=77 group=1066 off_by=1066 ampeg_hold=4.8819 ampeg_decay=48.819 ampeg_release=0.701 sample=PP F4.flac
+<region> lokey=67 hikey=67 pitch_keycenter=79 group=1067 off_by=1067 ampeg_hold=4.8346 ampeg_decay=48.346 ampeg_release=0.701 sample=PP G4.flac
+<region> lokey=68 hikey=68 pitch_keycenter=80 group=1068 off_by=1068 ampeg_hold=4.7874 ampeg_decay=47.874 ampeg_release=0.701 sample=PP G#4.flac
+<region> lokey=69 hikey=69 pitch_keycenter=81 group=1069 off_by=1069 ampeg_hold=4.7402 ampeg_decay=47.402 ampeg_release=0.701 sample=PP A4.flac
+<region> lokey=70 hikey=70 pitch_keycenter=82 group=1070 off_by=1070 ampeg_hold=4.6929 ampeg_decay=46.929 ampeg_release=0.701 sample=PP A#4.flac
+<region> lokey=71 hikey=71 pitch_keycenter=83 group=1071 off_by=1071 ampeg_hold=4.6457 ampeg_decay=46.457 ampeg_release=0.701 sample=PP B4.flac
+<region> lokey=72 hikey=72 pitch_keycenter=85 group=1072 off_by=1072 ampeg_hold=4.5984 ampeg_decay=45.984 ampeg_release=0.701 sample=PP C#5.flac
+<region> lokey=73 hikey=73 pitch_keycenter=85 group=1073 off_by=1073 ampeg_hold=4.5512 ampeg_decay=45.512 ampeg_release=0.701 sample=PP C#5.flac
+<region> lokey=74 hikey=74 pitch_keycenter=86 group=1074 off_by=1074 ampeg_hold=4.5039 ampeg_decay=45.039 ampeg_release=0.701 sample=PP D5.flac
+<region> lokey=75 hikey=75 pitch_keycenter=87 group=1075 off_by=1075 ampeg_hold=4.4567 ampeg_decay=44.567 ampeg_release=0.701 sample=PP D#5.flac
+<region> lokey=76 hikey=76 pitch_keycenter=89 group=1076 off_by=1076 ampeg_hold=4.4094 ampeg_decay=44.094 ampeg_release=0.701 sample=PP F5.flac
+<region> lokey=77 hikey=77 pitch_keycenter=89 group=1077 off_by=1077 ampeg_hold=4.3622 ampeg_decay=43.622 ampeg_release=0.701 sample=PP F5.flac
+<region> lokey=78 hikey=78 pitch_keycenter=90 group=1078 off_by=1078 ampeg_hold=4.3150 ampeg_decay=43.150 ampeg_release=0.701 pan=-40 sample=PP F#5.flac
+<region> lokey=79 hikey=79 pitch_keycenter=91 group=1079 off_by=1079 ampeg_hold=4.2677 ampeg_decay=42.677 ampeg_release=0.701 offset=135 pan=-30 sample=PP G5.flac
+<region> lokey=80 hikey=80 pitch_keycenter=92 group=1080 off_by=1080 ampeg_hold=4.2205 ampeg_decay=42.205 ampeg_release=0.701 pan=-30 sample=PP G#5.flac
+<region> lokey=81 hikey=81 pitch_keycenter=93 group=1081 off_by=1081 ampeg_hold=4.1732 ampeg_decay=41.732 ampeg_release=0.701 pan=-45 sample=PP A5.flac
+<region> lokey=82 hikey=82 pitch_keycenter=94 group=1082 off_by=1082 ampeg_hold=4.1260 ampeg_decay=41.260 ampeg_release=0.701 pan=-45 sample=PP A#5.flac
+<region> lokey=83 hikey=83 pitch_keycenter=95 group=1083 off_by=1083 ampeg_hold=4.0787 ampeg_decay=40.787 ampeg_release=0.701 offset=324 sample=PP B5.flac
+<region> lokey=84 hikey=84 pitch_keycenter=96 group=1084 off_by=1084 ampeg_hold=4.0315 ampeg_decay=40.315 ampeg_release=0.701 offset=57 tune=-5 sample=PP C6.flac
+<region> lokey=85 hikey=85 pitch_keycenter=97 group=1085 off_by=1085 ampeg_hold=3.9843 ampeg_decay=39.843 ampeg_release=0.701 offset=265 tune=-5 sample=PP C#6.flac
+<region> lokey=86 hikey=86 pitch_keycenter=98 group=1086 off_by=1086 ampeg_hold=3.9370 ampeg_decay=39.370 ampeg_release=0.701 tune=-10 sample=PP D6.flac
+<region> lokey=87 hikey=87 pitch_keycenter=99 group=1087 off_by=1087 ampeg_hold=3.8898 ampeg_decay=38.898 ampeg_release=0.701 tune=-5 sample=PP D#6.flac
+<region> lokey=88 hikey=88 pitch_keycenter=100 group=1088 off_by=1088 ampeg_hold=3.8425 ampeg_decay=38.425 ampeg_release=0.701 tune=-10 sample=PP E6.flac
+<region> lokey=89 hikey=89 pitch_keycenter=101 group=1089 off_by=1089 ampeg_hold=3.7953 ampeg_decay=37.953 ampeg_release=0.701 tune=-10 sample=PP F6.flac
+<region> lokey=90 hikey=90 pitch_keycenter=102 group=1090 off_by=1090 ampeg_hold=3.7480 ampeg_decay=37.480 ampeg_release=0.701 tune=-20 sample=PP F#6.flac
+<region> lokey=91 hikey=91 pitch_keycenter=103 group=1091 off_by=1091 ampeg_hold=3.7008 ampeg_decay=37.008 ampeg_release=0.701 tune=-20 sample=PP G6.flac
+<region> lokey=92 hikey=92 pitch_keycenter=104 group=1092 off_by=1092 ampeg_hold=3.6535 ampeg_decay=36.535 ampeg_release=0.701 tune=-25 sample=PP G#6.flac
+<region> lokey=93 hikey=93 pitch_keycenter=105 group=1093 off_by=1093 ampeg_hold=3.6063 ampeg_decay=36.063 ampeg_release=0.701 offset=146 tune=-20 sample=PP A6.flac
+<region> lokey=94 hikey=94 pitch_keycenter=106 group=1094 off_by=1094 ampeg_hold=3.5591 ampeg_decay=35.591 ampeg_release=0.701 tune=-25 sample=PP A#6.flac
+<region> lokey=95 hikey=95 pitch_keycenter=107 group=1095 off_by=1095 ampeg_hold=3.5118 ampeg_decay=35.118 ampeg_release=0.701 tune=-25 sample=PP B6.flac
+<region> lokey=96 hikey=96 pitch_keycenter=108 group=1096 off_by=1096 ampeg_hold=3.4646 ampeg_decay=34.646 ampeg_release=0.701 tune=-20 sample=PP C7.flac

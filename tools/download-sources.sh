@@ -80,3 +80,9 @@ get kenney/rpg-audio.zip "https://kenney.nl/media/pages/assets/rpg-audio/8e99002
 get kenney/impact-sounds.zip "https://kenney.nl/media/pages/assets/impact-sounds/87b4ddecda-1677589768/kenney_impact-sounds.zip"
 unzip -q -o kenney/rpg-audio.zip -d kenney/rpg
 unzip -q -o kenney/impact-sounds.zip -d kenney/impact
+
+# Phazite Grand Piano's source: the Splendid Grand Piano at one commit (piano/recipe.json). Its recordings are the
+# public domain's, not CC0: they go into the piano's own pack, never into Phazite Sounds.
+get piano/splendid.zip "https://github.com/sfzinstruments/SplendidGrandPiano/archive/1c595d827b7fd7f0be3134aaed0f90b3662a09cf.zip"
+echo "41119612d311ef8e3b3d0ddef72a9bba4e549baf63ba2b63481a3ff97f66b683  piano/splendid.zip" | sha256sum -c -
+unzip -q -o piano/splendid.zip -d piano

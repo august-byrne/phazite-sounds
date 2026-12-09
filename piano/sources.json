@@ -1,0 +1,3639 @@
+{
+  "about": "Where each file of this pack came from. The recordings are in the public domain: Akai released them so in early 2000. Grand Piano.sfz is Phazite's own, written from the Splendid Grand Piano's mapping, and CC0 1.0. See README.txt.",
+  "pack": "Phazite Grand Piano",
+  "version": 1,
+  "date": "2026-12-08",
+  "instrumentFolders": [ "Samples" ],
+  "instruments": [
+    {
+      "file": "Grand Piano.sfz",
+      "licence": "CC0-1.0",
+      "made": "written for Phazite from the mapping of the source below (its Data/*.txt): the same keys, roots, starts, volumes, pans and release times, its envelope and its velocity tracking (100 %) at its controllers' starting values, its fifth layer and half-pedalling left out",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Splendid Grand Piano.sfz and Data/",
+          "author": "kinwie, with string resonance and half-pedalling by Peter Eastman",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Splendid%20Grand%20Piano.sfz"
+        }
+      ]
+    }
+  ],
+  "sounds": [
+    {
+      "file": "Samples/FF A#2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF A#2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20A%232.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "bd9aac9bf4e8e17bcb88e45ac7d857316809fb7f49e869fe4143e2a566881f9f"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF A#4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF A#4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20A%234.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "6529411af77a0aac9e4128ba02172e7dbc1921317b259c0ec177e20bb23dffdf"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF A0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF A0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20A0.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "9d1ded63d72c8f20fbd7ecd4902c4f56c08b5c6ced3246a949f56fb434544c25"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF A1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF A1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20A1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "e7d8774188410776430cc7443c25c0759c71e944246f7a1809863b9e4152df30"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF A2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF A2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20A2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "67053271d6904571deee3efae6a2107f8497098d5eb1597bcaaa0f9788536c06"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF A3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF A3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20A3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "7f1a087d8edc03c0ff8c21ce7ce75185b40e2f5993d700bdea2bffab282a822b"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF A4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF A4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20A4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "e07b664ce01b1d15ce210b024260d457904ab31357cd0f58f1ea40d448d2fdca"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF A5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF A5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20A5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "6a67ce6e17502f1afd9d34ca039ce9fd9de91b7e21281a1dad862bddc48ff4ea"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF B-1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF B-1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20B-1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "1ed0ed3ef8ac9b3b2984778c2f6d32f9f3ac27548a21cd3e0f3323e170ca170b"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF B0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF B0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20B0.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "5564d834018482c416c901310fc7ab359b253a5bfb0048a226cfe5d80e467949"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF B1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF B1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20B1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "7366596a607318b0b108cd37e3b206735896c715661510a7a4768551d60e814a"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF B2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF B2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20B2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "12c913e45c18b62a999f7b57651be25d0ad4746510114cd1b8f609d230f0c2ee"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF B3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF B3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20B3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "b8c5d8787cb6a30e4ce89e7b55237fe0fabcf6929abe0c2403a2980ae77b1cf6"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF B4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF B4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20B4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "5a38a4f8354c81aef026af0ca58ab3da785cbbe0a502e8f2b648f4a558bf91ec"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF C#1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF C#1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20C%231.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "846919d24471af5f72ae282360be1779304c59e3f90c0ae96dd8c63c568f0061"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF C#5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF C#5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20C%235.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "4442ebf80f7b80d45ca1c25f9b016f236eaf1319fad5674302c05c047ca4fa5f"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF C2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF C2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20C2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "fe280bd36004191ce5a829a659d6e8104b72e0eda8cca300a28bf1d2b6e92daa"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF C3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF C3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20C3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "664aa4c54e79baad680e028351bf23a6a37d73103b4525df3f251c616e99fee9"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF C4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF C4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20C4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "e270016a53eebd2f735068f8ae8ca086b547127f1045de869598b35565091fb5"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF D#0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF D#0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20D%230.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "28178cb43bc4566d6dc64af56216090f90ab3fb19286db8cd10ce5099185bfe2"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF D1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF D1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20D1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "12d8905d40443219fc562764ba8d5aa3fb2e10b7857b6cf9d51cf11be25a8f96"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF D2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF D2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20D2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "bd8c25d431c9cc77475c6543d14a554836ab52e51c4a17c576fd8d90b2718408"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF D3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF D3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20D3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "74547b11b02200f227aa6663e7c5ed854cc41b52b44a031b72ad12192b6bd018"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF D4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF D4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20D4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "50b3a0bdba92c0916334264d3f2e6acc5768bbdd393826ddd60c1f59d8211ce6"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF D5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF D5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20D5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "427c54cc392da131ebe9f1db7815f08d9e8700aeff328d0a4e84502b9bbbd22d"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF E1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF E1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20E1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "c27e99548681c8eadaaf20982cb0f5f34589e2dc36644df74bc551bae32f99d3"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF E2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF E2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20E2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "c4be99466137b8525e15cbc2fdb82b4bd60a932f4363c24d53a23a0ad7a4b71e"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF E3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF E3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20E3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "906343487cd6e64dc591f4cd3931413e404a4eceeacf38cfb3897f6999f67ab5"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF E4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF E4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20E4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "bd5ad752e2839ab97f478cb7051cd384d5336a8c2aaf29d0400f825133cb650d"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF E5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF E5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20E5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "e682c5e73ce406129e2df2cd79312376b0757ff53f6b2cff11fb7f8ac3a91ad8"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF F0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF F0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20F0.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "5374488b13db6c514dc11462440c6c489e3f9674ab8bfe3fcc1e725ec6f6c0ee"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF F1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF F1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20F1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "6304f4a7a7d9e4e13b6397335f215c22dfae39a69a496a9563e66dce41c926e7"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF F2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF F2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20F2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "7e3ff03db33c21da31014030c2c932c5d692ff0c7efbf8863012f3aaedd383f0"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF F3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF F3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20F3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "3d3fee055bc2694008fa8e4a967ec1556cde6a52f0828f9dc30e166d7a4cff2a"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF F4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF F4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20F4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "33ae5ff862d2243c0a32b73ee8735c3e6ea5439d46b4ee5ac7ff78b45d602965"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF F5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF F5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20F5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "396d5e865056c0dc8e210afe4e7d689037447b8687ae8ff0adb799cb2821a931"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF G#2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF G#2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20G%232.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "3e6987e017515dcb793f5315df08dbb1f1bc8b9b998284dbb1ca343b85b506dd"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF G#4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF G#4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20G%234.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "8b7183163cbe52e8c127d9b974f4d6ae6ec3050ff77980ad2a1d2a08ba7fb29a"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF G0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF G0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20G0.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "5e6a0fc939051f788176663db246c6d38105c2e2369852f376a48835710cddd5"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF G1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF G1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20G1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "9d8b70855c76baf5fccc0f081027f4383dd5d72058bed736cfb8d7c7d32702d3"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF G2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF G2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20G2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "9b2325069e487026aa43878237068fd1748e24f6c5986e3135ccbdffe2d12496"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF G3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF G3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20G3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "e94b28810d27c93ab046d096f654fd3d89ddc0c10984f6324bcaf423207ec239"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF G4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF G4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20G4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "603ccb6dc089d4d4af6e8461111084dd2d5d88cb337a237c7807092f0361fc35"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/FF G5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/FF G5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/FF%20G5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "391e682bce492edf6b2cf1dffc0f56cf91cc19f9d700c8be28bd3e390a9acfec"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF A#2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF A#2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20A%232.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "e79c39925103239f58c89b4d4444fed8c4dff7d4d5280930bd2ab3c304b45bb8"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF A1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF A1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20A1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "bf8462067f720776619c9406f233763ef0980ed025b489b7bc5c8eefeb7fa82a"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF A2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF A2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20A2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "3d32033b4264a9018b2dc26a6ca07f94ec3ba863a9a045616954e8f88f4268be"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF A3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF A3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20A3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "f5e6b94a67757691193ce3d032cdde57cd85a2ceae11eacc5e5a556cc8cdce01"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF B1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF B1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20B1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "b48d217f9456b13b386288a8970a609768803153c9789fea7dc23eec0b3b507b"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF B2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF B2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20B2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "33fdef23c046f16aee1813617e4aebffc240d3a1044ffc3663ed976a4b9bfc68"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF B3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF B3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20B3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "1e52a9a6b090945c055271a7184f07d1cb06f5d98ab3f3a43c8c08d3b6398ea0"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF C#1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF C#1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20C%231.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "ca095ca2e2e6f599ce46a658f459405ccba9150987972c6209a7d424c9c308ab"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF C2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF C2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20C2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "4a51894a1c0ae9f6aca68d5b824434a24abbbaa28145b82bc514aa10ca6de8c7"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF C3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF C3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20C3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "7c3c9a25e96f373845c72ed2efad225ddcaff5cdd1ad98f13bd313f0c1a31c83"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF C4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF C4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20C4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "3134b1afeb3722a41d0cb9caaa4a38c774ac3910aa5baf6bb44ed5ec84d2f7d4"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF D1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF D1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20D1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "34aa5bb67591a69abc795f48ab73ca7cc7a466aa0bb86eb4351ebb8d169e78c7"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF D2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF D2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20D2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "0cee67b9ca7606569b7b58db7bb2a0268412502f0ce9d317449ba41424716c91"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF D3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF D3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20D3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "005768a02a1c34b6304f54c077c575a9172563649385b9d3f0a6f035acc437ed"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF E1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF E1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20E1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "48e67b9ce4d9f1f0ae55e591cfda97fcbe5f588954236bfee59bcfe2b7103e96"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF E2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF E2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20E2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "7462ae7b935c9e93a404ddf824b594f058c1c839fcff3c98b3398ca74432e093"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF E3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF E3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20E3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "7f3253e3c3518489521c0bd1aefebb866bc2e92c8148ed5416b1109b2ab0ffc9"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF F1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF F1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20F1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "a767b5547bed8fcf79f89111610e43d28387a9467d5aa294311ce5030d290a5f"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF F2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF F2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20F2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "eacd54987c84c5085fdedace07a61d9423ad6426f1e271ec89122a7f091000e9"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF F3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF F3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20F3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "bdbd43c1465424bddc83cf549d445a612fbae8529694b8fbbf485d432f2ef56f"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF G#2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF G#2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20G%232.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "39caec5f79e8d856d361fc27fbc133f2ecb3a799a137adbbd45efb96d65611af"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF G1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF G1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20G1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "00ca8e910fc4ee7a3f1bad5465b6dfda8d467d55b0754281f332420183af4e14"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF G2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF G2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20G2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "88de2e485405e72fe29a5ce94be6e688868ba021e96fdf2e14839a6226c26f4a"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/MF G3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/MF G3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/MF%20G3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "037260fed13520017225e7a0fa6346b82189964aba3f22b7720a9efbdb7bede9"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf A#4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf A#4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20A%234.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "d35a7dcb5b10dac01238cd553f80df2c5aca537eb35498f4e3f6c2c7beb9ff49"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf A#5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf A#5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20A%235.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "66deed68795daf8e558922f63a95067a34257cde8abd2a75f867323664890cbc"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf A#6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf A#6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20A%236.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "c5a26ab37216930ccd3309cdb47b7cab44c2540dd392403015e4c97709c0388f"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf A0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf A0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20A0.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "d74935acac09c996b36ce2f885ea2e4e3f4b1a01e27a25691445836f61989be3"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf A4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf A4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20A4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "97d4cdd50643f0b71a14b3f14aaa8354156c8262cadd480a7c4d192a954d480b"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf A5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf A5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20A5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "5bc717f4e4e460ca543e90d0b53c2ef9580f0fda4868e7de561e8faa177d76f9"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf A6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf A6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20A6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "3b51e4d11a6b83191a99072a4c94278f7490504955e0435114fd299552ecb077"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf B-1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf B-1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20B-1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "e74ec2274b69d52b57d124e40bfa5ff7691f8c0988f0e27a40d96a98d6223d2c"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf B0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf B0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20B0.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "fe1ceb7e573ebdbc132ec962a9e817d86e33c09f42a77adc80433a28dbff9110"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf B4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf B4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20B4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "470541a3ef2ee292d9b6c483f45bc7be872ba85ec28f818d77a3fa77935d459c"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf B5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf B5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20B5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "52e1852700af942d276ec2e8f3d2d859fa1d87a20e0b1164539e98250c0034e7"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf B6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf B6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20B6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "cb6fafc665d5de0e22306cf1376fb972a7f16c3a9a623cc5c2a60227cc060ead"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf C#5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf C#5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20C%235.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "1277ad2b6bee65ceed5e26d9ec015e9d20aab1b75880d20ee18f798632a8a40e"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf C#6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf C#6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20C%236.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "7a48e44cb0d2c963d3f35e731563d39f746c364ffa9f3c14d26d87abdcdfc32f"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf C6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf C6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20C6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "e854a5984990f43f495707b72750e4011f20f8ed918a41f013dab58d0bf2af66"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf C7.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf C7.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20C7.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "ad9c963430f1c2153d7145d9a4e65c49cafae4987e56a35cc2ff3df46202db00"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf D#0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf D#0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20D%230.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "6812d07bc4974ad59e0cbf3dc161e0d8b2105fe67c689c053cac3436ead7920c"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf D#5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf D#5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20D%235.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "1dad1777f63b62e6c243d824601aae05ded580c4f9fc5c764760fea98e3545e7"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf D#6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf D#6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20D%236.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "25bbfb577427bb6d90ff5170985598b16994f1ca9564cf86e896b08f6dd840ac"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf D4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf D4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20D4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "237834a1b7c98a83938828e69e75a682c0af1501c42018d06d280090cc8c408a"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf D5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf D5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20D5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "043307acd62f179321f5aa29720a76406e0ed22428340fdca0fcf3dc7e660b0b"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf D6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf D6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20D6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "094c2fb01e6c4dca8e2ce25ec2df5610cbdd8bfc8d5156c48efadf719bc967cf"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf E4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf E4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20E4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "64733e976d0b7f15ca11fbb00bd6e4d4d0eb0c32ae9a48d3a453f3f699bddc45"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf E5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf E5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20E5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "47dd5007175bee252fbf9eff90206e231320da748bc4bf23441492e7a544b65b"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf E6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf E6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20E6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "ce38422b6bae7c4a307a364af991bcc8d5361bf71b52db68a7fa368240cd5c95"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf F#5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf F#5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20F%235.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "666989892aa10b1954175396d378b52cdf8587783d24344f73bc0276ca93cb1a"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf F#6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf F#6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20F%236.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "4fd10062698e77e3b4388210167cf8d7420e08cfd8f23ea7739507f1520b106e"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf F0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf F0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20F0.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "8563022acd4849f50ceffbeac3eeecd49b5c41a29ecf50349982a0564d81a4a1"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf F4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf F4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20F4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "927e0cefe153ab9830f8b0be1422d57c236de5e4aaa548a68e46ca4cd2f8ec8f"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf F5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf F5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20F5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "8b959396f52a3d106efbd0575c70db70a7bb573a9b45c41736e0308f18f962bc"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf F6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf F6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20F6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "88d64f9437833240c9f24d2d076f520b305dde5ef069040b02b2ffc75a2b30e9"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf G#4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf G#4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20G%234.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "0d1d5fa1118a3ef17544ca822045778deb2155b250c8b1d07ee61fee37805c6d"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf G#5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf G#5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20G%235.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "c5ebcf1fc2b7d40198fab2b5deff10a2e87a699b77e025ad9a07de5bf61b4244"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf G#6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf G#6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20G%236.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "0f5fc49117ee4b3c6624fb330add202af641de3701a099d259fe1df31c6908d9"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf G0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf G0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20G0.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "3a4b3946dd74a2ebea92fb27e4977b2a65a48f2f117b046a1edc92e0a0123e96"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf G4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf G4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20G4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "a82f0ad916fde36c9cb5a3e28438d759819d3aac6a31dffa58d7c07bc00cb028"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf G5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf G5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20G5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "c891fd6cc571741bac084b666bbc8e78a5a5ef4fffb97a05d126ad77aaf5b2c2"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mf G6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mf G6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mf%20G6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "5681583631661a850bb2ae2aa92425ab4c05ce97a917bd101e24353a027828ca"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp A#2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp A#2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20A%232.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "fbff5ece80b7a4179704e348b587398d9a08818d52d4cb54516af7073c8f4d54"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp A#4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp A#4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20A%234.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "9004836ae30d1db6ca59cbb4d92f68e2a8deceb1ce359144b2385258c42ceda1"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp A#5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp A#5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20A%235.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "5ff6f9ad8e5b964e04dad65c37fd42d2b597275ebd19220f8ab6b7e0103a04fb"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp A#6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp A#6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20A%236.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "42605d6a652d0a95ca7005359e8f0b75197497a2381f6ca41c35ed9d8a403cdd"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp A0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp A0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20A0.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "a483074d1a9f74ca82a5191772231abb0d9f96598681de0502ebcab889c2864c"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp A1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp A1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20A1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "e5d21618e8fefd3af78c526a06d528d166adfcff969ac19568fe9cb4a96afba3"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp A2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp A2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20A2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "8c2d01b4f6f68810f72d93d991e314623a7278f083c6a1bd333bbac26293f252"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp A3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp A3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20A3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "e3f1b50cc03ef6e92f24bb4813bb10ed21d8bc61334543438bbe5468ac20e8de"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp A4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp A4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20A4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "5563e6b9ffc368874486e370e75c16b7a5e9a344f622d05391fd52d455cd33d2"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp A5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp A5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20A5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "a9d748c92dfb3bed170a2c95f14ccb11d2ac58143270d14b609212815a90dbe7"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp A6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp A6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20A6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "d93d3d57209265f551ba8b9a48e7b9adf038c7d1b2fd41110acde69121397d3e"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp B-1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp B-1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20B-1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "3a32519b456b18506119d62ade1737e799b3ef3e17579375d167a686c56443f8"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp B0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp B0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20B0.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "2027bb8df5dda2dc9a552e29185dece3238020d9290e819eebbf5a3954890ccc"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp B1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp B1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20B1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "953ab53ff32232f399bb80596478f284cec4dd35f0dff50d9a95e2c4ac0b9542"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp B2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp B2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20B2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "7a7c896498c779e21270c688809f9a33262cfa63d743831e9348359d0b2c4d17"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp B3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp B3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20B3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "067d2e846eac4c7ecf3ca3d3a9625d80543fdd0a8c6661d562e33881413feddd"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp B4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp B4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20B4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "8aed27f8ee018429e30b196fee9fe5253054ea704bb926f916fbca307796e7c4"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp B5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp B5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20B5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "9a94cbca10653be6ab54828c2f06a4525d8fcd22098ad55959eebdc3e6b54832"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp C#1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp C#1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20C%231.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "ec7a95c8b600e1189afd6e43b3342a3a24d2348c079c3dfed07e636da24996e2"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp C#5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp C#5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20C%235.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "edcc9097905c889f6052ab652fe7743d14948a3861d01a56765c3a36e5e858b7"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp C#6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp C#6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20C%236.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "28fb8f1193202d586ce05c8e9318bdb695051b2a4cec54d9267b6e2838fb4934"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp C2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp C2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20C2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "626f464cce0f069e38e96162a712098a92be087ef2cc04f09a9a615f9f23f613"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp C3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp C3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20C3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "32dcb049fdb35e1f6cf3e36befec717227a59cd23d169e646b35708b005a93f8"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp C4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp C4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20C4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "b10bcc49d978ba83c36e8d402bf075007f6b5d1b48bda8c7487b3544812fac40"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp C6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp C6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20C6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "cb1ac5ea6eabfb46db251869a8ec4cbee09603b2d7b243ab44bb068861ef0418"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp D#0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp D#0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20D%230.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "59b4f4c6cf50a678d9f44a400cf9351ec04e3f0a7a9278067538305c482aa7b7"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp D#5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp D#5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20D%235.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "c98811e15fdce5ab917b6608d1e20bc506b4f3ec2e8d411a4afda889e3bdfaf6"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp D#6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp D#6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20D%236.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "7d8fe4479081042c18df6cc2a9501d9afa4d15d6f1f382aa8f2c8f90d82df4c7"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp D1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp D1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20D1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "521df38d0b111e1c405491bc2de9dcb34c5bf74a6fdf492de497bfabbb71568f"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp D2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp D2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20D2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "d8ce88cbefa35a603c3e43ba52e1e25c4d891573ea178802f66d4c14c43cf3ca"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp D3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp D3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20D3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "ed9ae5f0ddbf5a75f9f0552a95e3a84bfd34fc18da200634e5230847c0c6d533"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp D4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp D4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20D4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "ade4823e521406241823836e7c00effecb764107038220bb442a0bef9f94367e"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp D5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp D5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20D5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "0539008544b628f21228bef266ae5082a552cbdecdaed676091d064e476ba300"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp D6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp D6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20D6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "79ad9fae6dcb8d0be89ae5c216ddb5a34b192126b32b3653955e0fa600359a9f"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp E1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp E1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20E1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "0264f1dd4f717044eb996a2fa3f82664e590cbb32016a609fee60ce2df7ecceb"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp E2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp E2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20E2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "039d6f61923560f60aa4c9d5301e4c17c64ad03ac2050958a167083b4ed2fbb5"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp E3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp E3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20E3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "cde1c27d2b41f6ff20fdc59c47e34dabf4d6b70baa21f24f990d9859024510dc"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp E4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp E4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20E4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "0cc12f7d5ddb92d3088b14d433b9baf63406f9d490539720de2ee08dc79db1d4"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp E5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp E5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20E5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "9068e5926609d6b7c79f74706e2e9dd4edcf8ee613bde9d1768de42bf13063e0"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp F#5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp F#5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20F%235.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "24b9336bbf98e371cb234d0c8f5596b8f767a2b6971e93026a1556d6c341807c"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp F#6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp F#6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20F%236.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "af4166482a48138573d32a1e9d54a524ed666c5f6e632bd9ff668c915068136f"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp F0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp F0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20F0.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "9864aefa11ccf109e5f40ec8045948d54a3ff02e6550fe5c155267f43d97387a"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp F1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp F1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20F1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "18878ee7579bbfca53f1cb856b8c4e9ed98a20b67c47250b9f9d38498505d8b8"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp F2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp F2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20F2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "04e9ed7efb45502fda3172bb8dbfc1b1417e5448f994c5ae2e37efef80d6698e"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp F3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp F3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20F3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "318ab414a7c4f6a172c9b0986fd87c6eb0cb7873ef2bac9a4d11235f44d3d449"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp F4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp F4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20F4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "cbb8e1ac2a43744acfe3e50b18b8b762e1e00db44f907650533dbb528b33167b"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp F5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp F5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20F5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "6673ae0c4ebcdf5d90f8bcb80ae0ca1a85b7b4eac42cd1932c794e0bdd2c5ce9"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp F6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp F6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20F6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "ac7f46054ee9070cd8648092c27fa461f0aa48ac7724d0558f1010dddb6853bc"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp G#2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp G#2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20G%232.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "518ed31b74a1eda15770e658345601d8cbb3a71455f09fc8e06b40c8c7582b3d"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp G#4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp G#4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20G%234.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "2c0c26642416df0633e80af55669f5a26991f86952e872ac79ccc2ff36a4a708"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp G#5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp G#5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20G%235.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "69fee3b27213c0cd971b04513764f187a6e4419cb2fdaaf3612179ecd1d1ec06"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp G#6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp G#6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20G%236.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "4a7446b249fbb8e6d882c508dd7017822e8bb579ce0eb9e5e6db787337e15b4c"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp G0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp G0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20G0.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "9ff3350c9c6b523427a61e72e9a4c7cbc9888d490b8b8e0dda4c0baebee9c2a2"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp G1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp G1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20G1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "a97f5e879164d14af0f64a8e7128d87cc631100d2fc248c3462f15c154a8a3ed"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp G2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp G2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20G2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "a478d78c4383e8f10a933c1a015743fc8be59a285222737a207c10327d9cf3df"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp G3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp G3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20G3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "e7d6a8b516faf5a2eacdfc58a789deeb759c5e03a74705946be70cccd397f8c5"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp G4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp G4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20G4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "aec84a854f6d4baf81209c55ce06767a2e1a5fe6d43ab8b3e4c5215b1ee637bf"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp G5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp G5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20G5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "532b8faf7d16cf6f23b7677f22dc6458c72ba7b9fb042d75892b47e2fbdb558a"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/Mp G6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/Mp G6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/Mp%20G6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "37b16c2cb1882719493c281282a72a684565fcee8130235d7873eed6d11fd9c8"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP A#2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP A#2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20A%232.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "9021b9a5fc4604ca80aba079744cc426451faff4da52832bf5a9a28f518fcb72"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP A#4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP A#4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20A%234.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "c1bcdec443c25b7677c0e89d36f3b49b707fad7788828fca2e0130cdcfba5c96"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP A#5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP A#5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20A%235.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "28061d1ee6e9633680eac434d544b324080f44ca5ec298e8740ea0ac9dd38c32"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP A#6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP A#6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20A%236.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "a8755da64b710dcae7f75f4cc7db248c8f476cc4e5e011a041a2dfb0b16ba103"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP A0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP A0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20A0.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "792fb3d38e80d204b8201d97a52a6941a93012ce25adc52da585d574a1f62aec"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP A1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP A1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20A1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "fb11195cbc1118617309361239d60b2cef570bbb8d04adb1b181a0c57efae1b8"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP A2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP A2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20A2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "14d80cf09dd77a3399c0b04bb8543cfd07dbc331800cd497d4f684b565ba9bbe"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP A3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP A3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20A3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "efadd62626dc173780cced0f3288376d19043f5d609c1d418fc6c86a6ffff1c8"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP A4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP A4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20A4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "7de58c36d0c6367224b2a08e7e7fefda25c88f5d140eb3489469bdc8915978d8"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP A5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP A5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20A5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "d208f95400ba058d0990af4e630abb7f8d10364984c0974f88dc646754a24659"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP A6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP A6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20A6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "dec6bd340c682bb2eab3262c3894d87ce395262c63ec0b0c335435c7c3c77304"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP B-1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP B-1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20B-1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "a7d2494c5c4ff412fb959ea56deeb07b5bcbdcf500d5e0ed279e85c4293332ec"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP B0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP B0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20B0.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "28adbe8550984a0b7ea720d0871b0f0a1ab91cf6cf03b3337aad3cbe64cd8a0e"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP B1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP B1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20B1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "b769a18e76c5ac6bac9975fb37be9309b440ef3f98597c811d37280c191e2dba"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP B2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP B2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20B2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "c58d13b82a96e011c5344d0a27059cd06f7ccff952f385000126920f7aa10b51"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP B3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP B3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20B3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "525f3e9a4860aab7f1b8eae98195dd0ee4081fa972208db895d3b466ace7f218"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP B4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP B4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20B4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "020b956165fb8004208a39fbd51b0787fc7d17f3d1ef688f3617fde78fd3c89c"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP B5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP B5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20B5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "da2032ae9b3559bd466679fde2e9acdaede8820efe4fe5ca4c573dcfe16bcc99"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP B6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP B6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20B6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "fb7c5ca4c30d7de5140bfb70ec4154499ffef0d341a69362142877ebcf1fdd57"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP C#1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP C#1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20C%231.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "bff9bfda3a9cb86fd80cea47bc967e54353049c625c87a09c8a211847aa0593b"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP C#5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP C#5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20C%235.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "d831f9907c1e4fac2b4618491319919597d60557cd405023dfb1e76e2bd4bbf9"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP C#6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP C#6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20C%236.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "8977877b4bd680d4eb18d095b25326b384d8cf70080799bc893925e2768b9f22"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP C2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP C2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20C2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "03615e3805cba9d9a3b28c32ebce0df6509fa989c35c8a617300aa28b4a32fe3"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP C3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP C3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20C3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "b78c28f66754564472074c761da94b7be9aef88ca231483d23c2811786d58607"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP C4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP C4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20C4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "6a539fa1809cccd09f55423cdd43c446c5a4be68cea3867dc820c1563187a634"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP C6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP C6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20C6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "e75c36e995cf98281f26ca32deb56dfdb0c2cfd8694dc686e480360f238400db"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP C7.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP C7.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20C7.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "14f17e64f88f14a9f6208b66a29a3845b16145ba1130bea78f7f9bf2961568d6"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP D#0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP D#0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20D%230.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "bd05383060004c17d70210502a4da605e56b721e9a4028bd97fded277d1c4d8d"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP D#5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP D#5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20D%235.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "b4637b9dc21a71e67090485dc35d0b81f2eae0ef7320885b64d6254d03e3d04f"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP D#6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP D#6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20D%236.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "2b5e77ce2d2a12a437cb3709120492a06e6a76318a46ad07ec3208c1fe941cdf"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP D1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP D1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20D1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "e9edc2ed407a454008852061a90251d39b083801abb8cb688bbc859f31e55ed1"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP D2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP D2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20D2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "4447f37ce3d34afd32f82cd6b513166e67c9c021e49da789a59a3ab3e19196ac"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP D3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP D3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20D3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "6105a30df9dac4f8dc76693288b76a79bd27109f8b20913ccfe8bc90878da57f"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP D4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP D4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20D4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "ef79e2653e3a612074a877f47519e609ad88a2b513c5c489253f7ec1ab01386c"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP D5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP D5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20D5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "8b2b955a3e682f5288e0984b81a10a79238a9e8ef9e2813a0f14ab715b9bd45e"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP D6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP D6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20D6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "2b2c4a2bcf83cda0d9d0fd127f9685670bde8b01b328b2f62c0cb7ace23b8367"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP E1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP E1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20E1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "7d56854aebcf728a6ac6ed26c3aa3a73a34628a61d58bb431aac53b4da418b78"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP E2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP E2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20E2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "113ac7241d8377d477a88171b4f09db3942f3ef35e2aff5ea769d365cad9d176"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP E3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP E3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20E3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "f3859fdf784f41011d7538e649b187b69c03f6d60383ca409c2ce5e0aaae5e53"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP E4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP E4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20E4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "72ee82be171ca92925c388ff54fddd94d972b9e66c0f9188c2b76bf13c521f7d"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP E6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP E6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20E6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "96cf103d8ddc60e4fea4507346328c7190835149d26a3263c5ded8f3bac53960"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP F#5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP F#5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20F%235.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "a82d53759be0e0b1fb62a69a55d9651dc3c0f39d0ba5ebc89c0134fc57018e9c"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP F#6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP F#6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20F%236.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "f07b216e0a582a1e465d60b25f4f9ddf7998b950cb0b0ff570d3be8d36b5727f"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP F0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP F0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20F0.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "c8f818835e1212fc7a2adc0e9e649980b82e6f1098d2b854734d810d6b288fd8"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP F1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP F1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20F1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "f51520bd2406e2ecf087fcf812671a701cb2efb9530a245b3252b4f605ccf48f"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP F2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP F2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20F2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "e2ea009e9f004b3569eb95efef58cd9e391777cbdab884012a35e84808a5d591"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP F3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP F3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20F3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "a3b75b61cbbfbab51cba9ed3d35df358460aafdaf762d32da79a5f5257c1783b"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP F4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP F4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20F4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "1b38619ad726754179fe23f6a318e201c6a63d2b1df43fe99aabe1a721d95027"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP F5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP F5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20F5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "97fe984553000af2d024862ee14da5afc18d57527574294ce49c4913708b1c8e"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP F6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP F6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20F6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "f81993c7772a2a055a703cf56ba6cdde68d0f9278f3d544cea9e87e799e223be"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP G#2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP G#2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20G%232.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "646da8e9609071315cd35833c9283ecc2c170787a6987fcf8bb5ea8e0f25afc8"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP G#4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP G#4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20G%234.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "3f18d011caf625ac8d52530ac690db9d428a8712104d9c4a1c85861aca4b659e"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP G#5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP G#5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20G%235.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "87420613517c679f91a3778f15108b03d7465dea95259ff1d1c6b2e29b562e1d"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP G#6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP G#6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20G%236.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "4c2bf5a140d6c3ec8bdfc6047036f333a5230307855307bc408ca97985233abb"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP G0.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP G0.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20G0.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "8b39220c1b408965e3eb4e13ac9851afcac5d39533d668a321fe67e69f0ed379"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP G1.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP G1.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20G1.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "b75255be68b9e9a2fd433462753e2250a768aa40e9960b30ddb21a5675008ad3"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP G2.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP G2.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20G2.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "934e48385b6c33252ba82de573be51206b466417029a1d07cfe8756b528ed34d"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP G3.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP G3.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20G3.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "3269638d6397b9941ae445e1d5a7dc971e11837ce07b444491a6cdce1db32313"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP G4.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP G4.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20G4.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "d33208f1d56f289ab81c5d29cef3cb89c7f9d309c4a2ab148916df11879c44f2"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP G5.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP G5.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20G5.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "df7fe80a4a1bc7087599b4111db0fd4481458b204886fc0b34bced6822e0833b"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    },
+    {
+      "file": "Samples/PP G6.flac",
+      "licence": "public-domain",
+      "made": "taken as it is from the public-domain source below",
+      "sources": [
+        {
+          "title": "Splendid Grand Piano: Samples/PP G6.flac",
+          "author": "Akai, fixed and converted to FLAC by kinwie",
+          "url": "https://github.com/sfzinstruments/SplendidGrandPiano/blob/1c595d827b7fd7f0be3134aaed0f90b3662a09cf/Samples/PP%20G6.flac",
+          "licence": "public-domain",
+          "licenceEvidence": "README.md at that commit: \"Public Domain samples by AKAI. This samples set was released as public domain in early 2000 by Akai company.\"",
+          "sha256": "4f19e9898fb1eede7f8bce29150bdbb3076cb98c41c2a599309c99e772ab0f33"
+        }
+      ],
+      "processing": "none: the source's file, byte for byte"
+    }
+  ]
+}

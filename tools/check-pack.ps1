@@ -1,16 +1,22 @@
 # SPDX-License-Identifier: CC0-1.0
-# Checks the pack before it is committed or released (CI runs it on every push):
-#  - pack/sources.json lists every sound in pack/, and only those, each as CC0 1.0;
-#  - every sound taken from a collection names its sources: title, author, an https link, the evidence that the
-#    source is CC0, and the downloaded file's SHA-256;
+# Checks a pack before it is committed or released (CI runs it on every push): Phazite Sounds in pack/ when no folder
+# is given, or the folder of another pack made outside the repository (Phazite Grand Piano: README.md, "The Grand Piano").
+#  - its sources.json lists every sound in the pack, and only those, each as CC0 1.0 (or, in a pack other than Phazite
+#    Sounds, in the public domain, as Phazite Grand Piano's recordings are);
+#  - every sound taken from a collection names its sources: title, author, an https link, the evidence of its
+#    licence, and the downloaded file's SHA-256;
 #  - every sound is a FLAC file, no file is larger than 5 MiB, and README.txt and the CC0 legal code go with the pack.
 # Run it from the repository's folder:
-#   Windows: powershell -NoProfile -ExecutionPolicy Bypass -File tools\check-pack.ps1
-#   Linux, macOS: pwsh tools/check-pack.ps1
+#   Windows: powershell -NoProfile -ExecutionPolicy Bypass -File tools\check-pack.ps1 [<a pack's folder>]
+#   Linux, macOS: pwsh tools/check-pack.ps1 [<a pack's folder>]
 # Works with Windows PowerShell 5.1 and PowerShell 7.
+param([string] $Folder = 'pack')
 $ErrorActionPreference = 'Stop'
 $repository = Split-Path -Parent $PSScriptRoot
-$pack = Join-Path $repository 'pack'
+$pack = if ([System.IO.Path]::IsPathRooted($Folder)) { $Folder.TrimEnd('\', '/') } else { Join-Path $repository $Folder }
+
+# Phazite Sounds is CC0 1.0 alone; another pack may hold recordings in the public domain too.
+$allowed = if ($Folder -eq 'pack') { @('CC0-1.0') } else { @('CC0-1.0', 'public-domain') }
 $problems = New-Object System.Collections.Generic.List[string]
 
 function Test-Text ($value) { ($value -is [string]) -and ($value.Trim().Length -gt 0) }
@@ -36,7 +42,7 @@ foreach ($sound in @($manifest.sounds)) {
 
     if (-not (Test-Text $file)) { $problems.Add('sources.json has a sound without a "file".'); continue }
     if (-not $listed.Add($file)) { $problems.Add("$file is listed twice.") }
-    if ($sound.licence -cne 'CC0-1.0') { $problems.Add("$file isn't listed as CC0-1.0.") }
+    if ($allowed -cnotcontains $sound.licence) { $problems.Add("$file isn't listed as $($allowed -join ' or ').") }
     if (-not (Test-Text $sound.made)) { $problems.Add("$file doesn't say how it was made."); continue }
     if (-not (Test-Text $sound.processing)) { $problems.Add("$file doesn't say how it was processed.") }
 
@@ -53,8 +59,8 @@ foreach ($sound in @($manifest.sounds)) {
         $what = "$file's source $($source.title)"
         if (-not (Test-Text $source.title) -or -not (Test-Text $source.author)) { $problems.Add("$what needs a title and an author.") }
         if (-not ("$($source.url)" -match '^https://\S+$')) { $problems.Add("$what needs an https link.") }
-        if ($source.licence -cne 'CC0-1.0') { $problems.Add("$what isn't listed as CC0-1.0.") }
-        if (-not (Test-Text $source.licenceEvidence)) { $problems.Add("$what needs the evidence that it is CC0.") }
+        if ($allowed -cnotcontains $source.licence) { $problems.Add("$what isn't listed as $($allowed -join ' or ').") }
+        if (-not (Test-Text $source.licenceEvidence)) { $problems.Add("$what needs the evidence of its licence.") }
         if (-not ("$($source.sha256)" -cmatch '^[0-9a-f]{64}$')) { $problems.Add("$what needs the SHA-256 of the downloaded file.") }
     }
 }
@@ -106,4 +112,4 @@ if ($problems.Count -gt 0) {
     exit 1
 }
 
-Write-Host "The pack is fine: $($listed.Count) sounds, every one CC0 1.0 and listed in sources.json with where it came from."
+Write-Host "The pack is fine: $($listed.Count) sounds, every one $($allowed -join ' or ') and listed in sources.json with where it came from."
