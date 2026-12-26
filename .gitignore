@@ -1,2 +1,4 @@
-# The zips made for releases go to GitHub Releases, not into the repository (README.md, "Releasing a version").
+# The zips made for releases go to GitHub Releases, not into the repository (README.md, "Releasing a version"), and with
+# them the pack's sounds, which phazite_soundkit renders into pack/.
 *.zip
+/pack/**/*.flac

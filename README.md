@@ -1,6 +1,6 @@
 # Phazite Sounds
 
-Free sounds for [Phazite](https://github.com/august-byrne/Phazite), the open-source DAW: 85 drums, 808s, loops, effects and foley sounds, about 9 MB of 44.1 kHz FLAC. Phazite offers to download them the first time it opens. Later, they are in **Help > Phazite Sounds**, and in the browser's **Phazite Sounds** folder. Without a connection, download the zip from [Releases](https://github.com/august-byrne/phazite-sounds/releases) on another computer, and install it in Phazite with **Install from a File...** in that same window.
+Free sounds for [Phazite](https://github.com/august-byrne/Phazite), the open-source DAW: 122 drums, loops, 808s, effects and other sounds, about 32 MB of 44.1 kHz FLAC. Phazite offers to download them the first time it opens. Later, they are in **Help > Phazite Sounds**, and in the browser's **Phazite Sounds** folder. Without a connection, download the zip from [Releases](https://github.com/august-byrne/phazite-sounds/releases) on another computer, and install it in Phazite with **Install from a File...** in that same window.
 
 ## Use them in anything
 
@@ -12,39 +12,38 @@ They are separate from Phazite's code, which is under the AGPL-3.0-or-later, and
 
 The pack holds CC0 sounds only, from two kinds of source.
 
-**Sample libraries that dedicate their sounds to CC0:**
-- the [Versilian Community Sample Library](https://github.com/sgossner/VCSL) and [Virtuosity Drums](https://github.com/sfzinstruments/virtuosity_drums), by Versilian Studios;
-- [Big Rusty Drums](https://github.com/sfzinstruments/karoryfer.big-rusty-drums), by Karoryfer Samples;
-- [body_percussion](https://github.com/sfzinstruments/body_percussion), from sfzinstruments;
-- [FreePats Synthesizer Percussion](https://github.com/freepats/synthesizer-percussion), by Roberto, made with the Yoshimi and Geonkick synthesizers;
-- [Sonic Pi](https://github.com/sonic-pi-net/sonic-pi)'s samples, from Freesound users soneproject, Halgrimm, EcoDTR and maqsim;
-- a [breakbeat](https://archive.org/details/108_bpm_breakbeat_to_use) that EatMe recorded and put in the public domain;
-- [RPG Audio](https://kenney.nl/assets/rpg-audio) and [Impact Sounds](https://kenney.nl/assets/impact-sounds), by Kenney.
+**Recordings whose makers dedicate them to CC0:**
+- [Virtuosity Drums](https://versilian-studios.com/), by Versilian Studios: a drum kit and hand percussion, each hit recorded by several microphones at many strengths. The drum kit here, most of the percussion and nearly every loop on real drums are mixed from them;
+- the [Versilian Community Sample Library](https://github.com/sgossner/VCSL), by Versilian Studios: claps, a cajon, a darbuka, a frame drum, gongs, wind chimes and more;
+- a [breakbeat](https://archive.org/details/108_bpm_breakbeat_to_use) at 108 BPM that EatMe recorded and put in the public domain;
+- a few sounds of the first version of this pack, which its own [sources.json](https://github.com/august-byrne/phazite-sounds/blob/v1/pack/sources.json) traces to body_percussion, from sfzinstruments, and to Kenney.
 
 Credit isn't required, but they deserve it.
 
-**Phazite's own:** kicks, 808s, analog-style drums and effects that Phazite's `phazite_soundkit` synthesizes, and loops it plays from these sounds, to patterns written for Phazite. Their contributors dedicate them to the public domain under CC0 1.0.
+**Phazite's own:** 808s, risers, impacts and other effects that Phazite's `phazite_soundkit` synthesizes, the drum machines' drums it takes from Phazite's drum sampler, and the patterns of the loops. Their contributors dedicate them to the public domain under CC0 1.0.
 
-[pack/sources.json](pack/sources.json) records how each sound was made. For a sound taken from a library, it gives the library's title and author, a link to the file at the commit it was taken from, what says it is CC0, the downloaded file's SHA-256, and what was done to it.
+All of them go through Phazite's own effects, as a mix does.
+
+[pack/sources.json](pack/sources.json) records how each sound was made. For a recording, it gives its title and author, a link to the download it was taken from, what says it is CC0, the download's SHA-256, and what was done to it.
 
 ## What is here
 
 - `recipes.json`: how each sound is made (see [Recipes](#recipes)).
-- `pack/`: the pack as it ships. `phazite_soundkit` writes the sounds and `sources.json`; `README.txt` and `LICENSE.txt` are written by hand.
+- `pack/`: the pack as it ships, without its sounds: `sources.json`, which `phazite_soundkit` writes, and `README.txt` and `LICENSE.txt`, written by hand. The sounds are rendered here and go out in the release's zip; git would keep every version of them for good.
 - `piano/`: Phazite Grand Piano, a pack of its own: its `Grand Piano.sfz`, `README.txt`, `LICENSE.txt` and `sources.json` as they ship, and `recipe.json`, which names the source's archive and each recording taken from it (see [The Grand Piano](#the-grand-piano)). Its recordings aren't committed.
-- `tools/download-sources.sh`: downloads the sounds the recipes take, and the piano's source, from the pinned commits and files.
+- `tools/download-sources.sh`: downloads the recordings the recipes take, and the piano's source, from the addresses they name; `tools/list-sources.pl` reads those out of `recipes.json` for it.
 - `tools/make-sfz.pl`, `tools/make-sources.pl`: write the piano's SFZ and `sources.json` from its source.
-- `tools/check-pack.ps1`: checks that every sound in `pack/` (or in another pack's folder) is listed in `sources.json` as CC0 (or, outside Phazite Sounds, in the public domain), with its sources. CI runs it on every push.
+- `tools/check-pack.ps1`: checks that `sources.json` lists every sound as CC0 (or, outside Phazite Sounds, in the public domain), with its sources, and that the sounds in `pack/` (or in another pack's folder) are those it lists. CI, which has no sounds, runs it with `-ListOnly` on every push.
 
-Everything in this repository is CC0 1.0: the sounds, the recipes and the scripts.
+Everything in this repository is CC0 1.0, as the sounds are: the recipes, the scripts and the texts.
 
 ## Making the pack
 
 `phazite_soundkit` is part of Phazite's source (`tools/soundkit`), because it uses Phazite's build of JUCE.
 
-1. In a clone of Phazite, build it: `cmake --preset windows-debug`, then `cmake --build --preset windows-debug --target phazite_soundkit`. It is then at `build/windows-debug/phazite_soundkit_artefacts/Debug/`.
-2. Here, download the sources: `sh tools/download-sources.sh <an empty folder outside this repository>` (needs curl and unzip, which Git Bash has).
-3. Render the pack: `phazite_soundkit recipes.json <that folder> pack`. It writes every sound and `pack/sources.json`, and names any sound file in `pack/` that the recipes no longer make, for you to delete.
+1. In a clone of Phazite, build it: `cmake --preset windows-release`, then `cmake --build --preset windows-release --target phazite_soundkit`. It is then at `build/windows-release/phazite_soundkit_artefacts/Release/`.
+2. Here, download the sources: `sh tools/download-sources.sh <a folder outside this repository>` (1.4 GB; it needs curl, unzip and Perl, which Git Bash has).
+3. Render the pack: `phazite_soundkit recipes.json <that folder> pack`. It writes every sound and `pack/sources.json`, and names any sound file in `pack/` that the recipes no longer make, for you to delete. `phazite_soundkit --only <text> recipes.json <that folder> <another folder>` renders only the sounds whose file has the text in it, to try them out.
 4. `phazite_soundkit --info pack` prints each sound's length, channels, peak and RMS level, and spectral centroid. Listen to every sound you changed.
 5. Check the pack: `powershell -NoProfile -ExecutionPolicy Bypass -File tools\check-pack.ps1` on Windows, or `pwsh tools/check-pack.ps1`.
 
@@ -52,31 +51,40 @@ The same recipe always makes the same file: every random choice, the dither incl
 
 ## Recipes
 
-`recipes.json` has four parts.
+`recipes.json` has five parts, after an `about` that says what it is. `phazite_soundkit` stops at a name it doesn't know, so a misspelt one can't go unnoticed.
 
-- **`pack`**: the pack's `name`, its `version` and its `date` (`2026-10-13`), which the zip gives every file.
-- **`collections`**: the sample libraries sounds are taken from, by a short name. Each has a `title`, an `author`, a `url` (where its files are, pinned to a commit; a sound's path there is added to it) and `licenceEvidence` (what says the files are CC0).
-- **`sounds`**: the one-shots. Each has a `file`, its path in the pack, and either:
-  - `take`: the sounds it is taken from, each with its `collection`, its `path` there, its `local` path in the downloaded sources, and an optional `note`. Several takes are mixed, each later one at half the level.
-  - or `synth`, a sound `phazite_soundkit` makes (types below), and a `description` of it for `sources.json`.
+Every recording (its hardest hit), drum and layer peaks at 0 dB before its own `level`, in decibels, and a `sound` of the pack at its -1 dB; so the level says how loud its peak is in the mix.
 
-  Every one-shot can have a `shape`: `maxSeconds` (default 0: as long as it rings, down to -60 dB), `fadeOutSeconds` (0.01), `keepLength` (false: it is trimmed from its first sound to where it fades under -60 dB) and `reverse` (false). Every sound is normalized to -1 dBFS.
-- **`loops`**: each has a `file`, a `bpm` and a whole number of `bars`, and either:
-  - `take`: a recorded loop, cut to exactly its bars, with an optional `shape`;
-  - or `lines` played from the one-shots, with an optional `swing` (how late every other 16th note comes, in 16th notes). A line has a `sound` (a one-shot's `file`), its `hits`, a `level`, and an optional `chokeGroup`: hits in the same group cut each other off, as open and closed hats do. `hits` has a 16th note for every step of every bar: `X` accented, `x` a hit, `o` a ghost note, `r` two 32nd notes, `.` nothing.
+- **`pack`**: the pack's `name`, its `version` and its `date` (`2026-12-25`), which the zip gives every file.
+- **`collections`**: where recordings are taken from, by a short name, which is also their folder among the downloaded sources. Each has a `title`, an `author`, `licenceEvidence` (what says the files are CC0) and a `url`: where its files are, pinned to a commit, a file's path there being added to it; or, with an `archive` (its SHA-256), the one download that holds them all. `names` gives a file a shorter name here than its own, where that is too long for a path.
+- **`recordings`**: drums recorded by several microphones, by name. Not in the pack themselves: sounds and loops are made of them.
+  - `collection`, and `microphones`: each one's file, `{hit}` standing for the hit's name, with its level in decibels.
+  - `hits`: the hits' names by strength, from soft to hard; several in a list are takes of the same strength.
+  - Optional: `room`, more `microphones` with `effects` and a `level` of their own, set against the peak of the others (squashed, say, until the room breathes); `semitones`; `seconds`, how long a hit may ring; `effects`.
+- **`sounds`**: the one-shots. Each has a `file`, its path in the pack, and `layers`, which are mixed. Optional: `effects` over the mix; `description`, of whatever is synthesized (required then); `bpm`, for effects that keep time; `shape`: `maxSeconds` (as long as it rings, down to -60 dB), `fadeOutSeconds` (0.01), `fadeInSeconds`, `startDecibels` (-40: where it starts, under its peak), `reverse` and `keepLength` (as long as its layers are, whatever rings on in the effects: a riser of so many bars, which `maxSeconds` and `startDecibels` then can't cut); or, for a texture that repeats without a seam, `loops`: `seconds` and `crossfadeSeconds`. Every sound is normalized to -1 dBFS. A layer is one of:
+  - `recording` and its `hit`;
+  - `take`, a file of a `collection`;
+  - `synth`, a sound made from numbers (types below);
+  - `drum`, a sound of Phazite's drum sampler, by its name.
+
+  Any layer can have a `level` in decibels, a `pan` (-1 to 1), and be `late` (milliseconds); `start` further in, last so many `seconds`, be `reverse`d or tuned by `semitones`; `pulse` (`from` and `to`, how many times a beat it is chopped, and a `depth`); and have `effects` of its own.
+- **`loops`**: each has a `file`, a `bpm` and a whole number of `bars`, and either a recorded `take` of a `collection`, cut to exactly its bars, or `parts` that are played. Optional: `effects` over it all; `swing`, how late every second 16th note comes, in 16th notes; `loose`, how many milliseconds a hit may fall from its place (it is then up to a decibel louder or softer, too). A part plays a `recording`, a `sound` of the pack (its `file`) or a `drum`, with:
+  - `hits`: a line for each bar, or fewer that repeat. A digit from 1 to 9 is a hit that hard, `.` is none; `|` only makes the line easier to read. A bar has 16 steps, or as many as `steps` says (12 for triplets, 32 for rolls). A recorded drum plays the strength nearest to the hit's, and never the same take twice in a row.
+  - `level` in decibels. Optional: `pan`, `late` (milliseconds), `range` (21: how many decibels a 1 is under a 9), `choke` (parts with the same number cut each other off, as open and closed hats do; two hits on one step sound together), and `effects`.
+
+**An effect** is one of Phazite's own: its `device`, by the folder of its presets (`EQ`, `Compressor`, `Saturator`, `Limiter`, `Reverb`, `Age`, `Stereo`, `Filter`, `Motion`, `Multiband`, `Delay`), and its parameters, named as in a preset's file. Those left out are at their defaults.
 
 The synth types, and the numbers each takes:
 
-| `type` | Numbers |
+| `type` | What it makes, and its numbers |
 |---|---|
-| `kick` | `startHz` and `endHz` (its pitch falls from one to the other), `pitchSeconds`, `decaySeconds`, `seconds`, `click`, `drive`. Kicks and 808s. |
-| `snare`, `clap`, `cowbell` | None: 808-style drums. |
-| `hat` | `decaySeconds`, `seconds`. |
-| `sine` | `hz`, `seconds`. A sub bass. |
-| `sweep` | `bars` and `bpm` (its length), `fromHz` and `toHz` (its low-pass), `resonance`, `toneFromHz` and `toneToHz` (a sine under it), and a `level` of `rise`, `fall` or `swell`. |
-| `impact` | `fromHz`, `toHz`, `decaySeconds`, `seconds`, `brightness` (its noise burst's low-pass, in Hz). |
-
-`phazite_soundkit` stops at a name it doesn't know, so a misspelt one can't go unnoticed.
+| `kick`, `snare`, `clap`, `hat` | Drum machines' voices. Their numbers are those of `KickShape`, `SnareShape`, `ClapShape` and `HatShape` in Phazite's [`DrumSynthesis.h`](https://github.com/august-byrne/Phazite/blob/main/src/devices/drums/DrumSynthesis.h), by the same names. Kicks are 808s too. |
+| `cowbell` | The 808's. No numbers. |
+| `sine` | A sine that may fall: `fromHz`, `toHz`, `seconds`, `glideSeconds`, `fadeSeconds`, `drive`. |
+| `sweep` | Noise through filters that move: `bars` and `bpm` (its length), `fromHz` and `toHz` (its low-pass), `lowFromHz` and `lowToHz` (its high-pass), `resonance`, `seed`, and a `course` of `rise`, `fall` or `swell`. |
+| `saws` | A stack of saws that glides: `bars`, `bpm`, `fromHz` and `toHz`, `voices`, `cents` (how far out of tune), `chord` (semitones over the glide's note), `darkHz` and `brightHz` (its low-pass, from start to end) and a `course`. |
+| `burst` | Noise that dies away: `seconds`, `fadeSeconds`, `fromHz` and `toHz` (its low-pass), `lowHz` (its high-pass), `seed`. |
+| `silence` | `seconds` of it, for an effect's own noise to play over: a record's crackle. |
 
 ## Adding or changing sounds
 
@@ -87,13 +95,13 @@ Other licences don't qualify:
 - GPL, NC and ND licences.
 - "Royalty-free" sample licences, which forbid passing the sounds on.
 
-To add a sound, add its collection (pinned to a commit) and its recipe to `recipes.json`, and its download to `tools/download-sources.sh`. Name it by what it is first ("Kick Punchy"). A loop's name says its tempo ("House 124 BPM"), and the loop lasts whole bars at that tempo, so that it previews and plays in time. Then make the pack again (above) and commit the recipe, the script and the pack together.
+To add a sound, add its collection (pinned to a commit, or an archive with its SHA-256) and its recipe to `recipes.json`. Name it by what it is first ("Kick Punchy"). A loop's name says its tempo ("House 124 BPM"), and the loop lasts whole bars at that tempo, so that it previews and plays in time. Then make the pack again (above) and commit the recipe with `pack/sources.json`.
 
 ## Releasing a version
 
 Phazite downloads one version of the pack, pinned by its address, size and SHA-256.
 
-1. Raise `version` and set `date` in `recipes.json`, render the pack and commit.
+1. Raise `version` and set `date` in `recipes.json`, render the pack, check it, and commit.
 2. Zip it: `phazite_soundkit --zip pack Phazite-Sounds-<version>.zip`. It prints the zip's size and SHA-256. The same pack always makes the same zip.
 3. Tag the commit `v<version>`, and publish a GitHub release of that tag with the zip attached. Never replace a released zip: the Phazite versions that pin it would refuse it.
 4. In Phazite, pin the new zip's address, size and SHA-256 in `SoundPack::getPinnedRelease()` (`src/services/SoundPack.cpp`).
