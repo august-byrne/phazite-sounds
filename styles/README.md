@@ -1,0 +1,40 @@
+# Packs by style
+
+Phazite Sounds, in `pack/`, is a small starter pack for every kind of music. Each folder here is a pack of its own for one style, downloaded alone, so that people get the sounds they want and no others. `shared/` has packs that fit every style.
+
+A folder holds what makes a pack and says where it comes from, and no sounds: `recipes.json` (how each sound is made), `sources.json` (the CC0 recordings behind each, which the renderer writes), and the `README.txt` and `LICENSE.txt` that go with the pack. [tools/packs](../tools/packs/README.md) makes the packs and explains the recipes.
+
+| Pack | Folder | Sounds | State |
+|---|---|---|---|
+| Phazite Cinematic | `styles/cinematic` | 107 | Made, not released |
+| Phazite Textures | `shared/textures` | 156 | Made, not released |
+| House, Hip-Hop, Synthwave, Trap, Drum and Bass, Techno, Live Band, Latin and Afro | | about 95 each | Planned |
+
+## Folders
+
+Every style has the same folders, so that people find a sound in the same place in each:
+
+| Folder | What it holds |
+|---|---|
+| `Drums/Kicks`, `Snares`, `Claps`, `Hats`, `Cymbals`, `Percussion` | Drum hits |
+| `Bass` | Bass notes to play in a sampler |
+| `Chords` | Chords and stabs |
+| `FX` | Risers, impacts, whooshes, reverses |
+| `Textures` | Drones and noises that loop without a seam |
+| `Loops/Drums`, `Bass`, `Chords`, `Melody` | Loops of whole bars. Bass, chords and melody have a MIDI file each. |
+
+Phazite Textures has its own: `Textures/` for sounds that run on (`Weather`, `Water`, `Nature`, `Places`, `Machines`), and `Foley/` for short ones (`Steps`, `Doors`, `Desk`, `Kitchen`, `Clothes`, `Workshop`).
+
+A style's beats come as three loops: all of the beat, a light one without its low drums, and a fill. Its music comes in sets whose bass, chords and melody fit together.
+
+## Names
+
+Phazite's browser sorts sounds by the words in their names and folders, so a name says what a sound is, and nothing that it isn't. `tools/packs/check.py` checks these rules.
+
+- A one-shot: what it is, the style, what sets it apart, and the note or chord it is tuned to, if any. "Kick Cinematic Deep", "Bass Cinematic Growl D1", "Chord Cinematic Strings Dm".
+- A loop: the style, its beat or set, what it is, its tempo, and its key if it has notes. "Cinematic War Percussion Fill 120 BPM", "Cinematic Shadow Bass 100 BPM Cm".
+- A sound of Phazite Textures has no style in its name: "Rain Window", "Door Creak Long".
+- A few sounds of one kind are numbered (1, 2), never lettered: an A or a B at the end would be read as a note.
+- A word that means another kind of sound to Phazite stays out. "Metal", "Wood", "Glass" and "Door" make a sound foley, "Bell", "Pad" and "Organ" a synth, "Ride" and "Crash" a cymbal, "Break" a loop.
+- Names have letters, digits, spaces and `# ( ) ' & -` only, as some computers refuse others. No maker's name or trademark goes in them.
+- A style's word is short: "DnB" for Drum and Bass.

@@ -1,0 +1,525 @@
+{
+ "about": "How each sound of Phazite Cinematic is made. tools/packs/README.md explains the format; tools/packs/render.py makes the sounds from it. Pitched one-shots are in D, so that they fit together; a beat and a set of music loops with the same name go together.",
+ "pack": {
+  "name": "Phazite Cinematic", "word": "Cinematic", "version": 1, "date": "2026-12-28",
+  "folders": {
+   "Drums/Kicks": -12, "Drums/Snares": -16, "Drums/Claps": -18, "Drums/Hats": -21, "Drums/Cymbals": -14, "Drums/Percussion": -15,
+   "Bass": -15, "Chords": -16, "FX": -13, "Textures": -24,
+   "Loops/Drums": -16, "Loops/Bass": -19, "Loops/Chords": -20, "Loops/Melody": -19
+  }
+ },
+ "collections": {
+  "skins": {"title": "Versilian Community Sample Library", "author": "Versilian Studios",
+   "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/",
+   "download": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "metals": {"title": "Versilian Community Sample Library", "author": "Versilian Studios",
+   "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/",
+   "download": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "glasses": {"title": "Versilian Community Sample Library", "author": "Versilian Studios",
+   "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Friction%20Idiophones/Wine%20Glasses/Sustains/",
+   "download": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Friction%20Idiophones/Wine%20Glasses/Sustains/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "harps": {"title": "Versilian Community Sample Library", "author": "Versilian Studios",
+   "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/",
+   "download": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "organs": {"title": "Versilian Community Sample Library", "author": "Versilian Studios",
+   "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/",
+   "download": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "strings": {"title": "VSCO 2 Community Edition", "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+   "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/",
+   "download": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "brass": {"title": "VSCO 2 Community Edition", "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+   "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/",
+   "download": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "giants": {"title": "VSCO 2 Community Edition", "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+   "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/VSCO%201%20Percussion/",
+   "download": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/52ceb8232052f43e60090dbdccc6eff7d0252ac2/VSCO%201%20Percussion/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "oddities": {"title": "VSCO 2 Community Edition", "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+   "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Miscellania%20Raw/Misc%201/",
+   "download": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Miscellania%20Raw/Misc%201/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"}
+ },
+ "halls": {
+  "room": {"seconds": 0.7, "size": 0.35, "dark": 4500, "late": 0.004, "low_cut": 140},
+  "stage": {"seconds": 2.0, "size": 1.0, "dark": 5000, "late": 0.016},
+  "hall": {"seconds": 3.2, "size": 1.5, "dark": 4500, "late": 0.024, "early": -6},
+  "cathedral": {"seconds": 6.0, "size": 2.2, "dark": 3600, "late": 0.034, "early": -9}
+ },
+ "instruments": {
+  "violins": {"take": "strings:Violin Section/susVib/VlnEns_susVib_{note}_v{layer}.wav", "notes": "G2 A2 B2 D3 F#3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "cut": [140, null]},
+  "violins short": {"take": "strings:Violin Section/Spic/VlnEns_Spic_{note}_v{layer}_rr{turn}.wav", "notes": "G2 A2 B2 D3 F#3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "turns": [1, 2], "short": true, "cut": [140, null]},
+  "violins trembling": {"take": "strings:Violin Section/Trem/VlnEns_Trem_{note}_v{layer}.wav", "notes": "G2 A2 B2 D3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "cut": [140, null]},
+  "violins plucked": {"take": "strings:Violin Section/Pizz/VlnEns_Pizz_{note}_v{layer}_rr{turn}.wav", "notes": "G2 A2 B2 D3 F#3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "turns": [1, 2], "short": true, "cut": [140, null]},
+  "violin": {"take": "strings:Solo Violin/Arco Vib/LLVln_ArcoVib_{note}_f.wav", "notes": "G3 A3 C4 E4 G4 A4 C5 E5 G5 A5 C6", "loud": 1, "cut": [170, null]},
+  "violas": {"take": "strings:Viola Section/susvib/ViolaEns_susvib_{note}_v{layer}_1.wav", "notes": "C2 D2 E2 G2 B2 D3 F3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "cut": [90, null]},
+  "violas short": {"take": "strings:Viola Section/spic/Violas_spic_{note}_v{layer}_rr{turn}.wav", "notes": "C2 E2 G2 B2 D3 F3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "turns": [1, 2], "short": true, "cut": [90, null]},
+  "violas trembling": {"take": "strings:Viola Section/trem/Violas_trem_{note}_v{layer}_rr1.wav", "notes": "C2 E2 D3 F3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "cut": [90, null]},
+  "cellos": {"take": "strings:Cello Section/susvib/susvib_{note}_v{layer}_1.wav", "notes": "C1 E1 G1 B1 D2 F2 A2 C3 E3 G3 B3 D4 F4", "octave": 1, "loud": 3, "soft": 1, "cut": [45, null]},
+  "cellos short": {"take": "strings:Cello Section/spic/spic_{note}_v{layer}_RR{turn}.wav", "notes": "C1 E1 G1 B1 D2 F2 A2 C3 E3 G3 B3 D4 F4", "octave": 1, "loud": 2, "soft": 1, "turns": [1, 2], "short": true, "cut": [45, null]},
+  "cellos trembling": {"take": "strings:Cello Section/trem/trem_{note}_v{layer}_1.wav", "notes": "C1 E1 G1 D2 F2 A2 C3 E3 G3 B3 D4 F4", "octave": 1, "loud": 2, "cut": [45, null]},
+  "cellos plucked": {"take": "strings:Cello Section/pizzT/pizzT_{note}_v{layer}_RR{turn}.wav", "notes": "C1 E1 G1 B1 D2 F2 A2 C3 E3 G3 B3 D4 F4", "octave": 1, "loud": 2, "soft": 1, "turns": [1, 2], "short": true, "cut": [45, null]},
+  "basses": {"take": "strings:Solo Contrabass/SusVib/BKCtbss_SusVib_{note}_v{layer}_rr1.wav", "notes": "F#0 G0 A#0 C1 D1 E1 F#1 G#1 A1 C#2 E2 G#2 B2", "octave": 1, "loud": 3, "soft": 1, "cut": [30, null]},
+  "basses short": {"take": "strings:Solo Contrabass/Spic/BKCtbss_Spic_{note}_v{layer}_rr{turn}.wav", "notes": "E0 F#0 G0 A#0 C1 D1 E1 F#1:1 G#1:1 A1:1 C#2:1 E2:1", "octave": 1, "loud": 3, "turns": [1, 2], "short": true, "cut": [30, null]},
+  "basses trembling": {"take": "strings:Solo Contrabass/Trem/BKCtbss_Trem_{note}_v{layer}_rr1.wav", "notes": "G0 C1 E1 G#1 E2 G#2 B2", "octave": 1, "loud": 2, "cut": [30, null]},
+  "basses plucked": {"take": "strings:Solo Contrabass/Pizz/BKCtbss_Pizz_{note}_v{layer}_rr{turn}.wav", "notes": "E0 F#0 G0 A#0 C1 D1:1 E1 F#1:1 G#1:1 A1:1 C#2:1 E2:1", "octave": 1, "loud": 3, "soft": 1, "turns": [1, 2], "short": true, "cut": [30, null]},
+  "horns": {"take": "brass:F Horn/sus/MOHorn_sus_{note}_v{layer}_1.wav", "notes": "A0:1 C1:3 D#1:3 G1:3 A#1:3 D2:4 F2:3 A2:3 C3:4 D4:1 F4:1", "octave": 1, "loud": 3, "soft": 1, "cut": [70, null]},
+  "horns short": {"take": "brass:F Horn/stac/MOHorn_stac_{note}_v{layer}_rr{turn}.wav", "notes": "C1:2 D#1:2 G1:2 A#1:3 D2:3 F2:3 A2:3 C3:3 D4:3", "octave": 1, "loud": 3, "turns": [1, 2], "short": true, "cut": [70, null]},
+  "trombones": {"take": "brass:Tenor Trombone/sus/tenortbn_sus_{note}_v{layer}_1.wav", "notes": "A#0:2 C#1:2 D#1 F1 A#1 D2 F2 C3 C#3 D#3 F3", "octave": 1, "loud": 3, "soft": 1, "cut": [40, null]},
+  "trombones short": {"take": "brass:Tenor Trombone/stac/tenortbn_stac_{note}_v{layer}_rr{turn}.wav", "notes": "A#0 F1 A#1 F2 A#2:3 D3 F3", "octave": 1, "loud": 4, "turns": [1, 2], "short": true, "cut": [40, null]},
+  "trumpets": {"take": "brass:Trumpet/sus/Sum_SHTrumpet_sus_{note}_v{layer}_rr1.wav", "notes": "F2 A2 C3 D#3 G3 A#3 D4 F4 A4 C5", "octave": 1, "loud": 3, "soft": 1, "cut": [140, null]},
+  "trumpets short": {"take": "brass:Trumpet/stac/Sum_SHTrumpet_stac_{note}_v{layer}_rr{turn}.wav", "notes": "F2 A2 C3 D#3 F3 G3 A#3 D4 F4 A4 C5", "octave": 1, "loud": 3, "turns": [1, 2], "short": true, "cut": [140, null]},
+  "tuba": {"take": "brass:Tuba/sus/Tuba3_sus_{note}_v{layer}_rr1_Mid.wav", "notes": "A#0 D#1 F1 A#1 D2 F2 A#2", "octave": 1, "loud": 3, "soft": 1, "side": "left", "cut": [30, null]},
+  "tuba short": {"take": "brass:Tuba/stac/Tuba3_stac_{note}_v{layer}_rr{turn}_Sum.wav", "notes": "A#0 D#1 F1 A#1 D2 F2 A#2 D3", "octave": 1, "loud": 2, "turns": [1, 2], "short": true, "cut": [30, null]},
+  "harp": {"take": "harps:Concert Harp/KSHarp_{note}_f1.wav", "notes": "E1 G1 B1 D2 F2 A2 E3 G3 B3 D4 F4 A4 C5 E5 G5 B5 D6 F6", "loud": 1, "short": true, "cut": [45, null]},
+  "organ": {"take": "organs:Pipe Organ/Loud/Rode_Man3Open_{note}.wav", "notes": "C1 D#1 F#1 A1 C2 D#2 F#2 A2 C3 D#3 F#3 A3 C4 D#4 F#4 A4 C5", "loud": 1},
+  "organ pedals": {"take": "organs:Pipe Organ/Loud Pedal/Rode_Pedal_{note}.wav", "notes": "C1 D#1 F#1 A1 C2 D#2 F#2 A2 C3 D#3 F#3", "loud": 1},
+  "soft organ": {"take": "organs:Pipe Organ/Quiet/NT5_Man3Quiet_{note}_rr1.wav", "notes": "A1 C2 D#2 F#2 A2 C3 D#3 F#3 A3 C4 D#4 F#4 A4", "octave": 1, "loud": 1},
+  "chimes": {"take": "metals:Hand Chimes/sus_{note}_r01_main.wav", "notes": "C3 D3 E3 F#3 G#3 A#3 C4 D4 E4 F#4 G#4 A4 C5 D5 E5 F#5", "octave": 1, "loud": 1, "short": true, "cut": [120, null]},
+  "bowed vibraphone": {"take": "metals:Vibraphone/Bowed/Vibes_bowed_{note}_rr1_Main.wav", "notes": "A2 E3 G3 D4 A4 E5", "octave": 1, "loud": 1, "cut": [120, null]}
+ },
+ "kits": {
+  "concert drum": {"hard": ["skins:Bass Drum 2/bassdrum_hit_ff.wav", "skins:Bass Drum 2/bassdrum_hit_f.wav"], "medium": ["skins:Bass Drum 2/bassdrum_hit_mf1.wav", "skins:Bass Drum 2/bassdrum_hit_mf2.wav"], "soft": ["skins:Bass Drum 2/bassdrum_hit_mp1.wav", "skins:Bass Drum 2/bassdrum_hit_mp2.wav"], "length": 2.4, "fall": 1.2, "cut": [28, null], "bands": [[90, 2, 0.8]]},
+  "muted drum": {"hard": ["skins:Bass Drum 3 - Legacy/bdrum_muted_fff_rr1.wav", "skins:Bass Drum 3 - Legacy/bdrum_muted_fff_rr2.wav", "skins:Bass Drum 3 - Legacy/bdrum_muted_ff_rr1.wav"], "medium": ["skins:Bass Drum 3 - Legacy/bdrum_muted_mf_rr1.wav"], "soft": ["skins:Bass Drum 3 - Legacy/bdrum_muted_mp_rr1.wav", "skins:Bass Drum 3 - Legacy/bdrum_muted_mp_rr2.wav"], "length": 1.2, "fall": 0.7, "cut": [28, null]},
+  "great drum": {"hard": ["skins:Bass Drum 3 - Legacy/bdrum3_fff_rr1.wav"], "medium": ["skins:Bass Drum 3 - Legacy/bdrum_f_rr1.wav", "skins:Bass Drum 3 - Legacy/bdrum_f_rr2.wav"], "length": 3.5, "fall": 1.8, "cut": [26, null]},
+  "low toms": {"hard": ["skins:Tom 2/Mallet/TomL_HitM_v4_rr1_Mid.wav", "skins:Tom 2/Mallet/TomL_HitM_v4_rr2_Mid.wav"], "medium": ["skins:Tom 2/Mallet/TomL_HitM_v3_rr1_Mid.wav", "skins:Tom 2/Mallet/TomL_HitM_v3_rr2_Mid.wav"], "soft": ["skins:Tom 2/Mallet/TomL_HitM_v2_rr1_Mid.wav", "skins:Tom 2/Mallet/TomL_HitM_v2_rr2_Mid.wav"], "pitch": -5, "length": 1.3, "fall": 0.7, "cut": [45, null]},
+  "high toms": {"hard": ["skins:Tom 1/Mallet/TomH_HitM_v4_rr1_Mid.wav", "skins:Tom 1/Mallet/TomH_HitM_v4_rr2_Mid.wav"], "medium": ["skins:Tom 1/Mallet/TomH_HitM_v3_rr1_Mid.wav", "skins:Tom 1/Mallet/TomH_HitM_v3_rr2_Mid.wav"], "soft": ["skins:Tom 1/Mallet/TomH_HitM_v2_rr1_Mid.wav", "skins:Tom 1/Mallet/TomH_HitM_v2_rr2_Mid.wav"], "pitch": -2, "length": 1.0, "fall": 0.6, "cut": [60, null]},
+  "low tenors": {"hard": ["skins:Legacy Toms/tenor_lower/tenor_fff_rr1.wav", "skins:Legacy Toms/tenor_lower/tenor_fff_rr2.wav", "skins:Legacy Toms/tenor_lower/tenor_fff_rr4.wav"], "medium": ["skins:Legacy Toms/tenor_lower/tenor_f_rr1.wav", "skins:Legacy Toms/tenor_lower/tenor_f_rr2.wav", "skins:Legacy Toms/tenor_lower/tenor_ff_rr3.wav"], "soft": ["skins:Legacy Toms/tenor_lower/tenor_mf_rr1.wav", "skins:Legacy Toms/tenor_lower/tenor_mf_rr4.wav"], "length": 0.8, "fall": 0.45, "cut": [60, null]},
+  "high tenors": {"hard": ["skins:Legacy Toms/tenor_higher/tenorH_fff_rr1.wav", "skins:Legacy Toms/tenor_higher/tenorH_fff_rr2.wav", "skins:Legacy Toms/tenor_higher/tenorH_fff_rr3.wav"], "medium": ["skins:Legacy Toms/tenor_higher/tenorH_f_rr1.wav", "skins:Legacy Toms/tenor_higher/tenorH_f_rr2.wav", "skins:Legacy Toms/tenor_higher/tenorH_f_rr3.wav"], "soft": ["skins:Legacy Toms/tenor_higher/tenorH_mf_rr1.wav", "skins:Legacy Toms/tenor_higher/tenorH_mf_rr2.wav", "skins:Legacy Toms/tenor_higher/tenorH_mf_rr3.wav"], "length": 0.7, "fall": 0.4, "cut": [80, null]},
+  "giant drum": {"hard": ["giants:drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_fff_1.wav", "giants:drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_f_1.wav", "giants:drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_f_2.wav"], "medium": ["giants:drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_mf_1.wav", "giants:drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_mf_2.wav"], "soft": ["giants:drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_mp_1.wav"], "length": 1.2, "fall": 0.7, "cut": [40, null]},
+  "giant hands": {"hard": ["giants:drums/other/ethnic/giant/hand/EthnicLargeHand_hit_ff_1.wav", "giants:drums/other/ethnic/giant/hand/EthnicLargeHand_hit_ff_2.wav"], "medium": ["giants:drums/other/ethnic/giant/hand/EthnicLargeHand_hit_f_1.wav", "giants:drums/other/ethnic/giant/hand/EthnicLargeHand_hit_f_2.wav", "giants:drums/other/ethnic/giant/hand/EthnicLargeHand_hit_f_4.wav"], "soft": ["giants:drums/other/ethnic/giant/hand/EthnicLargeHand_hit_mp_1.wav", "giants:drums/other/ethnic/giant/hand/EthnicLargeHand_hit_mp_2.wav", "giants:drums/other/ethnic/giant/hand/EthnicLargeHand_hit_mp_3.wav"], "length": 1.0, "fall": 0.6, "cut": [40, null]},
+  "field snare": {"hard": ["skins:Legacy Snares/drum3_marching/snare3_f_rr1.wav", "skins:Legacy Snares/drum3_marching/snare3_f_rr2.wav"], "medium": ["skins:Legacy Snares/drum3_marching/snare3_mp_rr1.wav"], "soft": ["skins:Legacy Snares/drum3_marching/snare3_p_rr1.wav", "skins:Legacy Snares/drum3_marching/snare3_p_rr2.wav", "skins:Legacy Snares/drum3_marching/snare3_p_rr3.wav", "skins:Legacy Snares/drum3_marching/snare3_p_rr4.wav"], "length": 0.4, "fall": 0.15, "cut": [110, null]},
+  "concert snare": {"hard": ["skins:Legacy Snares/drum1/snare1_fff_rr1.wav", "skins:Legacy Snares/drum1/snare1_fff_rr2.wav"], "medium": ["skins:Legacy Snares/drum1/snare1_f_rr1.wav", "skins:Legacy Snares/drum1/snare1_f_rr2.wav", "skins:Legacy Snares/drum1/snare1_f_rr3.wav"], "soft": ["skins:Legacy Snares/drum1/snare1_mp_rr1.wav", "skins:Legacy Snares/drum1/snare1_mp_rr2.wav"], "length": 0.5, "fall": 0.2, "cut": [110, null]},
+  "sticks": {"hard": ["skins:Legacy Snares/drum1/snare1_click.wav", "skins:Legacy Snares/drum1/snare1_click2.wav", "skins:Legacy Snares/drum1/snare1_click3.wav", "skins:Legacy Snares/drum1/snare1_click4.wav"], "length": 0.2, "fall": 0.08, "cut": [500, null]},
+  "ticks": {"hard": ["metals:Hi-Hat Cymbal/HiHat_HitC_v4_rr1_Mid.wav", "metals:Hi-Hat Cymbal/HiHat_HitC_v4_rr2_Mid.wav"], "medium": ["metals:Hi-Hat Cymbal/HiHat_HitC_v3_rr1_Mid.wav", "metals:Hi-Hat Cymbal/HiHat_HitC_v3_rr2_Mid.wav"], "length": 0.16, "fall": 0.1, "cut": [2500, null]},
+  "shaker": {"hard": ["metals:Shaker, Large/LShaker_Shake1D_rr2_Mid.wav", "metals:Shaker, Large/LShaker_Shake1D_rr3_Mid.wav"], "medium": ["metals:Shaker, Large/LShaker_Shake1U_rr1_Mid.wav", "metals:Shaker, Large/LShaker_Shake1U_rr4_Mid.wav"], "length": 0.3, "fall": 0.12, "cut": [900, null]},
+  "low log": {"hard": ["giants:varWood/log_drum/slitdrum0_ff_1.wav", "giants:varWood/log_drum/slitdrum0_ff_2.wav", "giants:varWood/log_drum/slitdrum0_ff_3.wav"], "medium": ["giants:varWood/log_drum/slitdrum0_mp_1.wav", "giants:varWood/log_drum/slitdrum0_mp_2.wav", "giants:varWood/log_drum/slitdrum0_mp_3.wav"], "length": 0.8, "fall": 0.4, "cut": [80, null]},
+  "high log": {"hard": ["giants:varWood/log_drum/slitdrum2_ff_1.wav", "giants:varWood/log_drum/slitdrum2_ff_2.wav", "giants:varWood/log_drum/slitdrum2_ff_3.wav"], "medium": ["giants:varWood/log_drum/slitdrum2_mp_1.wav", "giants:varWood/log_drum/slitdrum2_mp_2.wav", "giants:varWood/log_drum/slitdrum2_mp_3.wav"], "length": 0.8, "fall": 0.4, "cut": [120, null]},
+  "iron": {"hard": ["metals:Brake Drum/BrakeDrum1_Hammer_v3_rr1_Mid.wav"], "medium": ["metals:Brake Drum/BrakeDrum1_Hammer_v2_rr1_Mid.wav"], "pitch": -5, "length": 1.4, "fall": 0.8, "cut": [200, null]},
+  "clash": {"hard": ["metals:Clash Cymbals 1/cymbal_crash1_ff2.wav", "metals:Clash Cymbals 1/cymbal_crash1_ff3.wav"], "medium": ["metals:Clash Cymbals 1/cymbal_crash1_mf2.wav"], "length": 4.0, "fall": 2.4, "cut": [250, null]},
+  "claps": {"hard": ["metals:Claps/Clap_rr1.wav", "metals:Claps/Clap_rr2.wav", "metals:Claps/Clap_rr3.wav", "metals:Claps/Clap_rr4.wav", "metals:Claps/Clap_rr5.wav"], "length": 0.5, "fall": 0.25, "cut": [250, null]},
+  "timpani D": {"hard": ["skins:Timpani 2/Hit/Timpani3C_hit_v5_rr1_main.wav", "skins:Timpani 2/Hit/Timpani3C_hit_v5_rr2_main.wav"], "medium": ["skins:Timpani 2/Hit/Timpani3C_hit_v3_rr1_main.wav", "skins:Timpani 2/Hit/Timpani3C_hit_v3_rr2_main.wav"], "pitch": 0.1, "length": 2.2, "fall": 1.2, "cut": [50, null]},
+  "timpani A": {"hard": ["skins:Timpani 2/Hit/Timpani2B_hit_v5_rr1_main.wav", "skins:Timpani 2/Hit/Timpani2B_hit_v5_rr2_main.wav"], "medium": ["skins:Timpani 2/Hit/Timpani2B_hit_v3_rr1_main.wav", "skins:Timpani 2/Hit/Timpani2B_hit_v3_rr2_main.wav"], "pitch": -0.18, "length": 2.2, "fall": 1.2, "cut": [50, null]},
+  "timpani B": {"hard": ["skins:Timpani 2/Hit/Timpani3B_hit_v5_rr1_main.wav", "skins:Timpani 2/Hit/Timpani3B_hit_v5_rr2_main.wav"], "medium": ["skins:Timpani 2/Hit/Timpani3B_hit_v3_rr1_main.wav", "skins:Timpani 2/Hit/Timpani3B_hit_v3_rr2_main.wav"], "pitch": -0.9, "length": 2.2, "fall": 1.2, "cut": [50, null]},
+  "timpani G": {"hard": ["skins:Timpani 2/Hit/Timpani5A_hit_v5_rr1_main.wav", "skins:Timpani 2/Hit/Timpani5A_hit_v5_rr2_main.wav"], "medium": ["skins:Timpani 2/Hit/Timpani5A_hit_v3_rr1_main.wav", "skins:Timpani 2/Hit/Timpani5A_hit_v3_rr2_main.wav"], "pitch": 0.35, "length": 2.0, "fall": 1.1, "cut": [50, null]}
+ },
+ "sounds": [
+  {"file": "Drums/Kicks/Kick Cinematic Boom", "about": "a concert bass drum with a deep falling tone under it, in a hall", "seconds": 3.2, "fade": 1.4, "drive": 2, "layers": [
+   {"thump": [92, 37], "bend": 0.055, "seconds": 2.0, "level": 1},
+   {"take": "skins:Bass Drum 2/bassdrum_hit_ff.wav", "cut": [35, 3500], "level": -1, "hall": "hall", "wet": -5},
+   {"take": "skins:Bass Drum 3 - Legacy/bdrum_muted_fff_rr1.wav", "cut": [120, null], "level": -7, "hall": "hall", "wet": -6}]},
+  {"file": "Drums/Kicks/Kick Cinematic Boom Long", "about": "a huge boom that rolls away in a cathedral", "seconds": 7, "fade": 3.5, "drive": 4, "layers": [
+   {"thump": [74, 30], "bend": 0.09, "seconds": 4.5, "level": 1},
+   {"take": "skins:Bass Drum 3 - Legacy/bdrum3_fff_rr1.wav", "level": 0, "hall": "cathedral", "wet": -2},
+   {"take": "giants:drums/other/ethnic/giant/mallet/EthnicLargeMallet_hit_ff_1.wav", "pitch": -3, "level": -5, "hall": "cathedral", "wet": -3}]},
+  {"file": "Drums/Kicks/Kick Cinematic Concert", "about": "an orchestra's bass drum on its stage", "seconds": 4, "fade": 2, "layers": [
+   {"take": "skins:Bass Drum 2/bassdrum_hit_f.wav", "cut": [28, null], "bands": [[45, 3, "low"], [2500, 3, "high"]], "hall": "stage", "wet": -8}]},
+  {"file": "Drums/Kicks/Kick Cinematic Deep", "about": "a soft, dry, very low hit", "seconds": 1.6, "fade": 0.5, "layers": [
+   {"thump": [66, 40], "bend": 0.045, "seconds": 1.5, "level": 0},
+   {"take": "skins:Bass Drum 3 - Legacy/bdrum_muted_ff_rr1.wav", "cut": [40, 700], "level": -5}]},
+  {"file": "Drums/Kicks/Kick Cinematic Distorted", "about": "a bass drum driven until it growls", "seconds": 1.8, "fade": 0.6, "cut": [28, 7000], "layers": [
+   {"thump": [110, 41], "bend": 0.05, "seconds": 1.3, "drive": 14, "level": 0},
+   {"take": "skins:Bass Drum 3 - Legacy/bdrum_fff_rr1.wav", "length": 1.6, "fall": 0.8, "drive": 20, "level": -3, "hall": "room", "wet": -6}]},
+  {"file": "Drums/Kicks/Kick Cinematic Heartbeat", "about": "two soft beats of a heart", "drive": 5, "seconds": 1.2, "fade": 0.3, "cut": [28, 420], "layers": [
+   {"take": "skins:Bass Drum 3 - Legacy/bdrum_muted_mf_rr1.wav", "length": 0.5, "fall": 0.25, "times": [[0, 0], [0.29, -4]], "level": 0},
+   {"thump": [62, 44], "bend": 0.03, "seconds": 0.45, "level": -2},
+   {"thump": [58, 42], "bend": 0.03, "seconds": 0.5, "level": -6, "delay": 0.29}]},
+  {"file": "Drums/Kicks/Kick Cinematic Stomp", "about": "a row of big drums hit together, like a crowd's stomp", "seconds": 2.2, "fade": 1, "drive": 3, "layers": [
+   {"takes": ["giants:drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_fff_1.wav", "giants:drums/other/ethnic/giant/mallet/EthnicLargeMallet_hit_ff_1.wav", "giants:drums/other/ethnic/giant/mallet/EthnicLargeMallet_hit_ff_2.wav", "skins:Bass Drum 3 - Legacy/bdrum_muted_fff_rr2.wav", "skins:Tom 2/Mallet/TomL_HitM_v4_rr1_Mid.wav"], "pitch": -4, "loose": 0.02, "wide": 0.6, "hall": "stage", "wet": -5},
+   {"thump": [80, 43], "bend": 0.04, "seconds": 0.9, "level": 3}]},
+  {"file": "Drums/Kicks/Kick Cinematic Thud", "about": "a muted bass drum, short and dry", "seconds": 0.7, "fade": 0.25, "drive": 8, "layers": [
+   {"take": "skins:Bass Drum 3 - Legacy/bdrum_muted_fff_rr2.wav", "length": 0.7, "fall": 0.35, "bands": [[70, 4, 1.0], [400, -3, 1.0]], "level": 0},
+   {"thump": [88, 48], "bend": 0.03, "seconds": 0.4, "level": -3}]},
+
+  {"file": "Drums/Snares/Snare Cinematic Concert", "about": "an orchestra's snare drum, loud, on its stage", "seconds": 1.6, "fade": 0.7, "layers": [
+   {"take": "skins:Legacy Snares/drum1/snare1_fff_rr1.wav", "cut": [90, null], "hall": "stage", "wet": -5}]},
+  {"file": "Drums/Snares/Snare Cinematic Crack", "about": "a hard hit across rim and head, short, in a room", "seconds": 0.7, "fade": 0.3, "layers": [
+   {"take": "skins:Legacy Snares/drum3_marching/snare3_rimshot_ff_rr1.wav", "cut": [150, null], "bands": [[200, 3, 1.0]], "level": 0, "hall": "room", "wet": -4},
+   {"take": "skins:Legacy Snares/drum1/snare1_fff_rr2.wav", "cut": [150, null], "level": -3}]},
+  {"file": "Drums/Snares/Snare Cinematic Ensemble", "about": "a line of eight snare drums, hit as one", "seconds": 1.8, "fade": 0.8, "cut": [110, null], "layers": [
+   {"takes": ["skins:Legacy Snares/drum1/snare1_fff_rr1.wav", "skins:Legacy Snares/drum3_marching/snare3_fff_rr1.wav", "skins:Legacy Snares/drum1/snare1_fff_rr2.wav", "skins:Legacy Snares/drum3_marching/snare3_f_rr1.wav", "skins:Legacy Snares/drum1/snare1_ff_rr1.wav", "skins:Legacy Snares/drum3_marching/snare3_f_rr2.wav", "skins:Legacy Snares/drum1/snare1_f_rr1.wav", "skins:Snare Drum, Rope Tension/Low/RopeSnare_low_tsn_Main_vl4_rr1.wav"], "length": 0.8, "fall": 0.4, "loose": 0.016, "wide": 0.8, "cut": [90, null], "hall": "stage", "wet": -5}]},
+  {"file": "Drums/Snares/Snare Cinematic Field", "about": "a marching snare drum, outdoors-dry with a little stage", "seconds": 1.2, "fade": 0.5, "layers": [
+   {"take": "skins:Legacy Snares/drum3_marching/snare3_fff_rr1.wav", "length": 0.9, "fall": 0.4, "cut": [90, null], "hall": "stage", "wet": -9}]},
+  {"file": "Drums/Snares/Snare Cinematic Flam", "about": "a marching flam: a light stroke just before the loud one", "seconds": 1.2, "fade": 0.5, "layers": [
+   {"take": "skins:Legacy Snares/drum3_marching/snare3_mp_rr1.wav", "cut": [120, null], "level": -9, "hall": "stage", "wet": -9},
+   {"take": "skins:Legacy Snares/drum3_marching/snare3_fff_rr1.wav", "length": 0.8, "fall": 0.4, "cut": [90, null], "level": 0, "delay": 0.034, "hall": "stage", "wet": -8}]},
+  {"file": "Drums/Snares/Snare Cinematic Huge", "about": "snare, low tom and a hall's burst of sound, as big as a door slamming", "seconds": 2.4, "fade": 1.2, "drive": 5, "cut": [50, null], "layers": [
+   {"take": "skins:Legacy Snares/drum1/snare1_fff_rr1.wav", "pitch": -3, "cut": [80, null], "level": 0, "hall": "hall", "wet": 0},
+   {"take": "skins:Tom 2/Stick/TomL_HitS_v4_rr1_Mid.wav", "pitch": -2, "length": 0.8, "fall": 0.5, "level": -3, "hall": "hall", "wet": -4}]},
+  {"file": "Drums/Snares/Snare Cinematic Roll", "about": "a snare drum roll that grows over two seconds to a loud end", "seconds": 3.4, "fade": 1.2, "layers": [
+   {"take": "skins:Snare Drum, Modern 1/Snare2_rollSN_v5_rr2_Mid.wav", "length": 2.3, "cut": [110, null], "shape": [[0, -26], [1.2, -11], [2.05, 0]], "fall": 0.06, "level": 0, "hall": "stage", "wet": -7},
+   {"take": "skins:Legacy Snares/drum1/snare1_fff_rr2.wav", "cut": [90, null], "level": 3, "delay": 2.05, "hall": "stage", "wet": -6}]},
+
+  {"file": "Drums/Claps/Clap Cinematic Group", "about": "a crowd clapping once", "seconds": 1.4, "fade": 0.6, "layers": [
+   {"takes": ["metals:Claps/Clap_rr1.wav", "metals:Claps/Clap_rr2.wav", "metals:Claps/Clap_rr3.wav", "metals:Claps/Clap_rr4.wav", "metals:Claps/Clap_rr5.wav", "metals:Claps/Clap_rr6.wav"], "loose": 0.028, "wide": 0.8, "cut": [200, null], "hall": "stage", "wet": -7}]},
+  {"file": "Drums/Claps/Clap Cinematic Cathedral", "about": "a few hands in a very large space", "seconds": 4.5, "fade": 2.5, "layers": [
+   {"takes": ["metals:Claps/SoloClap_vl4.wav", "metals:Claps/Clap_rr6.wav", "metals:Claps/Clap_rr2.wav"], "loose": 0.02, "wide": 0.5, "cut": [250, null], "hall": "cathedral", "wet": 0}]},
+
+  {"file": "Drums/Hats/Hat Cinematic Brush", "about": "a light sweep, as a brush over a cymbal", "seconds": 0.35, "fade": 0.12, "layers": [
+   {"take": "metals:Shaker, Large/LShaker_Shake1D_rr3_Mid.wav", "length": 0.3, "cut": [2500, null], "rise": 0.03, "fall": 0.15, "level": 0},
+   {"take": "metals:Suspended Cymbal 1/susCymb1_hit_stick_f1.wav", "length": 0.3, "cut": [5000, null], "rise": 0.02, "fall": 0.2, "level": -5}]},
+  {"file": "Drums/Hats/Hat Cinematic Open", "about": "loose hi-hats with a stage around them", "seconds": 1.6, "fade": 0.8, "layers": [
+   {"take": "metals:Hi-Hat Cymbal/HiHat_HitLoose_rr1_Mid.wav", "length": 1.3, "fall": 0.7, "cut": [700, null], "hall": "stage", "wet": -9}]},
+  {"file": "Drums/Hats/Hat Cinematic Tick", "about": "a clock's tick: a stick on wood and closed hi-hats, very short", "seconds": 0.14, "fade": 0.06, "layers": [
+   {"take": "metals:Woodblock/wood_click3_vl2.wav", "pitch": 2, "length": 0.09, "fall": 0.05, "cut": [1200, null], "level": 0},
+   {"take": "metals:Hi-Hat Cymbal/HiHat_HitC_v4_rr1_Mid.wav", "length": 0.09, "fall": 0.05, "cut": [3000, null], "level": -4}]},
+  {"file": "Drums/Hats/Hat Cinematic Tock", "about": "the clock's other tick, a little lower", "seconds": 0.16, "fade": 0.07, "layers": [
+   {"take": "metals:Hi-Hat Cymbal/HiHat_HitC_v4_rr2_Mid.wav", "pitch": -4, "length": 0.1, "fall": 0.06, "cut": [2200, null], "level": -2},
+   {"take": "metals:Woodblock/wood_click3_vl2.wav", "pitch": -5, "length": 0.12, "fall": 0.07, "cut": [700, null], "level": 0}]},
+
+  {"file": "Drums/Cymbals/Cymbal Cinematic Bowed", "about": "a cymbal played with a bow: a high, glassy cry", "seconds": 8, "fade": 3.5, "layers": [
+   {"take": "metals:Suspended Cymbal 1/susCymb1_bow_20.wav", "cut": [180, null], "rise": 0.05, "hall": "hall", "wet": -5}]},
+  {"file": "Drums/Cymbals/Cymbal Cinematic Choke", "about": "clash cymbals, caught as soon as they are hit", "seconds": 1.2, "fade": 0.5, "layers": [
+   {"take": "metals:Clash Cymbals 1/cymbal_crash1_short1.wav", "length": 0.45, "fall": 0.25, "cut": [220, null], "hall": "stage", "wet": -9}]},
+  {"file": "Drums/Cymbals/Cymbal Cinematic Clash", "about": "an orchestra's clash cymbals, let ring", "seconds": 7, "fade": 4, "layers": [
+   {"take": "metals:Clash Cymbals 2/cymbal_crash2_fff2.wav", "cut": [180, null], "hall": "hall", "wet": -8}]},
+  {"file": "Drums/Cymbals/Cymbal Cinematic Gong", "about": "a great gong, lowered and set in a cathedral", "seconds": 12, "fade": 6, "layers": [
+   {"take": "metals:Gong 1/gong_fff.wav", "pitch": -3, "cut": [30, null], "level": 0, "hall": "cathedral", "wet": -8},
+   {"take": "skins:Bass Drum 3 - Legacy/bdrum_f_rr1.wav", "cut": [30, 500], "level": -8, "hall": "cathedral", "wet": -8}]},
+  {"file": "Drums/Cymbals/Cymbal Cinematic Roll", "about": "a cymbal rolled softly with mallets, which comes and goes", "seconds": 6, "fade": 2.2, "layers": [
+   {"take": "metals:Suspended Cymbal 1/susCymb1_roll_f1_nloop.wav", "length": 6, "cut": [160, null], "shape": [[0, -16], [2.4, 0], [6, -14]], "rise": 0.4, "hall": "stage", "wet": -9}]},
+  {"file": "Drums/Cymbals/Cymbal Cinematic Swell Long", "about": "a cymbal rolled louder and louder for seven seconds, then let ring", "seconds": 11, "fade": 3.5, "layers": [
+   {"take": "metals:Suspended Cymbal 2/susCymb2_cresc_7s.wav", "start": 0, "cut": [150, null], "rise": 0.3, "hall": "stage", "wet": -10}]},
+  {"file": "Drums/Cymbals/Cymbal Cinematic Swell Short", "about": "a quick cymbal roll into a burst", "seconds": 5.5, "fade": 2.8, "layers": [
+   {"take": "metals:Suspended Cymbal 1/susCymb1_cresc_2s.wav", "start": 0, "cut": [150, null], "rise": 0.1, "hall": "stage", "wet": -10}]},
+
+  {"file": "Drums/Percussion/Perc Cinematic Chime", "about": "a tubular chime on D, lowered an octave, like a clock tower's", "seconds": 9, "fade": 5, "layers": [
+   {"take": "metals:Tubular Bells 2/TB_hit_D5_v4_1.wav", "pitch": -12, "cut": [60, null], "level": 0, "hall": "cathedral", "wet": -8},
+   {"take": "metals:Tubular Bells 2/TB_hit_D5_v4_1.wav", "cut": [200, null], "level": -9, "hall": "cathedral", "wet": -8}]},
+  {"file": "Drums/Percussion/Perc Cinematic Iron", "about": "an anvil and a brake drum struck together in a hall", "seconds": 3.6, "fade": 2, "layers": [
+   {"take": "metals:Anvil/Anvil_Hit3_v3_rr1_Mid.wav", "pitch": -7, "cut": [120, null], "level": 0, "hall": "hall", "wet": -4},
+   {"take": "metals:Brake Drum/BrakeDrum1_Hammer_v3_rr1_Mid.wav", "pitch": -4, "cut": [120, null], "level": -2, "pan": 0.2, "hall": "hall", "wet": -4},
+   {"take": "skins:Bass Drum 3 - Legacy/bdrum_muted_fff_rr1.wav", "cut": [35, 900], "level": -4, "hall": "hall", "wet": -8}]},
+  {"file": "Drums/Percussion/Perc Cinematic Log High", "about": "a high slit drum", "seconds": 1.4, "fade": 0.6, "drive": 7, "layers": [
+   {"take": "giants:varWood/log_drum/slitdrum2_ff_1.wav", "cut": [100, null], "hall": "stage", "wet": -10}]},
+  {"file": "Drums/Percussion/Perc Cinematic Log Low", "about": "a low slit drum", "seconds": 1.6, "fade": 0.7, "drive": 6, "layers": [
+   {"take": "giants:varWood/log_drum/slitdrum0_ff_1.wav", "pitch": -4, "cut": [60, null], "hall": "stage", "wet": -10}]},
+  {"file": "Drums/Percussion/Perc Cinematic Sticks", "about": "a row of drummers clicking their sticks once", "seconds": 0.9, "fade": 0.4, "drive": 5, "layers": [
+   {"takes": ["skins:Legacy Snares/drum1/snare1_click.wav", "skins:Legacy Snares/drum1/snare1_click2.wav", "skins:Legacy Snares/drum3_marching/snare3_click_rr1.wav", "skins:Legacy Snares/drum1/snare1_click3.wav", "skins:Legacy Snares/drum3_marching/snare3_click_rr2.wav", "skins:Legacy Snares/drum1/snare1_click4.wav"], "loose": 0.012, "wide": 0.7, "cut": [300, null], "hall": "stage", "wet": -8}]},
+  {"file": "Drums/Percussion/Perc Cinematic Timpani A", "about": "a kettledrum on A, loud", "seconds": 4, "fade": 2.2, "layers": [
+   {"take": "skins:Timpani 2/Hit/Timpani2B_hit_v5_rr1_main.wav", "pitch": -0.18, "cut": [45, null], "hall": "stage", "wet": -9}]},
+  {"file": "Drums/Percussion/Perc Cinematic Timpani D", "about": "a kettledrum on D, loud", "seconds": 4, "fade": 2.2, "layers": [
+   {"take": "skins:Timpani 2/Hit/Timpani3C_hit_v5_rr1_main.wav", "pitch": 0.1, "cut": [45, null], "hall": "stage", "wet": -9}]},
+  {"file": "Drums/Percussion/Perc Cinematic Timpani Roll", "about": "a kettledrum rolled for four seconds, growing to a hit", "seconds": 7, "fade": 2.6, "layers": [
+   {"take": "skins:Timpani 1/Roll/Timpani3_Roll_v5_rr1_Sum.wav", "start": 2, "length": 4.2, "cut": [40, null], "shape": [[0, -24], [2.2, -10], [4, 0]], "rise": 0.2, "fall": 0.12, "level": 0, "hall": "stage", "wet": -9},
+   {"take": "skins:Timpani 1/Hit/Timpani3_Hit_v4_rr1_Sum.wav", "cut": [40, null], "level": 2, "delay": 4.0, "hall": "stage", "wet": -9}]},
+  {"file": "Drums/Percussion/Tom Cinematic War High", "about": "a high war drum: tenor drums hit together", "seconds": 1.8, "fade": 0.8, "drive": 2, "layers": [
+   {"takes": ["skins:Legacy Toms/tenor_higher/tenorH_fff_rr1.wav", "skins:Tom 1/Mallet/TomH_HitM_v4_rr1_Mid.wav", "skins:Legacy Toms/tenor_higher/tenorH_fff_rr3.wav"], "pitch": -2, "loose": 0.01, "wide": 0.5, "cut": [60, null], "hall": "stage", "wet": -5}]},
+  {"file": "Drums/Percussion/Tom Cinematic War Low", "about": "a low war drum: big drums hit together", "seconds": 2.6, "fade": 1.3, "drive": 2, "layers": [
+   {"takes": ["giants:drums/other/ethnic/giant/mallet/EthnicLargeMallet_hit_ff_1.wav", "skins:Tom 2/Mallet/TomL_HitM_v4_rr1_Mid.wav", "giants:drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_fff_1.wav"], "pitch": -7, "loose": 0.012, "wide": 0.5, "cut": [38, null], "hall": "stage", "wet": -5},
+   {"thump": [92, 55], "bend": 0.05, "seconds": 0.8, "level": -2}]},
+  {"file": "Drums/Percussion/Tom Cinematic War Mid", "about": "a middle war drum: low tenor drums hit together", "seconds": 2.1, "fade": 1, "drive": 2, "layers": [
+   {"takes": ["skins:Legacy Toms/tenor_lower/tenor_fff_rr1.wav", "skins:Tom 2/Mallet/TomL_HitM_v4_rr2_Mid.wav", "skins:Legacy Toms/tenor_lower/tenor_fff_rr3.wav"], "pitch": -3, "loose": 0.011, "wide": 0.5, "cut": [50, null], "hall": "stage", "wet": -5}]},
+
+  {"file": "Bass/Bass Cinematic Brass D1", "about": "tuba and trombones, held and growing", "seconds": 4.4, "fade": 1.0, "drive": 3, "layers": [
+   {"play": "tuba", "notes": "D2", "seconds": 3.2, "players": 2, "shape": [[0, -5], [2.4, 0]], "level": 0, "hall": "stage", "wet": -9},
+   {"play": "tuba", "notes": "D1", "seconds": 3.2, "level": -3, "hall": "stage", "wet": -12},
+   {"play": "trombones", "notes": "D2 A2", "seconds": 3.2, "players": 2, "shape": [[0, -7], [2.6, 0]], "level": -3, "hall": "stage", "wet": -8}]},
+  {"file": "Bass/Bass Cinematic Brass Short D1", "about": "tuba and trombones, one hard short note", "seconds": 1.9, "fade": 0.9, "drive": 3, "layers": [
+   {"play": "tuba short", "notes": "D2", "seconds": 1, "players": 3, "level": 0, "hall": "stage", "wet": -7},
+   {"play": "tuba short", "notes": "D1", "seconds": 1, "level": -3, "hall": "stage", "wet": -10},
+   {"play": "trombones short", "notes": "D2", "seconds": 1, "players": 3, "level": -2, "hall": "stage", "wet": -7}]},
+  {"file": "Bass/Bass Cinematic Growl D1", "about": "low brass and saws driven together: half orchestra, half machine", "seconds": 3.6, "fade": 1.2, "cut": [28, 6500], "layers": [
+   {"saws": "D1 D2", "voices": 5, "spread": 14, "seconds": 3.2, "open": [[0, 180], [0.5, 1700], [3.2, 260]], "sharp": 1.6, "drive": 14, "fall": 0.8, "level": 0},
+   {"play": "trombones", "notes": "D2", "seconds": 2.6, "players": 2, "drive": 12, "level": -4, "hall": "stage", "wet": -8}]},
+  {"file": "Bass/Bass Cinematic Organ D1", "about": "a pipe organ's pedals, held", "seconds": 6, "fade": 1.4, "layers": [
+   {"play": "organ pedals", "notes": "D1 D2", "seconds": 4.6, "level": 0, "hall": "cathedral", "wet": -11}]},
+  {"file": "Bass/Bass Cinematic Plucked D2", "about": "cellos and a double bass, plucked", "seconds": 2.4, "fade": 1.2, "layers": [
+   {"play": "cellos plucked", "notes": "D2", "seconds": 2, "players": 2, "level": 0, "hall": "stage", "wet": -10},
+   {"play": "basses plucked", "notes": "D2", "seconds": 2, "level": 0, "hall": "stage", "wet": -12}]},
+  {"file": "Bass/Bass Cinematic Pulse D1", "about": "a dark synthetic pluck for pulsing lines", "seconds": 0.9, "fade": 0.3, "layers": [
+   {"saws": "D1 D2", "voices": 3, "spread": 7, "seconds": 0.8, "open": [[0, 1500], [0.12, 420], [0.8, 120]], "sharp": 1.8, "drive": 6, "shape": [[0, 0], [0.8, -26]], "fall": 0.2, "level": 0},
+   {"tones": "D1", "partials": [[1, 0], [2, -14]], "seconds": 0.8, "shape": [[0, 0], [0.8, -22]], "fall": 0.2, "level": -3}]},
+  {"file": "Bass/Bass Cinematic Strings D1", "about": "double basses and cellos in octaves, bowed long and full", "seconds": 5, "fade": 1.2, "layers": [
+   {"play": "basses", "notes": "D1 D2", "seconds": 3.8, "players": 2, "level": 0, "hall": "stage", "wet": -10},
+   {"play": "cellos", "notes": "D2", "seconds": 3.8, "players": 2, "level": 0, "hall": "stage", "wet": -8}]},
+  {"file": "Bass/Bass Cinematic Strings Short D1", "about": "double basses and cellos, one short hard bow stroke", "seconds": 1.8, "fade": 0.9, "drive": 2, "layers": [
+   {"play": "basses short", "notes": "D1 D2", "seconds": 1, "players": 2, "level": 0, "hall": "stage", "wet": -8},
+   {"play": "cellos short", "notes": "D2", "seconds": 1, "players": 3, "level": 1, "hall": "stage", "wet": -7}]},
+  {"file": "Bass/Bass Cinematic Tremolo D1", "about": "cellos trembling over a long low note of the basses, coming closer", "seconds": 6, "fade": 1.2, "layers": [
+   {"play": "cellos trembling", "notes": "D2", "seconds": 4.6, "players": 2, "rise": 0.8, "shape": [[0, -16], [4.2, 0]], "level": 0, "hall": "stage", "wet": -8},
+   {"play": "basses", "notes": "D1 D2", "seconds": 4.6, "rise": 0.8, "shape": [[0, -16], [4.2, 0]], "level": -1, "hall": "stage", "wet": -10}]},
+
+  {"file": "Chords/Chord Cinematic Brass Stab Dm", "about": "horns, trombones and tuba, one short loud chord", "seconds": 2.4, "fade": 1.2, "drive": 2, "layers": [
+   {"play": "horns short", "notes": "D3 A3 D4 F4", "seconds": 1, "players": 2, "level": 0, "hall": "hall", "wet": -7},
+   {"play": "trombones short", "notes": "D2 A2 D3 F3", "seconds": 1, "players": 2, "level": -1, "hall": "hall", "wet": -8},
+   {"play": "trumpets short", "notes": "A4 D5", "seconds": 1, "level": -6, "hall": "hall", "wet": -8},
+   {"play": "tuba short", "notes": "D2", "seconds": 1, "level": -4, "hall": "hall", "wet": -10}]},
+  {"file": "Chords/Chord Cinematic Brass Swell Dm", "about": "horns and trombones growing from soft to loud", "seconds": 5.4, "fade": 1.3, "layers": [
+   {"play": "horns", "notes": "D3 A3 D4 F4", "seconds": 4, "players": 2, "open": [[0, 500], [3.4, 6000], [4.4, 6000]], "shape": [[0, -16], [3.6, 0]], "level": 0, "hall": "hall", "wet": -8},
+   {"play": "trombones", "notes": "D2 A2 D3", "seconds": 4, "players": 2, "open": [[0, 350], [3.6, 4500], [4.4, 4500]], "shape": [[0, -20], [3.7, 0]], "level": -2, "hall": "hall", "wet": -9}]},
+  {"file": "Chords/Chord Cinematic Harp Dm", "about": "a harp chord, rolled from low to high", "seconds": 6, "fade": 3, "layers": [
+   {"play": "harp", "notes": "D2 A2 D3 F3 A3 D4 F4 A4 D5", "seconds": 5, "strum": 0.055, "hall": "stage", "wet": -10}]},
+  {"file": "Chords/Chord Cinematic Orchestra Hit Dm", "about": "the whole orchestra on one short chord, with drums and cymbals", "seconds": 3.2, "fade": 1.8, "drive": 3, "layers": [
+   {"play": "violins short", "notes": "A4 D5 F5 A5", "seconds": 1, "players": 2, "level": -1, "hall": "hall", "wet": -7},
+   {"play": "violas short", "notes": "F4 A4", "seconds": 1, "players": 2, "level": -3, "hall": "hall", "wet": -7},
+   {"play": "cellos short", "notes": "D2 A2 D3", "seconds": 1, "players": 2, "level": -1, "hall": "hall", "wet": -8},
+   {"play": "basses short", "notes": "D1 D2", "seconds": 1, "level": -2, "hall": "hall", "wet": -10},
+   {"play": "horns short", "notes": "D3 F3 A3 D4", "seconds": 1, "level": -2, "hall": "hall", "wet": -7},
+   {"play": "trombones short", "notes": "D2 A2 D3", "seconds": 1, "level": -2, "hall": "hall", "wet": -8},
+   {"play": "trumpets short", "notes": "D4 F4 A4 D5", "seconds": 1, "level": -4, "hall": "hall", "wet": -8},
+   {"take": "skins:Timpani 2/Hit/Timpani3C_hit_v5_rr1_main.wav", "pitch": 0.1, "length": 2.5, "fall": 1.4, "level": -3, "hall": "hall", "wet": -9},
+   {"take": "skins:Bass Drum 2/bassdrum_hit_ff.wav", "length": 2.5, "fall": 1.4, "level": -3, "hall": "hall", "wet": -9},
+   {"take": "metals:Clash Cymbals 1/cymbal_crash1_short1.wav", "cut": [400, null], "level": -9, "hall": "hall", "wet": -10}]},
+  {"file": "Chords/Chord Cinematic Organ Dm", "about": "a pipe organ with everything pulled out, in its cathedral", "seconds": 7.5, "fade": 2.5, "layers": [
+   {"play": "organ", "notes": "D2 A2 D3 F3 A3 D4 F4 A4", "seconds": 4.2, "level": 0, "hall": "cathedral", "wet": -9},
+   {"play": "organ pedals", "notes": "D1 D2", "seconds": 4.2, "level": -4, "hall": "cathedral", "wet": -10}]},
+  {"file": "Chords/Chord Cinematic Strings Bb", "about": "warm strings: B flat major, to go with Dm, F and C", "seconds": 6, "fade": 1.4, "layers": [
+   {"play": "cellos", "notes": "Bb1 F2 D3", "seconds": 4.6, "players": 2, "softly": true, "level": 0, "hall": "hall", "wet": -8},
+   {"play": "violas", "notes": "Bb3 D4", "seconds": 4.6, "players": 2, "softly": true, "level": -2, "hall": "hall", "wet": -8},
+   {"play": "violins", "notes": "F4 Bb4 D5", "seconds": 4.6, "players": 2, "softly": true, "level": -1, "hall": "hall", "wet": -7}]},
+  {"file": "Chords/Chord Cinematic Strings C", "about": "warm strings: C major, to go with Dm, Bb and F", "seconds": 6, "fade": 1.4, "layers": [
+   {"play": "cellos", "notes": "C2 G2 E3", "seconds": 4.6, "players": 2, "softly": true, "level": 0, "hall": "hall", "wet": -8},
+   {"play": "violas", "notes": "C4 E4", "seconds": 4.6, "players": 2, "softly": true, "level": -2, "hall": "hall", "wet": -8},
+   {"play": "violins", "notes": "G4 C5 E5", "seconds": 4.6, "players": 2, "softly": true, "level": -1, "hall": "hall", "wet": -7}]},
+  {"file": "Chords/Chord Cinematic Strings Dm", "about": "warm strings: D minor, to go with Bb, F and C", "seconds": 6, "fade": 1.4, "layers": [
+   {"play": "cellos", "notes": "D2 A2 F3", "seconds": 4.6, "players": 2, "softly": true, "level": 0, "hall": "hall", "wet": -8},
+   {"play": "violas", "notes": "A3 D4", "seconds": 4.6, "players": 2, "softly": true, "level": -2, "hall": "hall", "wet": -8},
+   {"play": "violins", "notes": "F4 A4 D5", "seconds": 4.6, "players": 2, "softly": true, "level": -1, "hall": "hall", "wet": -7}]},
+  {"file": "Chords/Chord Cinematic Strings F", "about": "warm strings: F major, to go with Dm, Bb and C", "seconds": 6, "fade": 1.4, "layers": [
+   {"play": "cellos", "notes": "F2 C3 A3", "seconds": 4.6, "players": 2, "softly": true, "level": 0, "hall": "hall", "wet": -8},
+   {"play": "violas", "notes": "A3 C4", "seconds": 4.6, "players": 2, "softly": true, "level": -2, "hall": "hall", "wet": -8},
+   {"play": "violins", "notes": "F4 A4 C5", "seconds": 4.6, "players": 2, "softly": true, "level": -1, "hall": "hall", "wet": -7}]},
+  {"file": "Chords/Chord Cinematic Strings Stab Dm", "about": "all the strings, one short hard chord", "seconds": 2.2, "fade": 1.1, "drive": 2, "layers": [
+   {"play": "violins short", "notes": "D4 A4 D5 F5", "seconds": 1, "players": 2, "level": 0, "hall": "stage", "wet": -6},
+   {"play": "violas short", "notes": "D4 F4 A4", "seconds": 1, "players": 2, "level": -2, "hall": "stage", "wet": -6},
+   {"play": "cellos short", "notes": "D2 A2 D3 A3", "seconds": 1, "players": 2, "level": 0, "hall": "stage", "wet": -7},
+   {"play": "basses short", "notes": "D2", "seconds": 1, "level": -2, "hall": "stage", "wet": -9}]},
+  {"file": "Chords/Chord Cinematic Tremolo Dm", "about": "strings trembling louder and louder, for suspense", "seconds": 6.4, "fade": 1.3, "layers": [
+   {"play": "violins trembling", "notes": "D4 F4 A4 D5", "seconds": 5, "players": 2, "rise": 0.5, "open": [[0, 1200], [4.6, 11000], [5.4, 11000]], "shape": [[0, -18], [4.6, 0]], "level": 0, "hall": "hall", "wet": -8},
+   {"play": "violas trembling", "notes": "D3 F3", "seconds": 5, "players": 2, "shape": [[0, -18], [4.6, 0]], "level": -2, "hall": "hall", "wet": -8},
+   {"play": "cellos trembling", "notes": "D2 A2", "seconds": 5, "shape": [[0, -20], [4.6, 0]], "level": -2, "hall": "hall", "wet": -9}]},
+
+  {"file": "FX/Braam Cinematic Long D1", "about": "the low brass blast of film trailers, held and let die in a cathedral", "seconds": 7, "fade": 3.5, "drive": 7, "cut": [26, 9000], "layers": [
+   {"play": "trombones", "notes": "D2 A2 D3", "seconds": 2.6, "players": 3, "drive": 9, "shape": [[0, -3], [0.35, 0], [2.6, -5]], "level": 0, "hall": "cathedral", "wet": -4},
+   {"play": "tuba", "notes": "D1 D2", "seconds": 2.6, "players": 2, "drive": 6, "level": 0, "hall": "cathedral", "wet": -7},
+   {"play": "horns", "notes": "D3 A3", "seconds": 2.6, "players": 2, "drive": 6, "level": -4, "hall": "cathedral", "wet": -3},
+   {"saws": "D1 D2 A2", "voices": 7, "spread": 16, "seconds": 3.4, "open": [[0, 200], [0.3, 2600], [3.4, 180]], "sharp": 1.2, "fall": 1.0, "level": -2, "hall": "cathedral", "wet": -8},
+   {"thump": [73, 36.7], "bend": 0.05, "seconds": 3.2, "level": 0}]},
+  {"file": "FX/Braam Cinematic Short D1", "about": "the same blast, cut short", "seconds": 3.2, "fade": 2.2, "drive": 7, "cut": [26, 9000], "layers": [
+   {"play": "trombones", "notes": "D2 A2 D3", "seconds": 0.55, "players": 3, "drive": 9, "level": 0, "hall": "hall", "wet": -4},
+   {"play": "tuba", "notes": "D1 D2", "seconds": 0.55, "players": 2, "drive": 6, "level": 0, "hall": "hall", "wet": -7},
+   {"play": "horns", "notes": "D3 A3", "seconds": 0.55, "players": 2, "drive": 6, "level": -4, "hall": "hall", "wet": -3},
+   {"saws": "D1 D2 A2", "voices": 7, "spread": 16, "seconds": 0.9, "open": [[0, 200], [0.12, 2600], [0.9, 180]], "sharp": 1.2, "fall": 0.4, "level": -2, "hall": "hall", "wet": -8},
+   {"thump": [73, 36.7], "bend": 0.05, "seconds": 1.1, "level": 0}]},
+  {"file": "FX/Downlifter Cinematic Strings", "about": "strings sliding down two octaves as the air goes out", "seconds": 5.6, "fade": 2, "layers": [
+   {"play": "violins trembling", "notes": "D5 F5 A5", "seconds": 9, "players": 2, "glide": [[0, 0], [4.8, -24]], "shape": [[0, 0], [3, -3], [5, -14]], "level": 0, "hall": "hall", "wet": -7},
+   {"play": "cellos trembling", "notes": "D3 A3", "seconds": 9, "glide": [[0, 0], [4.8, -24]], "shape": [[0, 0], [5, -10]], "level": -4, "hall": "hall", "wet": -8},
+   {"noise": 3, "seconds": 5, "open": [[0, 12000], [4.6, 200]], "shape": [[0, 0], [5, -24]], "level": -8, "hall": "hall", "wet": -8}]},
+  {"file": "FX/Impact Cinematic Bright", "about": "drums, clash cymbals and iron at once: a landing", "seconds": 6, "fade": 3.4, "drive": 4, "layers": [
+   {"thump": [100, 38], "bend": 0.06, "seconds": 1.8, "level": 0},
+   {"takes": ["skins:Bass Drum 3 - Legacy/bdrum3_fff_rr1.wav", "skins:Tom 2/Mallet/TomL_HitM_v4_rr1_Mid.wav", "skins:Legacy Snares/drum1/snare1_fff_rr1.wav"], "loose": 0.012, "wide": 0.4, "level": 0, "hall": "hall", "wet": -4},
+   {"take": "metals:Clash Cymbals 2/cymbal_crash2_fff1.wav", "cut": [250, null], "level": -4, "hall": "hall", "wet": -9},
+   {"take": "metals:Anvil/Anvil_Hit3_v3_rr1_Mid.wav", "pitch": -9, "cut": [200, null], "level": -8, "hall": "hall", "wet": -3}]},
+  {"file": "FX/Impact Cinematic Dark", "about": "a drop to the floor, a gong and a cathedral's long answer", "seconds": 9, "fade": 5, "drive": 5, "cut": [24, null], "layers": [
+   {"thump": [62, 28], "bend": 0.16, "seconds": 4.5, "level": 1},
+   {"take": "skins:Bass Drum 3 - Legacy/bdrum3_fff_rr1.wav", "pitch": -4, "level": 0, "hall": "cathedral", "wet": -1},
+   {"take": "metals:Gong 1/gong_fff.wav", "pitch": -10, "length": 9, "level": -5, "hall": "cathedral", "wet": -6},
+   {"take": "oddities:metal_hit8.wav", "pitch": -12, "level": -6, "hall": "cathedral", "wet": 0}]},
+  {"file": "FX/Reverse Cinematic Cymbal", "about": "clash cymbals played backwards, into the next downbeat", "seconds": 3, "fade": 1.6, "backwards": true, "layers": [
+   {"take": "metals:Clash Cymbals 2/cymbal_crash2_fff1.wav", "start": 0.02, "length": 3, "cut": [220, null], "hall": "stage", "wet": -8}]},
+  {"file": "FX/Reverse Cinematic Strings Dm", "about": "a short string chord in a cathedral, played backwards: it swells and stops dead", "seconds": 4, "fade": 2, "backwards": true, "layers": [
+   {"play": "violins short", "notes": "D4 F4 A4 D5", "seconds": 1, "players": 2, "level": 0, "hall": "cathedral", "wet": 3},
+   {"play": "cellos short", "notes": "D2 A2 D3", "seconds": 1, "players": 2, "level": -1, "hall": "cathedral", "wet": 1}]},
+  {"file": "FX/Riser Cinematic Dark 4 Bars 120 BPM", "about": "a gong backwards, saws opening and a pulse, for four bars at 120 BPM", "seconds": 8, "fade": 0.02, "layers": [
+   {"take": "metals:Gong 1/gong_fff.wav", "pitch": -5, "start": 0.05, "length": 6.0, "reverse": true, "level": 0},
+   {"saws": "D1 A1 D2", "voices": 5, "spread": 15, "seconds": 8, "open": [[0, 90], [8, 5200]], "sharp": 2.2, "shape": [[0, -26], [8, 0]], "level": -1, "hall": "hall", "wet": -10},
+   {"noise": 3, "seconds": 8, "open": [[0, 250], [8, 11000]], "thin": [[0, 40], [8, 500]], "shape": [[0, -34], [8, 0]], "level": -7},
+   {"play": "cellos trembling", "notes": "D2 D3 Eb3", "seconds": 8, "shape": [[0, -26], [8, 0]], "level": -4, "hall": "hall", "wet": -9}]},
+  {"file": "FX/Riser Cinematic Strings 4 Bars 120 BPM", "about": "strings sliding up an octave with a cymbal swell, for four bars at 120 BPM", "seconds": 8, "fade": 0.02, "layers": [
+   {"play": "violins trembling", "notes": "D5 F5 A5 D6", "seconds": 7, "players": 2, "glide": [[0, -12], [7.8, 0]], "shape": [[0, -24], [5, -9], [8, 0]], "level": 0, "hall": "hall", "wet": -9},
+   {"play": "violas trembling", "notes": "D4 A4", "seconds": 7, "players": 2, "glide": [[0, -12], [7.8, 0]], "shape": [[0, -24], [5, -9], [8, 0]], "level": -3, "hall": "hall", "wet": -9},
+   {"take": "metals:Suspended Cymbal 2/susCymb2_cresc_7s.wav", "start": 0, "cut": [300, null], "shape": [[0, -20], [7.4, 0]], "level": -6, "delay": 0.4},
+   {"noise": 3, "seconds": 8, "open": [[0, 300], [8, 12000]], "shape": [[0, -36], [8, 0]], "level": -10}]},
+  {"file": "FX/Stinger Cinematic Strings", "about": "a shriek of strings too close together, with a low blow under it: a jump scare", "seconds": 4, "fade": 2.2, "drive": 3, "layers": [
+   {"play": "violins trembling", "notes": "F5 F#5 G5 G#5 A5", "seconds": 1.3, "players": 2, "shape": [[0, 0], [1.3, -6]], "level": 0, "hall": "hall", "wet": -4},
+   {"play": "violins short", "notes": "F5 F#5 G5 G#5", "seconds": 1, "players": 2, "level": 1, "hall": "hall", "wet": -5},
+   {"play": "cellos short", "notes": "D2 Eb2 E2", "seconds": 1, "players": 2, "level": -2, "hall": "hall", "wet": -6},
+   {"take": "skins:Bass Drum 3 - Legacy/bdrum_fff_rr1.wav", "length": 2.5, "fall": 1.5, "level": -2, "hall": "hall", "wet": -6}]},
+  {"file": "FX/Whoosh Cinematic Fast", "about": "a quick pass from left to right", "seconds": 1.1, "fade": 0.3, "layers": [
+   {"noise": 3.5, "seconds": 0.95, "open": [[0, 500], [0.45, 7000], [0.95, 500]], "thin": [[0, 120], [0.45, 700], [0.95, 120]], "shape": [[0, -45], [0.42, 0], [0.95, -45]], "sharp": 1.0, "pan": -0.55, "level": 0},
+   {"noise": 3.5, "seconds": 0.95, "open": [[0, 450], [0.45, 6000], [0.95, 400]], "thin": [[0, 120], [0.45, 600], [0.95, 100]], "shape": [[0, -45], [0.42, 0], [0.95, -45]], "sharp": 1.0, "pan": 0.55, "delay": 0.11, "level": 0}]},
+  {"file": "FX/Whoosh Cinematic Slow", "about": "something very large passing close by", "seconds": 3.6, "fade": 1, "layers": [
+   {"noise": 5, "seconds": 3.1, "open": [[0, 150], [1.5, 2600], [3.1, 120]], "shape": [[0, -45], [1.45, 0], [3.1, -45]], "sharp": 1.1, "pan": -0.5, "level": 0, "hall": "hall", "wet": -10},
+   {"noise": 5, "seconds": 3.1, "open": [[0, 140], [1.5, 2200], [3.1, 100]], "shape": [[0, -45], [1.45, 0], [3.1, -45]], "sharp": 1.1, "pan": 0.5, "delay": 0.3, "level": 0, "hall": "hall", "wet": -10},
+   {"take": "metals:Gong 1/gong_scrape_mf.wav", "pitch": -9, "start": 0.4, "length": 2, "rise": 1.2, "shape": [[0, -30], [1.5, 0], [3.2, -30]], "level": -6, "hall": "hall", "wet": -6}]},
+
+  {"file": "Textures/Cinematic Air Strings D", "about": "violins so high and quiet that they are mostly air; loops", "loop": 24, "cross": 5, "layers": [
+   {"play": "violins trembling", "notes": "A5 D6", "seconds": 7, "softly": true, "stretch": 30, "cut": [500, null], "level": 0, "hall": "hall", "wet": -8},
+   {"play": "violins", "notes": "D5 A5", "seconds": 7, "softly": true, "stretch": 30, "cut": [350, 7000], "pulse": [0.0833, 6], "level": -6, "hall": "hall", "wet": -8}]},
+  {"file": "Textures/Cinematic Drone Abyss", "about": "a very low rumble with something moving in it; loops", "loop": 24, "cross": 5, "layers": [
+   {"take": "skins:Bass Drum 2/bassdrum_rub12.wav", "start": 0.4, "length": 1.6, "pitch": -12, "stretch": 30, "pulse": [0.0833, 5], "cut": [28, 900], "level": 0, "hall": "cathedral", "wet": -8},
+   {"take": "metals:Gong 1/gong_mf.wav", "pitch": -17, "start": 1, "length": 6, "stretch": 30, "cut": [28, 1500], "level": 0, "hall": "cathedral", "wet": -8},
+   {"noise": 6, "seconds": 30, "open": [[0, 120], [8, 260], [15, 110], [23, 300], [30, 130]], "sharp": 1.4, "level": -5}]},
+  {"file": "Textures/Cinematic Drone Crystal D", "about": "wet fingers on the rims of wine glasses: D, A and F; loops", "loop": 24, "cross": 5, "layers": [
+   {"take": "glasses:Fast/glass4_D5_Fast_1_Main.wav", "pitch": -0.11, "start": 1, "length": 10, "stretch": 30, "cut": [300, 9000], "level": 0, "hall": "hall", "wet": -6},
+   {"take": "glasses:Fast/glass3_A#4_Fast_1_Main.wav", "pitch": -1.57, "start": 1, "length": 12, "stretch": 30, "cut": [250, 9000], "pulse": [0.125, 7], "pan": -0.35, "level": -3, "hall": "hall", "wet": -6},
+   {"take": "glasses:Fast/glass2_F#4_Fast_1_Main.wav", "pitch": -0.9, "start": 1, "length": 12, "stretch": 30, "cut": [250, 9000], "pulse": [0.0833, 9], "pan": 0.35, "level": -5, "hall": "hall", "wet": -6},
+   {"take": "glasses:Fast/glass4_D5_Fast_1_Main.wav", "pitch": -12.11, "start": 1, "length": 8, "stretch": 30, "cut": [150, 6000], "level": -5, "hall": "hall", "wet": -6}]},
+  {"file": "Textures/Cinematic Drone Iron", "about": "bowed cymbals and scraped gongs, slowed until they groan; loops", "loop": 24, "cross": 5, "layers": [
+   {"take": "metals:Suspended Cymbal 1/susCymb1_bow_17.wav", "start": 1, "length": 1.6, "pitch": -12, "stretch": 30, "cut": [50, 6000], "pulse": [0.0833, 9], "level": 0, "hall": "cathedral", "wet": -7},
+   {"take": "metals:Brake Drum/BrakeDrum1_Bowed_rr2_Mid.wav", "start": 1, "length": 4, "pitch": -17, "stretch": 30, "cut": [40, 5000], "pulse": [0.125, 6], "pan": 0.3, "level": -1, "hall": "cathedral", "wet": -7},
+   {"take": "metals:Gong 1/gong_scrape_mf.wav", "start": 0.1, "length": 2, "pitch": -12, "stretch": 30, "cut": [50, 4000], "pan": -0.3, "level": -3, "hall": "cathedral", "wet": -7}]},
+  {"file": "Textures/Cinematic Drone Organ D", "about": "a quiet organ on D and A, breathing slowly; loops", "loop": 24, "cross": 5, "layers": [
+   {"play": "soft organ", "notes": "D3 A3 D4", "seconds": 8, "stretch": 30, "cut": [60, 5000], "level": 0, "hall": "cathedral", "wet": -7},
+   {"play": "organ pedals", "notes": "D1 D2", "seconds": 8, "stretch": 30, "cut": [30, 700], "pulse": [0.0833, 6], "level": -3, "hall": "cathedral", "wet": -9}]},
+  {"file": "Textures/Cinematic Drone Strings D", "about": "low strings on D and A, without beginning or end; loops", "loop": 24, "cross": 5, "layers": [
+   {"play": "cellos", "notes": "D2 A2 D3", "seconds": 7, "players": 2, "softly": true, "stretch": 30, "cut": [45, 6000], "level": 0, "hall": "hall", "wet": -7},
+   {"play": "basses", "notes": "D1 D2", "seconds": 7, "softly": true, "stretch": 30, "cut": [30, 3000], "level": -2, "hall": "hall", "wet": -9},
+   {"play": "violas", "notes": "A3", "seconds": 7, "softly": true, "stretch": 30, "pulse": [0.0833, 8], "level": -8, "hall": "hall", "wet": -7}]}
+ ],
+ "beats": [
+  {"name": "March", "bpm": 90, "bars": 4, "loose": 0.006, "drive": 4, "squash": 3, "about": "a slow army: bass drum, kettledrums and field snares", "hall": "stage", "wet": -10, "lines": [
+   {"kit": "concert drum", "hits": "X.......X....... X.......X..x.... X.......X....... X.......X...x.x.", "low": true, "level": 3},
+   {"kit": "timpani D", "hits": "X............... X............... X............... X.......x.......", "low": true, "level": -2, "pan": -0.15},
+   {"kit": "timpani A", "hits": "........x....... ........x.....x. ........x....... ............x.x.", "low": true, "level": -3, "pan": 0.15},
+   {"kit": "field snare", "hits": "X.ooX.ooX.oxXooo X.ooX.ooX.oxrrrr X.ooX.ooX.oxXooo X.ooXoooX.oorrrr", "level": 0, "pan": -0.2},
+   {"kit": "concert snare", "hits": "x...x...x...x... x...x...x...x.x. x...x...x...x... x...x...x...xoxo", "level": -4, "pan": 0.25},
+   {"kit": "clash", "hits": "X............... ................ ................ ................", "level": -8}], "fill": [
+   {"kit": "concert drum", "hits": "X.......x....... X...X...X.X.X...", "low": true, "level": 3},
+   {"kit": "timpani A", "hits": "................ x.x.x.x.X.......", "level": -2},
+   {"kit": "timpani D", "hits": "................ ............X...", "level": -1},
+   {"kit": "field snare", "hits": "X.ooX.ooXoxoXrrr XrrrXrrrrrrrX...", "level": 0, "pan": -0.2},
+   {"kit": "concert snare", "hits": "x...x...x...x... x.x.x.x.xxxxX...", "level": -3, "pan": 0.25},
+   {"kit": "clash", "hits": "................ ............X...", "level": -7}]},
+  {"name": "Pursuit", "bpm": 130, "bars": 4, "loose": 0.004, "drive": 4, "squash": 3, "about": "a chase: toms and ticks over a drum in threes", "hall": "stage", "wet": -13, "lines": [
+   {"kit": "muted drum", "hits": "X.....x.....X... X.....x.....X.x. X.....x.....X... X.....x...x.X.x.", "low": true, "level": 3},
+   {"kit": "great drum", "hits": "X............... ................ X............... ................", "low": true, "level": -1},
+   {"kit": "low tenors", "hits": "x..x..X..x..X... x..x..X..x..X.xx x..x..X..x..X... x..x..X..xx.X.xx", "level": -1, "pan": -0.25},
+   {"kit": "high tenors", "hits": "o.oxo.oxo.oxo.ox o.oxo.oxo.oxoxox o.oxo.oxo.oxo.ox o.oxo.oxoxoxXxXx", "level": -5, "pan": 0.3},
+   {"kit": "ticks", "hits": "XoxoXoxoXoxoXoxo", "level": -10, "pan": 0.15},
+   {"kit": "sticks", "hits": "....x.......x...", "level": -8, "pan": -0.4},
+   {"kit": "concert snare", "hits": "................ ............X..x ................ ........X...X.xx", "level": -4}], "fill": [
+   {"kit": "muted drum", "hits": "X.....x.....X... X.X.X.X.X.......", "low": true, "level": 3},
+   {"kit": "low tenors", "hits": "x..x..X..x..X.xx XxxxXxxxX.......", "level": -1, "pan": -0.25},
+   {"kit": "high tenors", "hits": "o.oxo.oxoxoxXxXx XxXxXxXxX.......", "level": -3, "pan": 0.3},
+   {"kit": "concert snare", "hits": "............X.x. XoxoXxxxX.......", "level": -3},
+   {"kit": "ticks", "hits": "XoxoXoxoXoxoXoxo ................", "level": -10, "pan": 0.15},
+   {"kit": "great drum", "hits": "................ ........X.......", "low": true, "level": 0}]},
+  {"name": "Ritual", "bpm": 100, "bars": 4, "swing": 0.12, "loose": 0.012, "drive": 4, "squash": 3, "about": "hands on a giant drum, slit drums and a shaker, around a fire", "hall": "stage", "wet": -11, "lines": [
+   {"kit": "giant hands", "hits": "X.....x.X....... X.....x.X...x... X.....x.X....... X..x..x.X...x.x.", "low": true, "level": 2, "pitch": -5},
+   {"kit": "giant hands", "hits": "...ox..o..x.ox.o ...ox..o..x.oxoo", "level": -3, "pan": -0.3},
+   {"kit": "low log", "hits": "..X...x...X..x.. ..X...x...X..x.. ..X...x...X..x.. ..X...x..xX..xx.", "level": -5, "pan": 0.3},
+   {"kit": "high log", "hits": "X..x..x.....x... X..x..x...x.x...", "level": -7, "pan": -0.35},
+   {"kit": "shaker", "hits": "x.o.X.o.x.o.X.oo", "level": -11, "pan": 0.2},
+   {"kit": "claps", "hits": "................ ............X... ................ ............X..x", "level": -9}], "fill": [
+   {"kit": "giant hands", "hits": "X.....x.X...x... X.x.X.x.xxxxX...", "low": true, "level": 2, "pitch": -5},
+   {"kit": "giant hands", "hits": "...ox..o..x.oxoo xoxoxoxoxxxxX...", "level": -2, "pan": -0.3},
+   {"kit": "low log", "hits": "..X...x...X..x.. ..X..x..X.X.X...", "level": -4, "pan": 0.3},
+   {"kit": "high log", "hits": "X..x..x...x.x... X..x..x..x.xX...", "level": -5, "pan": -0.35},
+   {"kit": "shaker", "hits": "x.o.X.o.x.o.X.oo XxxxXxxxXxxxX...", "level": -10, "pan": 0.2}]},
+  {"name": "Shadow", "bpm": 100, "bars": 4, "loose": 0.005, "drive": 4, "squash": 3, "loudness": -18, "about": "a heartbeat, a clock and iron far away", "hall": "hall", "wet": -9, "lines": [
+   {"kit": "muted drum", "hits": "X..x............ X..x............ X..x............ X..x........x...", "low": true, "level": 3},
+   {"kit": "ticks", "hits": "x...o...x...o...", "level": -9, "pan": 0.2},
+   {"kit": "sticks", "hits": "....o.......o..o ....o.......o... ....o.......o..o ....o......oo.o.", "level": -9, "pan": -0.3},
+   {"kit": "low log", "hits": "................ ..........x..x.. ................ ......x...x..x..", "level": -7, "pan": 0.35},
+   {"kit": "giant hands", "hits": "........o....... ........o.....o. ........o....... ........o...o.o.", "level": -4, "pan": -0.15},
+   {"kit": "iron", "hits": "................ ................ ................ ........X.......", "level": -12, "pan": 0.4}], "fill": [
+   {"kit": "muted drum", "hits": "X..x..X..x..X.x. X..X..X.X.......", "low": true, "level": 3},
+   {"kit": "ticks", "hits": "x.o.x.o.x.o.x.o. xoxoxoxo........", "level": -9, "pan": 0.2},
+   {"kit": "low log", "hits": "..x..x..x..x..x. x.xxx.xx........", "level": -6, "pan": 0.35},
+   {"kit": "giant hands", "hits": "....o..o....o.oo x.o.x.oxX.......", "level": -3, "pan": -0.15},
+   {"kit": "iron", "hits": "................ ........X.......", "level": -9, "pan": 0.4}]},
+  {"name": "Triumph", "bpm": 110, "bars": 4, "loose": 0.006, "drive": 3, "about": "kettledrums under a fanfare, with snares and cymbals", "hall": "stage", "wet": -10, "lines": [
+   {"kit": "concert drum", "hits": "X.......x....... X.......x....... X.......x....... X.......x...x.x.", "low": true, "level": 2},
+   {"kit": "timpani D", "hits": "X..xX...X..xX.x. ................ ................ ................", "low": true, "level": 0, "pan": -0.15},
+   {"kit": "timpani A", "hits": "................ X..xX...X..xX.x. ................ ................", "low": true, "level": 0, "pan": 0.1},
+   {"kit": "timpani B", "hits": "................ ................ X..xX...X..xX.x. ................", "low": true, "level": 0, "pan": -0.1},
+   {"kit": "timpani G", "hits": "................ ................ ................ X..xX...X..xX.xx", "low": true, "level": 0, "pan": 0.15},
+   {"kit": "field snare", "hits": "X..xx..xX..xx.xx X..xx..xX..xxrxr", "level": -1, "pan": -0.2},
+   {"kit": "concert snare", "hits": "X...x...X...x... X...x...X...x.x.", "level": -4, "pan": 0.25},
+   {"kit": "clash", "hits": "X............... ................ X............... ................", "level": -7}], "fill": [
+   {"kit": "concert drum", "hits": "X.......x....... X...X...X...X...", "low": true, "level": 2},
+   {"kit": "timpani A", "hits": "X..xX...X..xX.x. X.x.X.x.xxxx....", "low": true, "level": 0},
+   {"kit": "timpani D", "hits": "................ ............X...", "low": true, "level": 1},
+   {"kit": "field snare", "hits": "X..xx..xX..xx.xx XrrrXrrrXrrrX...", "level": 0, "pan": -0.2},
+   {"kit": "concert snare", "hits": "X...x...X...x... X.x.X.x.XxxxX...", "level": -3, "pan": 0.25},
+   {"kit": "clash", "hits": "................ ............X...", "level": -6}]},
+  {"name": "War", "bpm": 120, "bars": 4, "loose": 0.01, "about": "rows of giant drums, with claps and iron", "hall": "stage", "wet": -8, "drive": 3, "squash": 3, "lines": [
+   {"kit": "great drum", "hits": "X.......X....... X.......X...x... X.......X....... X.......X.x.X...", "low": true, "level": 2},
+   {"kit": "giant drum", "hits": "X..X..X.X..X..X. X..X..X.X..XX.X.", "level": 1, "pan": -0.2, "pitch": -3},
+   {"kit": "low toms", "hits": "X..x..X.x..x..X. X..x..X.x..xX.xx", "level": 0, "pan": 0.2},
+   {"kit": "high toms", "hits": "....x.......x..x ....x.......xx.x ....x.......x..x ....x..xx.xxXxXx", "level": -4, "pan": 0.4},
+   {"kit": "high tenors", "hits": "o.xoo.xoo.xoo.xo", "level": -8, "pan": -0.4},
+   {"kit": "claps", "hits": "....X.......X...", "level": -7},
+   {"kit": "iron", "hits": "........X....... ................ ........X....... ............X...", "level": -11, "pan": 0.3}], "fill": [
+   {"kit": "great drum", "hits": "X.......X....... X...X...X.......", "low": true, "level": 2},
+   {"kit": "giant drum", "hits": "X..X..X.X..XX.X. X.X.XXXXX.......", "level": 1, "pan": -0.2, "pitch": -3},
+   {"kit": "low toms", "hits": "X..x..X.x..xX.xx X.xxX.xxX.......", "level": 0, "pan": 0.2},
+   {"kit": "high toms", "hits": "....x..xx.xxXxXx XxXxXxXxX.......", "level": -2, "pan": 0.4},
+   {"kit": "claps", "hits": "....X.......X... X...X...X.......", "level": -7},
+   {"kit": "iron", "hits": "................ ........X.......", "level": -9, "pan": 0.3}]}
+ ],
+ "sets": [
+  {"name": "Dawn", "bpm": 80, "key": "F", "bars": 4, "loose": 0.01, "about": "the sun comes up: strings, a harp and one violin", "parts": {
+   "Bass": {"voices": [
+    {"notes": "F2:16 | E2:16 | D2:16 | Bb1:8 C2:8 |", "with": [
+     {"play": "cellos", "players": 2, "softly": true, "release": 0.5, "hall": "hall", "wet": -9},
+     {"play": "basses", "softly": true, "release": 0.5, "level": -1, "hall": "hall", "wet": -11}]},
+    {"notes": "F2:8 C2:8 | E2:8 C2:8 | D2:8 A2:8 | Bb1:8 C2:8 |", "with": [
+     {"play": "basses plucked", "level": -5, "hall": "hall", "wet": -10}]}]},
+   "Chords": {"voices": [
+    {"notes": "F3:2 C4:2 F4:2 A4:2 C5:2 A4:2 F4:2 C4:2 | E3:2 C4:2 E4:2 G4:2 C5:2 G4:2 E4:2 C4:2 | D3:2 A3:2 D4:2 F4:2 A4:2 F4:2 D4:2 A3:2 | Bb2:2 F3:2 Bb3:2 D4:2 C3:2 G3:2 C4:2 E4:2 |", "with": [
+     {"play": "harp", "level": 0, "hall": "hall", "wet": -9}]},
+    {"notes": "C4+F4+A4:16 | C4+E4+G4:16 | A3+D4+F4:16 | Bb3+D4+F4:8 C4+E4+G4:8 |", "with": [
+     {"play": "violas", "softly": true, "release": 0.6, "level": -7, "hall": "hall", "wet": -7},
+     {"play": "violins", "softly": true, "release": 0.6, "level": -7, "hall": "hall", "wet": -7}]}]},
+   "Melody": {"voices": [
+    {"notes": "A4:6! C5:2 F5:8 | E5:6 D5:2 C5:8 | D5:6! F5:2 A5:6 G5:2 | F5:4 D5:4 E5:8 |", "with": [
+     {"play": "violin", "hold": 1.04, "release": 0.25, "level": 0, "hall": "hall", "wet": -8},
+     {"play": "horns", "up": -12, "softly": true, "hold": 1.0, "release": 0.3, "level": -8, "hall": "hall", "wet": -7}]}]}}},
+  {"name": "Pursuit", "bpm": 130, "key": "Dm", "bars": 4, "loose": 0.005, "about": "a chase: short strings that never stop, over long brass", "parts": {
+   "Bass": {"voices": [
+    {"notes": "D2:2! D2:2 D2:2 D2:2! D2:2 D2:2 F2:2! E2:2 | D2:2! D2:2 D2:2 D2:2! D2:2 D2:2 A2:2! G2:2 | Bb1:2! Bb1:2 Bb1:2 Bb1:2! Bb1:2 Bb1:2 D2:2! F2:2 | C2:2! C2:2 C2:2 C2:2! C2:2 C2:2 E2:2! G2:2 |", "with": [
+     {"play": "cellos short", "players": 2, "level": 0, "hall": "stage", "wet": -11},
+     {"play": "basses short", "players": 2, "level": 0, "hall": "stage", "wet": -13}]}]},
+   "Chords": {"voices": [
+    {"notes": "D3+A3:16 | D3+A3:16 | Bb2+F3:16 | C3+G3:16 |", "with": [
+     {"play": "trombones", "softly": true, "level": -4, "hall": "hall", "wet": -8},
+     {"play": "cellos", "level": -3, "hall": "hall", "wet": -9}]},
+    {"notes": "D4+F4:16 | D4+E4:8 D4+F4:8 | D4+F4:16 | E4+G4:16 |", "with": [
+     {"play": "horns", "level": -1, "hall": "hall", "wet": -8},
+     {"play": "violas", "players": 2, "level": -2, "hall": "hall", "wet": -8}]}]},
+   "Melody": {"voices": [
+    {"notes": "D5:1! A4:1 D5:1 E5:1 F5:1! E5:1 D5:1 E5:1 F5:1! E5:1 D5:1 A4:1 D5:2! F5:2 | D5:1! A4:1 D5:1 E5:1 F5:1! E5:1 D5:1 E5:1 F5:1! G5:1 A5:1 G5:1 F5:2! E5:2 | D5:1! Bb4:1 D5:1 F5:1 Bb5:1! F5:1 D5:1 F5:1 Bb5:1! A5:1 F5:1 D5:1 F5:2! D5:2 | E5:1! C5:1 E5:1 G5:1 C6:1! G5:1 E5:1 G5:1 C6:1! Bb5:1 G5:1 E5:1 G5:2! E5:2 |", "with": [
+     {"play": "violins short", "players": 2, "level": 0, "hall": "stage", "wet": -11},
+     {"play": "violas short", "up": -12, "players": 2, "level": -4, "hall": "stage", "wet": -11}]}]}}},
+  {"name": "Shadow", "bpm": 100, "key": "Cm", "bars": 4, "loose": 0.008, "about": "footsteps in an empty house: plucked basses, violins trembling over soft violas, and chimes", "parts": {
+   "Bass": {"voices": [
+    {"notes": "C2:6! G2:2 C3:4 Eb2:4 | Ab1:6! Eb2:2 Ab2:4 C2:4 | F2:6! C2:2 F2:4 Ab2:4 | G1:6! D2:2 G2:4 B1:4 |", "with": [
+     {"play": "basses plucked", "level": 0, "hall": "stage", "wet": -11},
+     {"play": "cellos plucked", "players": 2, "level": -1, "hall": "stage", "wet": -10}]}]},
+   "Chords": {"voices": [
+    {"notes": "G3+C4+Eb4:16 | Ab3+C4+Eb4:16 | Ab3+C4+F4:16 | G3+B3+D4:8 G3+B3+F4:8 |", "with": [
+     {"play": "violas", "softly": true, "release": 0.5, "level": 0, "hall": "hall", "wet": -8}]},
+    {"notes": "Eb5+G5:16 | Eb5+Ab5:16 | F5+Ab5:16 | D5+G5:8 F5+G5:8 |", "with": [
+     {"play": "violins trembling", "softly": true, "release": 0.5, "level": -5, "hall": "hall", "wet": -7}]}]},
+   "Melody": {"voices": [
+    {"notes": "G5:4! C6:2 D6:2 Eb6:6! D6:2 | C6:8! Ab5:4 C6:4 | F6:6! Eb6:2 C6:4 Ab5:4 | B5:8! G5:4 D6:4 |", "with": [
+     {"play": "chimes", "level": 0, "hall": "hall", "wet": -7},
+     {"play": "harp", "up": -12, "level": -6, "hall": "hall", "wet": -8}]}]}}},
+  {"name": "Triumph", "bpm": 110, "key": "D", "bars": 4, "loose": 0.008, "about": "the gates open: a fanfare of horns and trumpets over the whole orchestra", "parts": {
+   "Bass": {"voices": [
+    {"notes": "D2:3! D2:1 D2:4 D2:3! D2:1 F#2:4 | A1:3! A1:1 A1:4 A1:3! A1:1 C#2:4 | B1:3! B1:1 B1:4 B1:3! B1:1 D2:4 | G1:3! G1:1 G1:4 G1:3! A1:1 B1:4 |", "with": [
+     {"play": "tuba short", "level": -1, "hall": "stage", "wet": -9},
+     {"play": "trombones short", "level": -2, "hall": "stage", "wet": -9},
+     {"play": "cellos short", "players": 2, "level": 0, "hall": "stage", "wet": -10},
+     {"play": "basses short", "level": 0, "hall": "stage", "wet": -12}]}]},
+   "Chords": {"voices": [
+    {"notes": "F#3+A3+D4+F#4:16 | E3+A3+C#4+E4:16 | F#3+B3+D4+F#4:16 | G3+B3+D4+G4:16 |", "with": [
+     {"play": "violas", "players": 2, "level": -2, "hall": "hall", "wet": -8},
+     {"play": "horns", "softly": true, "level": -5, "hall": "hall", "wet": -8}]},
+    {"notes": "A4+D5:2! A4+D5:2 A4+D5:2! A4+D5:2 A4+D5:2 A4+D5:2 A4+D5:2! A4+D5:2 | A4+C#5:2! A4+C#5:2 A4+C#5:2! A4+C#5:2 A4+C#5:2 A4+C#5:2 A4+C#5:2! A4+C#5:2 | B4+D5:2! B4+D5:2 B4+D5:2! B4+D5:2 B4+D5:2 B4+D5:2 B4+D5:2! B4+D5:2 | B4+D5:2! B4+D5:2 B4+D5:2! B4+D5:2 B4+D5:2 B4+D5:2 B4+D5:2! B4+D5:2 |", "with": [
+     {"play": "violins short", "players": 2, "level": -2, "hall": "stage", "wet": -10}]}]},
+   "Melody": {"voices": [
+    {"notes": "A4:4! D5:4 F#5:6! E5:2 | E5:4! C#5:4 A5:8! | F#5:4! B5:4! A5:6! F#5:2 | G5:4! F#5:2 E5:2 D5:4! E5:4 |", "with": [
+     {"play": "trumpets", "hold": 0.96, "release": 0.14, "level": 0, "hall": "hall", "wet": -8},
+     {"play": "horns", "up": -12, "players": 2, "hold": 0.96, "release": 0.16, "level": 0, "hall": "hall", "wet": -7}]}]}}}
+ ]
+}
