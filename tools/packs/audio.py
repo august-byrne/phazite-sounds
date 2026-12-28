@@ -1,0 +1,497 @@
+# SPDX-License-Identifier: CC0-1.0
+"""What render.py makes sounds with: reading and tuning recordings, filters, halls, synthesis, levels and seams.
+
+Sound is a numpy array of 64-bit floats, one row a sample and one column a channel (always two: left and right), at
+RATE. Times are in seconds, pitches in semitones, levels in decibels. Whatever is random is drawn from seeded(), so that
+the same recipe always makes the same sound.
+"""
+import hashlib
+from fractions import Fraction
+
+import numpy as np
+import soundfile
+from scipy import ndimage, signal
+
+RATE = 44100
+
+
+def seeded(text):
+    """Random numbers that depend on a text alone."""
+    return np.random.default_rng(int.from_bytes(hashlib.sha256(text.encode("utf-8")).digest()[:8], "big"))
+
+
+def gain(decibels):
+    return 10.0 ** (decibels / 20.0)
+
+
+def decibels(value):
+    return 20.0 * np.log10(np.maximum(value, 1e-12))
+
+
+def samples(seconds):
+    return int(round(seconds * RATE))
+
+
+# Recordings: reading them, and playing them at another speed ---------------------------------------------------------
+
+
+def read(path, start=0.0, seconds=None):
+    """A recording, or `seconds` of it from `start`, as two channels at RATE."""
+    with soundfile.SoundFile(path) as file:
+        file.seek(int(start * file.samplerate))
+        sound = file.read(-1 if seconds is None else int(np.ceil(seconds * file.samplerate)), dtype="float64", always_2d=True)
+        rate = file.samplerate
+    if sound.shape[1] == 1:
+        sound = np.repeat(sound, 2, axis=1)
+    return resample(sound[:, :2], Fraction(rate, RATE))
+
+
+def resample(sound, speed):
+    """The sound played `speed` times as fast, so shorter and higher when that is more than 1."""
+    speed = Fraction(speed).limit_denominator(1000)
+    if speed == 1:
+        return sound
+    up, down = speed.denominator, speed.numerator
+    widest = max(up, down)
+    taps = signal.firwin(2 * 24 * widest + 1, 0.96 / widest, window=("kaiser", 9.0))
+    return signal.resample_poly(sound, up, down, axis=0, window=taps)
+
+
+def repitch(sound, semitones):
+    return resample(sound, 2.0 ** (semitones / 12.0)) if semitones else sound
+
+
+def glide(sound, semitones):
+    """The sound at a speed that changes: `semitones` has a value for every sample of the result."""
+    places = np.concatenate([[0.0], np.cumsum(2.0 ** (semitones / 12.0))[:-1]])
+    places = places[places < len(sound) - 1]
+    return np.stack([ndimage.map_coordinates(sound[:, c], [places], order=3) for c in (0, 1)], axis=1)
+
+
+def stretch(sound, seconds, random, window=0.35):
+    """The sound smeared out to a new length without changing its pitch (the Paulstretch method)."""
+    size = samples(window) // 4 * 4
+    shape = np.sqrt(np.hanning(size + 1)[:-1])
+    hop, count = size // 4, int(np.ceil(samples(seconds) / (size // 4))) + 4
+    sound = np.pad(sound, ((size // 2, size), (0, 0)))
+    starts = np.linspace(0, len(sound) - size - 1, count).astype(int)
+    result = np.zeros((count * hop + size, 2))
+    pitch = np.fft.rfftfreq(size, 1 / RATE)
+    apart = np.clip((pitch - 120.0) / 380.0, 0.0, 1.0)  # The lows stay in the middle
+    for number, start in enumerate(starts):
+        spectrum = np.abs(np.fft.rfft(sound[start : start + size] * shape[:, None], axis=0))
+        turn = random.uniform(0, 2 * np.pi, len(pitch))
+        other = random.uniform(-np.pi, np.pi, len(pitch)) * apart
+        turns = np.stack([turn, turn + other], axis=1)
+        result[number * hop : number * hop + size] += np.fft.irfft(spectrum * np.exp(1j * turns), axis=0) * shape[:, None]
+    return result[size // 2 : size // 2 + samples(seconds)] / 2.0
+
+
+def first_sound(sound, below=-36.0):
+    """Where a recording starts to be heard: the first sample within `below` decibels of its peak."""
+    size = np.abs(sound).max(axis=1)
+    return int(np.argmax(size > size.max() * gain(below))) if size.max() > 0 else 0
+
+
+def last_sound(sound, below=-60.0):
+    """Where a sound has died away: just after the last sample within `below` decibels of its peak."""
+    size = np.abs(sound).max(axis=1)
+    return len(size) - int(np.argmax(size[::-1] > size.max() * gain(below))) if size.max() > 0 else len(size)
+
+
+def attack(sound):
+    """Where a note is felt to begin: where its first half second comes within 8 decibels of its loudest."""
+    level = ndimage.uniform_filter1d((sound[: samples(0.5)] ** 2).sum(axis=1), samples(0.005))
+    return int(np.argmax(level > level.max() * gain(-16.0))) if level.max() > 0 else 0
+
+
+def onset(sound):
+    """Where to start playing a recording: at its first sound, or just before its hit when only the noise of a hand or
+    a stick comes first, so that a drum sounds the moment it is played."""
+    first = first_sound(sound)
+    hit = first + attack(sound[first:])
+    return max(0, hit - samples(0.003)) if hit - first < samples(0.12) else max(0, first - samples(0.001))
+
+
+def held(sound, length):
+    """The sound made at least `length` samples long, by going back into its steady middle as often as it takes."""
+    start, end = int(len(sound) * 0.3), int(len(sound) * 0.75)
+    cross = min((end - start) // 2, samples(0.6))
+    angle = ((np.arange(cross) + 0.5) / cross * np.pi / 2)[:, None]
+    while len(sound) < length:
+        joined = sound[end - cross : end] * np.cos(angle) + sound[start : start + cross] * np.sin(angle)
+        sound = np.concatenate([sound[: end - cross], joined, sound[start + cross :]])
+        end += end - cross - start
+    return sound
+
+
+def centred(sound):
+    """The sound with its two channels made as loud as each other, so that it doesn't lean to one side."""
+    loud = np.sqrt((sound**2).mean(axis=0))
+    if min(loud) <= 0:
+        return np.repeat(sound.mean(axis=1, keepdims=True), 2, axis=1)
+    lean = np.clip(np.sqrt(loud[0] / loud[1]), 0.4, 2.5)
+    return sound * np.array([1.0 / lean, lean])
+
+
+def cents_off(sound, note):
+    """How far a recording of a MIDI note is from being in tune, in cents, from its strongest harmonics."""
+    part = sound.mean(axis=1)[samples(0.05) : samples(3.0)]
+    size = 1 << 18
+    power = np.abs(np.fft.rfft(part * np.hanning(len(part)), size))
+    pitch = 440.0 * 2.0 ** ((note - 69) / 12.0)
+    steps = np.arange(-60, 61)
+    score = np.zeros(len(steps))
+    for harmonic in range(1, 7):
+        at = pitch * harmonic * 2.0 ** (steps / 1200.0) * size / RATE
+        if at[-1] < len(power) - 2:
+            near = np.interp(at, np.arange(len(power)), power)
+            score += near / max(near.max(), 1e-9) * np.sqrt(near.max())
+    return float(steps[int(np.argmax(ndimage.gaussian_filter1d(score, 2.0)))])
+
+
+# Shapes and filters ---------------------------------------------------------------------------------------------------
+
+
+def curve(points, length, logarithmic=False):
+    """A value for every sample from [[seconds, value], ...], straight between the points (or even in ratio)."""
+    times = np.array([p[0] for p in points], dtype=float) * RATE
+    values = np.array([p[1] for p in points], dtype=float)
+    line = np.interp(np.arange(length), times, np.log(values) if logarithmic else values)
+    return np.exp(line) if logarithmic else line
+
+
+def faded(sound, rise=0.0, fall=0.0):
+    """The sound with a smooth start and end."""
+    sound = sound.copy()
+    for seconds, at_start in ((rise, True), (fall, False)):
+        length = min(samples(seconds), len(sound))
+        if length > 0:
+            ramp = 0.5 - 0.5 * np.cos(np.pi * (np.arange(length) + 0.5) / length)
+            if at_start:
+                sound[:length] *= ramp[:, None]
+            else:
+                sound[-length:] *= ramp[::-1, None]
+    return sound
+
+
+def cut(sound, low=None, high=None, order=2):
+    """The sound without what is below `low` and above `high`, in hertz."""
+    if low:
+        sound = signal.sosfilt(signal.butter(order, low, "high", fs=RATE, output="sos"), sound, axis=0)
+    if high and high < RATE * 0.49:
+        sound = signal.sosfilt(signal.butter(order, high, "low", fs=RATE, output="sos"), sound, axis=0)
+    return sound
+
+
+def biquad(kind, hertz, amount=0.0, width=0.707):
+    """One second-order filter section (Robert Bristow-Johnson's cookbook); `width` is its Q."""
+    a, w = 10.0 ** (amount / 40.0), 2 * np.pi * min(hertz, RATE * 0.48) / RATE
+    cos, alpha = np.cos(w), np.sin(w) / (2.0 * width)
+    if kind == "bell":
+        b, c = [1 + alpha * a, -2 * cos, 1 - alpha * a], [1 + alpha / a, -2 * cos, 1 - alpha / a]
+    elif kind in ("low", "high"):  # Shelves
+        side, root = (-1 if kind == "high" else 1), 2 * np.sqrt(a) * alpha
+        b = [a * ((a + 1) - side * (a - 1) * cos + root), side * 2 * a * ((a - 1) - side * (a + 1) * cos),
+             a * ((a + 1) - side * (a - 1) * cos - root)]
+        c = [(a + 1) + side * (a - 1) * cos + root, -side * 2 * ((a - 1) + side * (a + 1) * cos),
+             (a + 1) + side * (a - 1) * cos - root]
+    elif kind == "lowpass":
+        b, c = [(1 - cos) / 2, 1 - cos, (1 - cos) / 2], [1 + alpha, -2 * cos, 1 - alpha]
+    else:  # highpass
+        b, c = [(1 + cos) / 2, -(1 + cos), (1 + cos) / 2], [1 + alpha, -2 * cos, 1 - alpha]
+    return np.array([[b[0] / c[0], b[1] / c[0], b[2] / c[0], 1.0, c[1] / c[0], c[2] / c[0]]])
+
+
+def equalise(sound, bands):
+    """`bands` holds [hertz, decibels, "low" | "high" | Q], a shelf or a bell each."""
+    for hertz, amount, shape in bands:
+        kind = shape if shape in ("low", "high") else "bell"
+        sound = signal.sosfilt(biquad(kind, hertz, amount, 0.707 if kind != "bell" else shape), sound, axis=0)
+    return sound
+
+
+def sweep(sound, kind, hertz, width=0.8, twice=True):
+    """The sound through a filter that moves: `hertz` has its frequency at every sample. It is mixed at each moment from
+    fixed filters a third of an octave apart, so it has the sound of a real filter and never clicks."""
+    low, high = np.log2(hertz.min()), np.log2(hertz.max())
+    steps = np.linspace(low, high, max(2, int(np.ceil((high - low) * 3)) + 1)) if high > low else np.array([low])
+    place = np.interp(np.log2(hertz), steps, np.arange(len(steps)))
+    result = np.zeros_like(sound)
+    for number, step in enumerate(steps):
+        share = np.clip(1.0 - np.abs(place - number), 0.0, 1.0)
+        if share.max() > 0:
+            section = biquad(kind, 2.0**step, width=width)
+            passed = signal.sosfilt(np.vstack([section, biquad(kind, 2.0**step)]) if twice else section, sound, axis=0)
+            result += passed * share[:, None]
+    return result
+
+
+def driven(sound, amount):
+    """The sound pushed `amount` decibels into a soft limit, worked out at four times the rate so nothing folds back."""
+    top = np.abs(sound).max()
+    if top <= 0 or amount <= 0:
+        return sound
+    push = gain(amount)
+    louder = signal.resample_poly(sound / top, 4, 1, axis=0)
+    return signal.resample_poly(np.tanh(louder * push) / np.tanh(push), 1, 4, axis=0) * top
+
+
+def placed(sound, pan=0.0, width=1.0):
+    """The sound made narrower or wider, then moved to the left (-1) or the right (1), as loud as before."""
+    if width != 1.0:
+        middle, side = sound.mean(axis=1), (sound[:, 0] - sound[:, 1]) / 2 * width
+        sound = np.stack([middle + side, middle - side], axis=1)
+    angle = (pan + 1) * np.pi / 4
+    return sound * np.array([np.cos(angle), np.sin(angle)]) * np.sqrt(2) if pan else sound
+
+
+def low_in_the_middle(sound, hertz=110.0):
+    """The sound with what is below `hertz` the same on both sides, so that its lows stay whole on every loudspeaker."""
+    middle, side = sound.mean(axis=1, keepdims=True), (sound[:, :1] - sound[:, 1:]) / 2
+    filters = signal.butter(1, hertz, "high", fs=RATE, output="sos")
+    side = signal.sosfiltfilt(filters, side, axis=0, padlen=min(len(sound) - 1, samples(0.05)))  # Both ways, so that a hum isn't turned to one side
+    return np.concatenate([middle + side, middle - side], axis=1)
+
+
+def ensemble(sound, seconds=0.018, depth=0.0025, speed=0.6):
+    """The sound with slowly wandering copies of itself, for width."""
+    time = np.arange(len(sound)) / RATE
+    result = sound * 0.7
+    for number, turn in enumerate((0.0, 2.1, 4.2)):
+        late = (seconds + depth * np.sin(2 * np.pi * speed * (1 + 0.13 * number) * time + turn)) * RATE
+        for c in (0, 1):
+            other = np.maximum(np.arange(len(sound)) - late * (1 + 0.11 * c), 0)
+            result[:, c] += 0.42 * ndimage.map_coordinates(sound[:, c], [other], order=1)
+    return result
+
+
+# Halls ----------------------------------------------------------------------------------------------------------------
+
+
+def hall(seconds, size=1.0, dark=5000.0, late=0.02, early=-3.0, low_cut=90.0):
+    """A hall's answer to a click, made from noise: `seconds` until its middle dies away by 60 dB, `size` how far its
+    walls are, `dark` where its highs die twice as fast, `late` until it answers, `early` how loud its first reflections
+    are. It has four paths, from each side to each side, so a sound on one side still fills the hall."""
+    random = seeded(f"hall {seconds} {size} {dark}")
+    length = samples(seconds * 1.25 + late)
+    time = np.arange(length) / RATE
+    pitch = np.fft.rfftfreq(length, 1 / RATE)
+    edges = 62.5 * 2.0 ** np.arange(0, 9)
+    paths = np.zeros((length, 4))
+    noise = np.fft.rfft(random.standard_normal((length, 4)), axis=0)
+    middle, own = noise[:, :1], np.clip(np.log2(np.maximum(pitch, 1) / 150.0), 0, 1)[:, None]
+    noise = middle * np.sqrt(1 - own**2) + noise * own  # The lows are the same on both sides, as in a real hall
+    where = np.log2(np.maximum(pitch, 1.0) / edges[0])
+    for number, edge in enumerate(edges):
+        share = np.clip(1.0 - np.abs(where - number), 0.0, 1.0)
+        if number == 0:
+            share = np.where(where < 0, 1.0, share)
+        if number == len(edges) - 1:
+            share = np.where(where > number, 1.0, share)
+        dies = seconds * (1.15 if edge < 200 else 1.0) / (1.0 + (edge / dark) ** 1.3)
+        band = np.fft.irfft(noise * np.sqrt(share)[:, None], length, axis=0)
+        paths += band * np.exp(-6.91 * time / max(dies, 0.05))[:, None]
+    paths *= (1.0 - np.exp(-time / (0.018 * size)))[:, None]
+    paths /= np.sqrt((paths**2).sum(axis=0))
+    if early > -60:
+        first = np.zeros_like(paths)
+        for path in range(4):
+            times = np.sort(random.uniform(0.006, 0.075, 18)) * size
+            for at in times[times < seconds]:
+                first[samples(at), path] += random.choice([-1.0, 1.0]) * 0.02 / (0.02 + at)
+        blur = random.standard_normal((samples(0.004), 1)) * np.hanning(samples(0.004))[:, None]
+        first = signal.fftconvolve(first, blur, axes=0)[:length]
+        paths += first / np.sqrt((first**2).sum(axis=0)) * gain(early)
+    paths = cut(paths, low_cut, 11000.0, order=1)
+    paths = np.pad(paths, ((samples(late), 0), (0, 0)))[:length]
+    paths = faded(paths[:, :2], fall=seconds * 0.2), faded(paths[:, 2:], fall=seconds * 0.2)
+    paths = np.concatenate(paths, axis=1)
+    return paths / np.sqrt((paths**2).sum(axis=0).mean() * 2)
+
+
+def in_hall(sound, answer, wet):
+    """The sound in a hall, `wet` decibels as loud as the sound itself, and as long as the hall still rings."""
+    length = len(sound) + len(answer) - 1
+    left = signal.fftconvolve(sound[:, :1], answer[:, 0:2], axes=0)
+    right = signal.fftconvolve(sound[:, 1:], answer[:, 2:4], axes=0)
+    result = np.zeros((length, 2))
+    result[:, 0] = left[:, 0] + right[:, 0]
+    result[:, 1] = left[:, 1] + right[:, 1]
+    result *= gain(wet)
+    result[: len(sound)] += sound
+    return result
+
+
+# Synthesis ------------------------------------------------------------------------------------------------------------
+
+
+def thump(seconds, start, end, bend):
+    """A drum's body: a sine whose pitch falls from `start` to `end` hertz, and which dies away by 60 dB in `seconds`."""
+    time = np.arange(samples(seconds)) / RATE
+    pitch = end + (start - end) * np.exp(-time / bend)
+    body = np.sin(2 * np.pi * np.cumsum(pitch) / RATE) * np.exp(-6.91 * time / seconds)
+    return np.repeat(body[:, None], 2, axis=1)
+
+
+def noise(seconds, colour, random):
+    """Noise whose level falls by `colour` decibels an octave (0 white, 3 pink, 6 brown), different on each side."""
+    length = samples(seconds)
+    pitch = np.fft.rfftfreq(length, 1 / RATE)
+    tilt = np.maximum(pitch, 20.0) ** (-colour / 6.02)
+    sound = np.fft.irfft(np.fft.rfft(random.standard_normal((length, 2)), axis=0) * tilt[:, None], length, axis=0)
+    return sound / np.sqrt((sound**2).mean())
+
+
+def saws(seconds, notes, voices, spread, random):
+    """Detuned sawtooths on MIDI notes, `voices` a note, `spread` cents apart at most, without the folded harmonics."""
+    length, result = samples(seconds), np.zeros((samples(seconds), 2))
+    for note in notes:
+        for voice in range(voices):
+            place = 0.0 if voices == 1 else 2.0 * voice / (voices - 1) - 1.0
+            step = 440.0 * 2.0 ** ((note - 69 + place * spread / 100.0) / 12.0) / RATE
+            phase = (random.uniform() + step * np.arange(length)) % 1.0
+            wave = 2.0 * phase - 1.0
+            after, before = phase < step, phase > 1.0 - step
+            wave[after] -= 2 * (phase[after] / step) - (phase[after] / step) ** 2 - 1
+            wave[before] -= ((phase[before] - 1) / step) ** 2 + 2 * ((phase[before] - 1) / step) + 1
+            result += placed(np.repeat(wave[:, None], 2, axis=1), 0.75 * place * (-1) ** voice)
+    return result / np.sqrt(len(notes) * voices)
+
+
+def tones(seconds, notes, partials, random, beat=0.0):
+    """Sines on MIDI notes: `partials` holds [times the note's pitch, decibels]; `beat` detunes a second copy, in Hz."""
+    time = np.arange(samples(seconds)) / RATE
+    result = np.zeros((len(time), 2))
+    for note in notes:
+        for times, level in partials:
+            pitch = 440.0 * 2.0 ** ((note - 69) / 12.0) * times
+            if pitch < RATE * 0.45:
+                for side in (0, 1):
+                    turn = random.uniform(0, 2 * np.pi)
+                    other = pitch + (beat if side else -beat)
+                    wave = np.sin(2 * np.pi * pitch * time + turn) + (np.sin(2 * np.pi * other * time + turn) if beat else 0)
+                    result[:, side] += wave * gain(level)
+    return result
+
+
+# Levels ---------------------------------------------------------------------------------------------------------------
+
+
+def _weighted(sound):
+    """ITU-R BS.1770's weighting, which makes levels compare as ears do."""
+    k = np.tan(np.pi * 1681.974450955533 / RATE)
+    high, quality = 10.0 ** (3.999843853973347 / 20.0), 0.7071752369554196
+    middle, scale = high**0.4996667741545416, 1.0 + k / quality + k * k
+    shelf = [(high + middle * k / quality + k * k) / scale, 2.0 * (k * k - high) / scale,
+             (high - middle * k / quality + k * k) / scale, 1.0, 2.0 * (k * k - 1.0) / scale,
+             (1.0 - k / quality + k * k) / scale]
+    k, quality = np.tan(np.pi * 38.13547087602444 / RATE), 0.5003270373238773
+    scale = 1.0 + k / quality + k * k
+    rumble = [1.0, -2.0, 1.0, 1.0, 2.0 * (k * k - 1.0) / scale, (1.0 - k / quality + k * k) / scale]
+    return signal.sosfilt(np.array([shelf, rumble]), sound, axis=0)
+
+
+def _blocks(sound, seconds):
+    """The weighted power of every stretch of the sound, 75% over the last one."""
+    size = samples(seconds)
+    power = (_weighted(np.pad(sound, ((0, max(0, size - len(sound))), (0, 0)))) ** 2).sum(axis=1)
+    total = np.concatenate([[0.0], np.cumsum(power)])
+    starts = np.arange(0, len(power) - size + 1, max(1, size // 4))
+    return (total[starts + size] - total[starts]) / size
+
+
+def loudest(sound, seconds=0.4):
+    """The loudness of the loudest 400 ms, in LUFS: how loud a one-shot is."""
+    return float(-0.691 + 10 * np.log10(max(_blocks(sound, seconds).max(), 1e-12)))
+
+
+def loudness(sound):
+    """The loudness of the whole sound, in LUFS, silences left out (BS.1770's gates): how loud a loop is."""
+    power = _blocks(sound, 0.4)
+    level = -0.691 + 10 * np.log10(np.maximum(power, 1e-12))
+    heard = power[level > -70.0]
+    if len(heard) == 0:
+        return -120.0
+    gate = -0.691 + 10 * np.log10(heard.mean()) - 10.0
+    return float(-0.691 + 10 * np.log10(power[(level > -70.0) & (level > gate)].mean()))
+
+
+def peaks(sound):
+    """The highest level around each sample, the wave between the samples included."""
+    finer = np.abs(signal.resample_poly(sound, 4, 1, axis=0)).max(axis=1)
+    return np.maximum(finer[: len(sound) * 4].reshape(-1, 4).max(axis=1), np.abs(sound).max(axis=1))
+
+
+def leveled(sound, loud, seconds=0.1):
+    """The sound with its loudest moment at `loud` LUFS."""
+    now = loudest(sound, seconds)
+    return sound * gain(loud - now) if now > -100.0 else sound
+
+
+def limited(sound, ceiling=-1.0, release=0.12):
+    """The sound with its peaks held under `ceiling` decibels, by turning it down just before each and letting go slowly."""
+    need = np.minimum(0.0, ceiling - 0.05 - decibels(peaks(sound)))
+    if need.min() >= 0:
+        return sound
+    place = np.arange(len(need))
+    for slope in (6.0 / (release * RATE), -6.0 / (0.0015 * RATE)):  # Letting go after a peak, then turning down before it
+        if slope > 0:
+            need = np.minimum.accumulate(need - slope * place) + slope * place
+        else:
+            need = np.minimum.accumulate((need + -slope * place)[::-1])[::-1] + slope * place
+    return sound * gain(need)[:, None]
+
+
+def squashed(sound, amount):
+    """The sound with its loud parts turned down and the whole turned up, by about `amount` decibels at most."""
+    if amount <= 0:
+        return sound
+    level = 10 * np.log10(np.maximum(_followed((sound**2).mean(axis=1), 0.012), 1e-12))
+    over = np.maximum(0.0, level - (level.max() - 2.0 * amount))
+    return sound * gain(-_followed(over * 0.5, 0.02))[:, None]
+
+
+def _followed(value, seconds):
+    keep = np.exp(-1.0 / (seconds * RATE))
+    return signal.lfilter([1.0 - keep], [1.0, -keep], value)
+
+
+# Seams ----------------------------------------------------------------------------------------------------------------
+
+
+def wrapped(sound, length):
+    """A loop of `length` samples: what rings on after its end is heard at its start, as it is when the loop repeats."""
+    result = np.zeros((length, 2))
+    for start in range(0, len(sound), length):
+        part = sound[start : start + length]
+        result[: len(part)] += part
+    return result
+
+
+def around(loop, process):
+    """A loop put through `process` as it is heard when it repeats, so that its end still runs into its start."""
+    before = int(np.ceil(samples(8.0) / len(loop)))  # Longer than any hall rings
+    result = process(np.concatenate([np.tile(loop, (before + 1, 1)), loop[: samples(0.5)]]))
+    return result[before * len(loop) : (before + 1) * len(loop)]
+
+
+def seamless(sound, length, cross):
+    """A loop of `length` samples cut from a longer recording: its start is faded into what comes after its end."""
+    result = sound[:length].copy()
+    angle = (np.arange(cross) + 0.5) / cross * np.pi / 2
+    result[:cross] = sound[:cross] * np.sin(angle)[:, None] + sound[length : length + cross] * np.cos(angle)[:, None]
+    return result
+
+
+def apart(loop, seconds, width):
+    """A loop of a recording made with one microphone, made wide: its right side plays `seconds` later than its left, too
+    late for an echo, and at a `width` below 1 each side is also heard a little on the other."""
+    left = loop.mean(axis=1)
+    return placed(np.stack([left, np.roll(left, samples(seconds))], axis=1), width=width)
+
+
+def dithered(sound, random):
+    """The sound as 16-bit numbers, with a little noise so that quiet tails fade out smoothly."""
+    dust = random.uniform(-0.5, 0.5, sound.shape) + random.uniform(-0.5, 0.5, sound.shape)
+    return np.clip(np.round(sound * 32767.0 + dust), -32768, 32767).astype(np.int16)

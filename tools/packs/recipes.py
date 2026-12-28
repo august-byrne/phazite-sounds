@@ -1,0 +1,365 @@
+# SPDX-License-Identifier: CC0-1.0
+"""Reads a pack's recipes.json, stops at what it doesn't know, and says which recordings each sound is made from.
+
+It needs Python alone, so that the check on GitHub (check.py) and the download (fetch.py) read the recipes just as the
+renderer (render.py) does. tools/packs/README.md explains the recipes; the tables below are all that they may hold.
+"""
+import json
+import re
+from pathlib import Path
+from urllib.parse import quote
+
+BEATS = 4  # Beats in a bar, and steps in a beat: every loop is in 4/4, written in 16ths
+STEPS = 4
+
+NUMBER, WHOLE, TEXT, FLAG = "a number", "a whole number", "a text", "true or false"
+PAIRS, NUMBERS, TEXTS, TABLE, TABLES = "a list of pairs", "a list of numbers", "a list of texts", "a table", "a list of tables"
+
+# What is done to a recording or a made sound, and then where it is put, each in the order in which it is done.
+TONE = {
+    "start": NUMBER, "length": NUMBER, "pitch": NUMBER, "beside": NUMBER, "stretch": NUMBER, "reverse": FLAG,
+    "glide": PAIRS, "cut": NUMBERS, "bands": "bands", "open": PAIRS, "thin": PAIRS, "sharp": NUMBER, "drive": NUMBER,
+    "shape": PAIRS, "pulse": NUMBERS, "rise": NUMBER, "fall": NUMBER,
+}
+PLACE = {"ensemble": FLAG, "width": NUMBER, "pan": NUMBER, "hall": TEXT, "wet": NUMBER, "level": NUMBER, "delay": NUMBER}
+LAYERS = {
+    "take": {"take": TEXT, "times": PAIRS},
+    "takes": {"takes": TEXTS, "loose": NUMBER, "wide": NUMBER, "times": PAIRS},
+    "play": {"play": TEXT, "notes": TEXT, "seconds": NUMBER, "players": WHOLE, "strum": NUMBER, "softly": FLAG},
+    "thump": {"thump": NUMBERS, "bend": NUMBER, "seconds": NUMBER},
+    "noise": {"noise": NUMBER, "seconds": NUMBER},
+    "saws": {"saws": TEXT, "voices": WHOLE, "spread": NUMBER, "seconds": NUMBER},
+    "tones": {"tones": TEXT, "partials": PAIRS, "beat": NUMBER, "seconds": NUMBER},
+}
+WHOLE_SOUND = {  # What is done to a whole sound, once its layers are mixed
+    "drive": NUMBER, "squash": NUMBER, "cut": NUMBERS, "bands": "bands", "hall": TEXT, "wet": NUMBER, "width": NUMBER,
+    "backwards": FLAG, "seconds": NUMBER, "fade": NUMBER, "loop": NUMBER, "cross": NUMBER, "apart": NUMBERS, "loudness": NUMBER,
+}
+SOUND = {"file": TEXT, "about": TEXT, "layers": TABLES, **WHOLE_SOUND}
+BEAT = {"name": TEXT, "bpm": WHOLE, "bars": WHOLE, "swing": NUMBER, "loose": NUMBER, "about": TEXT, "lines": TABLES,
+        "fill": TABLES, **WHOLE_SOUND}
+LINE = {"kit": TEXT, "hits": TEXT, "low": FLAG, **TONE, **PLACE}
+SET = {"name": TEXT, "bpm": WHOLE, "key": TEXT, "bars": WHOLE, "loose": NUMBER, "about": TEXT, "parts": TABLE, **WHOLE_SOUND}
+PART = {"voices": TABLES, **WHOLE_SOUND}
+VOICE = {"notes": TEXT, "with": TABLES}
+PLAYER = {"play": TEXT, "up": WHOLE, "players": WHOLE, "hold": NUMBER, "release": NUMBER, "softly": FLAG, **TONE, **PLACE}
+KIT = {"hard": TEXTS, "medium": TEXTS, "soft": TEXTS, "level": NUMBER, **TONE}
+INSTRUMENT = {"take": TEXT, "notes": TEXT, "octave": WHOLE, "loud": WHOLE, "soft": WHOLE, "turns": NUMBERS, "short": FLAG,
+              "untuned": FLAG, "side": TEXT, "level": NUMBER, **TONE}
+COLLECTION = {"title": TEXT, "author": TEXT, "url": TEXT, "download": TEXT, "licenceEvidence": TEXT}
+RECORDING = {"take": TEXT, "title": TEXT, "author": TEXT, "note": TEXT}
+HALL = {"seconds": NUMBER, "size": NUMBER, "dark": NUMBER, "late": NUMBER, "early": NUMBER, "low_cut": NUMBER}
+PACK = {"name": TEXT, "word": TEXT, "version": WHOLE, "date": TEXT, "folders": TABLE}
+TOP = {"about": TEXT, "pack": TABLE, "collections": TABLE, "recordings": TABLE, "halls": TABLE, "instruments": TABLE,
+       "kits": TABLE, "sounds": TABLES, "beats": TABLES, "sets": TABLES}
+
+NAMES = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
+
+
+class Mistake(Exception):
+    """A recipe that says something wrong. Its text says where, and what."""
+
+
+def _right(value, kind):
+    number = lambda v: isinstance(v, (int, float)) and not isinstance(v, bool)
+    return {
+        NUMBER: lambda: number(value),
+        WHOLE: lambda: isinstance(value, int) and not isinstance(value, bool),
+        TEXT: lambda: isinstance(value, str) and value.strip() != "",
+        FLAG: lambda: isinstance(value, bool),
+        NUMBERS: lambda: isinstance(value, list) and value != [] and all(v is None or number(v) for v in value),
+        PAIRS: lambda: isinstance(value, list) and value != [] and all(isinstance(v, list) and len(v) == 2 and all(map(number, v)) for v in value),
+        TEXTS: lambda: isinstance(value, list) and value != [] and all(isinstance(v, str) and v.strip() for v in value),
+        TABLE: lambda: isinstance(value, dict),
+        TABLES: lambda: isinstance(value, list) and all(isinstance(v, dict) for v in value),
+        "bands": lambda: isinstance(value, list) and all(isinstance(v, list) and len(v) == 3 and number(v[0]) and number(v[1]) and (number(v[2]) or v[2] in ("low", "high")) for v in value),
+    }[kind]()
+
+
+def _look(table, allowed, where, needed=()):
+    for key, value in table.items():
+        if key not in allowed:
+            raise Mistake(f"{where}: doesn't know \"{key}\"")
+        if not _right(value, allowed[key]):
+            raise Mistake(f"{where}: \"{key}\" must be {allowed[key]}")
+    for key in needed:
+        if key not in table:
+            raise Mistake(f"{where}: needs \"{key}\"")
+
+
+def midi(name):
+    """The MIDI number of a note's name: C4 is 60."""
+    found = re.fullmatch(r"([A-G])([#b]?)(-?\d)", name)
+    if not found:
+        raise Mistake(f"\"{name}\" isn't a note such as F#3")
+    return NAMES[found[1]] + {"#": 1, "b": -1, "": 0}[found[2]] + 12 * (int(found[3]) + 1)
+
+
+def signature(key):
+    """A key ("F#m") as MIDI files write it: how many sharps it has (or flats, below 0), and whether it is minor."""
+    found = re.fullmatch(r"([A-G])([#b]?)(m?)", key)
+    sharps = "FCGDAEB".index(found[1]) - 1 + {"#": 7, "b": -7, "": 0}[found[2]] - (3 if found[3] else 0) if found else 99
+    if abs(sharps) > 7:
+        raise Mistake(f"\"{key}\" isn't a key such as F or C#m")
+    return sharps, bool(found[3])
+
+
+def layer_kind(layer, where=""):
+    kinds = [kind for kind in LAYERS if kind in layer]
+    if len(kinds) != 1:
+        raise Mistake(f"{where}: needs one of {', '.join(LAYERS)}")
+    return kinds[0]
+
+
+def score(text, bars, where):
+    """The notes of a voice, each (first step, length in steps, [MIDI notes], strength). Written as "D3:4 F3+A3:2! -:2 |":
+    a note or a chord, how many 16ths it lasts, ! for a strong one or ? for a soft one, - for a rest, | after each bar."""
+    notes, step, bar = [], 0, BEATS * STEPS
+    for token in text.split():
+        if token == "|":
+            if step % bar:
+                raise Mistake(f"{where}: a bar line after {step % bar} of {bar} steps, in bar {step // bar + 1}")
+            continue
+        found = re.fullmatch(r"([^:]+):(\d+)([!?]?)", token)
+        if not found:
+            raise Mistake(f"{where}: can't read \"{token}\"")
+        length = int(found[2])
+        if found[1] != "-":
+            notes.append((step, length, [midi(name) for name in found[1].split("+")], {"!": 1.0, "": 0.7, "?": 0.35}[found[3]]))
+        step += length
+    if step != bars * bar:
+        raise Mistake(f"{where}: lasts {step} steps, not {bars * bar}")
+    return notes
+
+
+def pattern_of(text):
+    return re.sub(r"[\s|]", "", text)  # Spaces and | are for the eye
+
+
+def strokes(text, bars, where):
+    """The hits of a drum line, each (step, strength), as Phazite Sounds' recipes write them: X accented, x a hit, o a
+    ghost note, r two 32nd notes, . nothing. A shorter pattern is repeated."""
+    pattern = pattern_of(text)
+    steps = bars * BEATS * STEPS
+    if not pattern or set(pattern) - set("Xxor.") or steps % len(pattern):
+        raise Mistake(f"{where}: \"hits\" must hold X x o r . only, and fit {steps} steps a whole number of times")
+    hits = []
+    for step, mark in enumerate(pattern * (steps // len(pattern))):
+        if mark == "r":
+            hits += [(step, 0.55), (step + 0.5, 0.45)]
+        elif mark != ".":
+            hits.append((step, {"X": 1.0, "x": 0.65, "o": 0.3}[mark]))
+    return hits
+
+
+class Pack:
+    """A pack's recipes, checked."""
+
+    def __init__(self, folder):
+        self.folder = Path(folder)
+        try:
+            self.data = json.loads((self.folder / "recipes.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError) as error:
+            raise Mistake(f"{self.folder / 'recipes.json'}: {error}") from error
+        _look(self.data, TOP, "recipes.json", ("about", "pack", "collections", "sounds"))
+        self.pack = self.data["pack"]
+        _look(self.pack, PACK, "pack", ("name", "version", "date", "folders"))
+        for folder, loud in self.pack["folders"].items():
+            if not _right(loud, NUMBER):
+                raise Mistake(f"pack: \"folders\" gives the loudness of each folder's sounds, in LUFS, not {folder}'s")
+        for part, allowed, needed in (("collections", COLLECTION, tuple(COLLECTION)), ("recordings", RECORDING, ("take", "title", "author")),
+                                      ("halls", HALL, ("seconds",)), ("kits", KIT, ("hard",)), ("instruments", INSTRUMENT, ("take", "notes", "loud"))):
+            setattr(self, part, self.data.get(part, {}))
+            for name, table in getattr(self, part).items():
+                _look(table, allowed, f"{part}: {name}", needed)
+        self._look_at_places()
+        self.sounds = self._one_shots() + self._beats() + self._sets()
+        names = [sound["file"].lower() for sound in self.sounds]
+        for name in names:
+            if names.count(name) > 1:
+                raise Mistake(f"{name}: two sounds have this name")
+        for sound in self.sounds:
+            if sound["file"].rpartition("/")[0] not in self.pack["folders"]:
+                raise Mistake(f"{sound['file']}: its folder isn't among the pack's \"folders\"")
+
+    # What the recipes hold --------------------------------------------------------------------------------------------
+
+    def _look_at_places(self):
+        for name, instrument in self.instruments.items():
+            for field in re.findall(r"{(\w+)}", instrument["take"]):
+                if field not in ("note", "layer", "turn"):
+                    raise Mistake(f"instruments: {name}: \"take\" doesn't know {{{field}}}")
+        for sound in self._everything_with_takes():
+            for take in sound:
+                self.place(take)
+
+    def _everything_with_takes(self):
+        for kit in self.kits.values():
+            yield [take for strength in ("hard", "medium", "soft") for take in kit.get(strength, [])]
+        for recording in self.recordings.values():
+            yield [recording["take"]]
+
+    def _look_at_whole(self, table, where):
+        if "hall" in table and table["hall"] not in self.halls:
+            raise Mistake(f"{where}: no hall is called \"{table['hall']}\"")
+        if "loop" in table and "cross" not in table:
+            raise Mistake(f"{where}: \"loop\" needs \"cross\", how long its end fades into its start")
+        if "apart" in table and ("loop" not in table or len(table["apart"]) != 2):
+            raise Mistake(f"{where}: \"apart\" is for a \"loop\", and holds how many seconds later its right side plays, and its width")
+
+    def _look_at_layer(self, layer, where):
+        kind = layer_kind(layer, where)
+        _look(layer, {**LAYERS[kind], **TONE, **PLACE}, where, {"play": ("notes", "seconds"), "thump": ("seconds",), "noise": ("seconds",),
+                                                       "saws": ("seconds",), "tones": ("seconds", "partials")}.get(kind, ()))
+        self._look_at_whole(layer, where)
+        if kind == "play" and layer["play"] not in self.instruments:
+            raise Mistake(f"{where}: no instrument is called \"{layer['play']}\"")
+        for take in [layer["take"]] if kind == "take" else layer.get("takes", []):
+            self.place(take)
+        for names in (layer.get("notes") if kind == "play" else layer.get(kind) if kind in ("saws", "tones") else "") .split():
+            midi(names)
+
+    def _one_shots(self):
+        for sound in self.data["sounds"]:
+            where = sound.get("file", "a sound without a \"file\"")
+            _look(sound, SOUND, where, ("file", "about", "layers"))
+            self._look_at_whole(sound, where)
+            for number, layer in enumerate(sound["layers"], 1):
+                self._look_at_layer(layer, f"{where}: layer {number}")
+        return [dict(sound, kind="sound") for sound in self.data["sounds"]]
+
+    def _beats(self):
+        """Each beat makes three loops: all of it, without its low drums, and a fill, as long as the longest of its lines."""
+        loops = []
+        for beat in self.data.get("beats", []):
+            where = f"the beat {beat.get('name')}"
+            _look(beat, BEAT, where, ("name", "bpm", "bars", "about", "lines", "fill"))
+            self._look_at_whole(beat, where)
+            word = self.pack["word"]
+            for name, lines, about in (("", beat["lines"], beat["about"]),
+                                       (" Light", [line for line in beat["lines"] if not line.get("low")], f"{beat['about']}, without the low drums"),
+                                       (" Fill", beat["fill"], f"{beat['about']}, as a fill")):
+                bars = beat["bars"]
+                for line in lines:
+                    _look(line, LINE, where, ("kit", "hits"))
+                    self._look_at_whole(line, where)
+                    if line["kit"] not in self.kits:
+                        raise Mistake(f"{where}: no kit is called \"{line['kit']}\"")
+                if name == " Fill":
+                    bars = max(1, max((len(pattern_of(line["hits"])) for line in lines), default=0) // (BEATS * STEPS))
+                for line in lines:
+                    strokes(line["hits"], bars, f"{where}: {line['kit']}")
+                loops.append({**beat, "kind": "beat", "bars": bars, "lines": lines, "about": about,
+                              "file": f"Loops/Drums/{word} {beat['name']} Percussion{name} {beat['bpm']} BPM"})
+        return loops
+
+    def _sets(self):
+        """Each set makes a loop, and a MIDI file, of each of its parts."""
+        loops = []
+        for group in self.data.get("sets", []):
+            where = f"the set {group.get('name')}"
+            _look(group, SET, where, ("name", "bpm", "key", "bars", "about", "parts"))
+            signature(group["key"])
+            self._look_at_whole(group, where)
+            for part, table in group["parts"].items():
+                if part not in ("Bass", "Chords", "Melody"):
+                    raise Mistake(f"{where}: a part is Bass, Chords or Melody, not {part}")
+                _look(table, PART, f"{where}: {part}", ("voices",))
+                self._look_at_whole(table, f"{where}: {part}")
+                for voice in table["voices"]:
+                    _look(voice, VOICE, f"{where}: {part}", ("notes", "with"))
+                    score(voice["notes"], group["bars"], f"{where}: {part}")
+                    for player in voice["with"]:
+                        _look(player, PLAYER, f"{where}: {part}", ("play",))
+                        self._look_at_whole(player, f"{where}: {part}")
+                        if player["play"] not in self.instruments:
+                            raise Mistake(f"{where}: {part}: no instrument is called \"{player['play']}\"")
+                whole = {key: value for key, value in group.items() if key != "parts"}
+                loops.append({**whole, **table, "kind": "part", "part": part, "about": f"{group['about']}: the {part.lower()}",
+                              "file": f"Loops/{part}/{self.pack['word']} {group['name']} {part} {group['bpm']} BPM {group['key']}"})
+        return loops
+
+    # Where recordings are ---------------------------------------------------------------------------------------------
+
+    def place(self, take):
+        """(collection, path in it, recording or None) of a take: the name of a recording, or "collection:path"."""
+        recording = self.recordings.get(take)
+        collection, _, path = (recording["take"] if recording else take).partition(":")
+        if collection not in self.collections or not path:
+            raise Mistake(f"\"{take}\" is neither a recording's name nor a collection's path")
+        if path.startswith("/") or ".." in path.split("/") or "\\" in path:
+            raise Mistake(f"\"{take}\" leaves its collection's folder")
+        return collection, path, recording
+
+    def source(self, take):
+        """What sources.json says of a recording, but for its SHA-256."""
+        collection, path, recording = self.place(take)
+        about = self.collections[collection]
+        return {"title": f"{recording['title']}, from {about['title']}" if recording else f"{about['title']}: {path.rsplit('/', 1)[-1].rsplit('.', 1)[0]}",
+                "author": recording["author"] if recording else about["author"],
+                "url": about["url"] + quote(path), "licence": "CC0-1.0",
+                "licenceEvidence": about["licenceEvidence"].replace("{file}", path.rsplit("/", 1)[-1].rsplit(".", 1)[0])}
+
+    def address(self, take):
+        """Where a recording is downloaded from."""
+        collection, path, _ = self.place(take)
+        return self.collections[collection]["download"] + quote(path)
+
+    def chosen(self, name, note, strength, turn, player):
+        """The recording an instrument plays a MIDI note with, and that recording's own note. Each further player in a
+        section takes the next nearest recording, so that together they sound like several people."""
+        instrument = self.instruments[name]
+        choices = []
+        for written in instrument["notes"].split():
+            pitch, _, layer = written.partition(":")
+            own = midi(pitch) + 12 * instrument.get("octave", 0)
+            choices.append((abs(own - note + 0.1), own, pitch, int(layer) if layer else instrument["loud"]))
+        _, own, pitch, layer = sorted(choices)[min(player, len(choices) - 1)]
+        if strength < 0.5 and "soft" in instrument:
+            layer = instrument["soft"]
+        turns = instrument.get("turns", [1])
+        return instrument["take"].format(note=pitch, layer=layer, turn=turns[turn % len(turns)]), own
+
+    # Which recordings a sound needs -----------------------------------------------------------------------------------
+
+    def events(self, sound):
+        """What a loop plays: for a beat (seconds, strength, line, take), for a part (seconds, length, MIDI note,
+        strength, player's table, [(take, its own note), ...])."""
+        step = 60.0 / sound["bpm"] / STEPS
+        if sound["kind"] == "beat":
+            for number, line in enumerate(sound["lines"]):
+                kit, played = self.kits[line["kit"]], {}
+                for at, strength in strokes(line["hits"], sound["bars"], sound["file"]):
+                    word = "hard" if strength > 0.8 else "medium" if strength > 0.45 else "soft"
+                    takes = kit.get(word) or kit.get("medium") or kit["hard"]
+                    played[word] = played.get(word, -1) + 1
+                    late = sound.get("swing", 0.0) * step if at % 2 == 1 else 0.0
+                    yield at * step + late, strength, line, takes[played[word] % len(takes)], number
+        else:
+            for voice in sound["voices"]:
+                for number, (at, length, notes, strength) in enumerate(score(voice["notes"], sound["bars"], sound["file"])):
+                    for player in voice["with"]:
+                        loud = min(strength, 0.4) if player.get("softly") else strength
+                        for note in notes:
+                            up = note + player.get("up", 0)
+                            takes = [self.chosen(player["play"], up, loud, number + who, who) for who in range(player.get("players", 1))]
+                            yield at * step, length * step, up, strength, player, takes
+
+    def takes(self, sound):
+        """The recordings a sound is made from, each once, in the order they are used."""
+        found = []
+        if sound["kind"] == "beat":
+            found = [event[3] for event in self.events(sound)]
+        elif sound["kind"] == "part":
+            found = [take for event in self.events(sound) for take, _ in event[5]]
+        else:
+            for layer in sound["layers"]:
+                found += [layer["take"]] if "take" in layer else layer.get("takes", [])
+                if "play" in layer:
+                    for number, note in enumerate(layer["notes"].split()):
+                        found += [self.chosen(layer["play"], midi(note), 0.3 if layer.get("softly") else 1.0, number + who, who)[0]
+                                  for who in range(layer.get("players", 1))]
+        return list(dict.fromkeys(found))
+
+    def all_takes(self):
+        return list(dict.fromkeys(take for sound in self.sounds for take in self.takes(sound)))

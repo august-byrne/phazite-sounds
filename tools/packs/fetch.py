@@ -1,0 +1,98 @@
+# SPDX-License-Identifier: CC0-1.0
+"""Downloads the recordings that a pack's recipes use (README.md explains the recipes):
+
+    python tools/packs/fetch.py <the pack's folder> <sources> [--jobs <how many at once>]
+
+Each goes to <sources>/<its collection>/<its path there>, from the pinned address its collection gives. One that the
+pack's sources.json already lists must be the very file that was used before: another SHA-256 is an error. A file that
+is there already isn't downloaded again. Use a folder outside this repository, the same one for every pack if you like.
+"""
+import argparse
+import concurrent.futures
+import hashlib
+import json
+import sys
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+import recipes
+
+
+def known_hashes(folder):
+    """The SHA-256 of every recording that the pack's sources.json lists, by its address."""
+    file = Path(folder) / "sources.json"
+    if not file.is_file():
+        return {}
+    listed = json.loads(file.read_text(encoding="utf-8"))["sounds"]
+    return {source["url"]: source["sha256"] for sound in listed for source in sound["sources"]}
+
+
+def digest(path):
+    with open(path, "rb") as file:
+        return hashlib.file_digest(file, "sha256").hexdigest()
+
+
+def download(address, path):
+    """Writes what is at an https address to a file, whole or not at all."""
+    if not address.startswith("https://"):
+        raise OSError(f"{address} isn't an https address")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    partial = path.with_name(path.name + ".partial")
+    request = urllib.request.Request(address, headers={"User-Agent": "sound-fetch/1.0"})
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(request, timeout=60) as answer, open(partial, "wb") as file:
+                size, promised = 0, answer.headers.get("Content-Length")
+                while block := answer.read(1 << 18):
+                    size += file.write(block)
+            if promised and size != int(promised):
+                raise OSError(f"{size} of {promised} bytes came")
+            partial.replace(path)
+            return
+        except (OSError, urllib.error.URLError) as error:
+            gone = isinstance(error, urllib.error.HTTPError) and error.code in (401, 403, 404, 410)
+            if gone or attempt == 4:
+                partial.unlink(missing_ok=True)
+                raise OSError(f"{address}: {error}") from error
+            time.sleep(2**attempt)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    parser.add_argument("pack", type=Path)
+    parser.add_argument("sources", type=Path)
+    parser.add_argument("--jobs", type=int, default=6)
+    wanted = parser.parse_args()
+    try:
+        pack = recipes.Pack(wanted.pack)
+    except recipes.Mistake as mistake:
+        sys.exit(str(mistake))
+    known = known_hashes(wanted.pack)
+
+    def fetch(take):
+        """Downloads a file if it isn't there; returns what is wrong with it, or whether it is new here."""
+        collection, path, _ = pack.place(take)
+        file, right = wanted.sources / collection / path, known.get(pack.source(take)["url"])
+        try:
+            missing = not file.is_file() or bool(right and digest(file) != right)
+            if missing:
+                download(pack.address(take), file)
+            if right and digest(file) != right:
+                return f"{file} isn't the file that sources.json lists: its SHA-256 is {digest(file)}, not {right}"
+            return missing
+        except OSError as error:
+            return str(error)
+
+    takes = list({pack.address(take): take for take in pack.all_takes()}.values())  # Two recordings may be parts of one file
+    with concurrent.futures.ThreadPoolExecutor(wanted.jobs) as workers:
+        results = list(workers.map(fetch, takes))
+    problems = [result for result in results if isinstance(result, str)]
+    print(f"{len(takes)} files: {results.count(True)} downloaded, {results.count(False)} there already, {len(problems)} missing or wrong.")
+    if problems:
+        sys.exit("\n".join(problems))
+
+
+if __name__ == "__main__":
+    main()

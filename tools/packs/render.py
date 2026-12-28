@@ -1,0 +1,349 @@
+# SPDX-License-Identifier: CC0-1.0
+"""Makes a pack's sounds from its recipes.json (README.md explains the recipes):
+
+    python tools/packs/render.py <the pack's folder> <sources> <out> [--only <text in the names>] [--jobs <how many at once>]
+
+<sources> is the folder fetch.py downloaded the recordings to. The pack is written to <out>/<its name>, with its
+README.txt, LICENSE.txt and sources.json, and that sources.json also goes next to the recipes, to be committed. The same
+recipe always makes the same file: what is random in a sound is seeded with its name.
+"""
+import argparse
+import concurrent.futures
+import hashlib
+import json
+import os
+import shutil
+import sys
+from pathlib import Path
+
+import numpy as np
+import soundfile
+
+import audio
+import recipes
+from audio import RATE, gain, samples
+
+LAYER = -20.0  # What every recording, note and made sound is leveled to, in LUFS, before its own "level"
+CEILING = -1.0  # The highest peak a sound may have, in dB
+SQUEEZE = 3.0  # How many dB the limiter may take off the peaks to make a sound as loud as its folder's
+
+
+class Renderer:
+    """Makes the sounds of one pack."""
+
+    def __init__(self, folder, sources):
+        self.pack = recipes.Pack(folder)
+        self.sources = Path(sources)
+        self.halls = {}
+
+    def render(self, sound):
+        """A sound of the pack, how loud it is and how much its peaks were turned down."""
+        random, self.hits, self.samples = audio.seeded(sound["file"]), {}, {}  # What a sound is made of, and nothing of the last one
+        folder = sound["file"].rpartition("/")[0]
+        loud = sound.get("loudness", self.pack.pack["folders"][folder])
+        if sound["kind"] == "sound":
+            result = self.bus(mixed([self.layer(layer, random) for layer in sound["layers"]]), sound)
+            if "loop" in sound:
+                length, cross = samples(sound["loop"]), samples(sound["cross"])
+                if len(result) < length + cross:
+                    raise recipes.Mistake(f"{sound['file']}: its layers last {len(result) / RATE:.1f} s, less than \"loop\" and \"cross\" together")
+                loop = audio.seamless(result, length, cross)
+                if "apart" in sound:
+                    loop = audio.around(audio.apart(loop, *sound["apart"]), audio.low_in_the_middle)
+                return self.loud(loop, loud, audio.loudness, audio.around)
+            result = cut_to_length(result, sound)
+            if sound.get("backwards"):
+                result = audio.faded(result[::-1], fall=0.003)
+            return self.loud(result, loud, audio.loudest, lambda whole, process: process(whole))
+        length = round(sound["bars"] * recipes.BEATS * 60.0 / sound["bpm"] * RATE)
+        played = self.beat(sound, random) if sound["kind"] == "beat" else self.part(sound, random)
+        loop = audio.around(audio.wrapped(played, length), lambda whole: self.bus(whole, sound))
+        return self.loud(loop, loud, audio.loudness, audio.around)
+
+    # What sounds are made of ------------------------------------------------------------------------------------------
+
+    def layer(self, layer, random):
+        kind = recipes.layer_kind(layer)
+        if kind in ("take", "takes"):
+            takes = [layer["take"]] if kind == "take" else layer["takes"]
+            sounds = [audio.leveled(self.toned(self.recording(take, layer), layer, random), LAYER) for take in takes]
+            loose, wide, played = layer.get("loose", 0.0), layer.get("wide", 0.0), []
+            for at, level in layer.get("times", [[0.0, 0.0]]):
+                for number, sound in enumerate(sounds):
+                    late = at + (random.uniform(0, loose) if number else 0.0)
+                    side = wide * (2.0 * number / max(1, len(sounds) - 1) - 1.0)
+                    played.append(late_by(audio.placed(sound, side) * gain(level), late))
+            sound = mixed(played)
+        else:
+            if kind == "play":
+                sound = self.chord(layer, random)
+            elif kind == "thump":
+                sound = audio.thump(layer["seconds"], *layer["thump"], layer.get("bend", 0.05))
+            elif kind == "noise":
+                sound = audio.noise(layer["seconds"], layer["noise"], random)
+            elif kind == "saws":
+                notes = [recipes.midi(name) for name in layer["saws"].split()]
+                sound = audio.saws(layer["seconds"], notes, layer.get("voices", 7), layer.get("spread", 12.0), random)
+            else:
+                notes = [recipes.midi(name) for name in layer["tones"].split()]
+                sound = audio.tones(layer["seconds"], notes, layer["partials"], random, layer.get("beat", 0.0))
+            sound = audio.leveled(self.toned(sound, layer, random), LAYER)
+        return self.put(sound, layer)
+
+    def recording(self, take, table):
+        """A recording from where it is to start, or the part of it that `table` names."""
+        collection, path, _ = self.pack.place(take)
+        file = self.sources / collection / path
+        if "start" in table:
+            return audio.centred(audio.read(file, table["start"], table.get("length")))
+        sound = audio.centred(audio.read(file))
+        sound = audio.faded(sound[audio.onset(sound) :], 0.001)
+        return sound[: samples(table["length"]) if "length" in table else None]
+
+    def chord(self, layer, random):
+        """The notes of a "play" layer, together or strummed."""
+        played = []
+        for number, name in enumerate(layer["notes"].split()):
+            for who in range(layer.get("players", 1)):
+                note = recipes.midi(name)
+                take = self.pack.chosen(layer["play"], note, 0.3 if layer.get("softly") else 1.0, number + who, who)
+                sound = self.note(layer["play"], note, take, layer["seconds"], who, random)
+                played.append(late_by(sound, number * layer.get("strum", 0.0)))
+        return mixed(played)
+
+    def note(self, name, note, chosen, seconds, who, random, release=0.35):
+        """An instrument's MIDI note, in tune and leveled, from the recording `chosen` for it: held for `seconds`, or as
+        long as it rings if it is a short one. `who` is which player of a section plays it: each has a recording, a
+        place, a moment and a tuning of its own."""
+        instrument, (take, own) = self.pack.instruments[name], chosen
+        if (name, take) not in self.samples:
+            sound = self.recording(take, {"start": 0, **instrument})
+            sound = sound[audio.first_sound(sound) :]
+            if instrument.get("side"):
+                sound = np.repeat(sound[:, [0 if instrument["side"] == "left" else 1]], 2, axis=1)
+            short = instrument.get("short", False)
+            start = max(0, audio.attack(sound) - samples(0.006 if short else 0.015))
+            sound = audio.faded(sound[start:], 0.003 if short else 0.012)
+            off = 0.0 if instrument.get("untuned") else np.clip(audio.cents_off(sound, own), -35.0, 35.0) / 100.0
+            self.samples[name, take] = audio.leveled(self.toned(sound, instrument, random), LAYER + instrument.get("level", 0.0), 0.4), off
+        sound, off = self.samples[name, take]
+        mistuned = random.uniform(-0.05, 0.05) if who else 0.0
+        sound = audio.repitch(sound, note - own - off + mistuned)
+        if not instrument.get("short"):
+            sound = audio.faded(audio.held(sound, samples(seconds + release))[: samples(seconds + release)], 0.0, release)
+        if who:
+            sound = late_by(audio.placed(sound, 0.25 * ((who + 1) // 2) * (-1) ** who), random.uniform(0.0, 0.014))
+        return sound
+
+    def beat(self, beat, random):
+        """The lines of a beat, each hit a recording of its kit's."""
+        lines = [[] for _ in beat["lines"]]
+        for at, strength, line, take, number in self.pack.events(beat):
+            kit = self.pack.kits[line["kit"]]
+            if (line["kit"], take) not in self.hits:
+                sound = self.toned(self.recording(take, kit), kit, random)
+                self.hits[line["kit"], take] = audio.leveled(sound, LAYER + kit.get("level", 0.0))
+            late = at + random.uniform(0.0, beat.get("loose", 0.0)) * (at > 0)
+            lines[number].append(late_by(self.hits[line["kit"], take] * strength * gain(random.uniform(-0.7, 0.7)), late))
+        return mixed([self.put(self.toned(mixed(hits), line, random), line) for hits, line in zip(lines, beat["lines"]) if hits])
+
+    def part(self, part, random):
+        """The voices of a part, each played by every one of its players."""
+        lines = {}
+        for at, seconds, note, strength, player, takes in self.pack.events(part):
+            for who, take in enumerate(takes):
+                sound = self.note(player["play"], note, take, seconds * player.get("hold", 1.0), who, random, player.get("release", 0.35))
+                late = at + random.uniform(0.0, part.get("loose", 0.0)) * (at > 0)
+                lines.setdefault(id(player), (player, []))[1].append(late_by(sound * strength, late))
+        return mixed([self.put(self.toned(mixed(notes), player, random), player) for player, notes in lines.values()])
+
+    # What is done to them ---------------------------------------------------------------------------------------------
+
+    def toned(self, sound, table, random):
+        """What a table's TONE says, in its order ("start" and "length" were read with the recording)."""
+        if "pitch" in table:
+            sound = audio.repitch(sound, table["pitch"])
+        if "beside" in table:
+            sound = mixed([sound, audio.repitch(sound, table["beside"])])
+        if "stretch" in table:
+            sound = audio.stretch(sound, table["stretch"], random)
+        if table.get("reverse"):
+            sound = sound[::-1]
+        if "glide" in table:
+            sound = audio.glide(sound, audio.curve(table["glide"], len(sound) * 4))
+        if "cut" in table:
+            sound = audio.cut(sound, *table["cut"])
+        if "bands" in table:
+            sound = audio.equalise(sound, table["bands"])
+        for name, kind in (("open", "lowpass"), ("thin", "highpass")):
+            if name in table:
+                sound = audio.sweep(sound, kind, audio.curve(table[name], len(sound), logarithmic=True), table.get("sharp", 0.8))
+        if "drive" in table:
+            sound = audio.driven(sound, table["drive"])
+        if "shape" in table:
+            sound = sound * gain(audio.curve(table["shape"], len(sound)))[:, None]
+        if "pulse" in table:
+            rate, depth = table["pulse"]
+            sound = sound * gain(-depth * (0.5 - 0.5 * np.cos(2 * np.pi * rate * np.arange(len(sound)) / RATE)))[:, None]
+        return audio.faded(sound, table.get("rise", 0.0), table.get("fall", 0.0))
+
+    def put(self, sound, table):
+        """Where a table's PLACE puts a sound."""
+        if table.get("ensemble"):
+            sound = audio.ensemble(sound)
+        sound = audio.placed(sound, table.get("pan", 0.0), table.get("width", 1.0))
+        return late_by(self.halled(sound, table) * gain(table.get("level", 0.0)), table.get("delay", 0.0))
+
+    def halled(self, sound, table):
+        if "hall" not in table:
+            return sound
+        if table["hall"] not in self.halls:
+            self.halls[table["hall"]] = audio.hall(**self.pack.halls[table["hall"]])
+        return audio.in_hall(sound, self.halls[table["hall"]], table.get("wet", -9.0))
+
+    def bus(self, sound, table):
+        """What is done to a whole sound."""
+        sound = audio.driven(sound, table.get("drive", 0.0))
+        sound = audio.squashed(sound, table.get("squash", 0.0))
+        sound = audio.cut(sound, *table.get("cut", [None]))
+        sound = audio.equalise(sound, table.get("bands", []))
+        sound = audio.placed(self.halled(sound, table), width=table.get("width", 1.0))
+        return audio.centred(audio.low_in_the_middle(sound))
+
+    def loud(self, sound, target, measure, through):
+        """The sound at `target` LUFS, or as near to it as its peaks let it come."""
+        peak = float(audio.decibels(audio.peaks(sound).max()))
+        more = min(target - measure(sound), CEILING + SQUEEZE - peak)
+        return through(sound * gain(more), lambda whole: audio.limited(whole, CEILING)), max(0.0, peak + more - CEILING)
+
+
+def mixed(sounds):
+    result = np.zeros((max(map(len, sounds)), 2))
+    for sound in sounds:
+        result[: len(sound)] += sound
+    return result
+
+
+def late_by(sound, seconds):
+    return np.pad(sound, ((samples(seconds), 0), (0, 0))) if seconds > 0 else sound
+
+
+def cut_to_length(sound, table):
+    """The sound from where it starts to where it has died away, or for the "seconds" its recipe gives it."""
+    sound = sound[audio.first_sound(sound, -60.0) :]
+    sound = sound[: samples(table["seconds"]) if "seconds" in table else audio.last_sound(sound)]
+    return audio.faded(sound, 0.0005, table.get("fade", min(0.3, 0.2 * len(sound) / RATE)))
+
+
+# Files ----------------------------------------------------------------------------------------------------------------
+
+
+def write_sound(path, sound):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if np.abs(sound[:, 0] - sound[:, 1]).max() < 1e-5:
+        sound = sound[:, :1]
+    soundfile.write(path, audio.dithered(sound, audio.seeded(f"dither {path.name}")), RATE, subtype="PCM_16", format="FLAC")
+
+
+def write_midi(path, pack, part):
+    """The notes of a part, for Phazite's piano roll, at its tempo and in its key."""
+    ticks, moments = 120, []  # A 16th note's
+    for voice in part["voices"]:
+        for at, length, notes, strength in recipes.score(voice["notes"], part["bars"], part["file"]):
+            for note in notes:
+                moments += [(at * ticks, 1, note, int(40 + 72 * strength)), ((at + length) * ticks, 0, note, 0)]
+    sharps, minor = recipes.signature(part["key"])
+    title = part["file"].rpartition("/")[2].encode("ascii")
+    track = b"\0\xff\x03" + bytes([len(title)]) + title
+    track += b"\0\xff\x51\x03" + round(60e6 / part["bpm"]).to_bytes(3, "big") + b"\0\xff\x58\x04\x04\x02\x18\x08"
+    track += b"\0\xff\x59\x02" + bytes([sharps % 256, minor])
+    now = 0
+    for at, on, note, strength in sorted(moments):
+        track += variable(at - now) + bytes([0x90 if on else 0x80, note, strength])
+        now = at
+    track += variable(part["bars"] * recipes.BEATS * recipes.STEPS * ticks - now) + b"\xff\x2f\0"
+    path.write_bytes(b"MThd\0\0\0\6\0\0\0\1" + (ticks * recipes.STEPS).to_bytes(2, "big") + b"MTrk" + len(track).to_bytes(4, "big") + track)
+
+
+def variable(number):
+    """A number as MIDI files write a time: seven bits a byte."""
+    result = [number & 0x7F]
+    while number := number >> 7:
+        result.insert(0, 0x80 | number & 0x7F)
+    return bytes(result)
+
+
+def write_sources(pack, sources, folders):
+    """sources.json: where each sound came from, as tools/check-pack.ps1 checks it."""
+    hashes = {}
+    for take in pack.all_takes():
+        collection, path, _ = pack.place(take)
+        with open(sources / collection / path, "rb") as file:
+            hashes[take] = hashlib.file_digest(file, "sha256").hexdigest()
+    sounds = []
+    for sound in pack.sounds:
+        takes = pack.takes(sound)
+        made = {"sound": "mixed", "beat": "played", "part": "played"}[sound["kind"]] if takes else "synthesized"
+        sounds.append({
+            "file": sound["file"] + ".flac", "licence": "CC0-1.0", "about": sound["about"],
+            "made": f"{made} by tools/packs/render.py" + (" from the CC0 recordings below" if takes else ""),
+            "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+            "sources": [{**pack.source(take), "sha256": hashes[take]} for take in takes],
+        })
+    about = "Where each of these sounds came from. All of them are CC0 1.0: in the public domain, free to use in any way, in any song, without credit. Made by tools/packs/render.py in https://github.com/august-byrne/phazite-sounds from recipes.json; see README.txt."
+    text = json.dumps({"about": about, "pack": pack.pack["name"], "version": pack.pack["version"], "date": pack.pack["date"], "sounds": sounds},
+                      ensure_ascii=False, indent=1) + "\n"
+    for folder in folders:
+        (folder / "sources.json").write_text(text, encoding="utf-8", newline="\n")
+
+
+# Everything at once ---------------------------------------------------------------------------------------------------
+
+
+def start_work(folder, sources, out):
+    global renderer, output
+    renderer, output = Renderer(folder, sources), Path(out)
+
+
+def make(number):
+    """Makes one sound, and says how it came out."""
+    sound = renderer.pack.sounds[number]
+    path = output / (sound["file"] + ".flac")
+    made, turned_down = renderer.render(sound)
+    write_sound(path, made)
+    if sound["kind"] == "part":
+        write_midi(path.with_suffix(".mid"), renderer.pack, sound)
+    whole = "loop" in sound or sound["kind"] != "sound"
+    return sound["file"], len(made) / RATE, (audio.loudness if whole else audio.loudest)(made), turned_down
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    parser.add_argument("pack", type=Path)
+    parser.add_argument("sources", type=Path)
+    parser.add_argument("out", type=Path)
+    parser.add_argument("--only", default="", help="make only the sounds with this text in their names")
+    parser.add_argument("--jobs", type=int, default=max(1, (os.cpu_count() or 2) - 1))
+    wanted = parser.parse_args()
+    try:
+        pack = recipes.Pack(wanted.pack)
+    except recipes.Mistake as mistake:
+        sys.exit(str(mistake))
+    out = wanted.out / pack.pack["name"]
+    out.mkdir(parents=True, exist_ok=True)
+    chosen = [n for n, sound in enumerate(pack.sounds) if wanted.only.lower() in sound["file"].lower()]
+    if not chosen:
+        sys.exit(f"No sound has \"{wanted.only}\" in its name")
+    with concurrent.futures.ProcessPoolExecutor(wanted.jobs, initializer=start_work, initargs=(wanted.pack, wanted.sources, out)) as workers:
+        for name, seconds, loud, turned_down in workers.map(make, chosen):
+            print(f"{name:62} {seconds:6.2f} s {loud:6.1f} LUFS" + (f", its peaks turned down by {turned_down:.1f} dB" if turned_down > 0.05 else ""), flush=True)
+    write_sources(pack, wanted.sources, [out, wanted.pack])
+    for name in ("README.txt", "LICENSE.txt"):
+        shutil.copyfile(wanted.pack / name, out / name)
+    made = {out / (sound["file"] + end) for sound in pack.sounds for end in ((".flac", ".mid") if sound["kind"] == "part" else (".flac",))}
+    for left in sorted(path for path in out.rglob("*") if path.suffix in (".flac", ".mid") and path not in made):
+        print(f"No recipe makes {left} any more: delete it.")
+
+
+if __name__ == "__main__":
+    main()
