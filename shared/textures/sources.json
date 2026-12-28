@@ -1,0 +1,2660 @@
+{
+ "about": "Where each of these sounds came from. All of them are CC0 1.0: in the public domain, free to use in any way, in any song, without credit. Made by tools/packs/render.py in https://github.com/august-byrne/phazite-sounds from recipes.json; see README.txt.",
+ "pack": "Phazite Textures",
+ "version": 1,
+ "date": "2026-12-28",
+ "sounds": [
+  {
+   "file": "Textures/Weather/Rain Window.flac",
+   "licence": "CC0-1.0",
+   "about": "rain on a window pane",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Tstorm on glass, from summer 2021",
+     "author": "Greg Schroeder",
+     "url": "https://archive.org/details/summer2021_202202/Tstorm%20on%20glass.WAV",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "11f1d512af75a04300d70fda4039afbbd0a1873cdfddf7c240a19659d2ab4450"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Weather/Rain Light.flac",
+   "licence": "CC0-1.0",
+   "about": "light rain outside",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Light Rain and Thunder.wav, from Light Rain and Thunder.wav",
+     "author": "florianreichelt",
+     "url": "https://archive.org/details/soundica-fs-447809-light-rain-and-thunder-wav/447809__florianreichelt__light-rain-and-thunder.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org, a mirror of https://freesound.org/people/florianreichelt/sounds/447809/: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "04256f577b6cbbb07f4f141b5d8125ca9323947a70c87f5e7403ec3e64839bb4"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Weather/Rain Thunder.flac",
+   "licence": "CC0-1.0",
+   "about": "light rain with a roll of thunder",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Light Rain and Thunder.wav, from Light Rain and Thunder.wav",
+     "author": "florianreichelt",
+     "url": "https://archive.org/details/soundica-fs-447809-light-rain-and-thunder-wav/447809__florianreichelt__light-rain-and-thunder.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org, a mirror of https://freesound.org/people/florianreichelt/sounds/447809/: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "04256f577b6cbbb07f4f141b5d8125ca9323947a70c87f5e7403ec3e64839bb4"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Weather/Rain Windowsill.flac",
+   "licence": "CC0-1.0",
+   "about": "rain on a windowsill",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Rain knocking on the window sill - downpour .wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "crazyadamos",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/427549.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 427549 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "0a29229fd618b17a1d0d73874b38b5f0c1c9b4d96187a21828d4a4cf59e9fad0"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Weather/Rain Tin Roof.flac",
+   "licence": "CC0-1.0",
+   "about": "rain on a tin roof",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "rain_tin_roof.flac, from FSD50K, a collection of Freesound's sounds",
+     "author": "Cheeseness",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/415236.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 415236 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "e606c0f16f9017014de4a9feb5007326c5ce73455a96c8c16703986e343f9c43"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Weather/Rain Car.flac",
+   "licence": "CC0-1.0",
+   "about": "heavy drops on a car, from inside",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Rain from Inside a Car, from FSD50K, a collection of Freesound's sounds",
+     "author": "blewis20",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/369492.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 369492 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6d23420b7b2d8233f356bdd1bee8e27188872ca74506703bf22b37de427d6d3b"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Weather/Rain Car Roof.flac",
+   "licence": "CC0-1.0",
+   "about": "steady rain on a car's roof",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Rain.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "glitterglass",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/420469.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 420469 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "55cb81581105876faf406c97704c05760f47754fdab0d222b5092519825eac07"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Weather/Rain Trees.flac",
+   "licence": "CC0-1.0",
+   "about": "rain among trees",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Rain in Discovery Park Seattle WA USA Nov 2015.ogg, from FSD50K, a collection of Freesound's sounds",
+     "author": "davenatale",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/328995.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 328995 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5a6a5961e24b27d6357984618df6712724526f8a2b24c55911aa15fabe3f65a6"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Weather/Rain Heavy.flac",
+   "licence": "CC0-1.0",
+   "about": "heavy rain",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Heavy rain.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "BonnyOrbit",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/380153.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 380153 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5fda6e5a3f1c0b01f97aa41fff8b5c6e179a6d055856d73b69ae50868f8dc485"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Weather/Hail.flac",
+   "licence": "CC0-1.0",
+   "about": "hail coming down",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Hail on roof, from FSD50K, a collection of Freesound's sounds",
+     "author": "zaem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/232288.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 232288 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "565cfa456269ecd168e6b4ab4ad733d03336ff183dff4b61b2ae32cde80e1eb4"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Weather/Wind Reeds.flac",
+   "licence": "CC0-1.0",
+   "about": "wind in reeds",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "WIND CROSSING REEDS - 2, from FSD50K, a collection of Freesound's sounds",
+     "author": "SamuelGremaud",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/411846.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 411846 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "e575efb73d9d82de47774bc6a82412a1c864427d33f01dab022f817faf9d863d"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Weather/Wind Whistle 1.flac",
+   "licence": "CC0-1.0",
+   "about": "wind whistling past a corner",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "WindWhistle2.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "ciaranm758",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/422865.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 422865 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "462570f620c9cd41f2d9f9712ab2ad4caeed47f3dc985a744296993a9c87e936"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Weather/Wind Whistle 2.flac",
+   "licence": "CC0-1.0",
+   "about": "wind whistling in gusts",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "WindWhistleReverb2.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "ciaranm758",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/422863.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 422863 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "eeed236cbca5239fd5460d8217f083e55d0ac7cddf3a56da133f2542d09b547d"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Weather/Snowstorm.flac",
+   "licence": "CC0-1.0",
+   "about": "a snowstorm howling round a house",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Tormenta de nieve.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "josecruz98",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/393003.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 393003 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "355ddebe7e7f814a13cd18276763f9d2e4f1ba33184389ea841a559253d0bb38"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Weather/Thunder Near.flac",
+   "licence": "CC0-1.0",
+   "about": "a clap of thunder, rolling away",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Thunder 1, from FSD50K, a collection of Freesound's sounds",
+     "author": "Yoyodaman234",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/253953.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 253953 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "c9eb55cfd29fd4f998aefa805c7c24e1851e8f7864ecf76181210724a26cc442"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Weather/Thunder Long.flac",
+   "licence": "CC0-1.0",
+   "about": "a long roll of thunder overhead",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "BIG THUNDER recorded in stereo with rain fall and lightning, from FSD50K, a collection of Freesound's sounds",
+     "author": "rcroller",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/424136.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 424136 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "c155ea2dc4faddc02123bac7a0159fc5eac7a57e53b64203c8cb2113f16e997c"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Weather/Thunder Low.flac",
+   "licence": "CC0-1.0",
+   "about": "low thunder",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Thunderclap on the mountain of the High Atlas in Morocco, from FSD50K, a collection of Freesound's sounds",
+     "author": "felix.blume",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/155147.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 155147 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5452ad1a69e851f887afbb7a4a0ec662c4d9762791b8f464937fc949ee72f000"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Weather/Thunder Far.flac",
+   "licence": "CC0-1.0",
+   "about": "thunder far away",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Distant Thunder.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "sarson",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/195522.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 195522 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "66447adc31547dac790aeb191f17577741ac0346a8c10bea43f0629235ce4541"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Water/Waves Shore.flac",
+   "licence": "CC0-1.0",
+   "about": "waves breaking on a shore",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Waves daewangam, from summer 2021",
+     "author": "Greg Schroeder",
+     "url": "https://archive.org/details/summer2021_202202/Waves%20daewangam.WAV",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "54463a7fdcddc765eaae64b170a00f1a8d7fc00d7ac47d5c69a6b499185dd13a"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Water/Waves Small.flac",
+   "licence": "CC0-1.0",
+   "about": "small waves on a beach",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "sea 03.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "hmilleo",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/425072.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 425072 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "16eafc71a77eec8b8050665217d062ed3bfdd24be314dbdbc5cb60a3456397d7"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Water/Waves Rocks.flac",
+   "licence": "CC0-1.0",
+   "about": "waves on a rocky shore",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Wind-sea 03-091007.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "ra_gun",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/82270.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 82270 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "0be63586138caf41da27d5a42a5e68a54fe454657d34d57a83d2e857211da11b"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Water/River.flac",
+   "licence": "CC0-1.0",
+   "about": "a river",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "RIVER, from FSD50K, a collection of Freesound's sounds",
+     "author": "SamuelGremaud",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/411844.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 411844 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "27ca9d9c6bac5502cad427baff55691fdc6ac357a5eab284d896ed79a844cb4c"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Water/Stream.flac",
+   "licence": "CC0-1.0",
+   "about": "a stream, close",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "water_forest_stream_03_l.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "teadrinker",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/403048.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 403048 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1625f5fc2f90068775a8358299e12d83fc1b8705323ec5c7c55fae6480024e79"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Water/Waterfall.flac",
+   "licence": "CC0-1.0",
+   "about": "a waterfall, with frogs",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Serpentine - Burble and Frogs.WAV, from FSD50K, a collection of Freesound's sounds",
+     "author": "samarobryn",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/399797.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 399797 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "9592177f44900b840ac6147c67c09dfbb66a9f858221b4e212522e7886c12613"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Water/Cave Trickle.flac",
+   "licence": "CC0-1.0",
+   "about": "water trickling in a cave",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Creak trickling into tiny forest cave (loopable), from FSD50K, a collection of Freesound's sounds",
+     "author": "Mjeno",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/405137.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 405137 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "96a2c8827d7a6bd2d1ba93f1862e1636a38f008f6bf015d3527129bfcd4c7882"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Water/Cave Drips.flac",
+   "licence": "CC0-1.0",
+   "about": "water dripping in a cave",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Ambience INT water drip dropping cave grotto spooky (quinta da regaleira portugal).flac, from FSD50K, a collection of Freesound's sounds",
+     "author": "corkob",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/392668.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 392668 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "92b5199f90b0df8d9c9efde814f271f10deb6785169b8ba997a0dd2d9c8d7de5"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Water/Tap Drips.flac",
+   "licence": "CC0-1.0",
+   "about": "a kitchen tap that drips",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Kitchen sink - dripping faucet.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "jodybruchon",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/433887.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 433887 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "7f2b4761e584c15cd66498ba06eccd26c47cb32be49fdcd18644eb3d064f8dd1"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Water/Bubbles.flac",
+   "licence": "CC0-1.0",
+   "about": "blowing bubbles through a straw",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Bubbling, from FSD50K, a collection of Freesound's sounds",
+     "author": "Infernus2",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/423959.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 423959 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "ff7b0745db5bd5729ae6d6f5ef036fff3c77f75af5f8592e9abc9e793c9c2503"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Water/Running Water.flac",
+   "licence": "CC0-1.0",
+   "about": "water running and splashing",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "190814_001, from Summer Vacation 2019 Field Recordings",
+     "author": "Greg Schroeder",
+     "url": "https://archive.org/details/190816017/190814_001.WAV",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "7ee2b304adc6070a167ceb2bbd1a1350fcdb233546309bd2c914f23b18f7dbb4"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Nature/Birds Town.flac",
+   "licence": "CC0-1.0",
+   "about": "birds in a town in the morning",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "190625_003, from June and July 2019 Field Recordings",
+     "author": "Greg Schroeder",
+     "url": "https://archive.org/details/190617001/190625_003.WAV",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "cca9a17bcb3d8027869681e90cb64880d0d6e54d8a8544c748512223a66fc57b"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Nature/Birds Forest.flac",
+   "licence": "CC0-1.0",
+   "about": "birds in a forest",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Forest Birds singing, from FSD50K, a collection of Freesound's sounds",
+     "author": "Maxyspb",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/427085.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 427085 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "f5af9f1df7ff5331d26dfd2b5c1f884c142f7569bd4c65d08458d5eba7d700ef"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Nature/Birds Dawn.flac",
+   "licence": "CC0-1.0",
+   "about": "birds at dawn, one of them close",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "ForestBirdsBeesKustaviErkkiT.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "ekiekitabaang",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/56779.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 56779 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "de96976277ee80d9dbab056fca0cc4a8df519ca3ddab2a049ba3a1f421d4a5ef"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Nature/Rainforest.flac",
+   "licence": "CC0-1.0",
+   "about": "a rainforest by day, full of singing cicadas",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Bako National Park, Borneo Island, Rain Forest Ambience, from Bako National Park, Borneo Island, Rain Forest Ambience",
+     "author": "gladkiy",
+     "url": "https://archive.org/details/soundica-fs-333225-bako-national-park-borneo-island-rain-fo/333225__gladkiy__bako-national-park-borneo-island-rain-forest-ambience-daytime-01102013-roland-r-26-omni-mics.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org, a mirror of https://freesound.org/people/gladkiy/sounds/333225/: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "4e607ac131fa46d9d415c1366ccb2fb9397cbea6cc214f16402a14ac4965b89f"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Nature/Night Insects.flac",
+   "licence": "CC0-1.0",
+   "about": "insects on a warm night in a city",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Lagos at night.WAV, from Lagos at night.WAV",
+     "author": "jilla2021",
+     "url": "https://archive.org/details/soundica-fs-632261-lagos-at-night-wav/632261__jilla2021__lagos-at-night.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org, a mirror of https://freesound.org/people/jilla2021/sounds/632261/: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "3427c858c420e1e3f04a0eba5a98bd42aa73bee30ef6ab9b2c9cea31653a210e"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Nature/Crickets.flac",
+   "licence": "CC0-1.0",
+   "about": "a choir of crickets",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Crickets.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "michaeljblake",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/220281.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 220281 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "311d6a237af4e9c6020855d652636f5bb12e1c7db996eaf4cc85e3d3e744a453"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Nature/Cicada.flac",
+   "licence": "CC0-1.0",
+   "about": "a cicada",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Cicada 1 euroblues.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "euroblues",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/20062.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 20062 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "7c621df34a06c3e9ab4c565c631848e4bfd207e4929cc712847a067b93a13e0f"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Nature/Frogs.flac",
+   "licence": "CC0-1.0",
+   "about": "frogs calling",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Frogs, from FSD50K, a collection of Freesound's sounds",
+     "author": "lepolainyann",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/149092.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 149092 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "038b0e5cb49b3a3d9ae27daaf68d4e5120de669d5d2017230a5ffd9bf8f5cce9"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Nature/Gulls.flac",
+   "licence": "CC0-1.0",
+   "about": "gulls",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "GullsChatter.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "LouisDirector",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/331685.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 331685 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "c2ddee2ebf3fa880886ccac27f8245e91cce0edcb0567387d7e6e178ef72ac62"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Nature/Campfire.flac",
+   "licence": "CC0-1.0",
+   "about": "a campfire crackling",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Fire_Wood_Crackle_Dry.WAV, from FSD50K, a collection of Freesound's sounds",
+     "author": "29chaza",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/418274.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 418274 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "817486a25abf2436929805e6b7b6c04020bb24a896019b20f458edc82332417b"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Nature/Fireplace.flac",
+   "licence": "CC0-1.0",
+   "about": "a fire in a fireplace",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Fireplace.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "jovanovich",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/394754.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 394754 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "4a37c410c5dbe23c56048742194957b2df0ecf4273b6b59539a25d5de9a102ec"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Places/Street.flac",
+   "licence": "CC0-1.0",
+   "about": "a quiet street, and one car",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "190618_003, from June and July 2019 Field Recordings",
+     "author": "Greg Schroeder",
+     "url": "https://archive.org/details/190617001/190618_003.WAV",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "d869573ef59ac9e36b5c9e543c37bf49d4adff79e4f3d6c5cb1189253edb6936"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Places/Motorway.flac",
+   "licence": "CC0-1.0",
+   "about": "cars on a motorway",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "HWY-I90.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "davenatale",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/184609.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 184609 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1d60d22f30acf61d5b98002f9ae0aad3f6ae1261e12a95ee7b4dbd683e506e36"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Places/Subway Tunnel.flac",
+   "licence": "CC0-1.0",
+   "about": "inside a subway train in a tunnel",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "190624_001, from June and July 2019 Field Recordings",
+     "author": "Greg Schroeder",
+     "url": "https://archive.org/details/190617001/190624_001.WAV",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "7c238bf5cde5fc64ca098e6fc60f68b6afefa5e56efc1d404954f3353b651ca3"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Places/Train Passing.flac",
+   "licence": "CC0-1.0",
+   "about": "a goods train passing",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "190715_009, from Summer 2019 July and Early August",
+     "author": "Greg Schroeder",
+     "url": "https://archive.org/details/190719005/190715_009.WAV",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "32441d8dd8ddd44a9782739756d8cb85450fdf594494d74f1560639c6810b147"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Places/Old Train.flac",
+   "licence": "CC0-1.0",
+   "about": "inside an old train",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "suburban train 3.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Fedor_Ogon",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/432372.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 432372 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "34c3d83c908976cd398a2dd2818da4fe208687771b361268c75b960ec0b25e88"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Places/Plane Cabin.flac",
+   "licence": "CC0-1.0",
+   "about": "inside a plane in flight",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "190703_001, from June and July 2019 Field Recordings",
+     "author": "Greg Schroeder",
+     "url": "https://archive.org/details/190617001/190703_001.WAV",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "7d76bdc7fd1db593c2a0eec1df5ec70a950648d271e876ea96659ac0244c7685"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Places/Harbor Boats.flac",
+   "licence": "CC0-1.0",
+   "about": "boats creaking at a dock",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "boat_on_the_dock.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "suonidigenova",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/55041.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 55041 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "0897823b90a7ada241ad72866b9de09b361a712bed117567a9191d09fc583611"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Places/Room Murmur.flac",
+   "licence": "CC0-1.0",
+   "about": "a room full of people talking: three stretches of a recording at once, so that no word can be followed",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Indoor adult murmur, large group.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "SpliceSound",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/260123.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 260123 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "85fb87c1b30e00f21343c0bc37fa7efc91b130514394369c4057923384450f38"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Machines/Quiet Room.flac",
+   "licence": "CC0-1.0",
+   "about": "a quiet room with an air conditioner",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "190710_002, from Summer 2019 July and Early August",
+     "author": "Greg Schroeder",
+     "url": "https://archive.org/details/190719005/190710_002.WAV",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "b4455229c77aecd3ed4027c79b5a8097b9cd3e4b34c2340911914cef8376ab44"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Machines/Air Conditioner.flac",
+   "licence": "CC0-1.0",
+   "about": "an air conditioner",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "200115_003, from winter 2019/2020 pt 4",
+     "author": "Greg Schroeder",
+     "url": "https://archive.org/details/winter20192020pt4/200115_003.WAV",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "73a7be343d6a006fa383c7ca6dd01ff4659242a12c8e3fd0138cc9f55d399de8"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Machines/Old Fridge.flac",
+   "licence": "CC0-1.0",
+   "about": "an old fridge humming",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Retro Fridge, from FSD50K, a collection of Freesound's sounds",
+     "author": "Snake16547",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/433998.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 433998 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "4a45d6ee1178897872b352580d695eb0b755eedaacea5377fd84a0db5c47f2c8"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Machines/Wall Clock.flac",
+   "licence": "CC0-1.0",
+   "about": "a wall clock ticking",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Old clock ticking, from FSD50K, a collection of Freesound's sounds",
+     "author": "giddster",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/414469.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 414469 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "24eb0ed1676552e47eb5bb12bf95dec097a4698ae10d4efb224508e48949756e"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Machines/Desk Clock.flac",
+   "licence": "CC0-1.0",
+   "about": "a desk clock that ticks once a second",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Clock ticking.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "ZoeVixen",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/417593.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 417593 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "70f23a3eacc0e5c4f58555ff4a217c685fe39981f3b9851f603a7b654d01f45c"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Machines/Washing Machine.flac",
+   "licence": "CC0-1.0",
+   "about": "a washing machine turning",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Washing machine, from FSD50K, a collection of Freesound's sounds",
+     "author": "michorvath",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386889.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386889 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "3419a6d79c78f3a126f21a06c8622429f2e0c3e0f0846ad0fb7932ba213fa8a2"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Machines/Typing.flac",
+   "licence": "CC0-1.0",
+   "about": "someone typing on a computer",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "TypingOnKeyboard.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "singingmonk02",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/388512.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 388512 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "3b3d25451c362476637530e23d7b8eecc13170508eda481edaf173c99bdb09e8"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Machines/Super 8 Camera.flac",
+   "licence": "CC0-1.0",
+   "about": "a Super 8 film camera running",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Canon 8-2 Super 8 Camera, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterammac",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/244688.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 244688 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "d7dee6de7088a95fa6fea04a35298b3a57830eec5c41762fdc0f7683070d23a8"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Machines/Bicycle Wheel.flac",
+   "licence": "CC0-1.0",
+   "about": "a bicycle's wheel ticking as it turns",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Bike wheel, coasting, varying speed.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "SpliceSound",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/218298.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 218298 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "bac370af92fb9b31eba80a79de10cdb038928ae7e175ac38ebaee7d59de2e326"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Machines/Bicycle Chain.flac",
+   "licence": "CC0-1.0",
+   "about": "a bicycle's chain turned faster and faster",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "BIKE CHAIN - 1, from FSD50K, a collection of Freesound's sounds",
+     "author": "SamuelGremaud",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/426731.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 426731 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "fa40df5de0d0806d0d47e62ef204317eb790a3b79022dca614ffdecd7f76cd2e"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Machines/Modem.flac",
+   "licence": "CC0-1.0",
+   "about": "an old modem calling: the handshake",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "modem_dial.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "0ktober",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/188828.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 188828 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "cd84f1b8ec85a0d7e4609be1e86e45e4bb329d7966f4e13b8ce48e57583d91a3"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Machines/Phone Interference.flac",
+   "licence": "CC0-1.0",
+   "about": "a mobile phone heard through a loudspeaker",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Cell Phone Interference Noise 2.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "RutgerMuller",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/50700.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 50700 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "9add78486339937f7a6f0f68ab1637a12167612a67b6feff9ee75d119b3f75ce"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Machines/Typewriter.flac",
+   "licence": "CC0-1.0",
+   "about": "a line typed on a typewriter",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Typewriter keys_fast_near_mono.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "_stubb",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/406242.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 406242 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "d95330aea03f8b0dc66ee8932b9615f9761429bb5e6cb54eb11b55d185d42fec"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Concrete 1.flac",
+   "licence": "CC0-1.0",
+   "about": "a step on concrete",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "concrete footstep 1, from FSD50K, a collection of Freesound's sounds",
+     "author": "Yoyodaman234",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/166509.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 166509 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "9fa9a274ab7e32437aa08709854b3835af69ff95be7ecf6bbf3a9061f583693d"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Concrete 2.flac",
+   "licence": "CC0-1.0",
+   "about": "a step on concrete",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Step 5.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "carrigsound",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/32642.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 32642 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "10f8d016222ccf1a11516153e21d40fe3a7e371eece7d77c54e245cdd17d7a1d"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Wood 1.flac",
+   "licence": "CC0-1.0",
+   "about": "a boot on a wooden floor",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "WoodType_1_Footstep_LeatherBoot.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "monte32",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/405112.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 405112 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "fb34aed99069c23dd38c715dead801844e0fd27bd5150434d1036c5879965e38"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Wood 2.flac",
+   "licence": "CC0-1.0",
+   "about": "a boot on a wooden floor",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "WoodType_1_Footstep_LeatherBoot.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "monte32",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/405112.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 405112 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "fb34aed99069c23dd38c715dead801844e0fd27bd5150434d1036c5879965e38"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Sneaker 1.flac",
+   "licence": "CC0-1.0",
+   "about": "a sneaker on a wooden floor",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "WoodType_1_Footstep_Sneakers.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "monte32",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/405114.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 405114 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6ea23da5381a5ce0a6748cbb085b70321f2402b089a4253eed8c5d4073db1d33"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Sneaker 2.flac",
+   "licence": "CC0-1.0",
+   "about": "a sneaker on a wooden floor",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "WoodType_1_Footstep_Sneakers.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "monte32",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/405114.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 405114 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6ea23da5381a5ce0a6748cbb085b70321f2402b089a4253eed8c5d4073db1d33"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Floorboard.flac",
+   "licence": "CC0-1.0",
+   "about": "a step on a creaky floorboard",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Creak_floorboard 01.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Adam_N",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/164494.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 164494 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5051bf6a5a6497f3c6d94ca7ebaeafcfe710a32ff0a0539832c3412c1712b1bd"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Gravel 1.flac",
+   "licence": "CC0-1.0",
+   "about": "a step on gravel",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "SFX_Steps_Gravel_Run.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "GiocoSound",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/401346.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 401346 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1acb1da3f75b4ed883d4cc90dd70ce88678e4a83106ba1e0d527e160987fceaf"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Gravel 2.flac",
+   "licence": "CC0-1.0",
+   "about": "a step on gravel",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "SFX_Steps_Gravel_Run.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "GiocoSound",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/401346.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 401346 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1acb1da3f75b4ed883d4cc90dd70ce88678e4a83106ba1e0d527e160987fceaf"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Snow 1.flac",
+   "licence": "CC0-1.0",
+   "about": "a step on snow",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Walking on Snow, from FSD50K, a collection of Freesound's sounds",
+     "author": "mamos2",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/262699.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 262699 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "4d2ecfb8e6c64aae0c12d5295709bdf9f4222aecd4d03ecf2700972854b0dcb0"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Snow 2.flac",
+   "licence": "CC0-1.0",
+   "about": "a step on snow",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Walking on Snow, from FSD50K, a collection of Freesound's sounds",
+     "author": "mamos2",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/262699.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 262699 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "4d2ecfb8e6c64aae0c12d5295709bdf9f4222aecd4d03ecf2700972854b0dcb0"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Leaves 1.flac",
+   "licence": "CC0-1.0",
+   "about": "a step in dry leaves",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Walking through leaves, from FSD50K, a collection of Freesound's sounds",
+     "author": "markbolden",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/421791.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 421791 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "e6fd27105871a8d4fabe126ddcab5d4fac6c9ccc544bf8bb874938759ae53a09"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Leaves 2.flac",
+   "licence": "CC0-1.0",
+   "about": "a step in dry leaves",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Walking through leaves, from FSD50K, a collection of Freesound's sounds",
+     "author": "markbolden",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/421791.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 421791 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "e6fd27105871a8d4fabe126ddcab5d4fac6c9ccc544bf8bb874938759ae53a09"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Grass 1.flac",
+   "licence": "CC0-1.0",
+   "about": "a step in wet grass",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "footstepswetgrass.WAV, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/48248.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 48248 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "cb2ed4af176a85fc8a2203219de72604cc09b561025926f334656d2b68287dc6"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Grass 2.flac",
+   "licence": "CC0-1.0",
+   "about": "a step in wet grass",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "footstepswetgrass.WAV, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/48248.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 48248 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "cb2ed4af176a85fc8a2203219de72604cc09b561025926f334656d2b68287dc6"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Metal 1.flac",
+   "licence": "CC0-1.0",
+   "about": "a step on metal",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Footstep_Metal_1.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "GiocoSound",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/421134.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 421134 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "9eedbc70951e7d2f18e19823764a26c72606649348db374c909c83487d4c11e2"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Metal 2.flac",
+   "licence": "CC0-1.0",
+   "about": "a step on metal",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Footstep_Metal_Crouch_1.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "GiocoSound",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/421147.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 421147 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "27cfc502aef768e113eaebac2a61db92dc0872d7c96dc5c23536dda7c4ca9593"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Ice 1.flac",
+   "licence": "CC0-1.0",
+   "about": "a boot on ice",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "footsteps - ice 01.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Anthousai",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/405634.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 405634 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "f8d88ae53d6f92513d05a42a1152ade3630d4ae3ea144d7b68016a20623956e1"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Steps/Footstep Ice 2.flac",
+   "licence": "CC0-1.0",
+   "about": "a boot on ice",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "footsteps - ice 02.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Anthousai",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/405633.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 405633 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "9baf833a568d0f02cf33c79947b155efea24f6fccded5d893c6e09ac3e5c5002"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Door Close 1.flac",
+   "licence": "CC0-1.0",
+   "about": "a door closing",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "DOOR CLOSING - 1, from FSD50K, a collection of Freesound's sounds",
+     "author": "SamuelGremaud",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/426734.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 426734 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "bbfbb4f789c3663416fb520d0ce6e6f48cc53f123ea0c3305b31c8e07c26d8fc"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Door Close 2.flac",
+   "licence": "CC0-1.0",
+   "about": "the front door of a flat closing",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Door int close.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Adam_N",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/324504.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 324504 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "ba20bcb27b58b96dd4996de12491768552cea083ff937a8067c55d0f9b13d188"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Door Slam.flac",
+   "licence": "CC0-1.0",
+   "about": "a door slammed",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Door Slam, from FSD50K, a collection of Freesound's sounds",
+     "author": "Timmeh515",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/413274.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 413274 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "de92e8d5a77888219b1826c4d11dfa58383a4a13c217cd5fc6879dc37dd36ae2"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Metal Door Slam.flac",
+   "licence": "CC0-1.0",
+   "about": "a big metal door closing in a hall",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "door metal big heavy close kinda slam thud echo offmic.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "kyles",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/406197.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 406197 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "fc5189b8520575514e9c5ef647fe38774b10250b05dfb34db9301dff33ecd8dd"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Shed Door.flac",
+   "licence": "CC0-1.0",
+   "about": "the door of a metal shed closing",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Metal Shed Door Close 1, from FSD50K, a collection of Freesound's sounds",
+     "author": "Yoyodaman234",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/334683.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 334683 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "210e90fadcc8c987a3463ef86fe9e0926ebed2e707102ded64862f327d6b3474"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Door Latch.flac",
+   "licence": "CC0-1.0",
+   "about": "an old door's latch",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "door_close.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "j1987",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/335754.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 335754 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "12304f58cf3dfa6eb493a80118e97aadd024ecd9ddfb6982205a1e99f6ca54c8"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Car Door Open.flac",
+   "licence": "CC0-1.0",
+   "about": "a car's door opening",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Car Door Open and Close 01.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "DCPoke",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/387983.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 387983 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "cb3d31b4d5e66e8343a80ab6cebb6d4199f248fd141488cd69431a79ca3d50cf"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Car Door Close.flac",
+   "licence": "CC0-1.0",
+   "about": "a car's door closing",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Car Door Opening and Closing 03.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "DCPoke",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/387981.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 387981 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "d1d5ffbe59f133ab8afed9eac6eb3e33c934ef7ccef1f884d023061b3ff96ad5"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Door Creak Long.flac",
+   "licence": "CC0-1.0",
+   "about": "a big wooden door creaking open",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Big door creak.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "jemburyturner",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/273466.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 273466 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "f773e9bca6c793ffc0de576c7f89f49d110b314c001b3eb74f892b7af311f53f"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Door Creak Short.flac",
+   "licence": "CC0-1.0",
+   "about": "a squeaky wooden door",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Big door creak.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "jemburyturner",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/273466.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 273466 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "f773e9bca6c793ffc0de576c7f89f49d110b314c001b3eb74f892b7af311f53f"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Door Creak Old.flac",
+   "licence": "CC0-1.0",
+   "about": "an old wooden door opening",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "opening squeaky wooden door.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "CastIronCarousel",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/216881.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 216881 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "a9bbb03820ed5d1da7477dce796158ac18531dcd2bcebbf4b8bea034b85b00c9"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Door Knock.flac",
+   "licence": "CC0-1.0",
+   "about": "someone knocking at a door",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "DOOR KNOCKING, from FSD50K, a collection of Freesound's sounds",
+     "author": "SamuelGremaud",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/426736.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 426736 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "f0ac98a1d7aa9baef26eea25f115344156b21e1ea174aed4b4fa4924a931083d"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Wood Knock.flac",
+   "licence": "CC0-1.0",
+   "about": "knocking on wood",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Wood_Knocks_2.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "RutgerMuller",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/103999.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 103999 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "ad3a86b2ea350d15a074e7331f3bd03c1888bce847d1090df5e979e017225f99"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Key in Lock.flac",
+   "licence": "CC0-1.0",
+   "about": "a key turned in a wooden door's lock",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Wooden Door opening and closing with key, from FSD50K, a collection of Freesound's sounds",
+     "author": "kd_jack",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/261465.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 261465 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5550991c6223aa60b4b4d02c3ed7bf8520dffb9eba6a77749ad857485b60e39f"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Lock Rattle.flac",
+   "licence": "CC0-1.0",
+   "about": "an old lock rattling",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Lock rattle 1.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Adam_N",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/164649.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 164649 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "e3455fd963e7469c8529abeef83b94bb67cc4d1260b8a73b0891946b8c728d70"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Drawer Open.flac",
+   "licence": "CC0-1.0",
+   "about": "a wooden drawer opening",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Drawer Open and Close, from FSD50K, a collection of Freesound's sounds",
+     "author": "Timmeh515",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/413284.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 413284 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1553dd8b643d6bffbffd024bae82da3d7fba44b80156941b672cc5dc754f11b4"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Drawer Close.flac",
+   "licence": "CC0-1.0",
+   "about": "a wooden drawer closing",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Drawer Open and Close, from FSD50K, a collection of Freesound's sounds",
+     "author": "Timmeh515",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/413284.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 413284 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1553dd8b643d6bffbffd024bae82da3d7fba44b80156941b672cc5dc754f11b4"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Cabinet Slam.flac",
+   "licence": "CC0-1.0",
+   "about": "a cabinet's door slammed",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Cabinet Door Hard Slam Resonant.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "djtiii",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/218821.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 218821 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "713cb39695088b9a2345c5b3ca66e1857f0296852473ce680c35cd0431c73634"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Lift Door.flac",
+   "licence": "CC0-1.0",
+   "about": "a lift's door opening",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "elevator door open 2a, from FSD50K, a collection of Freesound's sounds",
+     "author": "Yoyodaman234",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/257908.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 257908 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "b721af852b4efbf65b996955fc86242947955220aac39060dcebeb5ce0f8429e"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Doors/Iron Gate.flac",
+   "licence": "CC0-1.0",
+   "about": "a cemetery's iron gate closing",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "cemeterygate16.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "celadon_noise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/399449.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 399449 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "77704a87b6905bfe60a8b78f31c873a5cccb078f3da06d13b6fdccd8b5a5af1a"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Desk/Paper Tear 1.flac",
+   "licence": "CC0-1.0",
+   "about": "a sheet of paper torn",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Papertear32.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "sirplus",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/416495.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 416495 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "55bcd1cdcd86949a3fbf7bd4f196ea342056f2b91edce1a1b2cad40993c0a820"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Desk/Paper Tear 2.flac",
+   "licence": "CC0-1.0",
+   "about": "a sheet of paper torn",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "tear3.bi.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "yotamorimoto",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/397449.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 397449 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "91208855c670aca6d7c551c74666b69924e187caef4c4cfdd1b413ba4bb42db8"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Desk/Paper Crumple.flac",
+   "licence": "CC0-1.0",
+   "about": "a sheet of paper crumpled",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "paper - crumple 02.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Anthousai",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/398897.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 398897 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6a3718a4796549813253f995044e6848b23d12695683424f72a2026e46c19098"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Desk/Newspaper.flac",
+   "licence": "CC0-1.0",
+   "about": "a newspaper opened",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "newspaper_open_point.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "rambler52",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/332112.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 332112 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1baec1c310b23ae74cac5f4c80a5a96ce3254c2b811044e537f29430fe349df3"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Desk/Pencil.flac",
+   "licence": "CC0-1.0",
+   "about": "a line drawn with a pencil",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Pencil Drawing on Paper - Closer Aspect, from FSD50K, a collection of Freesound's sounds",
+     "author": "rylandbrooks",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/387927.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 387927 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "aa428955cf045cc3a3962aac8431143d7c4afb6b004597067d05889fb0b583f8"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Desk/Scissors.flac",
+   "licence": "CC0-1.0",
+   "about": "scissors cutting paper",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "scissors_cut_2.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "StarTowerStudio",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/426819.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 426819 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "bab2587bf53d970b8fcd3c1427374be7f9ec1e75fafd1500054dcc63cd76ef12"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Desk/Tape Pull.flac",
+   "licence": "CC0-1.0",
+   "about": "masking tape pulled off its roll",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "masking tape_pull and tear_long.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "ekfink",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/235502.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 235502 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "a483e8ff57b53d461bd13a880438a5fee9b71a6ce2287f9105da56317069b907"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Desk/Typewriter Key 1.flac",
+   "licence": "CC0-1.0",
+   "about": "a key of an old typewriter",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Typewriter Button SLIDE 2A.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "mincedbeats",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/433598.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 433598 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "353d86e04d5a25243755bc698c35198ced8607261dbc66fc027da20fc3396452"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Desk/Typewriter Key 2.flac",
+   "licence": "CC0-1.0",
+   "about": "a key of an old typewriter",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Typewriter Button SLIDE 2B.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "mincedbeats",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/433597.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 433597 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "2e430ab13a3316e5986c912a2bb9abb5b817369d6023dc5a5a7e11330dfc7bbc"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Desk/Typewriter Ding.flac",
+   "licence": "CC0-1.0",
+   "about": "a typewriter's bell, at the end of a line",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Typewriter ding_near_mono.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "_stubb",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/406243.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 406243 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "9da0e3315b95e43a7396a89133f75f9ad788d2bcdd51ff1c434fc9ed5d454c06"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Desk/Keyboard.flac",
+   "licence": "CC0-1.0",
+   "about": "a few keys of a mechanical keyboard",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Mechanical Keyboard, from FSD50K, a collection of Freesound's sounds",
+     "author": "greenvwbeetle",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/423648.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 423648 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "a44a9003dbdcddce0d208a11314c547b39aa7eab521c51162a6fb79314e02dc3"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Desk/Camera Shutter 1.flac",
+   "licence": "CC0-1.0",
+   "about": "an old camera's shutter",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Werra.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "hmilleo",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/409093.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 409093 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "2d55c87a81dc6f75f977a46ef14660372478c9f80b0dbefbbc17ea12b2226573"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Desk/Camera Shutter 2.flac",
+   "licence": "CC0-1.0",
+   "about": "a digital camera's shutter",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Nikon D800 single shot a.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "hmilleo",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/404846.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 404846 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "22b94732c59c68eb7de1bba5395af6684716a2e44b8ec0fb1b8ef4df94e66255"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Desk/Camera Winding.flac",
+   "licence": "CC0-1.0",
+   "about": "an old camera being wound",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Rolleiflex 02a.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "hmilleo",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/404845.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 404845 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "65113df0ebc17edc7483b810d54ee0d1a1e9bc25ebbc8d0aed49826b0fb6dc32"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Desk/Light Switch.flac",
+   "licence": "CC0-1.0",
+   "about": "a light switch",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "pressing a light toggle switch, from FSD50K, a collection of Freesound's sounds",
+     "author": "hintringer",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/249931.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 249931 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "ad3ba6df75bcc0ac939df86f46fe8b9216e8377c9b6a9e617c94236f56e53cbf"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Desk/Click.flac",
+   "licence": "CC0-1.0",
+   "about": "a short click",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Click, from FSD50K, a collection of Freesound's sounds",
+     "author": "michorvath",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/414763.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 414763 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "833ab5968fe3b80339e2579430202e6fbfe510737d7376204e36efc60ba05673"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Kitchen/Glass Shatter.flac",
+   "licence": "CC0-1.0",
+   "about": "a glass shattering",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "glass-shattering-hit_01.ogg, from FSD50K, a collection of Freesound's sounds",
+     "author": "C_Rogers",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/203368.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 203368 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "99cc9bd81970e0ea6417cd45c5c4f38c0a1371d7cdbc8b509fb2906ef9896ca6"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Kitchen/Bottle Smash 1.flac",
+   "licence": "CC0-1.0",
+   "about": "a bottle smashed on a rock",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Bottle Smash, from FSD50K, a collection of Freesound's sounds",
+     "author": "Roxis_Boy",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/401619.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 401619 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "4e28b25bed7635b39bcad3f729ac76c304accfb0fd28787313576a44356f15ab"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Kitchen/Bottle Smash 2.flac",
+   "licence": "CC0-1.0",
+   "about": "a bottle smashed on a rock",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Bottle Smash, from FSD50K, a collection of Freesound's sounds",
+     "author": "Roxis_Boy",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/401619.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 401619 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "4e28b25bed7635b39bcad3f729ac76c304accfb0fd28787313576a44356f15ab"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Kitchen/Can Crush.flac",
+   "licence": "CC0-1.0",
+   "about": "a can crushed in a hand",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "soda - can - crunch 02.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Anthousai",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/398983.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 398983 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "f674eabba586c9f5453fd77a00fe715f75cd5f88115a867b7dd5bdd3ad509ece"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Kitchen/Foil.flac",
+   "licence": "CC0-1.0",
+   "about": "tinfoil crinkling",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "tinfoil 04.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Anthousai",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/337520.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 337520 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "3a3f96d506e1c4b2308d6b3da445fba5870972025162d9cffea3ec219b406abd"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Kitchen/Cork Pop.flac",
+   "licence": "CC0-1.0",
+   "about": "a cork pulled out of a bottle",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Cork pop.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "mfearnley",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/434143.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 434143 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "db60b2e4a2608be480184613a0e589e9df11f1b338dc68a12f8ad121c37e787a"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Kitchen/Soda Open.flac",
+   "licence": "CC0-1.0",
+   "about": "a bottle of soda opened",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Steam.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "SukritSen",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/398077.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 398077 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "4f5e63cdc9e9e5b92d21ec8510d1651359d4c6447872a34a0cc32c2dbaa428a1"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Kitchen/Ice Glass.flac",
+   "licence": "CC0-1.0",
+   "about": "ice shaken in a glass",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "water - ice - glass cup - shaking ice (low cut at 196hz) 02.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Anthousai",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/406250.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 406250 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "80239a1c4334a85e66ac86a8a04d6b81e01989daeaa62613ad012c81d15a2234"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Kitchen/Pouring.flac",
+   "licence": "CC0-1.0",
+   "about": "a drink poured into a glass",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Liquid Pouring No Ice.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "ericlichtenberg",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/432350.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 432350 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "98d998e12ef1821fa33a5c1fa0e42589a85ceba9d38643c075cbe8fe805278e9"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Kitchen/Fork Down.flac",
+   "licence": "CC0-1.0",
+   "about": "a fork put down",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "put_down_a_fork.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "14FPanskaKremenakova_Marie",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/418520.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 418520 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "05ccc5a85749b0511e70a7965f8643b7e7cc395589e87aaa1876db672bb5f773"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Kitchen/Plate Down.flac",
+   "licence": "CC0-1.0",
+   "about": "a plate put down",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "put_down_a_plate.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "14FPanskaKremenakova_Marie",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/418523.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 418523 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "8adfeb648d20d40abd698244c6bd3bc7e2f9d68cf18ca908a368ab1d127c3448"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Kitchen/Bowl Spin.flac",
+   "licence": "CC0-1.0",
+   "about": "a metal bowl spinning on a table",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "metal bowl - spinning - upside down 04.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Anthousai",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/405761.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 405761 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "44f4bda4372ac6a096be213ed38ea0878fbf4f32d553e93f95b0f002b1dc22b4"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Kitchen/Knife Draw.flac",
+   "licence": "CC0-1.0",
+   "about": "a knife drawn from its block",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Metal sound 9 (knife unsheathed), from FSD50K, a collection of Freesound's sounds",
+     "author": "giddster",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/387957.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 387957 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "7241c3112ea94ab0142dcf2d0bb0ae96ae0adf85047eeeb9ef31580bbf0079c6"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Kitchen/Match Strike.flac",
+   "licence": "CC0-1.0",
+   "about": "a match lit",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Match strike 01, from FSD50K, a collection of Freesound's sounds",
+     "author": "scalywhale",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/423809.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 423809 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5e66aa9d4a40b0a69d28a4fa09c90261aaa2f3c4e9056b4231279590e71ed0b0"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Kitchen/Lighter.flac",
+   "licence": "CC0-1.0",
+   "about": "a lighter lit",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "18-Encendedor.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "citeyo1",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/430523.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 430523 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "7bb3e81f92f08e201fe468be4e728e7f13349f2ed5a31d5f171245ef019f9c7d"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Kitchen/Water Drip 1.flac",
+   "licence": "CC0-1.0",
+   "about": "a drip from a tap",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Dripping Faucet 2, from FSD50K, a collection of Freesound's sounds",
+     "author": "derjuli",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/418009.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 418009 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6c754ffd022a56b3ddf4b0edbc7cd182a080767ba0c9a9e7e9121c9b9b3adea0"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Kitchen/Water Drip 2.flac",
+   "licence": "CC0-1.0",
+   "about": "a drip from a tap",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Dripping Faucet 2, from FSD50K, a collection of Freesound's sounds",
+     "author": "derjuli",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/418009.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 418009 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6c754ffd022a56b3ddf4b0edbc7cd182a080767ba0c9a9e7e9121c9b9b3adea0"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Kitchen/Water Drop.flac",
+   "licence": "CC0-1.0",
+   "about": "a coin dropped in water",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "small splash, from FSD50K, a collection of Freesound's sounds",
+     "author": "ssierra1202",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/391948.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 391948 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "95915fc405f578fae032f47d1aad315e8c4df089d2fe0e6edf9d038ded7e57aa"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Clothes/Key Bunch Catch.flac",
+   "licence": "CC0-1.0",
+   "about": "a bunch of keys caught in a hand",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "keys_catched2.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "vibe_crc",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/51438.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 51438 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "cd3f3450ad7ed6a5610731ab0b682a3f1f231714c40bde6859ebdfa081818d13"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Clothes/Key Jingle.flac",
+   "licence": "CC0-1.0",
+   "about": "keys jingling",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "keys 09.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Anthousai",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/336204.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 336204 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "f690d6841ab5167e6bd00590d51b1e89925fb2f0a2a1b8162d00bcb5f10e5cf8"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Clothes/Zip Open.flac",
+   "licence": "CC0-1.0",
+   "about": "a backpack's zip opened",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Zip Unzip bigger bag.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "bbrocer",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/388478.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 388478 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "61d7b21e77e6fab48143634d8e0a971e743a6b7f5e4174ae5e2717f7ead92b16"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Clothes/Zip Close.flac",
+   "licence": "CC0-1.0",
+   "about": "a backpack's zip closed",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Zip Unzip bigger bag.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "bbrocer",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/388478.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 388478 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "61d7b21e77e6fab48143634d8e0a971e743a6b7f5e4174ae5e2717f7ead92b16"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Clothes/Cloth Rustle 1.flac",
+   "licence": "CC0-1.0",
+   "about": "cloth moving",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "38.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "adcbicycle",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/14186.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 14186 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "e4d83def2bcf8434dad3f82c7d1afeb65e2ffcd29eaa0bceab34fa8c9f664cb2"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Clothes/Cloth Rustle 2.flac",
+   "licence": "CC0-1.0",
+   "about": "cloth flapping",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "38.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "adcbicycle",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/14186.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 14186 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "e4d83def2bcf8434dad3f82c7d1afeb65e2ffcd29eaa0bceab34fa8c9f664cb2"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Clothes/Cloth Tear 1.flac",
+   "licence": "CC0-1.0",
+   "about": "cotton torn",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Tearing Cotton Cloth.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "krnash",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/389805.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 389805 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "b51d707a0978d5b3624521c2b3ebc3cfc3827e68fd8eca5c7c7374d0fd52fc13"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Clothes/Cloth Tear 2.flac",
+   "licence": "CC0-1.0",
+   "about": "cloth ripped",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "RippingCloth1.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "FrogPrince79",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/172625.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 172625 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1a861a5e849897a4248452cf5a5b294aec55e3fa27d9ae6e0efc028a31a49c51"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Clothes/Velcro 1.flac",
+   "licence": "CC0-1.0",
+   "about": "velcro pulled open",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "VELCRO.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "nathaliacv",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/391503.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 391503 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "60618c2947d45fcd661651f7495a0fb2a7e715cd72c430c5da7c9c8eb285d235"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Clothes/Velcro 2.flac",
+   "licence": "CC0-1.0",
+   "about": "velcro pulled open",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "VELCRO.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "nathaliacv",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/391503.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 391503 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "60618c2947d45fcd661651f7495a0fb2a7e715cd72c430c5da7c9c8eb285d235"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Clothes/Plastic Bag.flac",
+   "licence": "CC0-1.0",
+   "about": "a plastic bag crinkling",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Crinkly Bag.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "totalcult",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/388572.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 388572 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "9b6a4ac03f772699f2ea573f72b525915ca7c79390783e7f293711f44d488ef1"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Workshop/Wood Chop.flac",
+   "licence": "CC0-1.0",
+   "about": "wood chopped with an axe",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Wood - Chopping 1, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386223.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386223 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "9a46c128e7c988cccb6045008c736be3ef19eecb59ab048f9b89c4d6b01ddb82"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Workshop/Wood Crack 1.flac",
+   "licence": "CC0-1.0",
+   "about": "an old panel cracking",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Wood panel small snap crack prise, from FSD50K, a collection of Freesound's sounds",
+     "author": "LampEight",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/400653.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 400653 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "79c26a27513d0e4cfb6fd1cd6d92fe0fd579ad51934edb36bcd3d8162d322d5b"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Workshop/Wood Crack 2.flac",
+   "licence": "CC0-1.0",
+   "about": "an old panel prised apart",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Wood panel small snap crack prise, from FSD50K, a collection of Freesound's sounds",
+     "author": "LampEight",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/400653.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 400653 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "79c26a27513d0e4cfb6fd1cd6d92fe0fd579ad51934edb36bcd3d8162d322d5b"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Workshop/Hammer Wood.flac",
+   "licence": "CC0-1.0",
+   "about": "a hammer on a tree stump",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Wood - Steel on Wood 1, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386226.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386226 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "16c8504491d78825a4f487a963634821985f86c009e4c9e9e76568bac5f43bb3"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Workshop/Chain Drop.flac",
+   "licence": "CC0-1.0",
+   "about": "chains thrown on the ground",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Steel - Chain drop, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386213.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386213 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "81ff22c618d5ea75d3d79bbf0e70a78209a039c8c57eb273984d2a48f82dfb6a"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Workshop/Chain Rattle.flac",
+   "licence": "CC0-1.0",
+   "about": "a chain shaken",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Rattling_chain_necklace_01.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "_Stregone_",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/431156.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 431156 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "71e7d8667cbac97dcc4a1bf7502eff36c2cd1c4e032dac5b00835582f94f4cf2"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Workshop/Bin Thump.flac",
+   "licence": "CC0-1.0",
+   "about": "a bin banged",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "bin 3.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "zinzan_101",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/91041.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 91041 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "56ad97b2d75bc9f76440953a2a702596bddc58e3d577344b9b413c408ee5115f"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Workshop/Plastic Bin.flac",
+   "licence": "CC0-1.0",
+   "about": "a tap on a plastic bin",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Plastic Trash Can, from FSD50K, a collection of Freesound's sounds",
+     "author": "zembacraftworks",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/427390.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 427390 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "3fb6d256a6754eb1e2e2d03d476e1209200606d8ddfa967fc83135d64adb7d70"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Workshop/Concrete Slam.flac",
+   "licence": "CC0-1.0",
+   "about": "a fist on a concrete wall in a stairwell",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "VSH-02-fist-slam-concrete wall-long.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "newagesoup",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/369075.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 369075 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "2960880c7f52034cf03b1f1d3c7aa6c7bfdf98216ea6ab477bcadfb35275cbdd"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Workshop/Mattress Hit.flac",
+   "licence": "CC0-1.0",
+   "about": "a mattress hit",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "found matress hit.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "apinasaundi",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/405705.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 405705 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "bd9ef15ef47bade6685496db27026f46b96d0bd2b2c89414285332a6319d5d4c"
+    }
+   ]
+  },
+  {
+   "file": "Foley/Workshop/Cardboard Tear.flac",
+   "licence": "CC0-1.0",
+   "about": "cardboard torn",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "S_Tear_Cardboard.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Grubzyy",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/422737.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 422737 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "938897f16913c1c1b5fba975007966c03abcce3e23ce5017091e44a765cef39c"
+    }
+   ]
+  }
+ ]
+}
