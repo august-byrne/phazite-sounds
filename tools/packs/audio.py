@@ -245,8 +245,10 @@ def sweep(sound, kind, hertz, width=0.8, twice=True, steps=3):
 
 def shaped(sound, level, size=1024):
     """The sound through a filter that is drawn anew for every moment: `level` gives how much of each frequency is left, for
-    a row of hertz and a column of seconds, on the left (0) or the right (1). What is below 100 Hz stays as it is."""
-    hop, window, padded = size // 4, np.sqrt(np.hanning(size + 1)[:-1]), np.pad(sound, ((size, size), (0, 0)))
+    a row of hertz and a column of seconds, on the left (0) or the right (1). What is below 100 Hz stays as it is. Before its
+    start and after its end the filter hears the sound turned round, so that it starts and ends as it did, without a click."""
+    hop, window = size // 4, np.sqrt(np.hanning(size + 1)[:-1])
+    padded = np.pad(sound, ((size, size), (0, 0)), "reflect", reflect_type="odd")
     starts, result = np.arange(0, len(padded) - size + 1, hop), np.zeros((len(padded), 2))
     pitch, time = np.maximum(np.fft.rfftfreq(size, 1 / RATE), 1.0)[None, :], (starts[:, None] - size / 2) / RATE
     own = np.clip(np.log2(pitch / 100.0), 0.0, 1.0)

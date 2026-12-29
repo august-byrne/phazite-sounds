@@ -45,7 +45,7 @@ SOUND = {"file": TEXT, "about": TEXT, "layers": TABLES, **WHOLE_SOUND}
 GROUP = {"word": TEXT, "name": TEXT, "bpm": WHOLE, "bars": WHOLE, "steps": WHOLE, "swing": NUMBER,
          "feel": NUMBERS, "loose": NUMBER, "about": TEXT}
 BEAT = {**GROUP, "lines": TABLES, "fill": TABLES, **WHOLE_SOUND}
-LINE = {"kit": TEXT, "hits": TEXT, "break": TEXT, "chops": TEXT, "low": FLAG, "duck": TWO, **TONE, **PLACE}
+LINE = {"kit": TEXT, "hits": TEXT, "break": TEXT, "chops": TEXT, "low": FLAG, "light": NUMBER, "duck": TWO, **TONE, **PLACE}
 SET = {**GROUP, "key": TEXT, "parts": TABLE, **WHOLE_SOUND}
 PART = {"voices": TABLES, "duck": THREE, "loose": NUMBER, **WHOLE_SOUND}
 VOICE = {"notes": TEXT, "with": TABLES}
@@ -168,6 +168,11 @@ def pattern_of(text):
 def length_of(line):
     """How many steps a line of a beat is written for."""
     return int(sum(map(float, re.findall(r":([\d.]+)", line["chops"])))) if "chops" in line else len(pattern_of(line["hits"]))
+
+
+def lighter(line):
+    """A line as the light version of its beat plays it: without what is below its "light" hertz, if it has any."""
+    return {**line, "cut": [line["light"], *line.get("cut", [None, None])[1:]]} if "light" in line else line
 
 
 def strokes(text, bars, where, steps=STEPS):
@@ -354,7 +359,7 @@ class Pack:
             self._look_at_group(beat, BEAT, where, ("name", "bpm", "bars", "about", "lines", "fill"))
             word, steps = beat.get("word", self.pack.get("word")), beat.get("steps", STEPS)
             for name, lines, about in (("", beat["lines"], beat["about"]),
-                                       (" Light", [line for line in beat["lines"] if not line.get("low")], f"{beat['about']}, without the low drums"),
+                                       (" Light", [lighter(line) for line in beat["lines"] if not line.get("low")], f"{beat['about']}, without the low drums"),
                                        (" Fill", beat["fill"], f"{beat['about']}, as a fill")):
                 bars, first = beat["bars"], beat["fill" if name == " Fill" else "lines"][0]
                 for line in lines:

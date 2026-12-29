@@ -155,6 +155,11 @@ class Sounds(unittest.TestCase):
         self.assertGreater(level(0.0, 2100, 2500), level(0.0, 950, 1250) + 6)
         self.assertGreater(level(2.0, 950, 1250), level(2.0, 2900, 3300) + 6)
 
+    def test_a_moving_filter_adds_no_click_to_the_start_of_a_sound(self):
+        soft = audio.faded(audio.noise(1.0, 0, audio.seeded("a start")), 0.002)
+        for sound in (audio.phased(soft, 1000, 1, 0.2, 0.5), audio.spoken(soft, [[0, "a"], [1, "o"]])):
+            self.assertLess(np.abs(sound[0]).max(), 0.01 * np.abs(sound).max())
+
     def test_an_old_sampler_holds_each_sample_and_knows_few_steps(self):
         level = lambda sound, hertz: audio.decibels(np.abs(np.fft.rfft(sound[RATE // 2 :][:RATE, 0] * np.hanning(RATE)))[hertz] * 4 / RATE)
         self.assertAlmostEqual(level(audio.crushed(sine(1000), 11025, 12), 10025), -20.1, delta=0.5)  # Its mirror image: sin(x) / x, at 10025 / 11025
@@ -351,7 +356,7 @@ class Packs(unittest.TestCase):
                   {"word": "Other", "name": "Triple", "bpm": 120, "bars": 1, "steps": 3, "about": "three to a beat", "lines": [{"kit": "click", "hits": "X.."}], "fill": [{"kit": "click", "hits": "X.XX.X..X..."}]},
                   {"name": "Pumping", "bpm": 120, "bars": 1, "about": "a click and what gives way to it", "lines": [{"kit": "click", "hits": "X... X... X... X...", "low": True}, {"kit": "own", "hits": "..X. ..X. ..X. X.X.", "duck": [40, 2]}],
                    "fill": [{"kit": "click", "hits": "X... .... .... ...."}, {"kit": "own", "hits": "X... X... X... X...", "duck": [40, 2]}]},
-                  {"name": "Chopped", "bpm": 120, "bars": 1, "about": "a break in a new order", "lines": [{"break": "late", "chops": "4:4 0:2 0:2 12:4 -:4 |", "low": True}, {"kit": "own", "hits": ".... .... .... ...X"}],
+                  {"name": "Chopped", "bpm": 120, "bars": 1, "about": "a break in a new order", "lines": [{"break": "late", "chops": "4:4 0:2 0:2 12:4 -:4 |", "light": 420}, {"kit": "own", "hits": ".... .... .... ...X"}],
                    "fill": [{"break": "late", "chops": "0:1 0:1 0:1 0:1 4:4< 8:8+3 |"}]},
                   {"name": "Early", "bpm": 120, "bars": 1, "feel": [0, 0, -0.2, -0.4], "about": "a feel of its own", "lines": [{"kit": "click", "hits": "X..X"}], "fill": [{"kit": "click", "hits": "X.X. X... X... X..."}]}],
         "sets": [{"name": "Even", "bpm": 120, "key": "D", "bars": 1, "about": "a tone", "parts": {
@@ -456,6 +461,9 @@ class Packs(unittest.TestCase):
             self.assertLess(np.argmax(np.abs(piece).max(axis=1) > 0.3 * np.abs(piece).max()) / RATE, 0.008)
         self.assertLess(np.abs(loop[audio.samples(1.52) : audio.samples(1.87)]).max(), 0.02 * np.abs(loop).max())
         self.assertEqual(len(self.made["Loops/Drums/Test Chopped Percussion Fill 120 BPM"]), 2 * RATE)
+        light = self.made["Loops/Drums/Test Chopped Percussion Light 120 BPM"]
+        share = lambda sound: np.abs(sound[audio.samples(0.5) :][: audio.samples(0.2)]).max() / np.abs(sound[audio.samples(1.0) :][: audio.samples(0.2)]).max()
+        self.assertLess(share(light), 0.6 * share(loop))  # The break's lower tone is quieter against its higher one
 
     def test_a_line_of_a_beat_gives_way_to_the_first_one(self):
         light, fill = (self.made[f"Loops/Drums/Test Pumping Percussion {name} 120 BPM"] for name in ("Light", "Fill"))

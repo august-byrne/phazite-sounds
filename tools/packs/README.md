@@ -118,7 +118,7 @@ A kit has recordings for `hard`, `medium` and `soft` hits, which take turns, a `
 | `feel` | How late each of a beat's steps is (`[0, 0, -0.1, -0.15]`), as a share of a step, for music that swings in a way of its own. Less than 0 is early. |
 | `loose` | Each hit or note is late by up to so many seconds. |
 
-A line has a `kit` and its `hits`, a mark for every step: `X` accented, `x` a hit, `o` a soft one, `r` two half as long, `.` nothing. Spaces and `|` are for the eye. A shorter pattern repeats. A line can also have a `level`, any of the words for a layer's sound and place, and `duck` (`[decibels, 16ths]`), which turns it down by so much at every hit of the beat's first line, its kick, and up again within so many 16ths.
+A line has a `kit` and its `hits`, a mark for every step: `X` accented, `x` a hit, `o` a soft one, `r` two half as long, `.` nothing. Spaces and `|` are for the eye. A shorter pattern repeats. A line can also have a `level`, any of the words for a layer's sound and place, and `duck` (`[decibels, 16ths]`), which turns it down by so much at every hit of the beat's first line, its kick, and up again within so many 16ths. A line that holds both lows and highs, as a break does, can have a `light` instead of being `low`: so many hertz, below which the light loop leaves it out.
 
 A break is a drum loop that someone played and gave to CC0: a `take`, the `bpm` it was played at, a `level`, and any of the words for a layer's sound that leave its length alone (its `pitch` too: each piece is cut after it). `render.py` finds where the hits on its 16ths begin, however early or late they were played, so that each piece of it starts with its hit, exactly on time. A line plays it with a `break` and `chops` instead of a `kit` and `hits`:
 
