@@ -1,0 +1,75 @@
+Phazite DnB
+===========
+
+262 free sounds for drum and bass, from jungle to neurofunk: kicks, snares, breaks that drummers really played, Reeses
+and growls, stabs, sirens and rewinds, and twenty-one beats, twelve of them with music to go with them, from 160 to
+175 BPM, as 44.1 kHz FLAC files. They work in Phazite and in any other program that reads FLAC.
+
+
+What is in it
+-------------
+
+  Drums     thirteen kicks and twenty-one snares, from a ghost note to a backbeat that fills a hall; claps, hats, rides
+            and crashes, nearly all of them real; toms, congas, bongos, agogos, shakers and rimshots
+  Bass      26 basses, all of them on A: subs, six Reeses, growls, horns, wobbles, a donk, and a plucked double bass
+  Chords    pads, strings, a piano, keys, a vibraphone and a super saw; and seven stabs, from a dub chord to a whole
+            orchestra; all in A minor
+  FX        risers, downlifters, sweeps, impacts, reverses, an air horn, a dub siren, a pull-up, and a turntable that
+            stops
+  Textures  drones, pads, an underground train, a ventilation shaft and the dust of a record, which run on without a
+            seam when you loop them
+  Loops     twenty-one drum beats, each with a version without its low drums and a fill; and twelve pieces of music,
+            each with its bass, its chords and one or two tunes as loops
+
+A beat and a piece of music with the same name go together: "DnB Liquid Percussion 174 BPM" with the bass, chords,
+arpeggio and melody of "DnB Liquid". Those beats are played on the drums of this pack, seven of them with pieces of
+its breaks underneath, so you can build on them with the same sounds.
+
+The nine others are breaks: "DnB Attic Break Percussion 174 BPM" is a drummer in an attic, sped up and pushed until
+the ghost notes come forward. Cut them up: every beat of them starts exactly on time, and between the beats the timing
+is the drummer's own. The versions called "Light" leave the lows to a kick and a sub of your own.
+
+A loop's name says its tempo, and its key if it has notes: "DnB Neuro Bass 174 BPM Fm". It lasts whole bars at that
+tempo. Next to each loop with notes is a MIDI file of them: drag that in to play them with an instrument of your own.
+A sound with a note or a chord at the end of its name ("Bass DnB Reese Dark A1") is tuned to it.
+
+The end of a kick is a low note too. "Boom", "Clean" and "Dirty" end on an A, "Dark" on an A sharp, "Heavy" and
+"Knock" on a G, "Punch" on a C, "Steel" on a D. Tune the kick to your bass if the two rub.
+
+
+Use them in anything
+--------------------
+
+Every sound here is dedicated to the public domain under CC0 1.0 Universal (LICENSE.txt). You can use them in
+any song, sell what you make with them, and change them, without asking or giving credit.
+
+
+Where they come from
+--------------------
+
+None of the breaks is from a record. They are recordings of real drums that four people made and gave away:
+RytmenPinnen (six of the nine, with their fills), RutgerMuller (Attic Break), tichec (Quick Break) and Jack_Master
+(Squeezed Break).
+
+A third of the sounds, with nearly all of the basses, are synthesized by the program that makes this pack. No drum
+machine, synthesizer or preset was recorded for them. The other beats and the music were written for Phazite. All of
+that is dedicated to the public domain under CC0 1.0 as well.
+
+The rest is made from recordings that people have dedicated to the public domain under CC0:
+  - claps, shakers, congas, bongos, toms, agogos, brake drums, a vibraphone and a grand piano from the Versilian
+    Community Sample Library, by Versilian Studios: https://github.com/sgossner/VCSL
+  - strings, trumpets, trombones, a flute, a double bass and struck metal from VSCO 2 Community Edition, by Versilian
+    Studios (Sam Gossner) and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
+  - the breaks, three kick drums, most of the snares, hats and cymbals, a train, a ventilation system and the needle of
+    a record player, by 23 of Freesound's authors (the four above, and minorr, stomachache, Heigh-hoo, CBeeching,
+    pjcohen, shpira, bigjoedrummer, Matias.Reccius, Sajmund, zinzan_101, captain k man, folktelemetry,
+    trivialAccapella, jokallset, musicvision31, Groschi, tvfs, lewis and bass-95), from FSD50K, a collection of
+    Freesound's sounds by Eduardo Fonseca and others at the Music Technology Group of Universitat Pompeu Fabra:
+    https://zenodo.org/records/4060432
+    Each clip in FSD50K has a licence of its own, and only clips under CC0 are used here.
+Credit isn't required, but they deserve it.
+
+sources.json says how each sound was made. It links to every recording at the version it was taken from, and says
+what shows that it is CC0.
+
+How the sounds are made: https://github.com/august-byrne/phazite-sounds
