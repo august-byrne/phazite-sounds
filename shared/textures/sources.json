@@ -233,12 +233,44 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "Tormenta de nieve.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "josecruz98",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/393003.wav",
+     "title": "Vent al Valle del Ollo, from Viento en el Valle de Ollo",
+     "author": "Albert Murillo",
+     "url": "https://archive.org/details/VentAlValleDelOllo/Vent%20al%20Valle%20del%20Ollo.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 393003 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "355ddebe7e7f814a13cd18276763f9d2e4f1ba33184389ea841a559253d0bb38"
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "91a176a68b68a58bd4723fbfa8de5eec1e130ec98b8335be26a581ef551a1f8a"
+    },
+    {
+     "title": "kitchen window 9 - 3.2.11.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "toiletrolltube",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/182920.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 182920 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "76360b0e79c37195e4ff8b490e5cd3e400655ec66aa1fa51d2c3f01b63ac27af"
+    },
+    {
+     "title": "living room window 7 - 3.2.11.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "toiletrolltube",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/182912.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 182912 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "647dc1dc5a3b3c0b3360ac9de66fb836685d5e31b494977509286966b1eeca91"
+    },
+    {
+     "title": "living room window 4 - 3.2.11.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "toiletrolltube",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/182910.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 182910 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "7e1218c7fefc27b9523fe82e33925d01b2e450651ac7324ec8f78b2ca827141e"
+    },
+    {
+     "title": "kitchen window 8 - 3.2.11.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "toiletrolltube",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/182921.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 182921 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6e67e98dd4774c5f20c4d54890ff0b8cefd6121361f01baab6a7f3e6e23d384d"
     }
    ]
   },
@@ -551,17 +583,49 @@
   {
    "file": "Textures/Nature/Rainforest.flac",
    "licence": "CC0-1.0",
-   "about": "a rainforest by day, full of singing cicadas",
+   "about": "a rainforest at sunrise: birds calling, howler monkeys far away",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "Bako National Park, Borneo Island, Rain Forest Ambience, from Bako National Park, Borneo Island, Rain Forest Ambience",
-     "author": "gladkiy",
-     "url": "https://archive.org/details/soundica-fs-333225-bako-national-park-borneo-island-rain-fo/333225__gladkiy__bako-national-park-borneo-island-rain-forest-ambience-daytime-01102013-roland-r-26-omni-mics.wav",
+     "title": "160330-002 Mirador Nature, from La Danta Nature",
+     "author": "Anon6116",
+     "url": "https://archive.org/details/LaDantaNature/160330-002_Mirador_Nature.flac",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of the item on archive.org, a mirror of https://freesound.org/people/gladkiy/sounds/333225/: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "4e607ac131fa46d9d415c1366ccb2fb9397cbea6cc214f16402a14ac4965b89f"
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "05ae4c2c0cb7c5cf98f881e243db221c30c2934b7feef9eec84db8f8e41be13d"
+    },
+    {
+     "title": "160330-001 Mirador Nature, from La Danta Nature",
+     "author": "Anon6116",
+     "url": "https://archive.org/details/LaDantaNature/160330-001_Mirador_Nature.flac",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "288f1b62612bc46d57130b7058192b8f887ae570aa3e77a69c95fd31ef6c8685"
+    },
+    {
+     "title": "160330-004 Mirador Nature, from La Danta Nature",
+     "author": "Anon6116",
+     "url": "https://archive.org/details/LaDantaNature/160330-004_Mirador_Nature.flac",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "419953596837972277a070b8ef5da4336fb6a1a3993c2ee703b10aa265763163"
+    },
+    {
+     "title": "160328-001 Rainforest Night, from Rainforest by Night",
+     "author": "Anon6116",
+     "url": "https://archive.org/details/RainforestNight/160328-001_Rainforest_Night.flac",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1af77ab12a4bd3bc0e5484ea1242ab999c98adcbae97e08914e293502552463a"
+    },
+    {
+     "title": "160329-025 Mirador Nature, from El Mirador Nature",
+     "author": "Anon6116",
+     "url": "https://archive.org/details/160329025MiradorNature/160329-025_Mirador_Nature.flac",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "638ea009cdd2d996f18dde661fe601293765abf38e6929951da591d2401f5704"
     }
    ]
   },
@@ -602,51 +666,99 @@
   {
    "file": "Textures/Nature/Cicada.flac",
    "licence": "CC0-1.0",
-   "about": "a cicada",
+   "about": "cicadas on a summer evening, swelling in turn",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "Cicada 1 euroblues.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "euroblues",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/20062.wav",
+     "title": "Linne's Cicada, Newberry County, South Carolina, from iNaturalist's recordings",
+     "author": "Raven (Vesper) Dandridge",
+     "url": "https://static.inaturalist.org/sounds/790637.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 20062 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "7c621df34a06c3e9ab4c565c631848e4bfd207e4929cc712847a067b93a13e0f"
+     "licenceEvidence": "The licence of sound 790637 in the observation https://www.inaturalist.org/observations/177918091: CC0 1.0",
+     "sha256": "f303fdfd7254bb2d7f5a7f19aa994b92c3d64542d3023ddf3d4ac698d85fe506"
+    },
+    {
+     "title": "Dog-day Cicadas, Waynesboro, Virginia, from iNaturalist's recordings",
+     "author": "Lottery Discountz",
+     "url": "https://static.inaturalist.org/sounds/25288.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of sound 25288 in the observation https://www.inaturalist.org/observations/15789990: CC0 1.0",
+     "sha256": "20e89df904cb4ba462d3659f87abd92ebdf4233d79b1f5ab6e84d5fc1a8dd2ae"
+    },
+    {
+     "title": "Northern Dusk-singing Cicada, Mt Pleasant, South Carolina, from iNaturalist's recordings",
+     "author": "Raven (Vesper) Dandridge",
+     "url": "https://static.inaturalist.org/sounds/789638.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of sound 789638 in the observation https://www.inaturalist.org/observations/177678356: CC0 1.0",
+     "sha256": "5a4a100020f5042ac9eb41ec073a8a8ad10b0a49893af7e94d1ad7a1e912fc05"
+    },
+    {
+     "title": "Vent al Valle del Ollo, from Viento en el Valle de Ollo",
+     "author": "Albert Murillo",
+     "url": "https://archive.org/details/VentAlValleDelOllo/Vent%20al%20Valle%20del%20Ollo.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "91a176a68b68a58bd4723fbfa8de5eec1e130ec98b8335be26a581ef551a1f8a"
     }
    ]
   },
   {
    "file": "Textures/Nature/Frogs.flac",
    "licence": "CC0-1.0",
-   "about": "frogs calling",
+   "about": "frogs in the rice fields at night",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "Frogs, from FSD50K, a collection of Freesound's sounds",
-     "author": "lepolainyann",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/149092.wav",
+     "title": "Riumors granotes, from Riumors Granotes",
+     "author": "Albert Murillo",
+     "url": "https://archive.org/details/riumors-granotes/Riumors_granotes.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 149092 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "038b0e5cb49b3a3d9ae27daaf68d4e5120de669d5d2017230a5ffd9bf8f5cce9"
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "29b3a21ae558e1a59873cd3438733f20d09576a98f0b17385109e411a6b5b40b"
     }
    ]
   },
   {
    "file": "Textures/Nature/Gulls.flac",
    "licence": "CC0-1.0",
-   "about": "gulls",
+   "about": "gulls over a harbour",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "GullsChatter.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "LouisDirector",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/331685.wav",
+     "title": "Cudillero, from Cudillero",
+     "author": "Albert Murillo",
+     "url": "https://archive.org/details/Cudillero/Cudillero.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 331685 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "c2ddee2ebf3fa880886ccac27f8245e91cce0edcb0567387d7e6e178ef72ac62"
+     "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "202b8bbed71594eb8fbb62a43083d218d264b0f9d1888296320321c2dab3ece5"
+    },
+    {
+     "title": "European Herring Gull, Pomerania, Poland, from iNaturalist's recordings",
+     "author": "Bartosz Czołczyński",
+     "url": "https://static.inaturalist.org/sounds/1307163.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of sound 1307163 in the observation https://www.inaturalist.org/observations/261707971: CC0 1.0",
+     "sha256": "ee4851d421093913776cb541b88d8da4d263b24bf66ade5b70033434fa347e20"
+    },
+    {
+     "title": "American Herring Gull, St. John's, Newfoundland, from iNaturalist's recordings",
+     "author": "Kalvin Chan",
+     "url": "https://static.inaturalist.org/sounds/1595660.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of sound 1595660 in the observation https://www.inaturalist.org/observations/304325761: CC0 1.0",
+     "sha256": "059b6c4010d30461aa20e9772114dbeb997706864c5591344d79fd9de96dde75"
+    },
+    {
+     "title": "Lesser Black-backed Gull, Bergen, Norway, from iNaturalist's recordings",
+     "author": "Jeremy Barker",
+     "url": "https://static.inaturalist.org/sounds/1607697.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of sound 1607697 in the observation https://www.inaturalist.org/observations/307066042: CC0 1.0",
+     "sha256": "8f70596d24e554b03c98cdfa08e8ab1010ced358476930ca9526fa6f0214edf1"
     }
    ]
   },
@@ -823,34 +935,34 @@
   {
    "file": "Textures/Machines/Quiet Room.flac",
    "licence": "CC0-1.0",
-   "about": "a quiet room with an air conditioner",
+   "about": "a quiet room",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "190710_002, from Summer 2019 July and Early August",
+     "title": "190625_004, from June and July 2019 Field Recordings",
      "author": "Greg Schroeder",
-     "url": "https://archive.org/details/190719005/190710_002.WAV",
+     "url": "https://archive.org/details/190617001/190625_004.WAV",
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "b4455229c77aecd3ed4027c79b5a8097b9cd3e4b34c2340911914cef8376ab44"
+     "sha256": "2dec080fecb4d83a84de05f638bdd5e7f201ddb06c1bec9b095a1caf80ab5b3c"
     }
    ]
   },
   {
    "file": "Textures/Machines/Air Conditioner.flac",
    "licence": "CC0-1.0",
-   "about": "an air conditioner",
+   "about": "an air conditioner blowing steadily",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "200115_003, from winter 2019/2020 pt 4",
-     "author": "Greg Schroeder",
-     "url": "https://archive.org/details/winter20192020pt4/200115_003.WAV",
+     "title": "Servidores Catalunya Ràdio, from Servidores Catalunya Ràdio",
+     "author": "Albert Murillo",
+     "url": "https://archive.org/details/ServidoresCatalunyaRdio/Servidores%20Catalunya%20R%C3%A0dio.WAV",
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of the item on archive.org: http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "73a7be343d6a006fa383c7ca6dd01ff4659242a12c8e3fd0138cc9f55d399de8"
+     "sha256": "3310bb239d64df8c25d72d75690ce7f8a63516cb2d2c6b4f0ae34ca9713ab3f6"
     }
    ]
   },
@@ -913,12 +1025,20 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "Washing machine, from FSD50K, a collection of Freesound's sounds",
-     "author": "michorvath",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386889.wav",
+     "title": "washingmachine.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "echobones",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/238712.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 386889 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "3419a6d79c78f3a126f21a06c8622429f2e0c3e0f0846ad0fb7932ba213fa8a2"
+     "licenceEvidence": "The licence of clip 238712 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "d754c16573dcf19058cf29595b0e9c2f14520e80823fb4c19f30c2f91df53c06"
+    },
+    {
+     "title": "Washing Machine [wash cycle], from FSD50K, a collection of Freesound's sounds",
+     "author": "ANARKYA",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/423210.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 423210 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "bdbd73478e47942c2136be75d7e001feebb18c4297c4a3bce6a4eb6400dbfe55"
     }
    ]
   },

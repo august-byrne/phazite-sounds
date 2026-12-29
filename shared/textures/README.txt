@@ -23,8 +23,9 @@ What is in it
   Foley/Workshop     wood, chains, bins, a hammer
 
 The textures run on without a seam: loop one for as long as you like. These play once instead: the thunder, the
-whistling wind, the snowstorm, the bicycle's chain, the modem, the phone's interference and the typewriter. Desk
-Clock ticks once a second, so it keeps time in a song at 60 or 120 BPM.
+whistling wind, the bicycle's chain, the modem, the phone's interference and the typewriter. Desk Clock ticks once a
+second, so it keeps time in a song at 60 or 120 BPM. Quiet Room and Air Conditioner are quieter than the rest, as they
+are meant to be felt more than heard.
 
 
 Use them in anything
@@ -37,10 +38,12 @@ any song, sell what you make with them, and change them, without asking or givin
 Where they come from
 --------------------
 
-Every sound is made from recordings that 97 people have dedicated to the public domain under CC0:
-  - field recordings by Greg Schroeder, on archive.org;
-  - three recordings from Freesound, by florianreichelt, jilla2021 and gladkiy, as archive.org mirrors them;
-  - clips by 93 more of Freesound's authors, from FSD50K, a collection of Freesound's sounds by Eduardo Fonseca and
+Every sound is made from recordings that 102 people have dedicated to the public domain under CC0:
+  - field recordings by Greg Schroeder, Albert Murillo and Anon6116, on archive.org;
+  - cicadas and gulls recorded by Raven (Vesper) Dandridge, Lottery Discountz, Bartosz Czołczyński, Kalvin Chan and
+    Jeremy Barker, on iNaturalist;
+  - two recordings from Freesound, by florianreichelt and jilla2021, as archive.org mirrors them;
+  - clips by 92 more of Freesound's authors, from FSD50K, a collection of Freesound's sounds by Eduardo Fonseca and
     others at the Music Technology Group of Universitat Pompeu Fabra: https://zenodo.org/records/4060432
     Each clip in FSD50K has a licence of its own, and only clips under CC0 are used here.
 Credit isn't required, but they deserve it.
