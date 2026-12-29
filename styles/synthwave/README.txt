@@ -18,10 +18,10 @@ What is in it
   Textures  pads, a drone, a pulse, tape hiss and an empty television channel, which run on without a seam when
             you loop them
   Loops     six drum beats, each with a version without its low drums and a fill; and six pieces of music, each
-            with its bass, its chords, its arpeggio and its melody as loops
+            with its bass, its chords, its arpeggio and its lead as loops
 
 A beat and a piece of music with the same name go together: "Retrowave Midnight Percussion 100 BPM" with the bass,
-chords, arp and melody of "Retrowave Midnight". The beats are played on the drums of this pack, so you can build on
+chords, arp and lead of "Retrowave Midnight". The beats are played on the drums of this pack, so you can build on
 them with the same sounds.
 
 A loop's name says its tempo, and its key if it has notes: "Retrowave Comet Bass 128 BPM Gm". It lasts whole bars at

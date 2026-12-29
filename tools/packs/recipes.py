@@ -59,7 +59,7 @@ HALL = {"seconds": NUMBER, "size": NUMBER, "dark": NUMBER, "late": NUMBER, "earl
 PACK = {"name": TEXT, "word": TEXT, "version": WHOLE, "date": TEXT, "folders": TABLE}
 TOP = {"about": TEXT, "pack": TABLE, "collections": TABLE, "recordings": TABLE, "halls": TABLE, "instruments": TABLE,
        "synths": TABLE, "kits": TABLE, "sounds": TABLES, "beats": TABLES, "sets": TABLES}
-PARTS = ("Bass", "Chords", "Arp", "Melody")  # What a set of music may hold; an Arp goes in the Melody folder
+PARTS = ("Bass", "Chords", "Arp", "Lead", "Melody")  # What a set of music may hold; an Arp and a Lead go in the Melody folder
 
 SHAPES = ("saw", "pulse", "triangle", "sine", "noise")  # A synth's waves
 NAMES = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
@@ -299,7 +299,7 @@ class Pack:
                         self._look_at_player(player, f"{where}: {part}")
                 whole = {key: value for key, value in group.items() if key != "parts"}
                 loops.append({**whole, **table, "kind": "part", "part": part, "about": f"{group['about']}: the {part.lower()}",
-                              "file": f"Loops/{'Melody' if part == 'Arp' else part}/{self.pack['word']} {group['name']} {part} {group['bpm']} BPM {group['key']}"})
+                              "file": f"Loops/{'Melody' if part in ('Arp', 'Lead') else part}/{self.pack['word']} {group['name']} {part} {group['bpm']} BPM {group['key']}"})
         return loops
 
     # Where recordings are ---------------------------------------------------------------------------------------------

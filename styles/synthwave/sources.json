@@ -1898,9 +1898,9 @@
    "sources": []
   },
   {
-   "file": "Loops/Melody/Retrowave Arcade Melody 120 BPM Em.flac",
+   "file": "Loops/Melody/Retrowave Arcade Lead 120 BPM Em.flac",
    "licence": "CC0-1.0",
-   "about": "coins, neon and one more life: bouncing octaves under a bright pulse: the melody",
+   "about": "coins, neon and one more life: bouncing octaves under a bright pulse: the lead",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -1930,9 +1930,9 @@
    "sources": []
   },
   {
-   "file": "Loops/Melody/Retrowave Blackout Melody 110 BPM Dm.flac",
+   "file": "Loops/Melody/Retrowave Blackout Lead 110 BPM Dm.flac",
    "licence": "CC0-1.0",
-   "about": "the power is out and something is awake: a bass that never lets go and a low, angry lead: the melody",
+   "about": "the power is out and something is awake: a bass that never lets go and a low, angry lead: the lead",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -1962,9 +1962,9 @@
    "sources": []
   },
   {
-   "file": "Loops/Melody/Retrowave Boulevard Melody 92 BPM F#m.flac",
+   "file": "Loops/Melody/Retrowave Boulevard Lead 92 BPM F#m.flac",
    "licence": "CC0-1.0",
-   "about": "palm trees and slow cars: a wall of brass, plucked echoes and a lead that takes its time: the melody",
+   "about": "palm trees and slow cars: a wall of brass, plucked echoes and a lead that takes its time: the lead",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -1994,9 +1994,9 @@
    "sources": []
   },
   {
-   "file": "Loops/Melody/Retrowave Comet Melody 128 BPM Gm.flac",
+   "file": "Loops/Melody/Retrowave Comet Lead 128 BPM Gm.flac",
    "licence": "CC0-1.0",
-   "about": "a dance floor in orbit: octaves that never touch the ground, strings and a glass lead: the melody",
+   "about": "a dance floor in orbit: octaves that never touch the ground, strings and a glass lead: the lead",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -2026,9 +2026,9 @@
    "sources": []
   },
   {
-   "file": "Loops/Melody/Retrowave Midnight Melody 100 BPM Am.flac",
+   "file": "Loops/Melody/Retrowave Midnight Lead 100 BPM Am.flac",
    "licence": "CC0-1.0",
-   "about": "the road at night: a rolling bass, a slow pad and a lead that looks back: the melody",
+   "about": "the road at night: a rolling bass, a slow pad and a lead that looks back: the lead",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -2058,9 +2058,9 @@
    "sources": []
   },
   {
-   "file": "Loops/Melody/Retrowave Sunset Melody 84 BPM F.flac",
+   "file": "Loops/Melody/Retrowave Sunset Lead 84 BPM F.flac",
    "licence": "CC0-1.0",
-   "about": "the sea turns pink: electric keys, glass drops and a soft lead: the melody",
+   "about": "the sea turns pink: electric keys, glass drops and a soft lead: the lead",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []

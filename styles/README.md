@@ -22,7 +22,7 @@ Every style has the same folders, so that people find a sound in the same place 
 | `Chords` | Chords and stabs |
 | `FX` | Risers, impacts, whooshes, reverses |
 | `Textures` | Drones and noises that loop without a seam |
-| `Loops/Drums`, `Bass`, `Chords`, `Melody` | Loops of whole bars. Bass, chords and melody have a MIDI file each. An arpeggio goes with the melodies. |
+| `Loops/Drums`, `Bass`, `Chords`, `Melody` | Loops of whole bars. Bass, chords and melody have a MIDI file each. An arpeggio and a synth's lead go with the melodies. |
 
 Phazite Textures has its own: `Textures/` for sounds that run on (`Weather`, `Water`, `Nature`, `Places`, `Machines`), and `Foley/` for short ones (`Steps`, `Doors`, `Desk`, `Kitchen`, `Clothes`, `Workshop`).
 
@@ -34,6 +34,7 @@ Phazite's browser sorts sounds by the words in their names and folders, so a nam
 
 - A one-shot: what it is, the style, what sets it apart, and the note or chord it is tuned to, if any. "Kick Cinematic Deep", "Bass Cinematic Growl D1", "Chord Cinematic Strings Dm".
 - A loop: the style, its beat or set, what it is, its tempo, and its key if it has notes. "Cinematic War Percussion Fill 120 BPM", "Cinematic Shadow Bass 100 BPM Cm".
+- A melody that a synth plays is a "Lead", as Phazite lists that word with the synths. "Melody" says nothing to it, and is for every other instrument.
 - A sound of Phazite Textures has no style in its name: "Rain Window", "Door Creak Long".
 - A few sounds of one kind are numbered (1, 2), never lettered: an A or a B at the end would be read as a note.
 - A word that means another kind of sound to Phazite stays out. "Metal", "Wood", "Glass" and "Door" make a sound foley, "Bell", "Pad" and "Organ" a synth, "Ride" and "Crash" a cymbal, "Break" a loop.

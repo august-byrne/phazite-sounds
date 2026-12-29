@@ -226,7 +226,8 @@ class Packs(unittest.TestCase):
                   {"name": "Own", "bpm": 120, "bars": 1, "about": "the pack's own drum", "lines": [{"kit": "own", "hits": "X..."}], "fill": [{"kit": "own", "hits": "X.X.X.X.X.X.X.X."}]}],
         "sets": [{"name": "Even", "bpm": 120, "key": "D", "bars": 1, "about": "a tone", "parts": {
             "Bass": {"voices": [{"notes": "D4:16 |", "with": [{"play": "tone"}]}]},
-            "Arp": {"duck": [4, 6, 2], "voices": [{"notes": "D5:4 A5:4 D5:4 A5:4 |", "with": [{"play": "beep", "hold": 0.8, "chorus": [0.5, 3], "echo": [2, -12, 6]}]}]}}}],
+            "Arp": {"duck": [4, 6, 2], "voices": [{"notes": "D5:4 A5:4 D5:4 A5:4 |", "with": [{"play": "beep", "hold": 0.8, "chorus": [0.5, 3], "echo": [2, -12, 6]}]}]},
+            "Lead": {"voices": [{"notes": "A4:16 |", "with": [{"play": "beep"}]}]}}}],
     }
 
     @classmethod
@@ -277,6 +278,9 @@ class Packs(unittest.TestCase):
         self.assertEqual(len(arp), 2 * RATE)
         for beat, semitones in enumerate((5, 12, 5, 12)):
             self.assertAlmostEqual(strongest(arp[beat * RATE // 2 :][: audio.samples(0.4)]), 440 * 2 ** (semitones / 12), delta=8)  # A chorus sways
+
+    def test_an_arp_and_a_lead_go_with_the_melodies(self):
+        self.assertEqual({name for name in self.made if name.startswith("Loops/Melody/")}, {f"Loops/Melody/Test Even {part} 120 BPM D" for part in ("Arp", "Lead")})
 
     def test_a_kit_plays_the_packs_own_sounds(self):
         pack = self.renderer.pack

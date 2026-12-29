@@ -475,7 +475,7 @@
    "Arp": {"voices": [
     {"notes": "E5:1! B4:1 G4:1 E5:1! B4:1 G4:1 E5:1! B4:1 G5:1! E5:1 B4:1 G5:1! E5:1 B4:1 G4:1 B4:1 | E5:1! C5:1 G4:1 E5:1! C5:1 G4:1 E5:1! C5:1 G5:1! E5:1 C5:1 G5:1! E5:1 C5:1 G4:1 C5:1 | D5:1! B4:1 G4:1 D5:1! B4:1 G4:1 D5:1! B4:1 G5:1! D5:1 B4:1 G5:1! D5:1 B4:1 G4:1 B4:1 | D5:1! A4:1 F#4:1 D5:1! A4:1 F#4:1 D5:1! A4:1 F#5:1! D5:1 A4:1 F#5:1! D5:1 A4:1 F#4:1 A4:1 |", "with": [
      {"play": "chip", "hold": 0.7, "echo": [3, -9, 5], "hall": "plate", "wet": -13}]}]},
-   "Melody": {"voices": [
+   "Lead": {"voices": [
     {"notes": "B4:3! E5:3 F#5:2 G5:4 F#5:2 E5:2 | E5:6! D5:2 C5:4 E5:4 | D5:3! G5:3 A5:2 B5:4 A5:2 G5:2 | A5:6! G5:2 F#5:4 D5:4 |", "with": [
      {"play": "lead", "hold": 0.95, "chorus": [0.5, 2], "echo": [3, -11, 5], "hall": "plate", "wet": -11}]}]}}},
   {"name": "Blackout", "bpm": 110, "key": "Dm", "bars": 4, "about": "the power is out and something is awake: a bass that never lets go and a low, angry lead", "parts": {
@@ -490,7 +490,7 @@
    "Arp": {"voices": [
     {"notes": "D4:1! F4:1 A4:1 D5:1 E5:1! D5:1 A4:1 F4:1 D4:1! F4:1 A4:1 D5:1 F5:1! D5:1 A4:1 F4:1 | D4:1! F4:1 A4:1 C5:1 E5:1! C5:1 A4:1 F4:1 D4:1! F4:1 A4:1 C5:1 F5:1! C5:1 A4:1 F4:1 | D4:1! F4:1 Bb4:1 D5:1 E5:1! D5:1 Bb4:1 F4:1 D4:1! F4:1 Bb4:1 D5:1 F5:1! D5:1 Bb4:1 F4:1 | C#4:1! E4:1 A4:1 C#5:1 E5:1! C#5:1 A4:1 E4:1 C#4:1! E4:1 A4:1 C#5:1 G5:1! E5:1 C#5:1 A4:1 |", "with": [
      {"play": "arp", "hold": 0.6, "echo": [3, -9, 5], "hall": "plate", "wet": -12}]}]},
-   "Melody": {"voices": [
+   "Lead": {"voices": [
     {"notes": "D4:6! F4:2 A4:4 G4:2 F4:2 | A4:10! G4:2 F4:2 E4:2 | D4:6! F4:2 Bb4:4 A4:2 F4:2 | E4:8! C#4:4 A3:4 |", "with": [
      {"play": "mean lead", "hold": 0.97, "chorus": [0.5, 2], "echo": [3, -12, 5], "hall": "plate", "wet": -11}]}]}}},
   {"name": "Boulevard", "bpm": 92, "key": "F#m", "bars": 4, "loose": 0.004, "about": "palm trees and slow cars: a wall of brass, plucked echoes and a lead that takes its time", "parts": {
@@ -506,7 +506,7 @@
    "Arp": {"voices": [
     {"notes": "F#4:3! C#5:3 A4:2 F#4:3! C#5:3 E5:2 | F#4:3! D5:3 A4:2 F#4:3! D5:3 E5:2 | E4:3! C#5:3 A4:2 E4:3! C#5:3 B4:2 | E4:3! B4:3 G#4:2 E4:3! B4:3 D5:2 |", "with": [
      {"play": "pluck", "hold": 0.6, "echo": [3, -7, 4], "hall": "plate", "wet": -9}]}]},
-   "Melody": {"voices": [
+   "Lead": {"voices": [
     {"notes": "C#5:4! F#5:6 E5:2 C#5:4 | D5:10! C#5:2 A4:4 | C#5:4! E5:6 A5:2 G#5:4 | E5:8! F#5:4 G#5:4 |", "with": [
      {"play": "lead", "hold": 0.98, "chorus": [0.5, 2], "echo": [3, -10, 5], "hall": "night", "wet": -11}]}]}}},
   {"name": "Comet", "bpm": 128, "key": "Gm", "bars": 4, "about": "a dance floor in orbit: octaves that never touch the ground, strings and a glass lead", "parts": {
@@ -521,7 +521,7 @@
    "Arp": {"voices": [
     {"notes": "G4:1! D5:1 Bb4:1 G4:1 D5:1! Bb4:1 G5:1 D5:1 Bb4:1! G4:1 D5:1 Bb4:1 F5:1! D5:1 Bb4:1 G4:1 | G4:1! Eb5:1 Bb4:1 G4:1 Eb5:1! Bb4:1 G5:1 Eb5:1 Bb4:1! G4:1 Eb5:1 Bb4:1 F5:1! Eb5:1 Bb4:1 G4:1 | F4:1! C5:1 A4:1 F4:1 C5:1! A4:1 F5:1 C5:1 A4:1! F4:1 C5:1 A4:1 G5:1! F5:1 C5:1 A4:1 | F4:1! D5:1 A4:1 F4:1 D5:1! A4:1 F5:1 D5:1 A4:1! F4:1 D5:1 A4:1 C5:1! D5:1 A4:1 F4:1 |", "with": [
      {"play": "arp", "hold": 0.55, "echo": [3, -10, 5], "hall": "plate", "wet": -13}]}]},
-   "Melody": {"voices": [
+   "Lead": {"voices": [
     {"notes": "D5:3! G5:3 F5:2 D5:2 Bb4:2 C5:4 | Bb4:8! G4:4 Bb4:4 | C5:3! F5:3 Eb5:2 C5:2 A4:2 G4:4 | A4:8! D5:4 F5:4 |", "with": [
      {"play": "crystal", "hold": 0.9, "level": 0, "chorus": [0.6, 3], "echo": [3, -9, 5], "hall": "night", "wet": -10},
      {"play": "soft lead", "hold": 0.9, "level": -4, "chorus": [0.5, 2], "echo": [3, -11, 5], "hall": "night", "wet": -11}]}]}}},
@@ -537,7 +537,7 @@
    "Arp": {"voices": [
     {"notes": "A3:1! E4:1 A4:1 B4:1 C5:1! B4:1 A4:1 E4:1 A3:1! E4:1 A4:1 B4:1 C5:1! E5:1 C5:1 A4:1 | F3:1! C4:1 E4:1 G4:1 A4:1! G4:1 E4:1 C4:1 F3:1! C4:1 E4:1 G4:1 A4:1! C5:1 A4:1 E4:1 | D3:1! A3:1 D4:1 E4:1 F4:1! E4:1 D4:1 A3:1 D3:1! A3:1 D4:1 E4:1 F4:1! A4:1 F4:1 D4:1 | E3:1! B3:1 E4:1 G4:1 B4:1! G4:1 E4:1 B3:1 E3:1! B3:1 E4:1 G4:1 B4:1! D5:1 B4:1 G4:1 |", "with": [
      {"play": "arp", "hold": 0.7, "echo": [3, -9, 5], "hall": "plate", "wet": -11}]}]},
-   "Melody": {"voices": [
+   "Lead": {"voices": [
     {"notes": "E5:6! D5:2 C5:4 B4:2 C5:2 | A4:10! G4:2 A4:2 C5:2 | D5:6! E5:2 F5:4 E5:2 D5:2 | E5:4! G5:4 B4:8 |", "with": [
      {"play": "lead", "hold": 0.98, "chorus": [0.5, 2], "echo": [3, -10, 5], "hall": "night", "wet": -10}]}]}}},
   {"name": "Sunset", "bpm": 84, "key": "F", "bars": 4, "loose": 0.006, "about": "the sea turns pink: electric keys, glass drops and a soft lead", "parts": {
@@ -552,7 +552,7 @@
    "Arp": {"voices": [
     {"notes": "C5:2! A4:2 G4:2 A4:2 C5:2! E5:2 C5:2 A4:2 | C5:2! A4:2 G4:2 E4:2 G4:2! A4:2 C5:2 E5:2 | D5:2! A4:2 F4:2 A4:2 D5:2! F5:2 D5:2 A4:2 | C5:2! G4:2 F4:2 G4:2 C5:2! G4:2 E4:2 G4:2 |", "with": [
      {"play": "crystal", "hold": 0.8, "chorus": [0.6, 3], "echo": [3, -8, 5], "hall": "night", "wet": -8}]}]},
-   "Melody": {"voices": [
+   "Lead": {"voices": [
     {"notes": "A4:6! C5:2 G5:6 E5:2 | E5:8! D5:2 C5:2 A4:4 | D5:6! F5:2 A5:6 F5:2 | G5:10! E5:2 C5:4 |", "with": [
      {"play": "soft lead", "hold": 0.98, "chorus": [0.5, 2], "echo": [3, -10, 5], "hall": "night", "wet": -8}]}]}}}
  ]
