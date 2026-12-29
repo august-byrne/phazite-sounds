@@ -39,7 +39,7 @@ Times are in seconds, pitches in semitones, levels in decibels, notes as Phazite
 | Part | What it holds |
 |---|---|
 | `about` | What the file is. |
-| `pack` | Its `name`, `version`, `date`, and `folders`: every folder with the loudness of its sounds, in LUFS. `word` is the style's word in the names of beats and sets. |
+| `pack` | Its `name`, `version`, `date`, and `folders`: every folder with the loudness of its sounds, in LUFS. `word` is the style's word in the names of beats and sets; one of those can have another. |
 | `collections` | The libraries, by a short name: `title`, `author`, `url` (where people see a file) and `download` (where `fetch.py` gets it), both pinned to a version and completed by the file's path, and `licenceEvidence` (`{file}` in it stands for the file's name, `{page}` for the recording's page). |
 | `recordings` | Recordings with an author or a title of their own, by a short name: `take` (`"collection:path"`), `title`, `author`, `note`, and `page`, the address of the page that shows its licence, where the collection's evidence asks for one. |
 | `halls` | Rooms: `seconds` until they are quiet, `size` (1), `dark` (5000: above this many hertz they die sooner), `late` (0.02: until they answer), `early` (−3: their first echoes), `low_cut` (90). `gate` cuts one off after so many seconds, as the drums of the 1980s have it. |
@@ -57,7 +57,7 @@ Each has a `file` (its folder and name, without `.flac`), an `about`, and `layer
 |---|---|
 | `take` | A recording: its name, or `"collection:path"`. |
 | `takes` | Several recordings at once, each up to `loose` seconds late, spread `wide` (0 to 1) from side to side. |
-| `play` | An instrument's or a synth's `notes` (`"D3 F3 A3"`), held for `seconds`, each note `strum` seconds after the last, `softly` or not; an instrument's by a number of `players`. |
+| `play` | An instrument's or a synth's `notes` (`"D3 F3 A3"`), held for `seconds`, each note `strum` seconds after the last, `softly` or not; an instrument's by a number of `players`, and with a `release` as in a set. |
 | `thump` | A drum's body: a sine that falls from one frequency to another (`[120, 45]`), `bend` seconds fast (0.05), dying away in `seconds`. |
 | `noise` | Noise that falls by so many decibels an octave (0 white, 3 pink, 6 brown), for `seconds`. |
 | `metal` | Pulses at pitches that don't belong together (`[317, 465, 529]`, in hertz), for `seconds`: the hats, cymbals and cowbells of a drum machine. |
@@ -68,7 +68,8 @@ What is done to a layer, in this order:
 
 | Word | What it does |
 |---|---|
-| `start`, `length` | Which part of the recording. Without `start`, it begins at its first sound, or just before its hit. |
+| `start`, `length` | Which part of a recording. Without `start`, it begins at its first sound, or just before its hit. |
+| `side` | `"left"` or `"right"`: only that microphone of a recording whose two cancel each other when they are heard as one. |
 | `pitch` | Plays it faster or slower, so many semitones up or down. |
 | `beside` | Mixes in a copy, so many semitones away. |
 | `stretch` | Smears it out to so many seconds at the same pitch. |
@@ -102,17 +103,25 @@ What is done to the whole sound: `drive`, `squash` (evens out its loud parts, by
 
 ### Beats
 
-A kit has recordings for `hard`, `medium` and `soft` hits, which take turns, a `level`, and any of the words for a layer's sound. It can play one of the pack's own sounds too, by its `file`, so that a beat has the pack's own drums. A beat has a `name`, a `bpm`, `bars`, an `about`, `lines` and a `fill` (lines too), and makes three loops: all of it, a light one without the lines marked `low`, and the fill. `swing` makes every other 16th late, by so much of a 16th, and `loose` each hit by up to so many seconds.
+A kit has recordings for `hard`, `medium` and `soft` hits, which take turns, a `level`, and any of the words for a layer's sound. It can play one of the pack's own sounds too, by its `file`, so that a beat has the pack's own drums. A beat has a `name`, a `bpm`, `bars`, an `about`, `lines` and a `fill` (lines too), and makes three loops: all of it, a light one without the lines marked `low`, and the fill. It can have these too, as a set can:
 
-A line has a `kit` and its `hits`, a mark for every 16th: `X` accented, `x` a hit, `o` a soft one, `r` two 32nds, `.` nothing. Spaces and `|` are for the eye. A shorter pattern repeats.
+| Word | What it does |
+|---|---|
+| `word` | The style's word in its names, where it is another than the pack's. |
+| `steps` | How many steps a beat has: 4, 16ths, if not given, or 3, for a 12/8 feel. |
+| `swing` | How late every other 16th is, as a share of a 16th. |
+| `feel` | How late each of a beat's steps is (`[0, 0, -0.1, -0.15]`), as a share of a step, for music that swings in a way of its own. Less than 0 is early. |
+| `loose` | Each hit or note is late by up to so many seconds. |
+
+A line has a `kit` and its `hits`, a mark for every step: `X` accented, `x` a hit, `o` a soft one, `r` two half as long, `.` nothing. Spaces and `|` are for the eye. A shorter pattern repeats.
 
 ### Sets
 
-An instrument has a `take` with `{note}`, `{layer}` or `{turn}` in it, the `notes` it was recorded at (`"C2 E2 G#2"`, or `"C2:3"` for one that has only layer 3), and `loud` and `soft`, the layers to use. `octave` says how far its file names are from Phazite's octaves, `turns` which takes of a note alternate, `short` that its notes ring for as long as they were recorded, `untuned` that its tuning isn't corrected, `side` that only its `"left"` or `"right"` microphone is used, and `level` how loud it is. Any of the words for a layer's sound go here too.
+An instrument has a `take` with `{note}`, `{layer}` or `{turn}` in it, the `notes` it was recorded at (`"C2 E2 G#2"`, or `"C2:3"` for one that has only layer 3), and `loud` and `soft`, the layers to use. `octave` says how far its file names are from Phazite's octaves, `turns` which takes of a note alternate, `short` that its notes ring for as long as they were recorded, `early` how many seconds of a slow start are left out so that its notes don't come late, `untuned` that its tuning isn't corrected, and `level` how loud it is. Any of the words for a layer's sound go here too.
 
-A set has a `name`, a `bpm`, a `key` (`"Dm"`), `bars`, an `about`, `loose` as a beat has it, and `parts`: `Bass`, `Chords`, `Arp`, `Lead` and `Melody`, each a loop with a MIDI file. A `Lead` is a melody that a synth plays; it and an arp go in the folder of the melodies. A part has `voices`, each with `notes` and who plays them, `with`: an instrument or a synth (`play`), `up` so many semitones, holding its notes for `hold` of their length (1), `softly` or not, and any of the words for a layer's sound and place. An instrument also has a number of `players` and lets go over `release` seconds (0.35). `duck` (`[16ths, decibels, 16ths]`) turns a part down every so many 16ths, by so much, and up again within the last number, as if the kick pushed it away.
+A set has a `name`, a `bpm`, a `key` (`"Dm"`), `bars`, an `about`, the words above as a beat has them, and `parts`: `Bass`, `Chords`, `Arp`, `Lead` and `Melody`, each a loop with a MIDI file. A `Lead` is a melody that a synth plays; it and an arp go in the folder of the melodies. A part has `voices`, each with `notes` and who plays them, `with`: an instrument or a synth (`play`), `up` so many semitones, holding its notes for `hold` of their length (1), `softly` or not, and any of the words for a layer's sound and place. An instrument also has a number of `players` and lets go over `release` seconds (0.35); the notes of a `short` one are stopped at their end only if the player has a `release`. `duck` (`[16ths, decibels, 16ths]`) turns a part down every so many 16ths, by so much, and up again within the last number, as if the kick pushed it away. A part can be `loose` by its own number.
 
-`notes` is written `"D3:4 F3+A3:2! -:2 |"`: a note, or a chord joined with `+`, and how many 16ths it lasts; `!` strong, `?` soft, `-` a rest, `|` the end of each bar. Notes that don't fill their bars stop the renderer.
+`notes` is written `"D3:4 F3+A3:2! -:2 |"`: a note, or a chord joined with `+`, and how many steps it lasts; `!` strong, `?` soft, `-` a rest, `|` the end of each bar. Notes that don't fill their bars stop the renderer.
 
 ### Synths
 

@@ -9,26 +9,27 @@ import re
 from pathlib import Path
 from urllib.parse import quote
 
-BEATS = 4  # Beats in a bar, and steps in a beat: every loop is in 4/4, written in 16ths
+BEATS = 4  # Beats in a bar, and steps in a beat: every loop is in 4/4, written in 16ths unless its "steps" says otherwise
 STEPS = 4
 
-NUMBER, WHOLE, TEXT, FLAG = "a number", "a whole number", "a text", "true or false"
+NUMBER, WHOLE, TEXT, FLAG, SIDE = "a number", "a whole number", "a text", "true or false", "\"left\" or \"right\""
 PAIRS, NUMBERS, TEXTS, TABLE, TABLES = "a list of pairs", "a list of numbers", "a list of texts", "a table", "a list of tables"
 TWO, THREE, FOUR, FIVE = "a list of 2 numbers", "a list of 3 numbers", "a list of 4 numbers", "a list of 5 numbers"
 FOURS, WAVES = "a list of lists of 4 numbers", "a list of waves, each its shape, semitones, cents and decibels"
 
-# What is done to a recording or a made sound, and then where it is put, each in the order in which it is done.
+# What is read of a recording. Then what is done to it, or to a made sound, and where it is put, in the order in which it is done.
+READ = {"start": NUMBER, "length": NUMBER, "side": SIDE}
 TONE = {
-    "start": NUMBER, "length": NUMBER, "pitch": NUMBER, "beside": NUMBER, "stretch": NUMBER, "reverse": FLAG,
+    "pitch": NUMBER, "beside": NUMBER, "stretch": NUMBER, "reverse": FLAG,
     "glide": PAIRS, "cut": NUMBERS, "bands": "bands", "open": PAIRS, "thin": PAIRS, "sharp": NUMBER, "drive": NUMBER,
     "shape": PAIRS, "pulse": NUMBERS, "rise": NUMBER, "fall": NUMBER,
 }
 PLACE = {"ensemble": FLAG, "chorus": TWO, "echo": THREE, "width": NUMBER, "pan": NUMBER, "hall": TEXT, "wet": NUMBER,
          "level": NUMBER, "delay": NUMBER}
 LAYERS = {
-    "take": {"take": TEXT, "times": PAIRS},
-    "takes": {"takes": TEXTS, "loose": NUMBER, "wide": NUMBER, "times": PAIRS},
-    "play": {"play": TEXT, "notes": TEXT, "seconds": NUMBER, "players": WHOLE, "strum": NUMBER, "softly": FLAG, "times": PAIRS},
+    "take": {"take": TEXT, "times": PAIRS, **READ},
+    "takes": {"takes": TEXTS, "loose": NUMBER, "wide": NUMBER, "times": PAIRS, **READ},
+    "play": {"play": TEXT, "notes": TEXT, "seconds": NUMBER, "players": WHOLE, "strum": NUMBER, "softly": FLAG, "release": NUMBER, "times": PAIRS},
     "thump": {"thump": TWO, "bend": NUMBER, "seconds": NUMBER, "times": PAIRS},
     "noise": {"noise": NUMBER, "seconds": NUMBER, "times": PAIRS},
     "metal": {"metal": NUMBERS, "seconds": NUMBER, "times": PAIRS},
@@ -40,16 +41,17 @@ WHOLE_SOUND = {  # What is done to a whole sound, once its layers are mixed
     "backwards": FLAG, "seconds": NUMBER, "fade": NUMBER, "loop": NUMBER, "cross": NUMBER, "apart": NUMBERS, "loudness": NUMBER,
 }
 SOUND = {"file": TEXT, "about": TEXT, "layers": TABLES, **WHOLE_SOUND}
-BEAT = {"name": TEXT, "bpm": WHOLE, "bars": WHOLE, "swing": NUMBER, "loose": NUMBER, "about": TEXT, "lines": TABLES,
-        "fill": TABLES, **WHOLE_SOUND}
+GROUP = {"word": TEXT, "name": TEXT, "bpm": WHOLE, "bars": WHOLE, "steps": WHOLE, "swing": NUMBER,
+         "feel": NUMBERS, "loose": NUMBER, "about": TEXT}
+BEAT = {**GROUP, "lines": TABLES, "fill": TABLES, **WHOLE_SOUND}
 LINE = {"kit": TEXT, "hits": TEXT, "low": FLAG, **TONE, **PLACE}
-SET = {"name": TEXT, "bpm": WHOLE, "key": TEXT, "bars": WHOLE, "loose": NUMBER, "about": TEXT, "parts": TABLE, **WHOLE_SOUND}
-PART = {"voices": TABLES, "duck": THREE, **WHOLE_SOUND}
+SET = {**GROUP, "key": TEXT, "parts": TABLE, **WHOLE_SOUND}
+PART = {"voices": TABLES, "duck": THREE, "loose": NUMBER, **WHOLE_SOUND}
 VOICE = {"notes": TEXT, "with": TABLES}
 PLAYER = {"play": TEXT, "up": WHOLE, "players": WHOLE, "hold": NUMBER, "release": NUMBER, "softly": FLAG, **TONE, **PLACE}
-KIT = {"hard": TEXTS, "medium": TEXTS, "soft": TEXTS, "level": NUMBER, **TONE}
+KIT = {"hard": TEXTS, "medium": TEXTS, "soft": TEXTS, "level": NUMBER, **READ, **TONE}
 INSTRUMENT = {"take": TEXT, "notes": TEXT, "octave": WHOLE, "loud": WHOLE, "soft": WHOLE, "turns": NUMBERS, "short": FLAG,
-              "untuned": FLAG, "side": TEXT, "level": NUMBER, **TONE}
+              "early": NUMBER, "untuned": FLAG, "level": NUMBER, **READ, **TONE}
 SYNTH = {"waves": WAVES, "voices": WHOLE, "spread": NUMBER, "wide": NUMBER, "drift": NUMBER, "in_step": FLAG, "duty": THREE,
          "fm": FOURS, "adsr": FOUR, "filter": THREE, "sweep": FIVE, "touch": NUMBER, "sway": TWO, "vibrato": THREE, "bend": TWO,
          "slide": NUMBER, "level": NUMBER, **TONE}
@@ -77,6 +79,7 @@ def _right(value, kind):
         WHOLE: lambda: isinstance(value, int) and not isinstance(value, bool),
         TEXT: lambda: isinstance(value, str) and value.strip() != "",
         FLAG: lambda: isinstance(value, bool),
+        SIDE: lambda: value in ("left", "right"),
         NUMBERS: lambda: isinstance(value, list) and value != [] and all(v is None or number(v) for v in value),
         **{kind: lambda count=count: numbers(value, count) for count, kind in enumerate((TWO, THREE, FOUR, FIVE), 2)},
         PAIRS: lambda: isinstance(value, list) and value != [] and all(numbers(v, 2) for v in value),
@@ -124,10 +127,10 @@ def layer_kind(layer, where=""):
     return kinds[0]
 
 
-def score(text, bars, where):
+def score(text, bars, where, steps=STEPS):
     """The notes of a voice, each (first step, length in steps, [MIDI notes], strength). Written as "D3:4 F3+A3:2! -:2 |":
-    a note or a chord, how many 16ths it lasts, ! for a strong one or ? for a soft one, - for a rest, | after each bar."""
-    notes, step, bar = [], 0, BEATS * STEPS
+    a note or a chord, how many steps it lasts, ! for a strong one or ? for a soft one, - for a rest, | after each bar."""
+    notes, step, bar = [], 0, BEATS * steps
     for token in text.split():
         if token == "|":
             if step % bar:
@@ -149,20 +152,30 @@ def pattern_of(text):
     return re.sub(r"[\s|]", "", text)  # Spaces and | are for the eye
 
 
-def strokes(text, bars, where):
+def strokes(text, bars, where, steps=STEPS):
     """The hits of a drum line, each (step, strength), as Phazite Sounds' recipes write them: X accented, x a hit, o a
-    ghost note, r two 32nd notes, . nothing. A shorter pattern is repeated."""
+    ghost note, r two half as long, . nothing. A shorter pattern is repeated."""
     pattern = pattern_of(text)
-    steps = bars * BEATS * STEPS
-    if not pattern or set(pattern) - set("Xxor.") or steps % len(pattern):
-        raise Mistake(f"{where}: \"hits\" must hold X x o r . only, and fit {steps} steps a whole number of times")
+    whole = bars * BEATS * steps
+    if not pattern or set(pattern) - set("Xxor.") or whole % len(pattern):
+        raise Mistake(f"{where}: \"hits\" must hold X x o r . only, and fit {whole} steps a whole number of times")
     hits = []
-    for step, mark in enumerate(pattern * (steps // len(pattern))):
+    for step, mark in enumerate(pattern * (whole // len(pattern))):
         if mark == "r":
             hits += [(step, 0.55), (step + 0.5, 0.45)]
         elif mark != ".":
             hits.append((step, {"X": 1.0, "x": 0.65, "o": 0.3}[mark]))
     return hits
+
+
+def late(group, at):
+    """How many steps late a beat's or a set's swing or feel makes the step `at`. The second half of a roll, half a step
+    on, comes halfway to the next one."""
+    if at % 1:
+        return (late(group, at - 0.5) + late(group, at + 0.5)) / 2
+    if "feel" in group:
+        return group["feel"][int(at) % len(group["feel"])]
+    return group.get("swing", 0.0) if at % 2 == 1 else 0.0
 
 
 class Pack:
@@ -176,7 +189,8 @@ class Pack:
             raise Mistake(f"{self.folder / 'recipes.json'}: {error}") from error
         _look(self.data, TOP, "recipes.json", ("about", "pack", "collections", "sounds"))
         self.pack = self.data["pack"]
-        _look(self.pack, PACK, "pack", ("name", "version", "date", "folders") + (("word",) if self.data.get("beats") or self.data.get("sets") else ()))
+        wordless = any("word" not in group for group in self.data.get("beats", []) + self.data.get("sets", []))
+        _look(self.pack, PACK, "pack", ("name", "version", "date", "folders") + (("word",) if wordless else ()))
         for folder, loud in self.pack["folders"].items():
             if not _right(loud, NUMBER):
                 raise Mistake(f"pack: \"folders\" gives the loudness of each folder's sounds, in LUFS, not {folder}'s")
@@ -223,6 +237,17 @@ class Pack:
         if "apart" in table and ("loop" not in table or len(table["apart"]) != 2):
             raise Mistake(f"{where}: \"apart\" is for a \"loop\", and holds how many seconds later its right side plays, and its width")
 
+    def _look_at_group(self, group, allowed, where, needed):
+        _look(group, allowed, where, needed)
+        if group.get("steps", STEPS) not in (3, 4):
+            raise Mistake(f"{where}: \"steps\" is 4 to a beat, 16ths, or 3, for a 12/8 feel")
+        if "swing" in group and ("feel" in group or group.get("steps") == 3):
+            raise Mistake(f"{where}: \"swing\" is for 16ths without a \"feel\"")
+        feel = group.get("feel", [0.0])
+        if "feel" in group and len(feel) != group.get("steps", STEPS) or feel[0] != 0 or max(map(abs, feel)) > 0.5:
+            raise Mistake(f"{where}: \"feel\" says how late each step of a beat is, half a step at most, and 0 for the first")
+        self._look_at_whole(group, where)
+
     def _look_at_layer(self, layer, where):
         kind = layer_kind(layer, where)
         _look(layer, {**LAYERS[kind], **TONE, **PLACE}, where, {"take": (), "takes": (), "play": ("notes", "seconds"),
@@ -257,9 +282,8 @@ class Pack:
         loops = []
         for beat in self.data.get("beats", []):
             where = f"the beat {beat.get('name')}"
-            _look(beat, BEAT, where, ("name", "bpm", "bars", "about", "lines", "fill"))
-            self._look_at_whole(beat, where)
-            word = self.pack["word"]
+            self._look_at_group(beat, BEAT, where, ("name", "bpm", "bars", "about", "lines", "fill"))
+            word, steps = beat.get("word", self.pack.get("word")), beat.get("steps", STEPS)
             for name, lines, about in (("", beat["lines"], beat["about"]),
                                        (" Light", [line for line in beat["lines"] if not line.get("low")], f"{beat['about']}, without the low drums"),
                                        (" Fill", beat["fill"], f"{beat['about']}, as a fill")):
@@ -270,9 +294,9 @@ class Pack:
                     if line["kit"] not in self.kits:
                         raise Mistake(f"{where}: no kit is called \"{line['kit']}\"")
                 if name == " Fill":
-                    bars = max(1, max((len(pattern_of(line["hits"])) for line in lines), default=0) // (BEATS * STEPS))
+                    bars = max(1, max((len(pattern_of(line["hits"])) for line in lines), default=0) // (BEATS * steps))
                 for line in lines:
-                    strokes(line["hits"], bars, f"{where}: {line['kit']}")
+                    strokes(line["hits"], bars, f"{where}: {line['kit']}", steps)
                 loops.append({**beat, "kind": "beat", "bars": bars, "lines": lines, "about": about,
                               "file": f"Loops/Drums/{word} {beat['name']} Percussion{name} {beat['bpm']} BPM"})
         return loops
@@ -282,9 +306,9 @@ class Pack:
         loops = []
         for group in self.data.get("sets", []):
             where = f"the set {group.get('name')}"
-            _look(group, SET, where, ("name", "bpm", "key", "bars", "about", "parts"))
+            self._look_at_group(group, SET, where, ("name", "bpm", "key", "bars", "about", "parts"))
             signature(group["key"])
-            self._look_at_whole(group, where)
+            word = group.get("word", self.pack.get("word"))
             for part, table in group["parts"].items():
                 if part not in PARTS:
                     raise Mistake(f"{where}: a part is {', '.join(PARTS)}, not {part}")
@@ -292,14 +316,14 @@ class Pack:
                 self._look_at_whole(table, f"{where}: {part}")
                 for voice in table["voices"]:
                     _look(voice, VOICE, f"{where}: {part}", ("notes", "with"))
-                    score(voice["notes"], group["bars"], f"{where}: {part}")
+                    score(voice["notes"], group["bars"], f"{where}: {part}", group.get("steps", STEPS))
                     for player in voice["with"]:
                         _look(player, PLAYER, f"{where}: {part}", ("play",))
                         self._look_at_whole(player, f"{where}: {part}")
                         self._look_at_player(player, f"{where}: {part}")
                 whole = {key: value for key, value in group.items() if key != "parts"}
                 loops.append({**whole, **table, "kind": "part", "part": part, "about": f"{group['about']}: the {part.lower()}",
-                              "file": f"Loops/{'Melody' if part in ('Arp', 'Lead') else part}/{self.pack['word']} {group['name']} {part} {group['bpm']} BPM {group['key']}"})
+                              "file": f"Loops/{'Melody' if part in ('Arp', 'Lead') else part}/{word} {group['name']} {part} {group['bpm']} BPM {group['key']}"})
         return loops
 
     # Where recordings are ---------------------------------------------------------------------------------------------
@@ -351,25 +375,26 @@ class Pack:
     def events(self, sound):
         """What a loop plays: for a beat (seconds, strength, line, take), for a part (seconds, length, MIDI note,
         strength, player's table, [(take, its own note), ...]); a synth needs no takes."""
-        step = 60.0 / sound["bpm"] / STEPS
+        steps = sound.get("steps", STEPS)
+        step = 60.0 / sound["bpm"] / steps
         if sound["kind"] == "beat":
             for number, line in enumerate(sound["lines"]):
                 kit, played = self.kits[line["kit"]], {}
-                for at, strength in strokes(line["hits"], sound["bars"], sound["file"]):
+                for at, strength in strokes(line["hits"], sound["bars"], sound["file"], steps):
                     word = "hard" if strength > 0.8 else "medium" if strength > 0.45 else "soft"
                     takes = kit.get(word) or kit.get("medium") or kit["hard"]
                     played[word] = played.get(word, -1) + 1
-                    late = sound.get("swing", 0.0) * step if at % 2 == 1 else 0.0
-                    yield at * step + late, strength, line, takes[played[word] % len(takes)], number
+                    yield at * step + late(sound, at) * step, strength, line, takes[played[word] % len(takes)], number
         else:
             for voice in sound["voices"]:
-                for number, (at, length, notes, strength) in enumerate(score(voice["notes"], sound["bars"], sound["file"])):
+                for number, (at, length, notes, strength) in enumerate(score(voice["notes"], sound["bars"], sound["file"], steps)):
                     for player in voice["with"]:
                         loud = min(strength, 0.4) if player.get("softly") else strength
                         for note in notes:
                             up = note + player.get("up", 0)
                             takes = [] if player["play"] in self.synths else [self.chosen(player["play"], up, loud, number + who, who) for who in range(player.get("players", 1))]
-                            yield at * step, length * step, up, strength, player, takes
+                            swung = late(sound, at) * step
+                            yield at * step + swung, length * step + late(sound, at + length) * step - swung, up, strength, player, takes
 
     def takes(self, sound):
         """The recordings a sound is made from, each once, in the order they are used."""

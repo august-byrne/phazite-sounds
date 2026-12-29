@@ -101,7 +101,11 @@ class Renderer:
         return self.put(sound, layer)
 
     def recording(self, take, table):
-        """A recording from where it is to start, or the part of it that `table` names; or one of the pack's own sounds."""
+        """A recording from where it is to start, or the part of it that `table` names, or its one `side`; or one of the
+        pack's own sounds."""
+        if "side" in table:
+            sound = self.recording(take, {word: value for word, value in table.items() if word != "side"})
+            return np.repeat(sound[:, [0 if table["side"] == "left" else 1]], 2, axis=1)
         if take in self.pack.own:
             if take not in self.own:
                 kept = self.hits, self.samples, self.step
@@ -126,7 +130,7 @@ class Renderer:
                     sound = self.tone(layer["play"], note, layer["seconds"], strength, random)
                 else:
                     take = self.pack.chosen(layer["play"], note, strength, number + who, who)
-                    sound = self.note(layer["play"], note, take, layer["seconds"], who, random)
+                    sound = self.note(layer["play"], note, take, layer["seconds"], who, random, layer.get("release"))
                 played.append(late_by(sound, number * layer.get("strum", 0.0)))
         return mixed(played)
 
@@ -140,26 +144,27 @@ class Renderer:
             self.samples[name, note] = gain(LAYER + patch.get("level", 0.0) - loud)
         return self.toned(synth.play(patch, note, seconds, strength, random, before), patch, random) * self.samples[name, note]
 
-    def note(self, name, note, chosen, seconds, who, random, release=0.35):
+    def note(self, name, note, chosen, seconds, who, random, release=None):
         """An instrument's MIDI note, in tune and leveled, from the recording `chosen` for it: held for `seconds`, or as
-        long as it rings if it is a short one. `who` is which player of a section plays it: each has a recording, a
-        place, a moment and a tuning of its own."""
+        long as it rings if it is a short one, unless a `release` says that it is stopped. `who` is which player of a
+        section plays it: each has a recording, a place, a moment and a tuning of its own."""
         instrument, (take, own) = self.pack.instruments[name], chosen
         if (name, take) not in self.samples:
             sound = self.recording(take, {"start": 0, **instrument})
             sound = sound[audio.first_sound(sound) :]
-            if instrument.get("side"):
-                sound = np.repeat(sound[:, [0 if instrument["side"] == "left" else 1]], 2, axis=1)
             short = instrument.get("short", False)
-            start = max(0, audio.attack(sound) - samples(0.006 if short else 0.015))
+            start = max(0, audio.attack(sound) - samples(0.006 if short else 0.015) + samples(instrument.get("early", 0.0)))
             sound = audio.faded(sound[start:], 0.003 if short else 0.012)
             off = 0.0 if instrument.get("untuned") else np.clip(audio.cents_off(sound, own), -35.0, 35.0) / 100.0
             self.samples[name, take] = audio.leveled(self.toned(sound, instrument, random), LAYER + instrument.get("level", 0.0), 0.4), off
         sound, off = self.samples[name, take]
         mistuned = random.uniform(-0.05, 0.05) if who else 0.0
         sound = audio.repitch(sound, note - own - off + mistuned)
-        if not instrument.get("short"):
-            sound = audio.faded(audio.held(sound, samples(seconds + release))[: samples(seconds + release)], 0.0, release)
+        short, last = instrument.get("short", False), 0.35 if release is None else release
+        if not short:
+            sound = audio.held(sound, samples(seconds + last))
+        if not short or release is not None:
+            sound = audio.faded(sound[: samples(seconds + last)], 0.0, last)
         if who:
             sound = late_by(audio.placed(sound, 0.25 * ((who + 1) // 2) * (-1) ** who), random.uniform(0.0, 0.014))
         return sound
@@ -184,7 +189,7 @@ class Renderer:
             last[id(player)] = at + seconds, note
             for who, take in enumerate(takes or [None]):
                 if take:
-                    sound = self.note(player["play"], note, take, held, who, random, player.get("release", 0.35))
+                    sound = self.note(player["play"], note, take, held, who, random, player.get("release"))
                 else:
                     sound = self.tone(player["play"], note, held, strength, random, before if abs(ended - at) < 1e-6 else None)
                 late = at + random.uniform(0.0, part.get("loose", 0.0)) * (at > 0)
@@ -194,7 +199,7 @@ class Renderer:
     # What is done to them ---------------------------------------------------------------------------------------------
 
     def toned(self, sound, table, random):
-        """What a table's TONE says, in its order ("start" and "length" were read with the recording)."""
+        """What a table's TONE says, in its order."""
         if "pitch" in table:
             sound = audio.repitch(sound, table["pitch"])
         if "beside" in table:
@@ -286,11 +291,12 @@ def write_sound(path, sound):
 
 def write_midi(path, pack, part):
     """The notes of a part, for Phazite's piano roll, at its tempo and in its key."""
-    ticks, moments = 120, []  # A 16th note's
+    steps, beat, moments = part.get("steps", recipes.STEPS), 480, []  # 480 ticks to a beat
+    tick = lambda at: round((at + recipes.late(part, at)) * beat / steps)
     for voice in part["voices"]:
-        for at, length, notes, strength in recipes.score(voice["notes"], part["bars"], part["file"]):
+        for at, length, notes, strength in recipes.score(voice["notes"], part["bars"], part["file"], steps):
             for note in notes:
-                moments += [(at * ticks, 1, note, int(40 + 72 * strength)), ((at + length) * ticks, 0, note, 0)]
+                moments += [(tick(at), 1, note, int(40 + 72 * strength)), (tick(at + length), 0, note, 0)]
     sharps, minor = recipes.signature(part["key"])
     title = part["file"].rpartition("/")[2].encode("ascii")
     track = b"\0\xff\x03" + bytes([len(title)]) + title
@@ -300,8 +306,8 @@ def write_midi(path, pack, part):
     for at, on, note, strength in sorted(moments):
         track += variable(at - now) + bytes([0x90 if on else 0x80, note, strength])
         now = at
-    track += variable(part["bars"] * recipes.BEATS * recipes.STEPS * ticks - now) + b"\xff\x2f\0"
-    path.write_bytes(b"MThd\0\0\0\6\0\0\0\1" + (ticks * recipes.STEPS).to_bytes(2, "big") + b"MTrk" + len(track).to_bytes(4, "big") + track)
+    track += variable(part["bars"] * recipes.BEATS * beat - now) + b"\xff\x2f\0"
+    path.write_bytes(b"MThd\0\0\0\6\0\0\0\1" + beat.to_bytes(2, "big") + b"MTrk" + len(track).to_bytes(4, "big") + track)
 
 
 def variable(number):

@@ -1,0 +1,969 @@
+{
+ "about": "How each sound of Phazite Latin and Afro is made. tools/packs/README.md explains the format; tools/packs/render.py makes the sounds from it. Pitched one-shots are in A minor, so that they fit together; a beat and a set of music loops with the same name go together, and the Mambo beat goes with the Salsa set.",
+ "pack": {
+  "name": "Phazite Latin and Afro", "version": 1, "date": "2026-12-29",
+  "folders": {
+   "Drums/Kicks": -12, "Drums/Snares": -14, "Drums/Claps": -17, "Drums/Hats": -21, "Drums/Cymbals": -16, "Drums/Percussion": -15,
+   "Bass": -15, "Chords": -16, "FX": -15, "Textures": -24,
+   "Loops/Drums": -14, "Loops/Bass": -17, "Loops/Chords": -19, "Loops/Melody": -19
+  }
+ },
+ "collections": {
+  "skins": {"title": "Versilian Community Sample Library", "author": "Versilian Studios",
+   "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/",
+   "download": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "oceans": {"title": "Versilian Community Sample Library", "author": "Versilian Studios",
+   "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Other%20Membranophones/",
+   "download": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Other%20Membranophones/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "metals": {"title": "Versilian Community Sample Library", "author": "Versilian Studios",
+   "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/",
+   "download": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "plucked": {"title": "Versilian Community Sample Library", "author": "Versilian Studios",
+   "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Plucked%20Idiophones/",
+   "download": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Plucked%20Idiophones/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "pianos": {"title": "Versilian Community Sample Library", "author": "Versilian Studios",
+   "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/",
+   "download": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "harps": {"title": "Versilian Community Sample Library", "author": "Versilian Studios",
+   "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/",
+   "download": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "organs": {"title": "Versilian Community Sample Library", "author": "Versilian Studios",
+   "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/",
+   "download": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "sirens": {"title": "Versilian Community Sample Library", "author": "Versilian Studios",
+   "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Free%20Aerophones/",
+   "download": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Free%20Aerophones/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "giants": {"title": "VSCO 2 Community Edition", "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+   "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/VSCO%201%20Percussion/",
+   "download": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/52ceb8232052f43e60090dbdccc6eff7d0252ac2/VSCO%201%20Percussion/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "strings": {"title": "VSCO 2 Community Edition", "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+   "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/",
+   "download": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "brass": {"title": "VSCO 2 Community Edition", "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+   "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/",
+   "download": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "winds": {"title": "VSCO 2 Community Edition", "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+   "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Woodwinds/",
+   "download": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Woodwinds/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "hands": {"title": "Gogodze Phu Vol I: five bobobo drums from Ghana, and a cajon", "author": "Karoryfer Lecolds",
+   "url": "https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-i/blob/7452f62060cd3a468c78bc361d96a4dfb30879c9/Samples/",
+   "download": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.gogodze-phu-vol-i/7452f62060cd3a468c78bc361d96a4dfb30879c9/Samples/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "clips": {"title": "FSD50K, a collection of Freesound's sounds", "author": "The authors that each sound names",
+   "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/",
+   "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/",
+   "licenceEvidence": "The licence of clip {file} in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)"}
+ },
+ "recordings": {
+  "djembe bass": {"take": "clips:dev/422315.wav", "title": "36.flac", "author": "soneproject"},
+  "djembe tone 1": {"take": "clips:dev/422316.wav", "title": "3.flac", "author": "soneproject"},
+  "djembe tone 2": {"take": "clips:dev/422325.wav", "title": "44.flac", "author": "soneproject"},
+  "djembe tone 3": {"take": "clips:dev/422330.wav", "title": "41.flac", "author": "soneproject"},
+  "djembe tone 4": {"take": "clips:dev/422332.wav", "title": "43.flac", "author": "soneproject"},
+  "djembe tone 5": {"take": "clips:dev/422333.wav", "title": "42.flac", "author": "soneproject"},
+  "djembe slap": {"take": "clips:dev/422343.wav", "title": "9.flac", "author": "soneproject"},
+  "seeds 1": {"take": "clips:dev/422375.wav", "title": "18.flac", "author": "soneproject"},
+  "seeds 2": {"take": "clips:dev/422371.wav", "title": "16.flac", "author": "soneproject"},
+  "seeds 3": {"take": "clips:dev/422372.wav", "title": "15.flac", "author": "soneproject"},
+  "seeds 4": {"take": "clips:dev/422376.wav", "title": "17.flac", "author": "soneproject"},
+  "seeds 5": {"take": "clips:dev/422317.wav", "title": "30.flac", "author": "soneproject"},
+  "seeds 6": {"take": "clips:dev/422318.wav", "title": "28.flac", "author": "soneproject"},
+  "seeds 7": {"take": "clips:dev/422319.wav", "title": "29.flac", "author": "soneproject"},
+  "timbale right": {"take": "clips:dev/90504.wav", "title": "Metal Timbale right open 008.wav", "author": "Suicidity"},
+  "timbale left": {"take": "clips:dev/90489.wav", "title": "Metal Timbale left open 028.wav", "author": "Suicidity"},
+  "maraca hit": {"take": "clips:dev/204649.wav", "title": "Maraca Hit 1", "author": "juancamiloorjuela"},
+  "maracas rolling": {"take": "clips:dev/204658.wav", "title": "Maraca Rolling", "author": "juancamiloorjuela"},
+  "gourd beaten": {"take": "clips:dev/644.wav", "title": "smshekehit.wav", "author": "memexikon"},
+  "gourd shaken": {"take": "clips:dev/642.wav", "title": "shekerefidget.wav", "author": "memexikon"},
+  "rainstick 1": {"take": "clips:dev/382743.wav", "title": "Rainmaker_04 [RAW]", "author": "cabled_mess"},
+  "rainstick 2": {"take": "clips:dev/382745.wav", "title": "Rainmaker_02 [RAW]", "author": "cabled_mess"},
+  "rainstick 3": {"take": "clips:dev/382746.wav", "title": "Rainmaker_01 [RAW]", "author": "cabled_mess"},
+  "accordion A3": {"take": "clips:dev/333714.wav", "title": "a2.wav", "author": "hammondman"},
+  "accordion C4": {"take": "clips:dev/333711.wav", "title": "c3.wav", "author": "hammondman"},
+  "accordion C#4": {"take": "clips:dev/333716.wav", "title": "cdz3.wav", "author": "hammondman"},
+  "accordion E4": {"take": "clips:dev/333720.wav", "title": "e3.wav", "author": "hammondman"},
+  "accordion F#4": {"take": "clips:dev/333723.wav", "title": "fdz3.wav", "author": "hammondman"},
+  "accordion G#4": {"take": "clips:dev/333724.wav", "title": "gdz3.wav", "author": "hammondman"},
+  "accordion A#4": {"take": "clips:dev/333712.wav", "title": "adz3.wav", "author": "hammondman"},
+  "accordion C5": {"take": "clips:dev/333718.wav", "title": "c4.wav", "author": "hammondman"},
+  "accordion D5": {"take": "clips:dev/333715.wav", "title": "d4.wav", "author": "hammondman"},
+  "accordion E5": {"take": "clips:dev/333719.wav", "title": "e4.wav", "author": "hammondman"},
+  "accordion F5": {"take": "clips:dev/333721.wav", "title": "f4.wav", "author": "hammondman"},
+  "accordion G5": {"take": "clips:dev/333725.wav", "title": "g4.wav", "author": "hammondman"},
+  "accordion A5": {"take": "clips:dev/333713.wav", "title": "a4.wav", "author": "hammondman"},
+  "accordion C6": {"take": "clips:dev/333717.wav", "title": "c5.wav", "author": "hammondman"},
+  "accordion E6": {"take": "clips:dev/333722.wav", "title": "e5.wav", "author": "hammondman"},
+  "low mbira A2": {"take": "plucked:Mbira dzaVadzimu Nyamaropa, Zimbabwe, Low B/MBira4_pluck_Main_A2_4_50_100_rr2.wav", "title": "MBira4_pluck_Main_A2_4_50_100_rr2", "author": "Versilian Studios"},
+  "low mbira A3": {"take": "plucked:Mbira dzaVadzimu Nyamaropa, Zimbabwe, Low B/MBira4_pluck_Main_A3_5_50_100_rr1.wav", "title": "MBira4_pluck_Main_A3_5_50_100_rr1", "author": "Versilian Studios"},
+  "low mbira B2": {"take": "plucked:Mbira dzaVadzimu Nyamaropa, Zimbabwe, Low B/MBira4_pluck_Main_B2_13_50_100_rr3.wav", "title": "MBira4_pluck_Main_B2_13_50_100_rr3", "author": "Versilian Studios"},
+  "low mbira B3": {"take": "plucked:Mbira dzaVadzimu Nyamaropa, Zimbabwe, Low B/MBira4_pluck_Main_B3_3_50_100_rr2.wav", "title": "MBira4_pluck_Main_B3_3_50_100_rr2", "author": "Versilian Studios"},
+  "low mbira C#3": {"take": "plucked:Mbira dzaVadzimu Nyamaropa, Zimbabwe, Low B/MBira4_pluck_Main_C#3_2_50_100_rr5.wav", "title": "MBira4_pluck_Main_C#3_2_50_100_rr5", "author": "Versilian Studios"},
+  "low mbira C#4": {"take": "plucked:Mbira dzaVadzimu Nyamaropa, Zimbabwe, Low B/MBira4_pluck_Main_C#4_17_50_100_rr1.wav", "title": "MBira4_pluck_Main_C#4_17_50_100_rr1", "author": "Versilian Studios"},
+  "low mbira D#3": {"take": "plucked:Mbira dzaVadzimu Nyamaropa, Zimbabwe, Low B/MBira4_pluck_Main_D#3_15_50_100_rr1.wav", "title": "MBira4_pluck_Main_D#3_15_50_100_rr1", "author": "Versilian Studios"},
+  "low mbira D#4": {"take": "plucked:Mbira dzaVadzimu Nyamaropa, Zimbabwe, Low B/MBira4_pluck_Main_D#4_18_50_100_rr5.wav", "title": "MBira4_pluck_Main_D#4_18_50_100_rr5", "author": "Versilian Studios"},
+  "low mbira E2": {"take": "plucked:Mbira dzaVadzimu Nyamaropa, Zimbabwe, Low B/MBira4_pluck_Main_E2_10_50_100_rr3.wav", "title": "MBira4_pluck_Main_E2_10_50_100_rr3", "author": "Versilian Studios"},
+  "low mbira E3": {"take": "plucked:Mbira dzaVadzimu Nyamaropa, Zimbabwe, Low B/MBira4_pluck_Main_E3_9_50_100_rr4.wav", "title": "MBira4_pluck_Main_E3_9_50_100_rr4", "author": "Versilian Studios"},
+  "low mbira E4": {"take": "plucked:Mbira dzaVadzimu Nyamaropa, Zimbabwe, Low B/MBira4_pluck_Main_E4_19_50_100_rr2.wav", "title": "MBira4_pluck_Main_E4_19_50_100_rr2", "author": "Versilian Studios"},
+  "low mbira F#2": {"take": "plucked:Mbira dzaVadzimu Nyamaropa, Zimbabwe, Low B/MBira4_pluck_Main_F#2_8_50_100_rr2.wav", "title": "MBira4_pluck_Main_F#2_8_50_100_rr2", "author": "Versilian Studios"},
+  "low mbira F#3": {"take": "plucked:Mbira dzaVadzimu Nyamaropa, Zimbabwe, Low B/MBira4_pluck_Main_F#3_11_50_100_rr2.wav", "title": "MBira4_pluck_Main_F#3_11_50_100_rr2", "author": "Versilian Studios"},
+  "low mbira F#4": {"take": "plucked:Mbira dzaVadzimu Nyamaropa, Zimbabwe, Low B/MBira4_pluck_Main_F#4_20_50_100_rr3.wav", "title": "MBira4_pluck_Main_F#4_20_50_100_rr3", "author": "Versilian Studios"},
+  "low mbira G#2": {"take": "plucked:Mbira dzaVadzimu Nyamaropa, Zimbabwe, Low B/MBira4_pluck_Main_G#2_6_50_100_rr1.wav", "title": "MBira4_pluck_Main_G#2_6_50_100_rr1", "author": "Versilian Studios"},
+  "low mbira G#3": {"take": "plucked:Mbira dzaVadzimu Nyamaropa, Zimbabwe, Low B/MBira4_pluck_Main_G#3_7_50_100_rr2.wav", "title": "MBira4_pluck_Main_G#3_7_50_100_rr2", "author": "Versilian Studios"}
+ },
+ "halls": {
+  "box": {"seconds": 0.32, "size": 0.22, "dark": 5200, "late": 0.002, "early": -4, "low_cut": 220},
+  "pot": {"seconds": 0.28, "size": 0.1, "dark": 2600, "late": 0.001, "early": -2, "low_cut": 70},
+  "patio": {"seconds": 0.75, "size": 0.45, "dark": 5600, "late": 0.005, "early": -6, "low_cut": 180},
+  "ballroom": {"seconds": 1.7, "size": 0.8, "dark": 5000, "late": 0.014, "early": -8, "low_cut": 200},
+  "plate": {"seconds": 1.4, "size": 0.4, "dark": 6500, "late": 0.008, "early": -9, "low_cut": 260},
+  "street": {"seconds": 2.4, "size": 1.3, "dark": 4600, "late": 0.028, "early": -5, "low_cut": 170},
+  "valley": {"seconds": 4.6, "size": 1.5, "dark": 3900, "late": 0.04, "early": -14, "low_cut": 260}
+ },
+ "instruments": {
+  "piano": {"take": "pianos:Upright Piano, Knight/Sustains/Player_vl{layer}_rr1_{note}.wav", "notes": "F1 G1 A1 B1 C#2 D#2 F2 G2 A2 B2 C#3 D#3 F3 G3 A3 B3 C#4 D#4 F4 G4 A4 B4 C#5 D#5 F5 G5", "octave": 1, "loud": 2, "soft": 1, "cut": [60, null], "bands": [[2500, 3, "high"]]},
+  "double bass": {"take": "strings:Solo Contrabass/Pizz/BKCtbss_Pizz_{note}_v{layer}_rr{turn}.wav", "notes": "E0 F#0 G0 A#0 C1 E1 G#1:1 A1:1 C#2:1 E2:1", "octave": 1, "loud": 3, "soft": 1, "turns": [1, 2], "short": true, "cut": [32, null]},
+  "trumpets": {"take": "brass:Trumpet/sus/Sum_SHTrumpet_sus_{note}_v{layer}_rr1.wav", "notes": "F2 A2 C3 D#3 G3 A#3 D4 F4 A4 C5", "octave": 1, "loud": 3, "soft": 1, "cut": [140, null]},
+  "trumpets short": {"take": "brass:Trumpet/stac/Sum_SHTrumpet_stac_{note}_v{layer}_rr{turn}.wav", "notes": "F2 A2 C3 D#3 F3 G3 A#3 D4 F4 A4 C5", "octave": 1, "loud": 3, "turns": [1, 2], "short": true, "cut": [140, null]},
+  "trombones": {"take": "brass:Tenor Trombone/sus/tenortbn_sus_{note}_v{layer}_1.wav", "notes": "A#0:2 C#1:2 D#1 F1 A#1 D2 F2 C3 C#3 D#3 F3", "octave": 1, "loud": 3, "soft": 1, "early": 0.02, "cut": [60, null]},
+  "trombones short": {"take": "brass:Tenor Trombone/stac/tenortbn_stac_{note}_v{layer}_rr{turn}.wav", "notes": "A#0 F1 A#1 F2 A#2:3 D3 F3", "octave": 1, "loud": 4, "turns": [1, 2], "short": true, "cut": [60, null]},
+  "flute": {"take": "winds:Flute/susvib/LDFlute_susvib_{note}_v1_1.wav", "notes": "C3 E3 A3 C4 E4 A4 C5 E5 A5 C6", "octave": 1, "loud": 1, "early": 0.014, "cut": [180, null]},
+  "flute short": {"take": "winds:Flute/stac/LDFlute_stac_{note}_v{layer}_rr{turn}.wav", "notes": "A3 C4 E4 A4 C5 E5 A5 C6:2", "octave": 1, "loud": 3, "soft": 1, "turns": [1, 2], "short": true, "cut": [200, null]},
+  "accordion": {"take": "accordion {note}", "notes": "A3 C4 C#4 E4 F#4 G#4 A#4 C5 D5 E5 F5 G5 A5 C6 E6", "loud": 1, "early": 0.032, "cut": [120, null]},
+  "mbira": {"take": "plucked:Nyunga Nyunga, Mozambique, Low F/Mbira2_Normal_MainSpirit_{note}_k{layer}_vl3_rr2.wav", "notes": "F2:11 A2:9 A#2:13 D3:17 E3:19 F3:5 G3:3 A3:1 A#3:12 C4:14 D4:16 E4:18 F4:10", "octave": 1, "loud": 1, "short": true, "cut": [90, null], "bands": [[5000, -4, "high"]]},
+  "low mbira": {"take": "low mbira {note}", "notes": "E2 F#2 G#2 A2 B2 C#3 D#3 E3 F#3 G#3 A3 B3 C#4 D#4 E4 F#4", "octave": 1, "loud": 1, "short": true, "cut": [60, null], "bands": [[1500, -11, "high"]]},
+  "marimba": {"take": "metals:Marimba/Marimba_hit_Outrigger_{note}_loud_01.wav", "notes": "F1 C2 G2 B2 F3 C4 G4 B4 F5 C6", "octave": 1, "loud": 1, "short": true, "cut": [60, null]},
+  "balafon": {"take": "metals:Balafon/Traditional Mallet/EthnicXylo_tradM_{note}_vl{layer}_rr1_Mid.wav", "notes": "C#3 F3 C4 F4 C5 F5", "octave": 1, "loud": 3, "soft": 2, "short": true, "cut": [110, null]},
+  "vibraphone": {"take": "metals:Vibraphone/Soft Mallets/Vibes_soft_{note}_v{layer}_rr1_Main.wav", "notes": "F2 A2 C3 E3 G3 B3 D4 F4 A4 C5 E5", "octave": 1, "loud": 2, "cut": [120, null]},
+  "strumstick": {"take": "harps:Strumstick/Finger/Strumstick_Finger_Str{layer}_Main_{note}_vl3_rr1.wav", "notes": "D2:1 E2:1 G2:1 A2:2 B2:2 C#3:2 D3:2 E3:3 F#3:3 G3:3 A3:3 B3:3 C#4:3 D4:3 E4:3 F#4:3 G4:3 A4:3", "octave": 1, "loud": 1, "short": true, "cut": [110, null]}
+ },
+ "synths": {
+  "deep bass": {"in_step": true, "waves": [["sine", 0, 0, 0], ["triangle", 0, 0, -4], ["saw", 0, 4, -6]], "drift": 0, "adsr": [0.003, 0.5, 0.72, 0.06], "filter": [700, 0.9, 0.4], "sweep": [1.9, 0.001, 0.09, 0.15, 0.05], "drive": 9, "cut": [28, null]},
+  "boom": {"waves": [["sine", 0, 0, 0]], "drift": 0, "bend": [16, 0.04], "slide": 0.07, "adsr": [0.001, 1.3, 0.14, 0.14], "drive": 15, "cut": [26, 5000]},
+  "log drum": {"waves": [["sine", 0, 0, 0]], "fm": [[1, 1.5, 0.16, 0.25], [2, 1.7, 0.045, 0.0], [5, 0.5, 0.014, 0]], "drift": 0, "bend": [9, 0.03], "slide": 0.05, "adsr": [0.001, 0.42, 0.1, 0.16], "drive": 6, "cut": [30, null]},
+  "house bass": {"in_step": true, "waves": [["sine", 0, 0, -1], ["saw", 0, -4, -3], ["pulse", 0, 4, -7]], "drift": 1, "adsr": [0.004, 0.35, 0.6, 0.08], "filter": [560, 1.3, 0.4], "sweep": [1.9, 0.002, 0.16, 0.2, 0.06], "touch": 1.0, "drive": 5, "cut": [30, null]},
+  "soft sub": {"in_step": true, "waves": [["sine", 0, 0, 0], ["triangle", 0, 0, -7]], "drift": 0, "adsr": [0.008, 0.9, 0.75, 0.1], "slide": 0.06, "drive": 6, "cut": [28, null]},
+  "round bass": {"in_step": true, "waves": [["triangle", 0, 0, 0], ["sine", 0, 0, -3], ["saw", 0, 3, -4]], "drift": 1, "adsr": [0.004, 0.6, 0.5, 0.08], "filter": [1050, 0.9, 0.5], "sweep": [1.4, 0.002, 0.14, 0.2, 0.06], "touch": 0.8, "drive": 5, "cut": [32, null]},
+  "beach pluck": {"in_step": true, "waves": [["triangle", 0, -3, 0], ["pulse", 0, 4, -8], ["sine", 12, 0, -8]], "voices": 2, "spread": 6, "wide": 0.6, "duty": [0.35, 0, 0], "adsr": [0.002, 0.55, 0.0, 0.14], "filter": [1100, 1.0, 0.6], "sweep": [2.4, 0.001, 0.16, 0.0, 0.1], "touch": 1.0, "cut": [140, null]},
+  "beach lead": {"in_step": true, "waves": [["saw", 0, -5, 0], ["pulse", 0, 5, -3], ["sine", 0, 0, -3]], "voices": 2, "spread": 5, "wide": 0.4, "drift": 2, "duty": [0.4, 0.05, 0.3], "adsr": [0.006, 0.3, 0.7, 0.12], "filter": [1800, 1.1, 0.5], "sweep": [1.3, 0.004, 0.25, 0.3, 0.12], "vibrato": [14, 5.3, 0.25], "slide": 0.04, "touch": 1.0, "drive": 2, "cut": [180, null]},
+  "warm pad": {"waves": [["saw", 0, -6, 0], ["saw", 0, 6, -1], ["triangle", 0, 0, -3]], "voices": 2, "spread": 8, "wide": 0.85, "drift": 4, "adsr": [0.25, 1.5, 0.9, 0.6], "filter": [800, 0.8, 0.5], "sweep": [0.7, 0.4, 1.8, 0.6, 0.6], "sway": [0.2, 0.13], "cut": [150, null]},
+  "soft keys": {"in_step": true, "waves": [["sine", 0, -2, 0], ["sine", 12, 3, -16]], "voices": 2, "spread": 3, "wide": 0.5, "fm": [[1, 1.1, 1.4, 0.3], [14, 0.22, 0.12, 0.0]], "drift": 1, "adsr": [0.002, 2.4, 0.1, 0.28], "cut": [85, null]},
+  "club organ": {"in_step": true, "waves": [["sine", 0, 0, 0], ["sine", 12, 0, -3], ["sine", 19, 0, -8], ["sine", 24, 0, -11], ["pulse", 0, 3, -16]], "drift": 1, "adsr": [0.002, 0.25, 0.55, 0.06], "fm": [[1, 0.5, 0.05, 0.1]], "vibrato": [6, 6.2, 0.1], "drive": 3, "cut": [110, null]},
+  "dark stab": {"in_step": true, "waves": [["saw", 0, -9, 0], ["saw", 0, 9, 0], ["pulse", 0, 0, -4]], "voices": 2, "spread": 6, "wide": 0.7, "drift": 2, "adsr": [0.002, 0.3, 0.2, 0.08], "filter": [900, 1.6, 0.5], "sweep": [2.2, 0.001, 0.14, 0.05, 0.07], "touch": 1.0, "drive": 5, "cut": [150, null]},
+  "air horn": {"in_step": true, "waves": [["pulse", 0, 0, 0], ["pulse", 0, 9, -2], ["saw", 0, -7, -3]], "duty": [0.22, 0, 0], "voices": 2, "spread": 7, "wide": 0.35, "drift": 2, "bend": [-3, 0.05], "adsr": [0.006, 0.2, 0.9, 0.06], "filter": [3200, 1.3, 0.3], "sweep": [0.8, 0.02, 0.2, 0.6, 0.05], "drive": 9, "cut": [250, 9000]},
+  "cuica": {"waves": [["triangle", 0, 0, 0], ["saw", 0, 0, -7], ["noise", 0, 0, -30]], "drift": 6, "vibrato": [38, 31, 0], "adsr": [0.012, 0.3, 0.8, 0.05], "filter": [1500, 2.0, 0.6], "sweep": [0.8, 0.05, 0.2, 0.2, 0.05], "drive": 5, "cut": [260, 7000]}
+ },
+ "kits": {
+  "dembow kick": {"hard": ["Drums/Kicks/Kick Latin Dembow"]},
+  "boom kick": {"hard": ["Drums/Kicks/Kick Latin Boom"], "shape": [[0, 0], [0.4, 0], [0.75, -60]]},
+  "short boom kick": {"hard": ["Drums/Kicks/Kick Latin Boom"], "shape": [[0, 0], [0.14, -1], [0.24, -60]]},
+  "bombo": {"hard": ["Drums/Kicks/Kick Latin Bombo"]},
+  "felt kick": {"hard": ["Drums/Kicks/Kick Latin Soft"]},
+  "house kick": {"hard": ["Drums/Kicks/Kick Afro House"]},
+  "warm kick": {"hard": ["Drums/Kicks/Kick Afro Warm"]},
+  "muffled kick": {"hard": ["Drums/Kicks/Kick Afro Soft"]},
+  "dembow snare": {"hard": ["Drums/Snares/Snare Latin Dembow"]},
+  "funk snare": {"hard": ["Drums/Snares/Snare Latin Funk"]},
+  "dry snare": {"hard": ["Drums/Snares/Snare Latin Dry"]},
+  "tight snare": {"hard": ["Drums/Snares/Snare Afro Tight"]},
+  "soft snare": {"hard": ["Drums/Snares/Snare Afro Soft"]},
+  "caixa": {"hard": ["skins:Snare Drum, Modern 1/Snare2_HitSN_v7_rr1_Mid.wav", "skins:Snare Drum, Modern 1/Snare2_HitSN_v7_rr2_Mid.wav"],
+   "soft": ["skins:Snare Drum, Modern 1/Snare2_HitSN_v5_rr1_Mid.wav", "skins:Snare Drum, Modern 1/Snare2_HitSN_v3_rr1_Mid.wav", "skins:Snare Drum, Modern 1/Snare2_HitSN_v5_rr2_Mid.wav", "skins:Snare Drum, Modern 1/Snare2_HitSN_v3_rr2_Mid.wav"],
+   "pitch": 5, "length": 0.2, "fall": 0.1, "cut": [280, null], "bands": [[3500, 10, "high"]], "drive": 3},
+  "funk clap": {"hard": ["Drums/Claps/Clap Latin Funk"]},
+  "dry clap": {"hard": ["Drums/Claps/Clap Afro Dry"]},
+  "group clap": {"hard": ["Drums/Claps/Clap Afro Group"]},
+  "latin hat": {"hard": ["metals:Hi-Hat Cymbal/HiHat_HitC_v3_rr1_Mid.wav", "metals:Hi-Hat Cymbal/HiHat_HitC_v3_rr2_Mid.wav"], "medium": ["metals:Hi-Hat Cymbal/HiHat_HitC_v2_rr1_Mid.wav", "metals:Hi-Hat Cymbal/HiHat_HitC_v2_rr2_Mid.wav"],
+   "soft": ["metals:Hi-Hat Cymbal/HiHat_HitC_v1_rr1_Mid.wav", "metals:Hi-Hat Cymbal/HiHat_HitC_v1_rr2_Mid.wav"], "length": 0.12, "fall": 0.07, "cut": [1200, null], "bands": [[9000, 3, "high"]]},
+  "afro hat": {"hard": ["Drums/Hats/Hat Afro Closed"], "soft": ["Drums/Hats/Hat Afro Soft"]},
+  "afro open hat": {"hard": ["Drums/Hats/Hat Afro Open"]},
+  "splash": {"hard": ["Drums/Cymbals/Cymbal Afro Splash"]},
+  "conga high": {"hard": ["skins:Conga/Quinto_HitN_v3_rr1_Sum.wav", "skins:Conga/Quinto_HitN_v3_rr2_Sum.wav"], "medium": ["skins:Conga/Quinto_HitN_v2_rr1_Sum.wav", "skins:Conga/Quinto_HitN_v2_rr2_Sum.wav"],
+   "pitch": 3, "length": 0.5, "fall": 0.25, "cut": [110, null], "bands": [[2500, 8, "high"]], "drive": 2},
+  "conga mid": {"hard": ["skins:Conga/Conga_HitN_v3_rr1_Sum.wav", "skins:Conga/Conga_HitN_v3_rr2_Sum.wav"], "medium": ["skins:Conga/Conga_HitN_v2_rr1_Sum.wav", "skins:Conga/Conga_HitN_v2_rr2_Sum.wav"],
+   "pitch": 3, "length": 0.55, "fall": 0.28, "cut": [90, null], "bands": [[2500, 8, "high"]], "drive": 2},
+  "conga low": {"hard": ["skins:Conga/Tumba_HitN_v4_rr1_Sum.wav", "skins:Conga/Tumba_HitN_v4_rr2_Sum.wav"], "medium": ["skins:Conga/Tumba_HitN_v3_rr1_Sum.wav", "skins:Conga/Tumba_HitN_v3_rr2_Sum.wav"],
+   "pitch": 2, "length": 0.6, "fall": 0.3, "cut": [80, null], "bands": [[2500, 8, "high"]], "drive": 2},
+  "conga slap": {"hard": ["Drums/Percussion/Conga Latin High Slap"]},
+  "conga touch": {"hard": ["skins:Conga/Conga_HitFM_v1_rr1_Sum.wav", "skins:Conga/Quinto_HitFM1_v1_rr1_Sum.wav", "skins:Conga/Conga_HitFM_v1_rr2_Sum.wav", "skins:Conga/Quinto_HitFM1_v1_rr2_Sum.wav"],
+   "pitch": 2, "length": 0.18, "fall": 0.1, "cut": [120, null], "bands": [[2500, 8, "high"]]},
+  "bongo high": {"hard": ["skins:Bongos/BongoH_Hit1_v3_rr1_Mid.wav", "skins:Bongos/BongoH_Hit1_v3_rr2_Mid.wav"], "medium": ["skins:Bongos/BongoH_Hit1_v2_rr1_Mid.wav", "skins:Bongos/BongoH_Hit1_v2_rr2_Mid.wav"],
+   "soft": ["skins:Bongos/BongoH_HitMuted1_v2_rr1_Mid.wav", "skins:Bongos/BongoH_HitMuted1_v2_rr2_Mid.wav"], "pitch": 5, "length": 0.3, "fall": 0.14, "cut": [180, null], "bands": [[3500, 5, "high"]], "drive": 2},
+  "bongo low": {"hard": ["skins:Bongos/BongoL_Hit1_v3_rr1_Mid.wav", "skins:Bongos/BongoL_Hit1_v3_rr2_Mid.wav"], "medium": ["skins:Bongos/BongoL_Hit1_v2_rr1_Mid.wav", "skins:Bongos/BongoL_Hit1_v2_rr2_Mid.wav"],
+   "pitch": 1, "length": 0.42, "fall": 0.18, "cut": [130, null], "bands": [[3500, 6, "high"]], "drive": 2},
+  "timbale high": {"hard": ["Drums/Percussion/Timbale Latin High"]},
+  "timbale low": {"hard": ["Drums/Percussion/Timbale Latin Low"]},
+  "timbale low muted": {"hard": ["timbale left"], "pitch": -2, "length": 0.13, "fall": 0.08, "cut": [130, null], "bands": [[4000, 4, "high"]], "drive": 3},
+  "timbale rim": {"hard": ["Drums/Percussion/Timbale Latin Rim"]},
+  "timbale shell": {"hard": ["skins:Snare Drum, Modern 2/Snare3M_stick_v3_rr1_Mid.wav", "skins:Snare Drum, Modern 2/Snare3M_stick_v3_rr2_Mid.wav"], "pitch": 2, "length": 0.12, "fall": 0.07, "cut": [800, null], "bands": [[3200, 4, 1.4]], "drive": 5},
+  "claves": {"hard": ["Drums/Percussion/Claves Latin"]},
+  "cowbell mambo": {"hard": ["Drums/Percussion/Cowbell Latin Mambo"]},
+  "cowbell mouth": {"hard": ["Drums/Percussion/Cowbell Latin Open"]},
+  "cowbell neck": {"hard": ["Drums/Percussion/Cowbell Latin Neck"]},
+  "guira long": {"hard": ["Drums/Percussion/Guira Latin Long"]},
+  "guira short": {"hard": ["Drums/Percussion/Guira Latin Short"]},
+  "guiro long": {"hard": ["Drums/Percussion/Guiro Latin Long"], "shape": [[0, 0], [0.22, 0], [0.31, -60]]},
+  "guiro short": {"hard": ["giants:varWood/guiro_short2.wav", "giants:varWood/guiro_short3.wav", "giants:varWood/guiro_short4.wav"], "length": 0.2, "fall": 0.08, "cut": [350, null], "bands": [[2500, 3, 1.0]]},
+  "maracas": {"hard": ["giants:varWood/maraca1.wav", "giants:varWood/maraca4.wav"], "length": 0.1, "fall": 0.05, "cut": [1500, null], "drive": 3},
+  "ganza": {"hard": ["metals:Shaker, Large/LShaker_Shake1D_rr2_Mid.wav", "metals:Shaker, Large/LShaker_Shake1D_rr3_Mid.wav"], "soft": ["metals:Shaker, Large/LShaker_Shake1U_rr1_Mid.wav", "metals:Shaker, Large/LShaker_Shake1U_rr4_Mid.wav"],
+   "pitch": 2, "length": 0.17, "fall": 0.08, "cut": [2200, null], "bands": [[7000, 4, "high"]]},
+  "shaker": {"hard": ["giants:varWood/Camo's Shaker/shake1.wav", "giants:varWood/Camo's Shaker/shake5.wav"], "medium": ["giants:varWood/Camo's Shaker/shake2.wav", "giants:varWood/Camo's Shaker/shake7.wav"],
+   "soft": ["giants:varWood/Camo's Shaker/shake8.wav", "giants:varWood/Camo's Shaker/shake4.wav"], "length": 0.15, "fall": 0.07, "cut": [2200, 14000], "drive": 4},
+  "caxixi": {"hard": ["Drums/Percussion/Caxixi Afro"]},
+  "tamborim": {"hard": ["Drums/Percussion/Tamborim Latin"], "soft": ["Drums/Percussion/Tamborim Latin Muted"]},
+  "agogo latin high": {"hard": ["Drums/Percussion/Agogo Latin High"]},
+  "agogo latin low": {"hard": ["Drums/Percussion/Agogo Latin Low"]},
+  "agogo afro high": {"hard": ["Drums/Percussion/Agogo Afro High"]},
+  "agogo afro low": {"hard": ["Drums/Percussion/Agogo Afro Low"]},
+  "pandeiro thumb": {"hard": ["Drums/Percussion/Pandeiro Latin Thumb"]},
+  "pandeiro slap": {"hard": ["Drums/Percussion/Pandeiro Latin Slap"]},
+  "pandeiro jingle": {"hard": ["metals:Tambourine 2/Tamb2_Shake_rr3_Mid.wav", "metals:Tambourine 2/Tamb2_Shake_rr4_Mid.wav"], "length": 0.16, "fall": 0.08, "cut": [2200, null]},
+  "surdo first": {"hard": ["Drums/Percussion/Surdo Latin Open"]},
+  "surdo second": {"hard": ["Drums/Percussion/Surdo Latin Open"], "pitch": 4},
+  "surdo third": {"hard": ["Drums/Percussion/Surdo Latin High"]},
+  "repique": {"hard": ["Drums/Percussion/Repique Latin"], "soft": ["Drums/Percussion/Repique Latin"]},
+  "repique rim": {"hard": ["Drums/Percussion/Repique Latin Rim"]},
+  "whistle short": {"hard": ["Drums/Percussion/Whistle Latin Short"]},
+  "whistle long": {"hard": ["Drums/Percussion/Whistle Latin Long"]},
+  "cuica high": {"hard": ["Drums/Percussion/Cuica Latin High"]},
+  "cuica low": {"hard": ["Drums/Percussion/Cuica Latin Low"]},
+  "cross stick": {"hard": ["skins:Snare Drum, Modern 2/Snare3M_Xstick_v2_rr1_Mid.wav", "skins:Snare Drum, Modern 2/Snare3M_Xstick_v2_rr2_Mid.wav"], "length": 0.18, "fall": 0.09, "cut": [180, null], "bands": [[2500, 3, "high"]], "drive": 4},
+  "dry rim": {"hard": ["Drums/Percussion/Rim Afro Dry"]},
+  "djembe slap": {"hard": ["Drums/Percussion/Djembe Afro Slap"]},
+  "djembe tone": {"hard": ["djembe tone 4", "djembe tone 5"], "medium": ["djembe tone 5", "djembe tone 4"], "soft": ["djembe tone 1", "djembe tone 2", "djembe tone 3"], "length": 0.3, "fall": 0.15, "cut": [130, null], "drive": 4},
+  "djembe deep": {"hard": ["Drums/Percussion/Djembe Afro Deep"]},
+  "hand drum high": {"hard": ["hands:bobobo/bobobo_treble_s_vl4_rr1.wav", "hands:bobobo/bobobo_treble_s_vl4_rr2.wav", "hands:bobobo/bobobo_treble_s_vl4_rr3.wav"],
+   "medium": ["hands:bobobo/bobobo_treble_s_vl3_rr1.wav", "hands:bobobo/bobobo_treble_s_vl3_rr2.wav", "hands:bobobo/bobobo_treble_s_vl3_rr3.wav"], "soft": ["hands:bobobo/bobobo_treble_s2_vl2_rr1.wav", "hands:bobobo/bobobo_treble_s2_vl2_rr2.wav"],
+   "length": 0.36, "fall": 0.16, "cut": [110, null], "bands": [[3500, 4, "high"]], "drive": 2},
+  "hand drum mid": {"hard": ["hands:bobobo/bobobo_tenor_l_vl4_rr1.wav", "hands:bobobo/bobobo_tenor_l_vl4_rr2.wav", "hands:bobobo/bobobo_tenor_l_vl4_rr3.wav"],
+   "medium": ["hands:bobobo/bobobo_tenor_l_vl3_rr1.wav", "hands:bobobo/bobobo_tenor_l_vl3_rr2.wav", "hands:bobobo/bobobo_tenor_l_vl3_rr3.wav"], "length": 0.38, "fall": 0.18, "cut": [90, null], "bands": [[3500, 4, "high"]], "drive": 2},
+  "hand drum low": {"hard": ["hands:bobobo/bobobo_bass_vl4_rr1.wav", "hands:bobobo/bobobo_bass_vl4_rr2.wav", "hands:bobobo/bobobo_bass_vl4_rr3.wav"],
+   "medium": ["hands:bobobo/bobobo_bass_vl3_rr1.wav", "hands:bobobo/bobobo_bass_vl3_rr2.wav", "hands:bobobo/bobobo_bass_vl3_rr3.wav"], "length": 0.5, "fall": 0.22, "cut": [60, null], "bands": [[3500, 4, "high"]]},
+  "hand drum muted": {"hard": ["hands:bobobo/bobobo_tenor_s2_vl4_rr1.wav", "hands:bobobo/bobobo_tenor_s2_vl4_rr2.wav", "hands:bobobo/bobobo_tenor_s2_vl4_rr3.wav"],
+   "medium": ["hands:bobobo/bobobo_tenor_s2_vl3_rr1.wav", "hands:bobobo/bobobo_tenor_s2_vl3_rr2.wav"], "soft": ["hands:bobobo/bobobo_tenor_s2_vl2_rr1.wav", "hands:bobobo/bobobo_tenor_s2_vl2_rr2.wav", "hands:bobobo/bobobo_tenor_s2_vl2_rr3.wav"],
+   "length": 0.18, "fall": 0.09, "cut": [130, null], "bands": [[3500, 4, "high"]], "drive": 5},
+  "dundun high": {"hard": ["giants:drums/tenor/tenor_higher/tenorH_ff_1.wav", "giants:drums/tenor/tenor_higher/tenorH_ff_2.wav", "giants:drums/tenor/tenor_higher/tenorH_ff_4.wav"], "medium": ["giants:drums/tenor/tenor_higher/tenorH_f_1.wav", "giants:drums/tenor/tenor_higher/tenorH_f_2.wav"],
+   "pitch": 2, "length": 0.55, "fall": 0.25, "cut": [60, null], "bands": [[2500, 6, "high"]], "drive": 5},
+  "dundun low": {"hard": ["Drums/Percussion/Dundun Afro Low"]},
+  "shekere hit": {"hard": ["Drums/Percussion/Shekere Afro Hit"], "soft": ["seeds 4"]},
+  "shekere shake": {"hard": ["seeds 2", "seeds 3"], "length": 0.3, "fall": 0.12, "cut": [1200, null]},
+  "talking up": {"hard": ["Drums/Percussion/Talking Drum Afro Up"]},
+  "talking down": {"hard": ["Drums/Percussion/Talking Drum Afro Down"]},
+  "talking low": {"hard": ["Drums/Percussion/Talking Drum Afro Low"]},
+  "udu high": {"hard": ["Drums/Percussion/Udu Afro High"]},
+  "udu low": {"hard": ["Drums/Percussion/Udu Afro Low"]}
+ },
+ "sounds": [
+  {"file": "Drums/Kicks/Kick Afro House", "about": "a round kick with the skin of a hand drum on top", "seconds": 0.55, "fade": 0.14, "drive": 3, "layers": [
+   {"thump": [200, 49], "bend": 0.028, "seconds": 0.6, "level": 0},
+   {"take": "hands:bobobo/bobobo_bass_vl4_rr1.wav", "length": 0.16, "fall": 0.1, "cut": [140, null], "bands": [[2500, 5, "high"]], "level": -11},
+   {"noise": 0, "seconds": 0.01, "cut": [2500, 10000], "fall": 0.008, "level": -16}]},
+  {"file": "Drums/Kicks/Kick Afro Soft", "about": "a muffled kick that leaves room for a log drum", "seconds": 0.42, "fade": 0.14, "drive": 5, "cut": [30, 1800], "layers": [
+   {"thump": [105, 47], "bend": 0.03, "seconds": 0.45, "level": 0},
+   {"noise": 3, "seconds": 0.02, "cut": [200, 1500], "fall": 0.016, "level": -13}]},
+  {"file": "Drums/Kicks/Kick Afro Warm", "about": "a short, warm kick with a palm on a djembe in it", "seconds": 0.38, "fade": 0.12, "drive": 4, "layers": [
+   {"thump": [170, 60], "bend": 0.022, "seconds": 0.38, "level": 0},
+   {"take": "djembe bass", "length": 0.3, "fall": 0.18, "cut": [60, null], "bands": [[2000, 5, "high"]], "level": -6},
+   {"noise": 1, "seconds": 0.01, "cut": [1800, 8000], "fall": 0.008, "level": -16}]},
+  {"file": "Drums/Kicks/Kick Latin Bombo", "about": "the deep bass drum of a cumbia band, hit with a felt mallet", "seconds": 0.8, "fade": 0.3, "drive": 2, "layers": [
+   {"take": "skins:Frame Drum/HDrumL_Hit_v3_rr1_Sum.wav", "pitch": -1, "length": 0.75, "fall": 0.4, "cut": [40, null], "bands": [[3000, 6, "high"]], "level": 0, "hall": "patio", "wet": -15},
+   {"thump": [115, 63], "bend": 0.03, "seconds": 0.55, "level": -1},
+   {"take": "skins:Bass Drum 1/BDrumNew_hit_v5_rr1_Sum.wav", "length": 0.3, "fall": 0.18, "cut": [70, 4000], "level": -7}]},
+  {"file": "Drums/Kicks/Kick Latin Boom", "about": "a long, driven kick that is half the bass line", "seconds": 1.15, "fade": 0.35, "layers": [
+   {"thump": [230, 46], "bend": 0.03, "seconds": 1.35, "drive": 17, "cut": [null, 4000], "level": 0},
+   {"take": "skins:Bass Drum 1/BDrumNew_hit_v7_rr2_Sum.wav", "length": 0.12, "fall": 0.08, "cut": [150, null], "bands": [[2500, 9, "high"]], "drive": 6, "level": -6},
+   {"noise": 0, "seconds": 0.012, "cut": [1800, 9000], "fall": 0.009, "level": -13}]},
+  {"file": "Drums/Kicks/Kick Latin Dembow", "about": "a hard, short kick that knocks through a busy beat", "seconds": 0.42, "fade": 0.1, "drive": 5, "layers": [
+   {"thump": [250, 54], "bend": 0.02, "seconds": 0.46, "level": 0},
+   {"take": "skins:Bass Drum 1/BDrumNew_hit_v7_rr1_Sum.wav", "length": 0.2, "fall": 0.12, "cut": [90, null], "bands": [[300, -5, 0.9], [3000, 9, "high"]], "level": -7},
+   {"noise": 0, "seconds": 0.012, "cut": [1500, 9000], "fall": 0.009, "level": -12}]},
+  {"file": "Drums/Kicks/Kick Latin Soft", "about": "a felt beater on a damped drum, for slow and quiet songs", "seconds": 0.4, "fade": 0.15, "layers": [
+   {"take": "skins:Bass Drum 1/BDrumNew_hit_v3_rr1_Sum.wav", "length": 0.4, "fall": 0.2, "cut": [38, 3800], "level": 0},
+   {"thump": [95, 57], "bend": 0.025, "seconds": 0.32, "level": -2}]},
+  {"file": "Drums/Snares/Snare Afro Soft", "about": "a quiet snare, half of it a brush", "seconds": 0.32, "fade": 0.12, "layers": [
+   {"take": "skins:Snare Drum, Modern 2/Snare3M_HitSN_v2_rr1_Mid.wav", "pitch": 1, "length": 0.28, "fall": 0.14, "cut": [150, 10000], "bands": [[3500, 6, "high"]], "level": 0, "hall": "patio", "wet": -15},
+   {"noise": 1, "seconds": 0.16, "cut": [900, 7000], "rise": 0.003, "shape": [[0, 0], [0.16, -26]], "level": -5}]},
+  {"file": "Drums/Snares/Snare Afro Tight", "about": "a dry snare and a rim together, for a swung beat", "seconds": 0.24, "fade": 0.08, "drive": 3, "layers": [
+   {"take": "skins:Snare Drum, Modern 3/Snare4_HitSN_v4_rr1_Mid.wav", "pitch": 3, "length": 0.18, "fall": 0.1, "cut": [170, null], "bands": [[4000, 8, "high"]], "level": 0, "hall": "box", "wet": -12},
+   {"take": "skins:Tom 1/TomH_rimS_v4_rr1_Mid.wav", "pitch": 5, "length": 0.1, "fall": 0.06, "cut": [300, null], "level": -5},
+   {"noise": 0.5, "seconds": 0.11, "cut": [1800, 12000], "shape": [[0, 0], [0.11, -32]], "level": -6}]},
+  {"file": "Drums/Snares/Snare Latin Caixa", "about": "the high, bright snare of a samba band, all wires", "seconds": 0.34, "fade": 0.12, "layers": [
+   {"take": "skins:Snare Drum, Modern 1/Snare2_HitSN_v7_rr2_Mid.wav", "pitch": 5, "length": 0.26, "fall": 0.12, "cut": [260, null], "bands": [[3500, 9, "high"]], "level": 0, "hall": "patio", "wet": -14},
+   {"take": "skins:Snare Drum, Rope Tension/Hi/RopeSnare_hi_sn_Main_vl4_rr1.wav", "pitch": 4, "length": 0.2, "fall": 0.1, "cut": [300, null], "level": -8},
+   {"noise": 0, "seconds": 0.2, "cut": [2600, 12000], "rise": 0.002, "shape": [[0, 0], [0.05, -8], [0.2, -34]], "level": -5}]},
+  {"file": "Drums/Snares/Snare Latin Dembow", "about": "the short, high crack that reggaeton is built on", "seconds": 0.28, "fade": 0.08, "drive": 5, "layers": [
+   {"take": "skins:Snare Drum, Modern 1/Snare2_HitSN_v7_rr1_Mid.wav", "pitch": 4, "length": 0.2, "fall": 0.12, "cut": [170, null], "bands": [[4000, 8, "high"]], "level": 0, "hall": "box", "wet": -9},
+   {"take": "skins:Snare Drum, Modern 3/Snare4_rimshot_v4_rr1_Mid.wav", "pitch": 3, "length": 0.12, "fall": 0.08, "cut": [250, null], "level": -4},
+   {"noise": 0.5, "seconds": 0.13, "cut": [1500, 12000], "shape": [[0, 0], [0.13, -30]], "level": -1},
+   {"thump": [420, 235], "bend": 0.012, "seconds": 0.12, "level": -5}]},
+  {"file": "Drums/Snares/Snare Latin Dry", "about": "a small, dry snare that stays out of the way", "seconds": 0.2, "fade": 0.07, "drive": 3, "layers": [
+   {"take": "skins:Snare Drum, Modern 1/Snare2_HitSN_v6_rr2_Mid.wav", "pitch": 2, "length": 0.18, "fall": 0.1, "cut": [170, 9000], "bands": [[3500, 4, "high"]], "level": 0},
+   {"thump": [290, 210], "bend": 0.012, "seconds": 0.1, "level": -11}]},
+  {"file": "Drums/Snares/Snare Latin Funk", "about": "a crushed snare with a drum's note in it, as the funk of Rio has it", "seconds": 0.3, "fade": 0.06, "drive": 11, "layers": [
+   {"thump": [430, 205], "bend": 0.02, "seconds": 0.24, "level": 0, "hall": "box", "wet": -6},
+   {"take": "djembe slap", "pitch": 2, "length": 0.12, "fall": 0.06, "level": -3, "hall": "box", "wet": -5},
+   {"noise": 0.5, "seconds": 0.17, "cut": [1300, 9000], "shape": [[0, 0], [0.17, -26]], "level": -2, "hall": "box", "wet": -6}]},
+  {"file": "Drums/Claps/Clap Afro Dry", "about": "two people clapping, close up", "seconds": 0.2, "fade": 0.07, "drive": 10, "layers": [
+   {"takes": ["metals:Claps/Clap_rr4.wav", "metals:Claps/SoloClap_vl4.wav"], "loose": 0.007, "wide": 0.35, "cut": [300, null], "bands": [[3500, 3, "high"]], "level": 0, "hall": "box", "wet": -12}]},
+  {"file": "Drums/Claps/Clap Afro Group", "about": "a circle of people, not quite together", "seconds": 0.75, "fade": 0.4, "drive": 3, "layers": [
+   {"takes": ["metals:Claps/Clap_rr1.wav", "metals:Claps/Clap_rr2.wav", "metals:Claps/Clap_rr3.wav", "metals:Claps/Clap_rr5.wav", "metals:Claps/Clap_rr6.wav", "metals:Claps/SoloClap_vl3.wav"], "loose": 0.03, "wide": 0.9, "level": 0, "hall": "patio", "wet": -6}]},
+  {"file": "Drums/Claps/Clap Latin Funk", "about": "a clap pushed until it breaks, and cut off short", "seconds": 0.21, "fade": 0.03, "drive": 10, "layers": [
+   {"take": "metals:Claps/Clap_rr3.wav", "length": 0.18, "bands": [[1100, 5, 1.2]], "level": 0, "hall": "box", "wet": -3},
+   {"noise": 1, "seconds": 0.03, "cut": [700, 8000], "bands": [[1200, 7, 1.4]], "shape": [[0, 0], [0.03, -22]], "times": [[0, -4], [0.012, -2], [0.024, 0]], "width": 0.5, "level": -2, "hall": "box", "wet": -4}]},
+  {"file": "Drums/Claps/Clap Latin Palmas", "about": "sharp, open palms, as flamenco singers are clapped along", "seconds": 0.4, "fade": 0.2, "drive": 9, "layers": [
+   {"takes": ["metals:Claps/SoloClap_vl4.wav", "metals:Claps/SoloClap_vl3.wav"], "pitch": 2, "loose": 0.01, "wide": 0.5, "cut": [500, null], "bands": [[2600, 4, 1.0]], "level": 0, "hall": "patio", "wet": -10},
+   {"take": "metals:Claps/Clap_rr2.wav", "pitch": 1, "length": 0.12, "fall": 0.08, "cut": [500, null], "delay": 0.006, "level": -6, "hall": "patio", "wet": -10}]},
+  {"file": "Drums/Claps/Clap Latin Palmas Muted", "about": "the same hands, cupped", "seconds": 0.3, "fade": 0.14, "drive": 11, "layers": [
+   {"takes": ["metals:Claps/SoloClap_vl3.wav", "metals:Claps/SoloClap_vl2.wav"], "pitch": -7, "loose": 0.01, "wide": 0.5, "cut": [160, 3200], "bands": [[620, 5, 1.0]], "level": 0, "hall": "patio", "wet": -13}]},
+  {"file": "Drums/Hats/Hat Afro Closed", "about": "a tight hat with a few seeds in it", "seconds": 0.11, "fade": 0.04, "layers": [
+   {"take": "metals:Hi-Hat Cymbal/HiHat_HitC_v3_rr2_Mid.wav", "pitch": 3, "length": 0.09, "fall": 0.05, "cut": [1800, null], "bands": [[9000, 3, "high"]], "width": 0.6, "level": 0},
+   {"take": "seeds 7", "length": 0.09, "fall": 0.05, "cut": [4000, null], "width": 0.6, "level": -8}]},
+  {"file": "Drums/Hats/Hat Afro Open", "about": "a loose hat for the space between the kicks", "seconds": 0.3, "fade": 0.1, "layers": [
+   {"take": "metals:Hi-Hat Cymbal/HiHat_HitLoose_rr1_Mid.wav", "pitch": 1, "length": 0.28, "cut": [1500, null], "bands": [[9000, 4, "high"]], "shape": [[0, 0], [0.28, -16]], "width": 0.6, "level": 0}]},
+  {"file": "Drums/Hats/Hat Afro Soft", "about": "the tip of a stick on a closed hat", "seconds": 0.09, "fade": 0.04, "layers": [
+   {"take": "metals:Hi-Hat Cymbal/HiHat_HitC_v1_rr1_Mid.wav", "pitch": 2, "length": 0.08, "fall": 0.05, "cut": [2500, 12000], "width": 0.5, "level": 0}]},
+  {"file": "Drums/Hats/Hat Latin Closed", "about": "a real hat, short and crisp", "seconds": 0.13, "fade": 0.05, "layers": [
+   {"take": "metals:Hi-Hat Cymbal/HiHat_HitC_v3_rr1_Mid.wav", "length": 0.12, "fall": 0.07, "cut": [1200, null], "bands": [[9000, 3, "high"]], "width": 0.6, "level": 0}]},
+  {"file": "Drums/Hats/Hat Latin Open", "about": "the same hat, open", "seconds": 0.6, "fade": 0.25, "layers": [
+   {"take": "metals:Hi-Hat Cymbal/HiHat_HitO_rr2_Mid.wav", "length": 0.6, "cut": [900, null], "bands": [[9000, 3, "high"]], "shape": [[0, 0], [0.6, -14]], "width": 0.6, "level": 0}]},
+  {"file": "Drums/Cymbals/Cymbal Afro Splash", "about": "a small cymbal that is gone in a moment", "seconds": 0.8, "fade": 0.4, "drive": 3, "layers": [
+   {"take": "metals:Suspended Cymbal 2/susCymb2_hit_stick_mf1.wav", "pitch": 8, "length": 1.5, "cut": [700, null], "bands": [[7000, 6, "high"]], "shape": [[0, 0], [0.8, -26]], "level": 0, "hall": "patio", "wet": -15}]},
+  {"file": "Drums/Cymbals/Cymbal Latin Crash", "about": "the thin, quick crash above a pair of timbales", "seconds": 2.2, "fade": 1.2, "layers": [
+   {"take": "metals:Suspended Cymbal 1/susCymb1_hit_fff1.wav", "pitch": 3, "length": 2.2, "cut": [450, null], "bands": [[800, -3, 0.8], [6500, 7, "high"]], "shape": [[0, 0], [2.2, -20]], "level": 0},
+   {"take": "metals:Suspended Cymbal 1/susCymb1_hit_stick_f1.wav", "pitch": 2, "length": 0.9, "fall": 0.5, "cut": [900, null], "level": -8}]},
+  {"file": "Drums/Cymbals/Cymbal Latin Cup", "about": "a stick on the cup of a cymbal", "seconds": 1.3, "fade": 0.7, "drive": 3, "layers": [
+   {"take": "metals:Suspended Cymbal 2/susCymb2_hit_bell_f1.wav", "pitch": 1, "length": 1.3, "cut": [500, null], "bands": [[5000, 3, "high"]], "shape": [[0, 0], [1.3, -14]], "level": 0}]},
+  {"file": "Drums/Percussion/Agogo Afro High", "about": "the smaller half of a forged double bell", "seconds": 0.6, "fade": 0.25, "drive": 3, "layers": [
+   {"take": "metals:Agogo Bells/Legacy/agogoBell3_ff_3.wav", "pitch": 1, "length": 0.6, "cut": [300, null], "bands": [[4000, 2, "high"]], "level": 0, "hall": "patio", "wet": -17}]},
+  {"file": "Drums/Percussion/Agogo Afro Low", "about": "the larger half of the same double bell", "seconds": 0.75, "fade": 0.3, "layers": [
+   {"take": "metals:Agogo Bells/Legacy/agogoBell3_ff_1.wav", "pitch": -6, "length": 0.75, "cut": [200, null], "bands": [[4000, 3, "high"]], "level": 0, "hall": "patio", "wet": -17}]},
+  {"file": "Drums/Percussion/Agogo Latin High", "about": "the high bell of a samba agogo", "seconds": 0.5, "fade": 0.2, "layers": [
+   {"take": "metals:Agogo Bells/Agogo_Low_v2_rr1_Mid.wav", "side": "left", "pitch": 5, "length": 0.45, "fall": 0.2, "cut": [500, null], "level": 0, "hall": "patio", "wet": -16},
+   {"take": "metals:Agogo Bells/Agogo_High_v3_rr1_Mid.wav", "length": 0.3, "fall": 0.15, "cut": [900, null], "level": -12}]},
+  {"file": "Drums/Percussion/Agogo Latin Low", "about": "the low bell of the same agogo, a fourth below", "seconds": 0.55, "fade": 0.2, "layers": [
+   {"take": "metals:Agogo Bells/Agogo_Low_v2_rr1_Mid.wav", "side": "left", "length": 0.5, "fall": 0.2, "cut": [400, null], "level": 0, "hall": "patio", "wet": -16}]},
+  {"file": "Drums/Percussion/Bongo Latin High", "about": "an open stroke on the small bongo", "seconds": 0.35, "fade": 0.14, "drive": 3, "layers": [
+   {"take": "skins:Bongos/BongoH_Hit1_v3_rr1_Mid.wav", "pitch": 5, "length": 0.32, "fall": 0.14, "cut": [180, null], "bands": [[3500, 4, "high"]], "level": 0, "hall": "patio", "wet": -16}]},
+  {"file": "Drums/Percussion/Bongo Latin Low", "about": "an open stroke on the large bongo", "seconds": 0.45, "fade": 0.18, "layers": [
+   {"take": "skins:Bongos/BongoL_Hit1_v3_rr1_Mid.wav", "pitch": 1, "length": 0.42, "fall": 0.18, "cut": [130, null], "bands": [[3500, 5, "high"]], "level": 0, "hall": "patio", "wet": -16}]},
+  {"file": "Drums/Percussion/Bongo Latin Muted", "about": "fingers that stay on the skin of the small bongo", "seconds": 0.16, "fade": 0.06, "drive": 4, "layers": [
+   {"take": "skins:Bongos/BongoH_HitMuted1_v3_rr1_Mid.wav", "pitch": 5, "length": 0.14, "fall": 0.07, "cut": [200, null], "bands": [[3500, 5, "high"]], "level": 0, "hall": "patio", "wet": -18}]},
+  {"file": "Drums/Percussion/Bongo Latin Roll", "about": "a quick roll on the small bongo, and a last stroke on the large one", "seconds": 1.35, "fade": 0.3, "layers": [
+   {"take": "skins:Bongos/BongoH_Roll_v3_rr1_Mid.wav", "pitch": 4, "length": 0.82, "fall": 0.03, "cut": [180, null], "bands": [[3500, 4, "high"]], "shape": [[0, -14], [0.8, -1]], "level": 0, "hall": "patio", "wet": -16},
+   {"take": "skins:Bongos/BongoL_Hit1_v3_rr2_Mid.wav", "pitch": 1, "length": 0.42, "fall": 0.18, "cut": [130, null], "bands": [[3500, 5, "high"]], "delay": 0.83, "level": 2, "hall": "patio", "wet": -16}]},
+  {"file": "Drums/Percussion/Cajon Latin Deep", "about": "the middle of a cajon's face, hit with the palm", "seconds": 0.5, "fade": 0.2, "drive": 3, "layers": [
+   {"take": "hands:cajon/cnd/cajon_sl1_vl4_rr1_cnd.wav", "length": 0.4, "fall": 0.2, "cut": [45, null], "bands": [[90, 4, 1.0]], "level": 0, "hall": "box", "wet": -16},
+   {"thump": [125, 74], "bend": 0.025, "seconds": 0.34, "level": -4}]},
+  {"file": "Drums/Percussion/Cajon Latin Roll", "about": "the fingers of one hand rolled over the top of a cajon", "seconds": 0.5, "fade": 0.15, "layers": [
+   {"take": "hands:cajon/cnd/cajon_rl1_rr1_cnd.wav", "length": 0.5, "cut": [110, null], "bands": [[4000, 3, "high"]], "level": 0, "hall": "box", "wet": -16}]},
+  {"file": "Drums/Percussion/Cajon Latin Slap", "about": "a sharp slap on the upper corner of a cajon", "seconds": 0.25, "fade": 0.1, "drive": 5, "layers": [
+   {"take": "hands:cajon/cnd/cajon_sl4_vl4_rr1_cnd.wav", "length": 0.22, "fall": 0.1, "cut": [140, null], "bands": [[4000, 4, "high"]], "level": 0, "hall": "box", "wet": -14}]},
+  {"file": "Drums/Percussion/Caxixi Afro", "about": "a small basket of seeds against its hard bottom", "seconds": 0.28, "fade": 0.1, "layers": [
+   {"take": "seeds 6", "length": 0.24, "fall": 0.1, "cut": [1500, null], "bands": [[5000, 3, 0.9], [11000, -4, "high"]], "width": 0.7, "level": 0},
+   {"take": "giants:varWood/wood_click_f.wav", "length": 0.05, "fall": 0.03, "cut": [500, null], "level": -15}]},
+  {"file": "Drums/Percussion/Claves Latin", "about": "two sticks of hard wood, one against the other", "seconds": 0.25, "fade": 0.12, "drive": 2, "layers": [
+   {"take": "metals:Claves/Claves2_Hit_v3_rr1_Mid.wav", "side": "left", "length": 0.2, "fall": 0.12, "cut": [600, null], "level": 0, "hall": "patio", "wet": -14}]},
+  {"file": "Drums/Percussion/Conga Latin Flam", "about": "two hands on the middle conga, one just before the other", "seconds": 0.6, "fade": 0.25, "layers": [
+   {"take": "skins:Conga/Conga_HitN_v2_rr1_Sum.wav", "pitch": 3, "length": 0.5, "fall": 0.25, "cut": [90, null], "bands": [[2500, 6, "high"]], "level": -6, "hall": "patio", "wet": -16},
+   {"take": "skins:Conga/Conga_HitN_v3_rr2_Sum.wav", "pitch": 3, "length": 0.55, "fall": 0.25, "cut": [90, null], "bands": [[2500, 6, "high"]], "delay": 0.042, "level": 0, "hall": "patio", "wet": -16}]},
+  {"file": "Drums/Percussion/Conga Latin High Muted", "about": "a stroke on the quinto that the hand stops at once", "seconds": 0.18, "fade": 0.07, "drive": 3, "layers": [
+   {"take": "skins:Conga/Quinto_HitN_v2_rr1_Sum.wav", "pitch": 4, "length": 0.18, "cut": [170, null], "bands": [[2500, 8, "high"]], "shape": [[0, 0], [0.02, -1], [0.06, -12], [0.14, -34]], "level": 0, "hall": "patio", "wet": -18},
+   {"take": "hands:bobobo/bobobo_treble_s2_vl3_rr1.wav", "length": 0.06, "fall": 0.04, "cut": [500, null], "level": -9}]},
+  {"file": "Drums/Percussion/Conga Latin High Open", "about": "an open tone on the quinto, the smallest of three congas", "seconds": 0.55, "fade": 0.25, "layers": [
+   {"take": "skins:Conga/Quinto_HitN_v3_rr1_Sum.wav", "pitch": 3, "length": 0.5, "fall": 0.25, "cut": [110, null], "bands": [[2500, 6, "high"]], "level": 0, "hall": "patio", "wet": -15},
+   {"take": "hands:bobobo/bobobo_treble_s2_vl4_rr1.wav", "length": 0.05, "fall": 0.035, "cut": [700, null], "level": -10}]},
+  {"file": "Drums/Percussion/Conga Latin High Slap", "about": "a slap on the quinto, all crack", "seconds": 0.22, "fade": 0.09, "drive": 3, "layers": [
+   {"take": "djembe slap", "length": 0.14, "fall": 0.07, "cut": [250, null], "level": 0, "hall": "patio", "wet": -14},
+   {"take": "skins:Conga/Quinto_HitN_v3_rr2_Sum.wav", "pitch": 5, "length": 0.1, "fall": 0.07, "cut": [200, null], "bands": [[2500, 6, "high"]], "level": -4},
+   {"take": "hands:bobobo/bobobo_treble_s2_vl4_rr3.wav", "length": 0.1, "fall": 0.06, "cut": [300, null], "bands": [[2500, 4, "high"]], "level": -4}]},
+  {"file": "Drums/Percussion/Conga Latin Low Open", "about": "an open tone on the tumba, the largest of three congas", "seconds": 0.7, "fade": 0.3, "layers": [
+   {"take": "skins:Conga/Tumba_HitN_v4_rr1_Sum.wav", "pitch": 2, "length": 0.65, "fall": 0.3, "cut": [80, null], "bands": [[2500, 7, "high"]], "level": 0, "hall": "patio", "wet": -15},
+   {"take": "hands:bobobo/bobobo_treble_s2_vl4_rr2.wav", "pitch": -2, "length": 0.05, "fall": 0.035, "cut": [600, null], "level": -11}]},
+  {"file": "Drums/Percussion/Conga Latin Low Palm", "about": "the heel of the hand on the tumba: a low thud", "seconds": 0.4, "fade": 0.16, "layers": [
+   {"take": "skins:Conga/Tumba_HitFM_v4_rr1_Sum.wav", "length": 0.36, "fall": 0.16, "cut": [45, null], "bands": [[2500, 6, "high"]], "level": 0, "hall": "patio", "wet": -17}]},
+  {"file": "Drums/Percussion/Conga Latin Mid Open", "about": "an open tone on the middle conga", "seconds": 0.6, "fade": 0.28, "layers": [
+   {"take": "skins:Conga/Conga_HitN_v3_rr1_Sum.wav", "pitch": 3, "length": 0.55, "fall": 0.28, "cut": [90, null], "bands": [[2500, 6, "high"]], "level": 0, "hall": "patio", "wet": -15},
+   {"take": "hands:bobobo/bobobo_treble_s2_vl4_rr2.wav", "length": 0.05, "fall": 0.035, "cut": [700, null], "level": -10}]},
+  {"file": "Drums/Percussion/Cowbell Latin Mambo", "about": "the bell on a timbale player's stand", "seconds": 0.35, "fade": 0.14, "layers": [
+   {"take": "metals:Cowbells/Cowbell2_Normal_v3_rr1_Mid.wav", "pitch": 2, "length": 0.32, "fall": 0.14, "cut": [350, null], "level": 0, "hall": "patio", "wet": -17}]},
+  {"file": "Drums/Percussion/Cowbell Latin Neck", "about": "the narrow end of a hand-held cowbell", "seconds": 0.2, "fade": 0.08, "layers": [
+   {"take": "metals:Cowbells/Cowbell1_Normal_v3_rr1_Mid.wav", "side": "left", "length": 0.18, "fall": 0.1, "cut": [500, null], "level": 0, "hall": "patio", "wet": -18}]},
+  {"file": "Drums/Percussion/Cowbell Latin Open", "about": "the mouth of a hand-held cowbell, low and full", "seconds": 0.5, "fade": 0.2, "layers": [
+   {"take": "metals:Cowbells/Cowbell2_Normal_v3_rr1_Mid.wav", "pitch": -3, "length": 0.45, "fall": 0.2, "cut": [250, null], "bands": [[4000, 3, "high"]], "level": 0, "hall": "patio", "wet": -17}]},
+  {"file": "Drums/Percussion/Cowbell Latin Small", "about": "a small, high cowbell for a cha-cha-cha", "seconds": 0.25, "fade": 0.1, "drive": 3, "layers": [
+   {"take": "metals:Cowbells/Cowbell1_Hit_v4_rr1_Mid.wav", "pitch": 4, "length": 0.22, "fall": 0.1, "cut": [700, null], "level": 0, "hall": "patio", "wet": -18}]},
+  {"file": "Drums/Percussion/Cuica Latin High", "about": "a friction drum that cries out", "seconds": 0.45, "fade": 0.12, "layers": [
+   {"play": "cuica", "notes": "F#5", "seconds": 0.3, "glide": [[0, -7], [0.07, 0], [0.22, 0.6], [0.34, -3]], "bands": [[950, 6, 2.0], [2300, 4, 2.0]], "level": 0, "hall": "patio", "wet": -13}]},
+  {"file": "Drums/Percussion/Cuica Latin Low", "about": "the same friction drum, grumbling", "seconds": 0.5, "fade": 0.14, "layers": [
+   {"play": "cuica", "notes": "A#4", "seconds": 0.34, "glide": [[0, 3], [0.1, 0], [0.36, -4]], "bands": [[700, 6, 2.0], [1800, 4, 2.0]], "level": 0, "hall": "patio", "wet": -13}]},
+  {"file": "Drums/Percussion/Djembe Afro Deep", "about": "the palm in the middle of a djembe", "seconds": 0.6, "fade": 0.25, "layers": [
+   {"take": "djembe bass", "length": 0.6, "fall": 0.25, "cut": [40, null], "bands": [[2500, 4, "high"]], "level": 0, "hall": "patio", "wet": -17},
+   {"thump": [120, 72], "bend": 0.03, "seconds": 0.5, "level": -6}]},
+  {"file": "Drums/Percussion/Djembe Afro Roll", "about": "two hands rolling on the edge of a djembe, up to a slap", "seconds": 0.95, "fade": 0.2, "layers": [
+   {"take": "djembe tone 4", "length": 0.2, "fall": 0.1, "cut": [150, null], "times": [[0, -10], [0.14, -8], [0.28, -6], [0.42, -4], [0.56, -2]], "pan": -0.12, "level": 0, "hall": "patio", "wet": -16},
+   {"take": "djembe tone 5", "length": 0.2, "fall": 0.1, "cut": [150, null], "times": [[0.07, -10], [0.21, -8], [0.35, -5], [0.49, -4], [0.63, -2]], "pan": 0.12, "level": 0, "hall": "patio", "wet": -16},
+   {"take": "djembe slap", "length": 0.14, "fall": 0.06, "cut": [200, null], "delay": 0.7, "level": 2, "hall": "patio", "wet": -14}]},
+  {"file": "Drums/Percussion/Djembe Afro Slap", "about": "the fingers on the edge of a djembe, open and sharp", "seconds": 0.25, "fade": 0.1, "drive": 3, "layers": [
+   {"take": "djembe slap", "length": 0.2, "fall": 0.08, "cut": [180, null], "bands": [[4500, 3, "high"]], "level": 0, "hall": "patio", "wet": -15}]},
+  {"file": "Drums/Percussion/Djembe Afro Tone", "about": "the round note of a djembe's edge", "seconds": 0.35, "fade": 0.15, "drive": 5, "layers": [
+   {"take": "djembe tone 4", "length": 0.32, "fall": 0.15, "cut": [130, null], "level": 0, "hall": "patio", "wet": -16}]},
+  {"file": "Drums/Percussion/Dundun Afro High", "about": "the smaller of two drums played with a stick", "seconds": 0.6, "fade": 0.25, "drive": 6, "layers": [
+   {"take": "giants:drums/tenor/tenor_higher/tenorH_ff_1.wav", "pitch": 2, "length": 0.55, "fall": 0.25, "cut": [60, null], "bands": [[2500, 6, "high"]], "level": 0, "hall": "patio", "wet": -15}]},
+  {"file": "Drums/Percussion/Dundun Afro Low", "about": "the larger of two drums played with a stick", "seconds": 0.8, "fade": 0.35, "drive": 2, "layers": [
+   {"take": "giants:drums/tenor/tenor_lower/tenor_ff_1.wav", "pitch": -2, "length": 0.75, "fall": 0.35, "cut": [45, null], "bands": [[2500, 7, "high"]], "level": 0, "hall": "patio", "wet": -15},
+   {"thump": [105, 74], "bend": 0.03, "seconds": 0.5, "level": -7}]},
+  {"file": "Drums/Percussion/Guira Latin Long", "about": "a fork drawn over a metal scraper", "seconds": 0.32, "fade": 0.1, "layers": [
+   {"take": "metals:Cabasa/Cabasa1_Rub_v2_rr1_Mid.wav", "length": 0.3, "cut": [1800, null], "bands": [[4500, 4, 1.0]], "pulse": [88, 16], "width": 0.6, "level": 0},
+   {"noise": 0, "seconds": 0.24, "cut": [3000, 13000], "rise": 0.05, "fall": 0.12, "pulse": [88, 20], "width": 0.4, "level": -5}]},
+  {"file": "Drums/Percussion/Guira Latin Short", "about": "a short stroke on the same scraper", "seconds": 0.13, "fade": 0.05, "drive": 5, "layers": [
+   {"take": "metals:Cabasa/Cabasa1_Rub_v2_rr2_Mid.wav", "length": 0.12, "cut": [1800, null], "bands": [[4500, 4, 1.0]], "pulse": [95, 14], "fall": 0.05, "width": 0.6, "level": 0},
+   {"noise": 0, "seconds": 0.1, "cut": [3000, 13000], "rise": 0.008, "fall": 0.07, "pulse": [95, 20], "width": 0.4, "level": -3}]},
+  {"file": "Drums/Percussion/Guiro Latin Long", "about": "a stick drawn over the notches of a gourd", "seconds": 0.6, "fade": 0.15, "layers": [
+   {"take": "giants:varWood/guiro_long.wav", "length": 0.55, "cut": [350, null], "bands": [[2500, 3, 1.0]], "level": 0, "hall": "patio", "wet": -18}]},
+  {"file": "Drums/Percussion/Guiro Latin Short", "about": "a quick stroke on the same gourd", "seconds": 0.32, "fade": 0.1, "layers": [
+   {"take": "giants:varWood/guiro_short2.wav", "length": 0.28, "fall": 0.08, "cut": [350, null], "bands": [[2500, 3, 1.0]], "level": 0, "hall": "patio", "wet": -18}]},
+  {"file": "Drums/Percussion/Guiro Latin Slow", "about": "one slow scrape from end to end", "seconds": 1.1, "fade": 0.2, "layers": [
+   {"take": "giants:varWood/guiro_superlong.wav", "length": 1.05, "cut": [350, null], "bands": [[2500, 3, 1.0]], "level": 0, "hall": "patio", "wet": -18}]},
+  {"file": "Drums/Percussion/Hand Drum Afro High", "about": "the smallest of four barrel drums from Ghana", "seconds": 0.4, "fade": 0.16, "layers": [
+   {"take": "hands:bobobo/bobobo_treble_s_vl4_rr1.wav", "length": 0.36, "fall": 0.16, "cut": [110, null], "bands": [[3500, 4, "high"]], "level": 0, "hall": "patio", "wet": -16}]},
+  {"file": "Drums/Percussion/Hand Drum Afro Low", "about": "the bass drum of the same four", "seconds": 0.55, "fade": 0.22, "layers": [
+   {"take": "hands:bobobo/bobobo_bass_vl4_rr1.wav", "length": 0.5, "fall": 0.22, "cut": [60, null], "bands": [[3500, 4, "high"]], "level": 0, "hall": "patio", "wet": -16}]},
+  {"file": "Drums/Percussion/Hand Drum Afro Mid", "about": "one of the two in the middle", "seconds": 0.42, "fade": 0.18, "drive": 2, "layers": [
+   {"take": "hands:bobobo/bobobo_tenor_l_vl4_rr1.wav", "length": 0.38, "fall": 0.18, "cut": [90, null], "bands": [[3500, 4, "high"]], "level": 0, "hall": "patio", "wet": -16}]},
+  {"file": "Drums/Percussion/Hand Drum Afro Muted", "about": "a pressed stroke on a small drum, dry and short", "seconds": 0.2, "fade": 0.08, "drive": 7, "layers": [
+   {"take": "hands:bobobo/bobobo_tenor_s2_vl4_rr1.wav", "length": 0.18, "fall": 0.09, "cut": [130, null], "bands": [[3500, 4, "high"]], "level": 0, "hall": "patio", "wet": -17}]},
+  {"file": "Drums/Percussion/Maracas Latin", "about": "one short shake of a pair of maracas", "seconds": 0.15, "fade": 0.05, "drive": 3, "layers": [
+   {"take": "maraca hit", "start": 0.082, "length": 0.13, "rise": 0.001, "fall": 0.05, "cut": [1500, null], "level": 0},
+   {"take": "giants:varWood/maraca1.wav", "length": 0.12, "fall": 0.05, "cut": [1500, null], "delay": 0.004, "pan": 0.3, "level": -6}]},
+  {"file": "Drums/Percussion/Maracas Latin Roll", "about": "maracas turned round and round, louder and softer again", "seconds": 1.6, "fade": 0.4, "layers": [
+   {"take": "maracas rolling", "length": 1.6, "cut": [1500, null], "shape": [[0, -12], [0.7, 0], [1.6, -14]], "level": 0, "hall": "patio", "wet": -18}]},
+  {"file": "Drums/Percussion/Pandeiro Latin Jingle", "about": "the jingles of a pandeiro, tipped by the wrist", "seconds": 0.28, "fade": 0.1, "layers": [
+   {"take": "metals:Tambourine 2/Tamb2_Shake_rr3_Mid.wav", "length": 0.24, "fall": 0.1, "cut": [1800, null], "width": 0.5, "level": 0},
+   {"take": "skins:Frame Drum/HDrumS_Hand_v1_rr1_Sum.wav", "length": 0.1, "fall": 0.05, "cut": [200, null], "level": -12}]},
+  {"file": "Drums/Percussion/Pandeiro Latin Slap", "about": "a flat hand on a pandeiro", "seconds": 0.3, "fade": 0.12, "drive": 4, "layers": [
+   {"take": "skins:Frame Drum/HDrumS_HitMuted_v3_rr1_Sum.wav", "pitch": 2, "length": 0.16, "fall": 0.09, "cut": [180, null], "level": 0, "hall": "box", "wet": -15},
+   {"take": "metals:Tambourine 1/Tamb1_Hit_v2_rr1_Mid.wav", "length": 0.26, "fall": 0.12, "cut": [2000, null], "width": 0.5, "level": -5}]},
+  {"file": "Drums/Percussion/Pandeiro Latin Thumb", "about": "the thumb on a pandeiro's skin: a low note and a breath of jingles", "seconds": 0.45, "fade": 0.2, "layers": [
+   {"take": "skins:Frame Drum/HDrumS_Hit_v3_rr1_Sum.wav", "pitch": -2, "length": 0.42, "fall": 0.2, "cut": [60, null], "bands": [[130, 3, 1.0]], "level": 0, "hall": "box", "wet": -16},
+   {"take": "metals:Tambourine 1/Tamb1_Hit_v1_rr1_Mid.wav", "length": 0.22, "fall": 0.12, "cut": [2500, null], "width": 0.5, "level": -12}]},
+  {"file": "Drums/Percussion/Repique Latin", "about": "the drum that calls a samba band in, hit with a stick", "seconds": 0.45, "fade": 0.18, "layers": [
+   {"take": "skins:Snare Drum, Modern 1/Snare2_HitNS_v6_rr1_Mid.wav", "pitch": 4, "length": 0.42, "fall": 0.18, "cut": [130, null], "bands": [[3000, 6, "high"]], "level": 0, "hall": "patio", "wet": -14}]},
+  {"file": "Drums/Percussion/Repique Latin Rim", "about": "the same drum, skin and rim at once", "seconds": 0.4, "fade": 0.16, "drive": 4, "layers": [
+   {"take": "skins:Snare Drum, Modern 1/Snare2_HitNS_v6_rr2_Mid.wav", "pitch": 4, "length": 0.36, "fall": 0.16, "cut": [140, null], "bands": [[3000, 6, "high"]], "level": 0, "hall": "patio", "wet": -14},
+   {"take": "skins:Snare Drum, Modern 3/Snare4_rimshot_v4_rr2_Mid.wav", "pitch": 4, "length": 0.14, "fall": 0.08, "cut": [500, null], "level": -1}]},
+  {"file": "Drums/Percussion/Rim Afro Dry", "about": "a high, woody rim with no room around it", "seconds": 0.14, "fade": 0.06, "drive": 7, "layers": [
+   {"take": "skins:Tom 1/TomH_rimS_v4_rr2_Mid.wav", "pitch": 4, "length": 0.11, "fall": 0.07, "cut": [280, null], "level": 0},
+   {"take": "giants:varWood/wood_click_f.wav", "pitch": 2, "length": 0.09, "fall": 0.05, "cut": [500, null], "level": -5}]},
+  {"file": "Drums/Percussion/Rim Latin Cross Stick", "about": "a stick laid across a snare and knocked on its rim", "seconds": 0.2, "fade": 0.08, "drive": 5, "layers": [
+   {"take": "skins:Snare Drum, Modern 2/Snare3M_Xstick_v2_rr1_Mid.wav", "length": 0.18, "fall": 0.09, "cut": [180, null], "bands": [[2500, 3, "high"]], "level": 0, "hall": "patio", "wet": -16}]},
+  {"file": "Drums/Percussion/Shaker Afro Back", "about": "the way back of the same shaker, softer", "seconds": 0.18, "fade": 0.06, "drive": 5, "layers": [
+   {"take": "giants:varWood/Camo's Shaker/shake8.wav", "length": 0.16, "fall": 0.07, "cut": [2200, 14000], "level": 0},
+   {"take": "seeds 5", "length": 0.12, "fall": 0.06, "cut": [4000, 12000], "level": -12}]},
+  {"file": "Drums/Percussion/Shaker Afro Forward", "about": "a small, dry shaker pushed forward", "seconds": 0.18, "fade": 0.06, "drive": 6, "layers": [
+   {"take": "giants:varWood/Camo's Shaker/shake1.wav", "length": 0.17, "fall": 0.07, "cut": [2200, 14000], "level": 0},
+   {"take": "seeds 7", "length": 0.12, "fall": 0.06, "cut": [4000, 12000], "level": -10}]},
+  {"file": "Drums/Percussion/Shaker Latin Ganza", "about": "a metal tube of beads, as samba bands shake it", "seconds": 0.22, "fade": 0.08, "layers": [
+   {"take": "metals:Shaker, Large/LShaker_Shake1D_rr2_Mid.wav", "pitch": 2, "length": 0.2, "fall": 0.09, "cut": [2200, null], "bands": [[7000, 4, "high"]], "level": 0}]},
+  {"file": "Drums/Percussion/Shekere Afro Hit", "about": "a gourd in a net of beads, struck at the bottom", "seconds": 0.35, "fade": 0.12, "drive": 2, "layers": [
+   {"take": "seeds 1", "length": 0.28, "fall": 0.1, "cut": [900, null], "width": 0.7, "level": 0},
+   {"take": "gourd beaten", "start": 0.157, "length": 0.2, "rise": 0.001, "fall": 0.12, "cut": [300, 9000], "level": -6},
+   {"thump": [190, 128], "bend": 0.02, "seconds": 0.16, "level": -7}]},
+  {"file": "Drums/Percussion/Shekere Afro Shake", "about": "the beads alone, turned round the gourd", "seconds": 0.34, "fade": 0.12, "layers": [
+   {"take": "seeds 2", "length": 0.3, "fall": 0.12, "cut": [1200, null], "width": 0.7, "level": 0}]},
+  {"file": "Drums/Percussion/Slit Drum Afro High", "about": "the high tongue of a hollow log, a fifth above the low one", "seconds": 0.55, "fade": 0.25, "drive": 3, "layers": [
+   {"take": "giants:varWood/log_drum/slitdrum3_ff_1.wav", "length": 0.5, "fall": 0.25, "cut": [140, null], "level": 0, "hall": "patio", "wet": -16}]},
+  {"file": "Drums/Percussion/Slit Drum Afro Low", "about": "the low tongue of a hollow log", "seconds": 0.75, "fade": 0.35, "layers": [
+   {"take": "giants:varWood/log_drum/slitdrum1_mp_2.wav", "length": 0.6, "fall": 0.3, "cut": [90, null], "bands": [[1500, 6, "high"]], "level": 0, "hall": "patio", "wet": -16}]},
+  {"file": "Drums/Percussion/Surdo Latin High", "about": "the small surdo that dances between the beats", "seconds": 0.7, "fade": 0.3, "drive": 3, "layers": [
+   {"take": "giants:drums/tenor/tenor_higher/tenorH_ff_3.wav", "pitch": -1, "length": 0.65, "fall": 0.3, "cut": [55, null], "bands": [[2500, 5, "high"]], "level": 0, "hall": "patio", "wet": -14}]},
+  {"file": "Drums/Percussion/Surdo Latin Muted", "about": "a mallet on the largest drum of samba, with a hand on its skin", "seconds": 0.4, "fade": 0.16, "drive": 6, "layers": [
+   {"take": "skins:Frame Drum/HDrumL_HitMuted_v3_rr1_Sum.wav", "pitch": -3, "length": 0.36, "fall": 0.16, "cut": [45, null], "bands": [[2500, 5, "high"]], "level": 0, "hall": "patio", "wet": -15}]},
+  {"file": "Drums/Percussion/Surdo Latin Open", "about": "a mallet on the largest drum of samba, left to ring", "seconds": 1.2, "fade": 0.6, "layers": [
+   {"take": "skins:Frame Drum/HDrumL_Hit_v3_rr2_Sum.wav", "pitch": -3, "length": 1.1, "fall": 0.6, "cut": [38, null], "bands": [[2500, 6, "high"]], "level": 0, "hall": "patio", "wet": -14},
+   {"thump": [90, 66], "bend": 0.03, "seconds": 1.0, "level": -3}]},
+  {"file": "Drums/Percussion/Talking Drum Afro Down", "about": "a drum squeezed under the arm and let go: its note falls", "seconds": 0.5, "fade": 0.2, "layers": [
+   {"take": "skins:Conga/Quinto_HitN_v3_rr1_Sum.wav", "glide": [[0, 8], [0.05, 8], [0.3, -4]], "length": 0.7, "cut": [90, null], "bands": [[520, 4, 1.2], [2500, 7, "high"]], "level": 0, "hall": "patio", "wet": -15},
+   {"take": "skins:Snare Drum, Modern 2/Snare3M_HitNS_v5_rr1_Mid.wav", "pitch": 5, "length": 0.04, "fall": 0.03, "cut": [600, null], "level": -9}]},
+  {"file": "Drums/Percussion/Talking Drum Afro Low", "about": "the same drum, not squeezed at all", "seconds": 0.5, "fade": 0.2, "layers": [
+   {"take": "skins:Conga/Conga_HitN_v3_rr2_Sum.wav", "glide": [[0, 1], [0.1, 0], [0.4, -1]], "length": 0.6, "cut": [80, null], "bands": [[420, 4, 1.2], [2500, 7, "high"]], "level": 0, "hall": "patio", "wet": -15},
+   {"take": "skins:Snare Drum, Modern 2/Snare3M_HitNS_v5_rr2_Mid.wav", "pitch": 2, "length": 0.04, "fall": 0.03, "cut": [500, null], "level": -10}]},
+  {"file": "Drums/Percussion/Talking Drum Afro Up", "about": "a drum squeezed under the arm as it rings: its note climbs", "seconds": 0.45, "fade": 0.18, "layers": [
+   {"take": "skins:Conga/Quinto_HitN_v3_rr2_Sum.wav", "glide": [[0, -4], [0.05, -4], [0.26, 7]], "length": 0.9, "cut": [90, null], "bands": [[520, 4, 1.2], [2500, 7, "high"]], "shape": [[0, 0], [0.1, 0], [0.3, 5], [0.45, 5]], "level": 0, "hall": "patio", "wet": -15},
+   {"take": "skins:Snare Drum, Modern 2/Snare3M_HitNS_v4_rr1_Mid.wav", "pitch": 3, "length": 0.04, "fall": 0.03, "cut": [500, null], "level": -9}]},
+  {"file": "Drums/Percussion/Tamborim Latin", "about": "a small, tight samba drum hit with a rod", "seconds": 0.2, "fade": 0.09, "drive": 7, "layers": [
+   {"take": "skins:Frame Drum/HDrumS_HitMuted_v3_rr1_Sum.wav", "pitch": 9, "length": 0.16, "fall": 0.08, "cut": [350, null], "bands": [[3000, 4, "high"]], "level": 0, "hall": "patio", "wet": -14},
+   {"take": "skins:Darbuka/Darbuka_2_hit_vl2_rr1.wav", "pitch": 3, "length": 0.12, "fall": 0.07, "cut": [500, null], "level": -5}]},
+  {"file": "Drums/Percussion/Tamborim Latin Muted", "about": "the same drum with a finger under its skin", "seconds": 0.12, "fade": 0.05, "drive": 6, "layers": [
+   {"take": "skins:Frame Drum/HDrumS_HitMuted_v2_rr1_Sum.wav", "pitch": 11, "length": 0.09, "fall": 0.06, "cut": [450, null], "bands": [[3000, 4, "high"]], "level": 0, "hall": "patio", "wet": -18}]},
+  {"file": "Drums/Percussion/Timbale Latin High", "about": "the small timbale, open, all metal", "seconds": 0.6, "fade": 0.28, "drive": 2, "layers": [
+   {"take": "timbale right", "pitch": 3, "length": 0.55, "fall": 0.28, "cut": [160, null], "bands": [[4000, 3, "high"]], "level": 0, "hall": "patio", "wet": -14}]},
+  {"file": "Drums/Percussion/Timbale Latin Low", "about": "the large timbale, open", "seconds": 0.75, "fade": 0.35, "drive": 2, "layers": [
+   {"take": "timbale left", "pitch": -2, "length": 0.7, "fall": 0.35, "cut": [110, null], "bands": [[4000, 4, "high"]], "level": 0, "hall": "patio", "wet": -14}]},
+  {"file": "Drums/Percussion/Timbale Latin Rim", "about": "skin and rim of the small timbale at once: the shot that ends a roll", "seconds": 0.5, "fade": 0.22, "drive": 2, "layers": [
+   {"take": "timbale right", "pitch": 4, "length": 0.45, "fall": 0.22, "cut": [200, null], "bands": [[4000, 4, "high"]], "level": 0, "hall": "patio", "wet": -12},
+   {"take": "skins:Snare Drum, Modern 3/Snare4_rimshot_v4_rr1_Mid.wav", "pitch": 5, "length": 0.14, "fall": 0.08, "cut": [600, null], "level": -1, "hall": "patio", "wet": -13}]},
+  {"file": "Drums/Percussion/Timbale Latin Roll", "about": "a short roll from rim to rim that leads into the next part", "seconds": 1.15, "fade": 0.3, "layers": [
+   {"take": "timbale right", "pitch": 3, "length": 0.16, "fall": 0.1, "cut": [180, null], "bands": [[4000, 4, "high"]], "times": [[0.2, -11], [0.264, -10], [0.328, -9], [0.392, -7], [0.456, -6], [0.52, -4], [0.584, -3]], "level": 0, "hall": "patio", "wet": -14},
+   {"take": "timbale right", "pitch": 4, "length": 0.45, "fall": 0.22, "cut": [200, null], "bands": [[4000, 4, "high"]], "times": [[0, -2], [0.65, 1]], "level": 0, "hall": "patio", "wet": -12},
+   {"take": "skins:Snare Drum, Modern 3/Snare4_rimshot_v4_rr2_Mid.wav", "pitch": 5, "length": 0.14, "fall": 0.08, "cut": [600, null], "times": [[0, -4], [0.65, 0]], "level": -1, "hall": "patio", "wet": -13}]},
+  {"file": "Drums/Percussion/Timbale Latin Shell", "about": "a stick on the metal side of a timbale", "seconds": 0.16, "fade": 0.07, "drive": 7, "layers": [
+   {"take": "skins:Snare Drum, Modern 2/Snare3M_stick_v3_rr1_Mid.wav", "pitch": 1, "length": 0.13, "fall": 0.07, "cut": [700, null], "level": 0, "hall": "patio", "wet": -16},
+   {"take": "metals:Cowbells/Cowbell1_Muted_v2_rr1_Mid.wav", "pitch": 7, "length": 0.09, "fall": 0.05, "cut": [1500, null], "level": -9}]},
+  {"file": "Drums/Percussion/Udu Afro High", "about": "the fingers on the wall of a clay pot", "seconds": 0.3, "fade": 0.12, "layers": [
+   {"tones": "A#4", "partials": [[1, 0], [2.32, -7], [3.85, -13]], "seconds": 0.28, "shape": [[0, 0], [0.03, -5], [0.28, -42]], "level": 0, "hall": "pot", "wet": -6},
+   {"take": "hands:bobobo/bobobo_treble_l2_vl3_rr1.wav", "pitch": 5, "length": 0.07, "fall": 0.045, "cut": [500, null], "level": -5, "hall": "pot", "wet": -8}]},
+  {"file": "Drums/Percussion/Udu Afro Low", "about": "a palm on the hole of a clay pot, taken away: the air inside swoops up", "seconds": 0.55, "fade": 0.2, "layers": [
+   {"thump": [58, 104], "bend": 0.055, "seconds": 0.62, "level": 0, "hall": "pot", "wet": -9},
+   {"take": "hands:bobobo/bobobo_tenor_s2_vl3_rr1.wav", "length": 0.07, "fall": 0.05, "cut": [200, 3500], "level": -8, "hall": "pot", "wet": -6}]},
+  {"file": "Drums/Percussion/Vibraslap Latin", "about": "a rattle that chatters until it has no more breath", "seconds": 1.5, "fade": 0.6, "layers": [
+   {"take": "metals:Vibraslap/Legacy/vibraslap_rr2.wav", "length": 1.5, "cut": [500, null], "level": 0, "hall": "patio", "wet": -16}]},
+  {"file": "Drums/Percussion/Whistle Latin Long", "about": "a long blast on a whistle with a ball in it", "seconds": 1.1, "fade": 0.15, "layers": [
+   {"take": "organs:Ball Whistle/Main_BallWhistle_Long-001.wav", "side": "left", "length": 1.0, "fall": 0.05, "cut": [1200, null], "level": 0, "hall": "patio", "wet": -14}]},
+  {"file": "Drums/Percussion/Whistle Latin Short", "about": "a short blast on the same whistle", "seconds": 0.4, "fade": 0.12, "layers": [
+   {"take": "organs:Ball Whistle/Main_BallWhistle_Short-001.wav", "side": "left", "length": 0.32, "fall": 0.04, "cut": [1200, null], "level": 0, "hall": "patio", "wet": -14}]},
+  {"file": "Bass/Bass Afro House A1", "about": "a rounded, slightly rough bass for four to the floor", "seconds": 1.2, "fade": 0.2, "layers": [
+   {"play": "house bass", "notes": "A1", "seconds": 1.0}]},
+  {"file": "Bass/Bass Afro Log Drum A1", "about": "the hollow, knocking bass that amapiano turns around", "seconds": 0.9, "fade": 0.2, "layers": [
+   {"play": "log drum", "notes": "A1", "seconds": 0.7, "level": 0, "hall": "box", "wet": -17}]},
+  {"file": "Bass/Bass Afro Log Drum Slide A1", "about": "the same bass, sliding down into its note", "seconds": 1.1, "fade": 0.22, "layers": [
+   {"play": "log drum", "notes": "A1", "seconds": 0.95, "glide": [[0, 12], [0.1, 12], [0.26, 0]], "level": 0, "hall": "box", "wet": -17}]},
+  {"file": "Bass/Bass Afro Sub A1", "about": "a soft, deep note with hardly an edge", "seconds": 1.7, "fade": 0.25, "layers": [
+   {"play": "soft sub", "notes": "A1", "seconds": 1.5}]},
+  {"file": "Bass/Bass Afro Thumb A1", "about": "one tongue of a giant thumb piano, plucked", "seconds": 1.8, "fade": 0.6, "layers": [
+   {"play": "low mbira", "notes": "A2", "seconds": 1.8, "cut": [45, 1600], "level": 0, "hall": "box", "wet": -15},
+   {"tones": "A1", "partials": [[1, 0], [2, -7], [3, -16]], "seconds": 1.5, "rise": 0.004, "shape": [[0, 0], [0.3, -8], [1.5, -36]], "level": 1}]},
+  {"file": "Bass/Bass Latin Boom A1", "about": "a long, driven low note that hits like a kick", "seconds": 1.9, "fade": 0.35, "layers": [
+   {"play": "boom", "notes": "A1", "seconds": 1.6}]},
+  {"file": "Bass/Bass Latin Dembow A1", "about": "a deep, blunt bass that stands between the kicks", "seconds": 1.0, "fade": 0.15, "layers": [
+   {"play": "deep bass", "notes": "A1", "seconds": 0.85}]},
+  {"file": "Bass/Bass Latin Round A1", "about": "the plump sound of an electric upright in a dance band", "seconds": 1.2, "fade": 0.25, "layers": [
+   {"play": "round bass", "notes": "A1", "seconds": 0.95},
+   {"play": "double bass", "notes": "A1", "seconds": 0.9, "cut": [300, 4000], "fall": 0.3, "level": -10}]},
+  {"file": "Bass/Bass Latin Upright A1", "about": "a double bass, plucked", "seconds": 2.0, "fade": 0.8, "layers": [
+   {"play": "double bass", "notes": "A1", "seconds": 2.0, "bands": [[1200, 3, "high"]], "level": 0, "hall": "patio", "wet": -18}]},
+  {"file": "Bass/Bass Latin Upright Slide A1", "about": "the same double bass, sliding up into its note", "seconds": 1.8, "fade": 0.7, "layers": [
+   {"play": "double bass", "notes": "A1", "seconds": 2.0, "glide": [[0, -5], [0.05, -5], [0.17, 0]], "bands": [[1200, 3, "high"]], "level": 0, "hall": "patio", "wet": -18}]},
+  {"file": "Chords/Chord Afro Keys Am9", "about": "a soft, bent electric piano with a jazz chord", "seconds": 3.1, "fade": 1.3, "layers": [
+   {"play": "soft keys", "notes": "A2 E3 G3 C4 E4 B4", "seconds": 2.5, "strum": 0.005, "chorus": [0.5, 3], "hall": "plate", "wet": -13}]},
+  {"file": "Chords/Chord Afro Marimba Am", "about": "four mallets on a marimba", "seconds": 1.6, "fade": 0.7, "layers": [
+   {"play": "marimba", "notes": "A2 E3 A3 C4 E4", "seconds": 1.5, "strum": 0.004, "level": 0, "hall": "patio", "wet": -13}]},
+  {"file": "Chords/Chord Afro Mbira Am", "about": "a thumb piano, one tongue after the other", "seconds": 3.0, "fade": 1.3, "layers": [
+   {"play": "mbira", "notes": "A3 C4 E4 A4 C5 E5", "seconds": 3.0, "strum": 0.045, "level": 0, "hall": "patio", "wet": -13},
+   {"play": "low mbira", "notes": "A2", "seconds": 3.0, "level": -2, "hall": "patio", "wet": -15}]},
+  {"file": "Chords/Chord Afro Organ Am7", "about": "the short, hollow organ of a house record", "seconds": 0.75, "fade": 0.4, "layers": [
+   {"play": "club organ", "notes": "A3 C4 E4 G4", "seconds": 0.16, "level": 0, "hall": "plate", "wet": -13}]},
+  {"file": "Chords/Chord Afro Strum Am", "about": "a small lute with steel strings, strummed", "seconds": 2.2, "fade": 1.0, "layers": [
+   {"play": "strumstick", "notes": "A2 E3 A3 C4 E4 A4", "seconds": 2.2, "strum": 0.018, "level": 0, "hall": "patio", "wet": -14}]},
+  {"file": "Chords/Chord Latin Accordion Am", "about": "a short push of the bellows", "seconds": 0.6, "fade": 0.25, "layers": [
+   {"play": "accordion", "notes": "A3 C4 E4 A4 C5", "seconds": 0.2, "level": 0, "hall": "patio", "wet": -13}]},
+  {"file": "Chords/Chord Latin Brass Am", "about": "trumpets and trombones on one short chord", "seconds": 1.1, "fade": 0.6, "drive": 2, "layers": [
+   {"play": "trumpets short", "notes": "A4 C5 E5 A5", "seconds": 1, "level": 0, "hall": "ballroom", "wet": -10},
+   {"play": "trombones short", "notes": "A2 E3 A3 C4", "seconds": 1, "level": -1, "hall": "ballroom", "wet": -11}]},
+  {"file": "Chords/Chord Latin Brass E7", "about": "the same band on the chord that leads back to it", "seconds": 1.1, "fade": 0.6, "drive": 2, "layers": [
+   {"play": "trumpets short", "notes": "G#4 B4 D5 G#5", "seconds": 1, "level": 0, "hall": "ballroom", "wet": -10},
+   {"play": "trombones short", "notes": "E3 B3 D4", "seconds": 1, "level": -1, "hall": "ballroom", "wet": -11}]},
+  {"file": "Chords/Chord Latin Piano Am", "about": "an old upright piano, both hands, short and hard", "seconds": 0.75, "fade": 0.35, "layers": [
+   {"play": "piano", "notes": "A2 A3 E4 A4 C5 E5 A5", "seconds": 0.18, "level": 0, "hall": "ballroom", "wet": -14}]},
+  {"file": "Chords/Chord Latin Pluck Am", "about": "a bright, plucked chord and its echoes over the beach", "seconds": 2.6, "fade": 0.9, "layers": [
+   {"play": "beach pluck", "notes": "A3 E4 A4 C5", "seconds": 0.3, "echo": [3, -9, 5], "hall": "plate", "wet": -11}]},
+  {"file": "Chords/Chord Latin Vibraphone Am9", "about": "a vibraphone with its pedal down", "seconds": 4.0, "fade": 1.8, "layers": [
+   {"play": "vibraphone", "notes": "A3 G4 B4 C5 E5", "seconds": 3.6, "strum": 0.014, "level": 0, "hall": "patio", "wet": -14}]},
+  {"file": "FX/Air Horn Latin", "about": "three short blasts and a long one, synthesized", "seconds": 1.9, "fade": 0.35, "layers": [
+   {"play": "air horn", "notes": "A4 C#5", "seconds": 0.09, "times": [[0, 0], [0.16, 0], [0.32, 0]], "level": 0, "hall": "patio", "wet": -13},
+   {"play": "air horn", "notes": "A4 C#5", "seconds": 0.8, "delay": 0.48, "level": 0, "hall": "patio", "wet": -13}]},
+  {"file": "FX/Chimes Latin Sweep", "about": "a hand along a row of hanging chimes, from low to high", "seconds": 4.6, "fade": 2.1, "layers": [
+   {"take": "metals:Mark Trees/Legacy/windchimes_asc1.wav", "length": 5.0, "cut": [700, null], "level": 0, "hall": "plate", "wet": -14}]},
+  {"file": "FX/Downlifter Afro Log Drum", "about": "a log drum sliding down into the ground, and its echoes", "seconds": 2.9, "fade": 1.0, "layers": [
+   {"play": "log drum", "notes": "A2", "seconds": 1.5, "glide": [[0, 7], [0.18, 7], [1.3, -17]], "drive": 5, "level": 0, "echo": [3, -10, 6], "hall": "plate", "wet": -15}]},
+  {"file": "FX/Downlifter Latin Cuica", "about": "a friction drum laughing its way down", "seconds": 1.8, "fade": 0.5, "layers": [
+   {"play": "cuica", "notes": "G5", "seconds": 1.35, "glide": [[0, -4], [0.08, 0], [0.18, -3], [0.24, 0], [0.36, -6], [0.42, -2.5], [0.56, -9], [0.62, -5], [0.8, -12], [0.86, -8], [1.3, -22]], "pulse": [6.2, 9], "bands": [[950, 6, 2.0], [2300, 4, 2.0]], "level": 0, "hall": "street", "wet": -13}]},
+  {"file": "FX/Echo Drum Afro", "about": "one slap and one tone of a djembe, thrown into an echo that fades into the distance", "seconds": 4.2, "fade": 2.0, "layers": [
+   {"take": "djembe slap", "length": 0.2, "fall": 0.08, "cut": [180, null], "level": 0, "echo": [3, -4, 3.5], "hall": "valley", "wet": -12},
+   {"take": "djembe tone 4", "length": 0.3, "fall": 0.15, "cut": [130, null], "delay": 0.25, "level": -2, "echo": [3, -5, 3.5], "hall": "valley", "wet": -12}]},
+  {"file": "FX/Impact Afro Drums", "about": "every drum in the valley on one beat", "seconds": 4.0, "fade": 2.3, "drive": 3, "layers": [
+   {"take": "giants:drums/tenor/tenor_lower/tenor_fff_1.wav", "pitch": -4, "length": 1.6, "fall": 0.8, "bands": [[2500, 7, "high"]], "level": 1, "hall": "valley", "wet": -6},
+   {"takes": ["hands:bobobo/bobobo_bass_vl4_rr2.wav", "hands:bobobo/bobobo_tenor_l_vl4_rr2.wav", "djembe slap", "hands:bobobo/bobobo_treble_s2_vl4_rr4.wav"], "loose": 0.012, "wide": 0.7, "level": 0, "hall": "valley", "wet": -4},
+   {"thump": [110, 41], "bend": 0.07, "seconds": 2.2, "level": 2},
+   {"take": "seeds 1", "length": 0.28, "fall": 0.1, "cut": [1500, null], "level": -7, "hall": "valley", "wet": -4}]},
+  {"file": "FX/Impact Latin Carnival", "about": "surdos, a crash and a whistle: the parade turns the corner", "seconds": 3.1, "fade": 1.6, "drive": 3, "layers": [
+   {"take": "skins:Frame Drum/HDrumL_Hit_v3_rr1_Sum.wav", "pitch": -4, "length": 1.4, "fall": 0.7, "bands": [[2500, 6, "high"]], "level": 1, "hall": "street", "wet": -6},
+   {"thump": [120, 48], "bend": 0.05, "seconds": 1.3, "level": 1},
+   {"take": "metals:Suspended Cymbal 1/susCymb1_hit_fff1.wav", "pitch": 2, "length": 3.5, "fall": 2.0, "cut": [450, null], "bands": [[6000, 5, "high"]], "level": -3, "hall": "street", "wet": -9},
+   {"take": "timbale right", "pitch": 4, "length": 0.5, "fall": 0.25, "cut": [200, null], "bands": [[4000, 4, "high"]], "level": -2, "hall": "street", "wet": -6},
+   {"take": "organs:Ball Whistle/Main_BallWhistle_Long-001.wav", "side": "left", "length": 0.85, "fall": 0.08, "cut": [1200, null], "level": -11, "hall": "street", "wet": -6}]},
+  {"file": "FX/Rainstick Afro Short", "about": "a rainstick turned over once", "seconds": 4.6, "fade": 1.6, "layers": [
+   {"take": "rainstick 2", "length": 4.6, "rise": 0.25, "cut": [350, null], "level": 0, "hall": "patio", "wet": -16}]},
+  {"file": "FX/Riser Afro Seeds 2 Bars 120 BPM", "about": "shaken seeds that come nearer for two bars at 120 BPM", "seconds": 4.0, "fade": 0.012, "layers": [
+   {"take": "metals:Shaker, Small/Mid_Shaker_Roll_Fast_rr2.wav", "start": 0.3, "length": 2.6, "rise": 0.5, "fall": 0.5, "cut": [1500, null], "times": [[0, -15], [2.1, -3]], "shape": [[0, 0], [2.6, 7]], "level": 0, "hall": "plate", "wet": -14},
+   {"take": "gourd shaken", "start": 0.3, "length": 1.4, "rise": 0.3, "fall": 0.3, "cut": [900, 10000], "times": [[0.6, -9], [1.7, -5], [2.7, 0]], "level": -3, "hall": "plate", "wet": -14},
+   {"noise": 0, "seconds": 4.0, "cut": [500, null], "open": [[0, 700], [4, 15000]], "pulse": [8, 8], "shape": [[0, -22], [4, 0]], "level": -4}], "bands": [[200, 0, 1.0]]},
+  {"file": "FX/Riser Latin Drum Roll 1 Bar 100 BPM", "about": "a roll on a small drum that swells for one bar at 100 BPM", "seconds": 2.4, "fade": 0.012, "layers": [
+   {"take": "skins:Snare Drum, Modern 1/Snare2_rollSN_v4_rr1_Mid.wav", "start": 1.6, "length": 3.6, "glide": [[0, 1], [2.4, 5]], "cut": [160, null], "bands": [[3500, 5, "high"]], "shape": [[0, -26], [1.2, -11], [2.4, 0]], "level": 0, "hall": "patio", "wet": -13},
+   {"take": "metals:Suspended Cymbal 1/susCymb1_cresc_4s.wav", "start": 1.2, "length": 2.4, "cut": [900, null], "shape": [[0, -24], [2.4, 0]], "level": -6}]},
+  {"file": "FX/Siren Latin Parade", "about": "a hand-held siren going up over the crowd and down again", "seconds": 2.6, "fade": 0.7, "layers": [
+   {"take": "sirens:Siren/Main_SirenWhistle-008.wav", "side": "left", "start": 1.5, "length": 4.0, "glide": [[0, -15], [0.6, 0], [1.0, 0.4], [2.1, -14]], "cut": [300, 9000], "shape": [[0, -14], [0.5, 0], [1.1, 0], [2.1, -16]], "level": 0, "hall": "street", "wet": -10}]},
+  {"file": "FX/Whistle Latin Call", "about": "a samba director's whistle: get ready, now", "seconds": 1.9, "fade": 0.5, "layers": [
+   {"take": "organs:Ball Whistle/Main_BallWhistle_Short-001.wav", "side": "left", "length": 0.13, "fall": 0.03, "cut": [1200, null], "times": [[0, 0], [0.18, -1], [0.36, 0], [0.72, 0], [0.9, 0]], "level": 0, "hall": "street", "wet": -12},
+   {"take": "organs:Ball Whistle/Main_BallWhistle_Long-001.wav", "side": "left", "start": 0.1, "length": 0.42, "rise": 0.01, "fall": 0.04, "cut": [1200, null], "delay": 1.08, "level": 0, "hall": "street", "wet": -12}]},
+  {"file": "Textures/Afro Mbira Cloud A", "about": "thumb pianos melted into a cloud, with a few notes that fall out of it", "loop": 20, "cross": 5, "layers": [
+   {"play": "low mbira", "notes": "A2", "seconds": 0.5, "release": 0.1, "stretch": 9, "rise": 1.2, "fall": 4, "times": [[0, 0], [5, 0], [10, 0], [15, 0], [20, 0]], "level": -1, "hall": "valley", "wet": -9},
+   {"play": "low mbira", "notes": "E3", "seconds": 0.5, "release": 0.1, "stretch": 9, "rise": 1.2, "fall": 4, "times": [[0, -4], [2.5, 0], [8, -1], [13, 0], [18, -1], [22.5, 0]], "pan": -0.3, "level": -4, "hall": "valley", "wet": -9},
+   {"play": "mbira", "notes": "A3", "seconds": 0.5, "release": 0.1, "stretch": 9, "rise": 1.2, "fall": 4, "times": [[0, -2], [3.5, 0], [9, 0], [14, -1], [19.5, 0]], "pan": 0.3, "level": -2, "hall": "valley", "wet": -9},
+   {"play": "mbira", "notes": "E4", "seconds": 0.5, "release": 0.1, "stretch": 9, "rise": 1.5, "fall": 4, "times": [[0, -1], [6, 0], [11.5, -1], [16.5, 0], [21, -1]], "pan": -0.5, "level": -3, "hall": "valley", "wet": -9},
+   {"play": "mbira", "notes": "C5", "seconds": 0.5, "release": 0.1, "stretch": 9, "rise": 1.5, "fall": 4, "times": [[0, -5], [4, 0], [12, 0], [20, 0]], "pan": 0.5, "level": -6, "hall": "valley", "wet": -9},
+   {"play": "mbira", "notes": "B4", "seconds": 0.5, "release": 0.1, "stretch": 9, "rise": 1.5, "fall": 4, "times": [[7.5, 0], [15.5, 0], [23, -2]], "pan": -0.15, "level": -8, "hall": "valley", "wet": -9},
+   {"play": "mbira", "notes": "A4", "seconds": 2, "times": [[1.3, 0], [8.7, -3], [15.2, -1], [21.3, 0]], "pan": 0.35, "level": -10, "hall": "valley", "wet": 0},
+   {"play": "mbira", "notes": "E5", "seconds": 2, "times": [[5.1, -1], [12.4, 0], [18.8, -3]], "pan": -0.4, "level": -12, "hall": "valley", "wet": 0},
+   {"play": "mbira", "notes": "G4", "seconds": 2, "times": [[3.2, -2], [10.6, 0], [17.1, -1], [23.2, -2]], "pan": 0.1, "level": -12, "hall": "valley", "wet": 0}]},
+  {"file": "Textures/Afro Rainstick", "about": "seeds running down through a long bamboo, on and on", "loop": 7, "cross": 2, "apart": [2.9, 0.8], "layers": [
+   {"take": "rainstick 1", "start": 2.0, "length": 9.2, "cut": [300, null], "drive": 14, "level": 0},
+   {"take": "rainstick 3", "start": 0.7, "length": 8.6, "rise": 0.2, "cut": [300, null], "drive": 14, "level": -3, "delay": 0.5}]},
+  {"file": "Textures/Afro Seeds", "about": "hands that keep turning gourds and maracas, without a beat", "loop": 12, "cross": 2, "layers": [
+   {"take": "maracas rolling", "start": 0.7, "length": 1.7, "rise": 0.45, "fall": 0.5, "cut": [1200, null], "times": [[0, 0], [1.05, -2], [2.2, 0], [3.35, -1], [4.4, 0], [5.6, -2], [6.6, 0], [7.8, -1], [8.9, 0], [10.0, -2], [11.1, 0], [12.2, -1], [13.2, 0]], "pan": -0.45, "level": 0, "hall": "patio", "wet": -14},
+   {"take": "gourd shaken", "start": 0.25, "length": 1.6, "rise": 0.4, "fall": 0.45, "cut": [700, 10000], "times": [[0.5, 0], [1.6, 0], [2.8, -2], [3.9, 0], [5.0, -1], [6.1, 0], [7.2, 0], [8.4, -2], [9.4, 0], [10.6, 0], [11.6, -1], [12.8, 0]], "pan": 0.45, "level": -2, "hall": "patio", "wet": -14},
+   {"take": "metals:Shaker, Small/Mid_Shaker_Roll_Fast_rr2.wav", "start": 0.3, "length": 2.8, "pitch": -4, "rise": 0.8, "fall": 0.8, "cut": [900, null], "times": [[0, 0], [2.5, -2], [5.1, 0], [7.6, -1], [10.1, 0], [12.4, -2]], "level": -8, "hall": "patio", "wet": -14}]},
+  {"file": "Textures/Latin Accordion Air A", "about": "the breath of an accordion that never ends", "loop": 20, "cross": 5, "layers": [
+   {"play": "accordion", "notes": "A3 E4 A4", "seconds": 4, "stretch": 26, "cut": [150, 5500], "level": 0, "hall": "valley", "wet": -9},
+   {"play": "warm pad", "notes": "A2 E3 A3", "seconds": 26, "cut": [90, 1400], "level": -6, "hall": "valley", "wet": -12}]},
+  {"file": "Textures/Latin Ocean Drum", "about": "beads rolling over the skin of a drum, like the sea", "loop": 22, "cross": 5, "layers": [
+   {"take": "oceans:Ocean Drum/OceanDrum_Sus_1_Mid.wav", "start": 8, "length": 27.5, "cut": [90, null], "width": 0.8, "level": 0}]}
+ ],
+ "beats": [
+  {"word": "Latin", "name": "Reggaeton", "bpm": 92, "bars": 4, "about": "the dembow: a kick on every beat, and a snare that pulls against it", "drive": 2, "squash": 3, "lines": [
+   {"kit": "dembow kick", "hits": "X...X...X...X... X...X...X...X... X...X...X...X... X...X...X...X.x.", "low": true, "level": 0},
+   {"kit": "dembow snare", "hits": "...X..X....X..X.", "level": -2},
+   {"kit": "timbale rim", "hits": "................ ................ ...x..x....x..x. ...x..x....x.xxx", "level": -11, "pan": 0.25},
+   {"kit": "latin hat", "hits": "X.o.x.o.X.o.x.o.", "level": -15, "pan": 0.12},
+   {"kit": "guira long", "hits": "X...X...X...X...", "level": -18, "pan": -0.3},
+   {"kit": "guira short", "hits": "..xx..xx..xx..xx", "level": -17, "pan": -0.3},
+   {"kit": "conga high", "hits": "................ ..........x..xx. ................ ........x.x..x..", "level": -9, "pan": -0.2, "hall": "patio", "wet": -14},
+   {"kit": "conga low", "hits": "................ ............x..X ................ .......x....x..X", "level": -8, "pan": -0.2, "hall": "patio", "wet": -14}], "fill": [
+   {"kit": "dembow kick", "hits": "X...X...X...X... X...X...X.......", "low": true, "level": 0},
+   {"kit": "dembow snare", "hits": "...X..X....X..X. ...X..X...X.XxXX", "level": -2},
+   {"kit": "timbale rim", "hits": "...x..x....x..x. ...x..x.........", "level": -11, "pan": 0.25},
+   {"kit": "timbale high", "hits": "................ ........X.xx....", "level": -7, "pan": 0.25},
+   {"kit": "timbale low", "hits": "................ ............X.X.", "level": -6, "pan": 0.25},
+   {"kit": "latin hat", "hits": "X.o.x.o.X.o.x.o. X.o.x.o.........", "level": -15, "pan": 0.12},
+   {"kit": "guira long", "hits": "X...X...X...X... X...X...........", "level": -18, "pan": -0.3},
+   {"kit": "guira short", "hits": "..xx..xx..xx..xx ..xx..xx........", "level": -17, "pan": -0.3}]},
+  {"word": "Latin", "name": "Salsa", "bpm": 96, "bars": 4, "about": "a verse of salsa over a 2-3 son clave: cascara on the timbales, congas, bongos, maracas and a guiro", "drive": 3, "squash": 3, "loose": 0.003, "lines": [
+   {"kit": "claves", "hits": "..X.X...X..X..X.", "level": -8, "pan": 0.1},
+   {"kit": "timbale shell", "hits": "x.X.Xx.xX.xX.x.x", "level": -12, "pan": 0.35, "hall": "patio", "wet": -15},
+   {"kit": "timbale low muted", "hits": "..x.......x.....", "low": true, "level": -8, "pan": 0.3, "hall": "patio", "wet": -15},
+   {"kit": "timbale low", "hits": "......x.......x.", "low": true, "level": -7, "pan": 0.3},
+   {"kit": "conga touch", "hits": "xx.xxx..xx...x..", "low": true, "level": -14, "pan": -0.2, "hall": "patio", "wet": -15},
+   {"kit": "conga slap", "hits": "..X.......X.....", "low": true, "level": -5, "pan": -0.2},
+   {"kit": "conga high", "hits": "......Xx.......x", "low": true, "level": -3, "pan": -0.2, "hall": "patio", "wet": -14},
+   {"kit": "conga low", "hits": "...........Xx.x.", "low": true, "level": -2, "pan": -0.3, "hall": "patio", "wet": -14},
+   {"kit": "bongo high", "hits": "XoxoXo.oXoxoXo.o", "level": -8, "pan": 0.18, "hall": "patio", "wet": -15},
+   {"kit": "bongo low", "hits": "......x.......x.", "level": -7, "pan": 0.25, "hall": "patio", "wet": -15},
+   {"kit": "maracas", "hits": "XoxoXoxoXoxoXoxo", "level": -18, "pan": -0.4},
+   {"kit": "guiro long", "hits": "X...X...X...X...", "level": -15, "pan": -0.35},
+   {"kit": "guiro short", "hits": "..xx..xx..xx..xx", "level": -16, "pan": -0.35}], "fill": [
+   {"kit": "claves", "hits": "..X.X...X..X..X. ..X.X...X.......", "level": -8, "pan": 0.1},
+   {"kit": "timbale shell", "hits": "x.X.Xx.xX.xX.x.x x.X.X...........", "level": -12, "pan": 0.35, "hall": "patio", "wet": -15},
+   {"kit": "timbale high", "hits": "................ ......x.X.xx.x..", "level": -5, "pan": 0.3},
+   {"kit": "timbale low", "hits": "......x.......x. ............X.X.", "level": -5, "pan": 0.3},
+   {"kit": "timbale rim", "hits": "................ ........X......X", "level": -5, "pan": 0.3},
+   {"kit": "conga touch", "hits": "xx.xxx..xx...x.. xx.xxx..........", "low": true, "level": -14, "pan": -0.2, "hall": "patio", "wet": -15},
+   {"kit": "conga slap", "hits": "..X.......X..... ..X.....X.......", "low": true, "level": -5, "pan": -0.2},
+   {"kit": "conga high", "hits": "......Xx.......x ......Xx........", "low": true, "level": -3, "pan": -0.2, "hall": "patio", "wet": -14},
+   {"kit": "conga low", "hits": "...........Xx.x. ................", "low": true, "level": -2, "pan": -0.3, "hall": "patio", "wet": -14},
+   {"kit": "bongo high", "hits": "XoxoXo.oXoxoXo.o XoxoXo.oX.......", "level": -8, "pan": 0.18, "hall": "patio", "wet": -15},
+   {"kit": "bongo low", "hits": "......x.......x. ......x.........", "level": -7, "pan": 0.25, "hall": "patio", "wet": -15},
+   {"kit": "maracas", "hits": "XoxoXoxoXoxoXoxo XoxoXoxoX.......", "level": -18, "pan": -0.4},
+   {"kit": "guiro long", "hits": "X...X...X...X... X...X...........", "level": -15, "pan": -0.35},
+   {"kit": "guiro short", "hits": "..xx..xx..xx..xx ..xx..xx........", "level": -16, "pan": -0.35}]},
+  {"word": "Latin", "name": "Mambo", "bpm": 96, "bars": 4, "about": "the loud part of a salsa, over the same 2-3 clave: two players on cowbells above the congas", "drive": 3, "squash": 3, "loose": 0.003, "lines": [
+   {"kit": "claves", "hits": "..X.X...X..X..X.", "level": -9, "pan": 0.1},
+   {"kit": "cowbell mambo", "hits": "X.x.Xx.x.xXx.x.x", "level": -6, "pan": 0.35},
+   {"kit": "cowbell mouth", "hits": "X...X...X...X...", "level": -6, "pan": -0.3},
+   {"kit": "cowbell neck", "hits": "..x...xx..xx..xx", "level": -12, "pan": -0.3},
+   {"kit": "timbale low muted", "hits": "..x.......x.....", "low": true, "level": -7, "pan": 0.3, "hall": "patio", "wet": -15},
+   {"kit": "timbale low", "hits": "......x.......x.", "low": true, "level": -6, "pan": 0.3},
+   {"kit": "conga touch", "hits": "xx.xxx..xx...x..", "low": true, "level": -13, "pan": -0.15, "hall": "patio", "wet": -15},
+   {"kit": "conga slap", "hits": "..X.......X.....", "low": true, "level": -4, "pan": -0.15},
+   {"kit": "conga high", "hits": "......Xx.......x", "low": true, "level": -2, "pan": -0.15, "hall": "patio", "wet": -14},
+   {"kit": "conga low", "hits": "...........Xx.x.", "low": true, "level": -1, "pan": -0.25, "hall": "patio", "wet": -14},
+   {"kit": "guiro long", "hits": "X...X...X...X...", "level": -17, "pan": -0.4},
+   {"kit": "guiro short", "hits": "..xx..xx..xx..xx", "level": -18, "pan": -0.4}], "fill": [
+   {"kit": "claves", "hits": "..X.X...X..X..X. ................", "level": -9, "pan": 0.1},
+   {"kit": "cowbell mambo", "hits": "X.x.Xx.x.xXx.x.x X..X..X.........", "level": -6, "pan": 0.35},
+   {"kit": "cowbell mouth", "hits": "X...X...X...X... X..X..X.........", "level": -6, "pan": -0.3},
+   {"kit": "cowbell neck", "hits": "..x...xx..xx..xx ................", "level": -12, "pan": -0.3},
+   {"kit": "timbale rim", "hits": "................ X..X..X........X", "level": -5, "pan": 0.3},
+   {"kit": "timbale high", "hits": "................ ........XxxxX...", "level": -5, "pan": 0.3},
+   {"kit": "timbale low", "hits": "......x.......x. .............XX.", "level": -5, "pan": 0.3},
+   {"kit": "conga touch", "hits": "xx.xxx..xx...x.. ................", "low": true, "level": -13, "pan": -0.15, "hall": "patio", "wet": -15},
+   {"kit": "conga slap", "hits": "..X.......X..... X..X..X.........", "low": true, "level": -4, "pan": -0.15},
+   {"kit": "conga high", "hits": "......Xx.......x ................", "low": true, "level": -2, "pan": -0.15, "hall": "patio", "wet": -14},
+   {"kit": "conga low", "hits": "...........Xx.x. X..X..X.........", "low": true, "level": -2, "pan": -0.25, "hall": "patio", "wet": -14},
+   {"kit": "guiro long", "hits": "X...X...X...X... ................", "level": -17, "pan": -0.4},
+   {"kit": "guiro short", "hits": "..xx..xx..xx..xx ................", "level": -18, "pan": -0.4}]},
+  {"word": "Latin", "name": "Cumbia", "bpm": 94, "bars": 4, "about": "a cumbia that walks: a deep drum, a scraper that gallops, congas and a bell", "drive": 2, "squash": 3, "loose": 0.003, "lines": [
+   {"kit": "bombo", "hits": "X.......X....... X.......X....... X.......X....... X.......X.....x.", "low": true, "level": -1},
+   {"kit": "guira long", "hits": "X...X...X...X...", "level": -10, "pan": -0.25},
+   {"kit": "guira short", "hits": "..xx..xx..xx..xx", "level": -10, "pan": -0.25},
+   {"kit": "conga touch", "hits": "x.xx.x..x.xx.x..", "level": -15, "pan": 0.15, "hall": "patio", "wet": -15},
+   {"kit": "conga slap", "hits": "....X.......X...", "level": -8.5, "pan": 0.15},
+   {"kit": "conga high", "hits": "......xx......xx ......xx........", "level": -7.5, "pan": 0.15, "hall": "patio", "wet": -14},
+   {"kit": "conga low", "hits": "................ ..............xx", "level": -6.5, "pan": 0.2, "hall": "patio", "wet": -14},
+   {"kit": "cowbell mouth", "hits": "X...x...X...x...", "level": -13, "pan": 0.35},
+   {"kit": "maracas", "hits": "..X...X...X...X.", "level": -17, "pan": -0.4},
+   {"kit": "timbale high", "hits": "................ ................ ................ ........x.xx....", "level": -9, "pan": 0.3},
+   {"kit": "timbale low", "hits": "................ ................ ................ ............x.x.", "level": -8, "pan": 0.3}], "fill": [
+   {"kit": "bombo", "hits": "X.......X....... X.....X.X.......", "low": true, "level": -1},
+   {"kit": "guira long", "hits": "X...X...X...X... X...X...........", "level": -10, "pan": -0.25},
+   {"kit": "guira short", "hits": "..xx..xx..xx..xx ..xx..xx........", "level": -10, "pan": -0.25},
+   {"kit": "conga slap", "hits": "....X.......X... ....X...........", "level": -8.5, "pan": 0.15},
+   {"kit": "conga high", "hits": "......xx......xx ......xx........", "level": -7.5, "pan": 0.15, "hall": "patio", "wet": -14},
+   {"kit": "cowbell mouth", "hits": "X...x...X...x... X...x...........", "level": -13, "pan": 0.35},
+   {"kit": "timbale high", "hits": "................ ........X.xxX...", "level": -6, "pan": 0.3},
+   {"kit": "timbale low", "hits": "................ .............xX.", "level": -5, "pan": 0.3},
+   {"kit": "timbale rim", "hits": "................ ........x......X", "level": -7, "pan": 0.3}]},
+  {"word": "Latin", "name": "Samba", "bpm": 102, "bars": 4, "about": "a samba school in the street: surdos, caixa, ganza, tamborim, agogo and a cuica", "drive": 3, "squash": 3, "feel": [0, 0.02, -0.08, -0.16], "loose": 0.004, "lines": [
+   {"kit": "surdo first", "hits": "....X.......X...", "low": true, "level": 0},
+   {"kit": "surdo second", "hits": "X.......X.......", "low": true, "level": -5},
+   {"kit": "surdo third", "hits": "......x..x....x. ......x..x.x..x.", "low": true, "level": -8, "pan": 0.15},
+   {"kit": "caixa", "hits": "XooXooXoooXooXoo", "level": -10, "pan": -0.1, "hall": "patio", "wet": -14},
+   {"kit": "ganza", "hits": "XooxXooxXooxXoox", "level": -15, "pan": 0.3},
+   {"kit": "tamborim", "hits": "XoXoXXoXoXoXoXXo", "level": -10, "pan": -0.35},
+   {"kit": "agogo latin high", "hits": "xx......x.x.....", "level": -13, "pan": 0.4},
+   {"kit": "agogo latin low", "hits": "...x.xx.....x.x.", "level": -12, "pan": 0.4},
+   {"kit": "pandeiro thumb", "hits": "x.....x.x.....x.", "level": -13, "pan": -0.2},
+   {"kit": "pandeiro jingle", "hits": ".xxx.x.x.xxx.x.x", "level": -21, "pan": -0.2},
+   {"kit": "pandeiro slap", "hits": "....x.......x...", "level": -12, "pan": -0.2},
+   {"kit": "cuica high", "hits": "................ ..x..x.......... ................ ..x..x..x.......", "level": -13, "pan": 0.2},
+   {"kit": "cuica low", "hits": "................ ........x..x.... ................ ...........x..x.", "level": -13, "pan": 0.2}], "fill": [
+   {"kit": "surdo first", "hits": "....X.......X... X..X..X...X.X...", "low": true, "level": 0},
+   {"kit": "surdo second", "hits": "X.......X....... ................", "low": true, "level": -5},
+   {"kit": "repique", "hits": "X.xxX.xxX.xxX.xx ........xxxxXXXX", "level": -7, "pan": 0.1},
+   {"kit": "repique rim", "hits": "................ X..X..X.........", "level": -5, "pan": 0.1},
+   {"kit": "caixa", "hits": "XooXooXoooXooXoo X..X..X...X.X.XX", "level": -9, "pan": -0.1, "hall": "patio", "wet": -14},
+   {"kit": "ganza", "hits": "XooxXooxXooxXoox XooxXoox........", "level": -15, "pan": 0.3},
+   {"kit": "tamborim", "hits": "XoXoXXoXoXoXoXXo X..X..X...X.X...", "level": -9, "pan": -0.35},
+   {"kit": "agogo latin high", "hits": "xx......x.x..... X..X..X.........", "level": -12, "pan": 0.4},
+   {"kit": "agogo latin low", "hits": "...x.xx.....x.x. ..........X.X...", "level": -11, "pan": 0.4},
+   {"kit": "whistle short", "hits": "........x..x..x. ................", "level": -17, "pan": -0.1},
+   {"kit": "whistle long", "hits": "................ X...............", "level": -17, "pan": -0.1}]},
+  {"word": "Latin", "name": "Bossa", "bpm": 132, "bars": 4, "about": "a bossa nova, played so that the neighbours can sleep: a cross stick, a felt kick and a shaker", "drive": 2, "squash": 3, "loose": 0.004, "lines": [
+   {"kit": "felt kick", "hits": "X.....x.X.....x.", "low": true, "level": -4},
+   {"kit": "cross stick", "hits": "X.....X.....X... ....X.....X.....", "level": -7, "pan": -0.08, "hall": "patio", "wet": -15},
+   {"kit": "ganza", "hits": "X.o.x.o.X.o.x.o.", "level": -14, "pan": 0.25, "hall": "patio", "wet": -17},
+   {"kit": "latin hat", "hits": "....x.......x...", "level": -17, "pan": 0.15},
+   {"kit": "conga high", "hits": "................ ............x... ................ ..........x.x...", "level": -13, "pan": -0.3, "hall": "patio", "wet": -13},
+   {"kit": "conga low", "hits": "................ ..............x. ................ ..............x.", "level": -11, "pan": -0.3, "hall": "patio", "wet": -13}], "fill": [
+   {"kit": "felt kick", "hits": "X.....x.X.....x. X.....x.X.......", "low": true, "level": -4},
+   {"kit": "cross stick", "hits": "X.....X.....X... ....X...........", "level": -7, "pan": -0.08, "hall": "patio", "wet": -15},
+   {"kit": "ganza", "hits": "X.o.x.o.X.o.x.o. X.o.x.o.X.......", "level": -14, "pan": 0.25, "hall": "patio", "wet": -17},
+   {"kit": "dry snare", "hits": "................ ........x.o.xxoo", "level": -10, "hall": "patio", "wet": -14},
+   {"kit": "conga high", "hits": "................ ......x.x.x.....", "level": -9, "pan": -0.3, "hall": "patio", "wet": -13},
+   {"kit": "conga low", "hits": "................ ............X.x.", "level": -8, "pan": -0.3, "hall": "patio", "wet": -13}]},
+  {"word": "Latin", "name": "Baile Funk", "bpm": 130, "bars": 4, "about": "the funk of Rio's block parties: a kick like a cannon, and a crushed drum that answers it", "drive": 4, "squash": 4, "lines": [
+   {"kit": "boom kick", "hits": "X...............", "low": true, "level": 0},
+   {"kit": "short boom kick", "hits": "........X.X..... ........X.X..... ........X.X..... ........X.X...X.", "low": true, "level": -1},
+   {"kit": "funk snare", "hits": "...X..X.....X...", "level": -3},
+   {"kit": "funk clap", "hits": "....X.......X...", "level": -8},
+   {"kit": "conga high", "hits": "x..x..x...x..... x..x..x...x.x...", "level": -9, "pan": -0.25, "drive": 4},
+   {"kit": "conga low", "hits": "..............xx ...............x", "level": -8, "pan": -0.25, "drive": 4},
+   {"kit": "latin hat", "hits": "..x...x...x...x.", "level": -14, "pan": 0.1},
+   {"kit": "agogo latin high", "hits": "................ ................ x.......x..x.... x.......x..x....", "level": -12, "pan": 0.3},
+   {"kit": "agogo latin low", "hits": "................ ................ ....x..x......x. ....x..x......x.", "level": -11, "pan": 0.3}], "fill": [
+   {"kit": "boom kick", "hits": "X............... X...............", "low": true, "level": 0},
+   {"kit": "short boom kick", "hits": "........X.X..... ................", "low": true, "level": -1},
+   {"kit": "funk snare", "hits": "...X..X.....X... X.X.X.X.XXXXrrrr", "level": -4},
+   {"kit": "funk clap", "hits": "....X.......X... ....X.......X.X.", "level": -8},
+   {"kit": "conga high", "hits": "x..x..x...x..... x..x..x.........", "level": -9, "pan": -0.25, "drive": 4},
+   {"kit": "latin hat", "hits": "..x...x...x...x. ................", "level": -14, "pan": 0.1}]},
+  {"word": "Afro", "name": "House", "bpm": 122, "bars": 4, "about": "a kick on every beat under barrel drums from Ghana, a shaker and a clave on a rim", "swing": 0.12, "drive": 2, "squash": 3, "loose": 0.002, "lines": [
+   {"kit": "house kick", "hits": "X...X...X...X...", "low": true, "level": 0},
+   {"kit": "dry clap", "hits": "....X.......X...", "level": -9},
+   {"kit": "afro open hat", "hits": "..X...X...X...X.", "level": -13},
+   {"kit": "shaker", "hits": "xoXoxoXoxoXoxoXo", "level": -15, "pan": 0.2},
+   {"kit": "hand drum low", "hits": "X.....x...x..... X.....x...x..x..", "low": true, "level": -7, "pan": -0.15, "hall": "patio", "wet": -14},
+   {"kit": "hand drum mid", "hits": "...x.......x.x..", "level": -6, "pan": 0.15, "hall": "patio", "wet": -14},
+   {"kit": "hand drum high", "hits": ".......xx.....xx .......x..x...xx", "level": -7, "pan": 0.3, "hall": "patio", "wet": -14},
+   {"kit": "dry rim", "hits": "x..x..x...x.x...", "level": -11, "pan": -0.3, "hall": "patio", "wet": -14},
+   {"kit": "shekere hit", "hits": "....x.......x..x", "level": -12, "pan": -0.35},
+   {"kit": "udu high", "hits": "................ ................ ................ .........x.x....", "level": -8, "pan": -0.2},
+   {"kit": "udu low", "hits": "................ ................ ................ .............x..", "level": -7, "pan": -0.2}], "fill": [
+   {"kit": "house kick", "hits": "X...X...X...X... X...X...........", "low": true, "level": 0},
+   {"kit": "dry clap", "hits": "....X.......X... ....X...........", "level": -9},
+   {"kit": "group clap", "hits": "................ ............X...", "level": -7},
+   {"kit": "afro open hat", "hits": "..X...X...X...X. ..X...X.........", "level": -13},
+   {"kit": "shaker", "hits": "xoXoxoXoxoXoxoXo xoXoxoXo........", "level": -15, "pan": 0.2},
+   {"kit": "hand drum low", "hits": "X.....x...x..... X.....x...X.X...", "level": -6, "pan": -0.15, "hall": "patio", "wet": -13},
+   {"kit": "hand drum mid", "hits": "...x.......x.x.. ...x...xx..x....", "level": -5, "pan": 0.15, "hall": "patio", "wet": -13},
+   {"kit": "hand drum high", "hits": ".......xx.....xx .........x...rXX", "level": -5, "pan": 0.3, "hall": "patio", "wet": -13},
+   {"kit": "dry rim", "hits": "x..x..x...x.x... x..x..x.........", "level": -11, "pan": -0.3, "hall": "patio", "wet": -14},
+   {"kit": "shekere hit", "hits": "....x.......x..x ....x...........", "level": -12, "pan": -0.35}]},
+  {"word": "Afro", "name": "Amapiano", "bpm": 112, "bars": 4, "about": "amapiano without its log drum: a muffled kick, a dry rim off the beat and a shaker that never stops", "swing": 0.14, "drive": 2, "squash": 3, "loose": 0.002, "lines": [
+   {"kit": "muffled kick", "hits": "x...x...x...x...", "low": true, "level": -1},
+   {"kit": "dry rim", "hits": "...x..x...x...x.", "level": -8, "pan": 0.08, "hall": "patio", "wet": -14},
+   {"kit": "shaker", "hits": "XoxoXoxoXoxoXoxo", "level": -12, "pan": -0.15},
+   {"kit": "afro open hat", "hits": "..x...x...x...x.", "level": -15, "pan": 0.2},
+   {"kit": "shekere hit", "hits": "....x.......x...", "level": -13, "pan": -0.3},
+   {"kit": "hand drum muted", "hits": ".......x.x...... .......x.x..x...", "level": -10, "pan": 0.3, "hall": "patio", "wet": -13},
+   {"kit": "udu high", "hits": "................ ..........x.....", "level": -11, "pan": -0.3},
+   {"kit": "udu low", "hits": "................ .............x..", "level": -10, "pan": -0.3},
+   {"kit": "soft snare", "hits": "................ ................ ................ ............x.xx", "level": -10, "hall": "patio", "wet": -13}], "fill": [
+   {"kit": "muffled kick", "hits": "x...x...x...x... x...x...x.......", "low": true, "level": -1},
+   {"kit": "dry rim", "hits": "...x..x...x...x. ...x..x.........", "level": -8, "pan": 0.08, "hall": "patio", "wet": -14},
+   {"kit": "shaker", "hits": "XoxoXoxoXoxoXoxo XoxoXoxoX.......", "level": -12, "pan": -0.15},
+   {"kit": "afro open hat", "hits": "..x...x...x...x. ..x...x.........", "level": -15, "pan": 0.2},
+   {"kit": "soft snare", "hits": "................ ..........xoxxXX", "level": -7, "hall": "patio", "wet": -13},
+   {"kit": "hand drum muted", "hits": ".......x.x...... .......xXx.x....", "level": -8, "pan": 0.3, "hall": "patio", "wet": -13},
+   {"kit": "udu low", "hits": "................ ............X...", "level": -8, "pan": -0.3},
+   {"kit": "splash", "hits": "................ ..............x.", "level": -13, "pan": 0.2}]},
+  {"word": "Afro", "name": "Beats", "bpm": 104, "bars": 4, "about": "the pop of Lagos and Accra: a warm kick, a high rim that dances round it, and a talking drum", "swing": 0.1, "drive": 4, "squash": 3, "loose": 0.002, "lines": [
+   {"kit": "warm kick", "hits": "X.....x.X.....x.", "low": true, "level": 0},
+   {"kit": "dry rim", "hits": "...X..X...X.X...", "level": -7, "pan": 0.05, "hall": "box", "wet": -12},
+   {"kit": "tight snare", "hits": "............X...", "level": -6},
+   {"kit": "group clap", "hits": "............X...", "level": -11},
+   {"kit": "afro hat", "hits": "X.o.x.o.X.o.x.o.", "level": -17, "pan": -0.1},
+   {"kit": "shaker", "hits": "XoxoXoxoXoxoXoxo", "level": -14, "pan": 0.2},
+   {"kit": "shekere shake", "hits": "..x...x...x...x.", "level": -14, "pan": -0.3},
+   {"kit": "hand drum mid", "hits": "..x....x......x. ..x....x........", "level": -9, "pan": -0.2, "hall": "patio", "wet": -14},
+   {"kit": "agogo afro high", "hits": "................ ................ x..x............ x..x............", "level": -15, "pan": 0.35},
+   {"kit": "agogo afro low", "hits": "................ ................ ......x...x..... ......x...x.....", "level": -14, "pan": 0.35},
+   {"kit": "talking up", "hits": "................ ..........x..... ................ ........x..x....", "level": -8, "pan": 0.25},
+   {"kit": "talking down", "hits": "................ .............x.. ................ ..............x.", "level": -7, "pan": 0.25}], "fill": [
+   {"kit": "warm kick", "hits": "X.....x.X.....x. X.....x.X.......", "low": true, "level": 0},
+   {"kit": "dry rim", "hits": "...X..X...X.X... ...X..X.........", "level": -7, "pan": 0.05, "hall": "box", "wet": -12},
+   {"kit": "tight snare", "hits": "............X... ..........X.X.XX", "level": -6},
+   {"kit": "group clap", "hits": "............X... ............X...", "level": -10},
+   {"kit": "shaker", "hits": "XoxoXoxoXoxoXoxo XoxoXoxo........", "level": -14, "pan": 0.2},
+   {"kit": "shekere shake", "hits": "..x...x...x...x. ..x...x.........", "level": -14, "pan": -0.3},
+   {"kit": "hand drum mid", "hits": "..x....x......x. ..x....x........", "level": -9, "pan": -0.2, "hall": "patio", "wet": -14},
+   {"kit": "talking low", "hits": "................ ........X..x....", "level": -6, "pan": 0.25},
+   {"kit": "talking up", "hits": "................ ..........x...x.", "level": -6, "pan": 0.25},
+   {"kit": "talking down", "hits": "................ ............X...", "level": -5, "pan": 0.25}]},
+  {"word": "Afro", "name": "Highlife", "bpm": 118, "bars": 4, "about": "a dance band on the coast of Ghana: a light kick, a loose hat, claves, congas and maracas", "drive": 2, "squash": 3, "loose": 0.004, "lines": [
+   {"kit": "warm kick", "hits": "x...x...x...x...", "low": true, "level": -1},
+   {"kit": "afro open hat", "hits": "..X...X...X...X.", "level": -13, "pan": 0.15},
+   {"kit": "claves", "hits": "X..X..X...X.X...", "level": -11, "pan": -0.3},
+   {"kit": "conga slap", "hits": "....X.......X...", "level": -7, "pan": 0.2},
+   {"kit": "conga high", "hits": "..x....x......xx", "level": -6, "pan": 0.2, "hall": "patio", "wet": -14},
+   {"kit": "conga mid", "hits": "..........x.....", "level": -5, "pan": 0.25, "hall": "patio", "wet": -14},
+   {"kit": "conga low", "hits": "......x......x..", "low": true, "level": -5, "pan": 0.3, "hall": "patio", "wet": -14},
+   {"kit": "maracas", "hits": "xoXoxoXoxoXoxoXo", "level": -17, "pan": 0.4},
+   {"kit": "soft snare", "hits": "....X..o.o..X..o", "level": -10, "pan": -0.05, "hall": "patio", "wet": -14}], "fill": [
+   {"kit": "warm kick", "hits": "x...x...x...x... x...x...x.......", "low": true, "level": -1},
+   {"kit": "afro open hat", "hits": "..X...X...X...X. ..X...X.........", "level": -13, "pan": 0.15},
+   {"kit": "claves", "hits": "X..X..X...X.X... X..X..X...X.X...", "level": -11, "pan": -0.3},
+   {"kit": "conga slap", "hits": "....X.......X... ....X...X.......", "level": -7, "pan": 0.2},
+   {"kit": "conga high", "hits": "..x....x..x...xx ..x....x..xx....", "level": -5, "pan": 0.2, "hall": "patio", "wet": -14},
+   {"kit": "conga low", "hits": "......x......x.. ......x.....XxX.", "level": -4, "pan": 0.3, "hall": "patio", "wet": -14},
+   {"kit": "maracas", "hits": "xoXoxoXoxoXoxoXo xoXoxoXox.......", "level": -17, "pan": 0.4},
+   {"kit": "soft snare", "hits": "....X..o.o..X..o ....X..o.x.x.xXX", "level": -8, "pan": -0.05, "hall": "patio", "wet": -14}]},
+  {"word": "Afro", "name": "Bembe", "bpm": 112, "bars": 4, "steps": 3, "about": "a dance in 12/8 round the bell pattern that West Africa and Cuba share, with drums that talk across the bar", "drive": 3, "squash": 3, "loose": 0.005, "lines": [
+   {"kit": "agogo afro high", "hits": "X.x.xx.x.x.x", "level": -9, "pan": 0.2},
+   {"kit": "shekere hit", "hits": "X.x.xx.x.x.x", "level": -13, "pan": -0.35},
+   {"kit": "shekere shake", "hits": "...x..x.x.x.", "level": -18, "pan": -0.35},
+   {"kit": "caxixi", "hits": "x..x..x..x..", "level": -18, "pan": 0.35},
+   {"kit": "group clap", "hits": "x.....x.....", "level": -14},
+   {"kit": "dundun low", "hits": "X.....X..x.. ....X.X.....", "low": true, "level": -3, "pan": -0.1},
+   {"kit": "dundun high", "hits": "...x.x.....x ...x.....x.x", "low": true, "level": -5, "pan": -0.25, "hall": "patio", "wet": -14},
+   {"kit": "hand drum high", "hits": ".xx.xx.xx.xx", "level": -12, "pan": 0.35, "hall": "patio", "wet": -14},
+   {"kit": "hand drum mid", "hits": "x..x..x..x..", "level": -11, "pan": 0.25, "hall": "patio", "wet": -14},
+   {"kit": "djembe tone", "hits": "............ ......xx.xx. ............ ...xx.xx.xx.", "level": -6, "pan": 0.05, "hall": "patio", "wet": -14},
+   {"kit": "djembe slap", "hits": "............ ........X..X ............ .....X..X..X", "level": -6, "pan": 0.05}], "fill": [
+   {"kit": "agogo afro high", "hits": "X.x.xx.x.x.x X.x.xx.x.x.x", "level": -9, "pan": 0.2},
+   {"kit": "shekere hit", "hits": "X.x.xx.x.x.x X.x.xx......", "level": -13, "pan": -0.35},
+   {"kit": "shekere shake", "hits": "...x..x.x.x. ...x........", "level": -18, "pan": -0.35},
+   {"kit": "group clap", "hits": "x.....x..... x..x..x..x..", "level": -12},
+   {"kit": "dundun low", "hits": "X.....X..x.. ....X.X..X..", "low": true, "level": -3, "pan": -0.1},
+   {"kit": "dundun high", "hits": "...x.x.....x ...x....x..x", "low": true, "level": -5, "pan": -0.25, "hall": "patio", "wet": -14},
+   {"kit": "hand drum high", "hits": ".xx.xx.xx.xx .xx.xx......", "level": -12, "pan": 0.35, "hall": "patio", "wet": -14},
+   {"kit": "djembe tone", "hits": "...xx.xx.xx. .x.xx..xxxxx", "level": -5, "pan": 0.05, "hall": "patio", "wet": -14},
+   {"kit": "djembe slap", "hits": ".....X..X..X ..X..X......", "level": -5, "pan": 0.05},
+   {"kit": "djembe deep", "hits": "X........... X.....X.....", "level": -4, "pan": 0.05}]}
+ ],
+ "sets": [
+  {"word": "Latin", "name": "Reggaeton", "bpm": 92, "key": "Bm", "bars": 4, "about": "the end of a long day at the beach", "parts": {
+   "Bass": {"duck": [4, 4, 2], "voices": [{"notes": "B1:3! B1:3 F#1:2 B1:3! B1:3 A1:2 | G1:3! G1:3 D2:2 G1:3! G1:3 B1:2 | D2:3! D2:3 A1:2 D2:3! D2:3 C#2:2 | A1:3! A1:3 E2:2 A1:3! A1:2 A1:1 A#1:2 |", "with": [{"play": "deep bass", "hold": 0.85}]}]},
+   "Chords": {"duck": [4, 4, 2.5], "voices": [
+    {"notes": "B2+F#3+B3+D4:16 | G2+G3+B3+D4:16 | D3+F#3+A3+D4:16 | A2+E3+A3+C#4:16 |", "with": [{"play": "warm pad", "level": -4, "hall": "plate", "wet": -12}]},
+    {"notes": "F#4+B4+D5:3! F#4+B4+D5:3 F#4+B4+D5:2 -:2 F#4+B4+D5:2! -:2 F#4+B4+D5:2 | G4+B4+D5:3! G4+B4+D5:3 G4+B4+D5:2 -:2 G4+B4+D5:2! -:2 G4+B4+D5:2 | F#4+A4+D5:3! F#4+A4+D5:3 F#4+A4+D5:2 -:2 F#4+A4+D5:2! -:2 F#4+A4+D5:2 | E4+A4+C#5:3! E4+A4+C#5:3 E4+A4+C#5:2 -:2 E4+A4+C#5:2! E4+A4+C#5:2 E4+A4+E5:2 |", "with": [{"play": "beach pluck", "hold": 0.6, "level": 0, "echo": [3, -13, 6], "hall": "plate", "wet": -13}]}]},
+   "Arp": {"voices": [{"notes": "F#5:1! D5:1 B4:1 F#5:1! D5:1 B4:1 F#5:1! D5:1 B5:1! F#5:1 D5:1 B5:1! F#5:1 D5:1 F#5:1! D5:1 | G5:1! D5:1 B4:1 G5:1! D5:1 B4:1 G5:1! D5:1 B5:1! G5:1 D5:1 B5:1! G5:1 D5:1 G5:1! D5:1 | F#5:1! D5:1 A4:1 F#5:1! D5:1 A4:1 F#5:1! D5:1 A5:1! F#5:1 D5:1 A5:1! F#5:1 D5:1 F#5:1! D5:1 | E5:1! C#5:1 A4:1 E5:1! C#5:1 A4:1 E5:1! C#5:1 A5:1! E5:1 C#5:1 A5:1! E5:1 C#5:1 E5:1! A4:1 |", "with": [{"play": "beach pluck", "hold": 0.6, "cut": [300, null], "echo": [3, -9, 5], "hall": "plate", "wet": -12}]}]},
+   "Lead": {"voices": [{"notes": "F#5:3! E5:3 D5:2 C#5:2 D5:4 B4:2 | -:2 B4:2 D5:2 G5:4! F#5:2 E5:4 | F#5:3! E5:3 D5:2 A4:4 D5:2 E5:2 | E5:3! D5:3 C#5:4 -:2 A4:2 C#5:2 |", "with": [{"play": "beach lead", "hold": 0.9, "chorus": [0.6, 2], "echo": [3, -12, 6], "hall": "plate", "wet": -12}]}]}}},
+  {"word": "Latin", "name": "Salsa", "bpm": 96, "key": "Gm", "bars": 4, "about": "a dance hall at midnight, over a 2-3 clave", "loose": 0.005, "parts": {
+   "Bass": {"voices": [{"notes": "G1:3? D2:3 C2:5! G1:3 D2:5! A1:3 C2:5! G2:3 G1:5! D2:3 C2:5! G1:3 D2:5! A1:3 D2:5! F#1:3 G1:2!", "with": [{"play": "double bass", "hold": 0.92, "release": 0.09, "bands": [[1000, 4, "high"]], "drive": 3, "hall": "patio", "wet": -18}]}]},
+   "Chords": {"voices": [{"notes": "G3+G4+G5:2! Bb3+D4+Bb4+D5:1 G3+G4+G5:2! Bb3+D4+Bb4+D5:2 G3+G4+G5:2! C4+Eb4+C5+Eb5:2 G3+G4+G5:2! C4+Eb4+C5+Eb5:2 F#3+F#4+F#5:1! | F#3+F#4+F#5:2! A3+C4+A4+C5:1 F#3+F#4+F#5:2! A3+C4+A4+C5:2 G3+G4+G5:2! C4+Eb4+C5+Eb5:2 G3+G4+G5:2! C4+Eb4+C5+Eb5:2 G3+G4+G5:1! | G3+G4+G5:2! Bb3+D4+Bb4+D5:1 G3+G4+G5:2! Bb3+D4+Bb4+D5:2 G3+G4+G5:2! C4+Eb4+C5+Eb5:2 G3+G4+G5:2! C4+Eb4+C5+Eb5:2 F#3+F#4+F#5:1! | F#3+F#4+F#5:2! A3+C4+A4+C5:1 F#3+F#4+F#5:2! A3+C4+A4+C5:2 A3+A4+A5:2! C4+Eb4+C5+Eb5:2 F#3+F#4+F#5:2! A3+C4+A4+C5:2 G3+G4+G5:1! |", "with": [{"play": "piano", "hold": 0.85, "release": 0.07, "bands": [[350, -2, 0.8]], "hall": "ballroom", "wet": -17}]}]},
+   "Melody": {"drive": 2, "voices": [
+    {"notes": "-:2 D5:2! Eb5:2 D5:1 C5:3! Bb4:2 C5:4! | -:2 A4:2! C5:2 A4:1 G4:3! Bb4:2 C5:4! | -:2 D5:2! G5:2 F5:1 Eb5:3! D5:2 C5:4! | D5:1! -:1 D5:1! -:2 D5:1! -:2 F#5:2! A5:4! -:2 |", "with": [
+     {"play": "trumpets short", "level": 0, "pan": 0.15, "hall": "ballroom", "wet": -12},
+     {"play": "trumpets", "hold": 0.85, "release": 0.07, "level": -4, "pan": 0.15, "hall": "ballroom", "wet": -12},
+     {"play": "trombones short", "up": -12, "level": -2, "pan": -0.2, "hall": "ballroom", "wet": -12},
+     {"play": "trombones", "up": -12, "hold": 0.85, "release": 0.07, "level": -5, "pan": -0.2, "hall": "ballroom", "wet": -12}]},
+    {"notes": "-:2 Bb4:2! C5:2 Bb4:1 G4:3! G4:2 G4:4! | -:2 F#4:2! A4:2 F#4:1 Eb4:3! G4:2 G4:4! | -:2 Bb4:2! D5:2 D5:1 C5:3! Bb4:2 G4:4! | A4:1! -:1 A4:1! -:2 A4:1! -:2 C5:2! F#5:4! -:2 |", "with": [
+     {"play": "trumpets short", "level": -3, "pan": 0.35, "hall": "ballroom", "wet": -12},
+     {"play": "trumpets", "hold": 0.85, "release": 0.07, "level": -7, "pan": 0.35, "hall": "ballroom", "wet": -12}]}]}}},
+  {"word": "Latin", "name": "Cumbia", "bpm": 94, "key": "Am", "bars": 4, "about": "a village square, and an accordion that doesn't want to go home", "loose": 0.005, "parts": {
+   "Bass": {"voices": [{"notes": "A1:4! E2:2 C2:2 A1:4! C2:2 E2:2 | D2:4! A1:2 F2:2 D2:4! F2:2 D2:2 | E2:4! B1:2 G#1:2 E2:4! D2:2 B1:2 | A1:4! E2:2 C2:2 A1:4! E2:2 G#1:2 |", "with": [{"play": "round bass", "hold": 0.75}, {"play": "double bass", "hold": 0.75, "release": 0.08, "cut": [250, 4500], "level": -8}]}]},
+   "Chords": {"voices": [{"notes": "-:2 C4+E4+A4:1! -:3 C4+E4+A4:1 -:3 C4+E4+A4:1! -:3 C4+E4+A4:1 -:1 | -:2 D4+F4+A4:1! -:3 D4+F4+A4:1 -:3 D4+F4+A4:1! -:3 D4+F4+A4:1 -:1 | -:2 D4+E4+G#4+B4:1! -:3 D4+E4+G#4+B4:1 -:3 D4+E4+G#4+B4:1! -:3 D4+E4+G#4+B4:1 -:1 | -:2 C4+E4+A4:1! -:3 C4+E4+A4:1 -:3 C4+E4+A4:1! -:3 E4+A4+C5:1 -:1 |", "with": [
+     {"play": "accordion", "hold": 0.9, "release": 0.08, "level": 0, "pan": -0.1, "hall": "patio", "wet": -13},
+     {"play": "club organ", "hold": 0.8, "level": -9, "pan": 0.25, "hall": "patio", "wet": -13}]}]},
+   "Melody": {"voices": [{"notes": "C5+E5:2! C5+E5:1 B4+D5:1 A4+C5:2 C5+E5:2 E5+A5:4! E5+G5:2 C5+E5:2 | D5+F5:2! D5+F5:1 C5+E5:1 A4+D5:2 D5+F5:2 F5+A5:4! E5+G5:2 D5+F5:2 | B4+E5:2! B4+E5:1 D5+F5:1 E5+G#5:2 G#5+B5:2 G#5+B5:4! F5+A5:2 E5+G#5:2 | E5+A5:2! C5+E5:2 A4+C5:2 C5+E5:2 C5+A4:4! -:4 |", "with": [{"play": "accordion", "hold": 0.92, "release": 0.07, "hall": "patio", "wet": -12}]}]}}},
+  {"word": "Latin", "name": "Bossa", "bpm": 132, "key": "C", "bars": 4, "about": "an open window, a cool evening and the sea", "loose": 0.006, "parts": {
+   "Bass": {"voices": [{"notes": "D2:6! A1:2 A1:6! G1:2 | G1:6! D2:2 D2:6! C2:2 | C2:6! G1:2 G1:6! A1:2 | A1:6! E2:2 E2:6! D2:2 |", "with": [{"play": "double bass", "softly": true, "hold": 0.95, "release": 0.12, "bands": [[700, 6, "high"]], "hall": "patio", "wet": -18}]}]},
+   "Chords": {"voices": [{"notes": "F3+A3+C4+E4:4! -:2 F3+A3+C4+E4:4 -:2 F3+A3+C4+E4:4 | -:4 F3+A3+B3+E4:4! -:2 F3+A3+B3+E4:4 E3+G3+B3+D4:2 | E3+G3+B3+D4:4! -:2 E3+G3+B3+D4:4 -:2 E3+G3+B3+D4:4 | -:4 E3+G3+Bb3+C#4:4! -:2 E3+G3+Bb3+C#4:4 -:2 |", "with": [{"play": "piano", "softly": true, "hold": 0.8, "release": 0.16, "hall": "patio", "wet": -14}]}]},
+   "Melody": {"voices": [{"notes": "-:2 A4:2 C5:2 E5:6! D5:4 | -:2 E5:4 D5:2 B4:8! | -:2 G4:2 B4:2 D5:6! C5:4 | -:2 C#5:4 Bb4:2 A4:8! |", "with": [{"play": "flute", "hold": 0.96, "release": 0.14, "hall": "ballroom", "wet": -13}]}]}}},
+  {"word": "Latin", "name": "Baile Funk", "bpm": 130, "key": "Dm", "bars": 4, "about": "a wall of loudspeakers under the open sky", "parts": {
+   "Bass": {"voices": [{"notes": "D2:6! -:2 D2:2 D2:4! -:2 | D2:6! -:2 D2:2 F2:2 D2:4! | Bb1:6! -:2 Bb1:2 Bb1:4! -:2 | G1:6! -:2 A1:2! A1:2 C2:4! |", "with": [{"play": "boom", "hold": 0.95}]}]},
+   "Chords": {"drive": 2, "voices": [{"notes": "D4+F4+A4:1! -:2 D4+F4+A4:1! -:2 D4+F4+A4:1! -:5 D4+F4+A4:2! -:2 | D4+F4+A4:1! -:2 D4+F4+A4:1! -:2 D4+F4+A4:1! -:5 D4+F4+A4:1! -:1 C4+F4+A4:1 -:1 | D4+F4+Bb4:1! -:2 D4+F4+Bb4:1! -:2 D4+F4+Bb4:1! -:5 D4+F4+Bb4:2! -:2 | D4+G4+Bb4:1! -:2 D4+G4+Bb4:1! -:2 D4+G4+Bb4:1! -:1 C#4+E4+A4:1! -:1 C#4+E4+A4:1 -:1 C#4+E4+A4:2! -:2 |", "with": [{"play": "dark stab", "hold": 0.8, "echo": [3, -14, 7], "hall": "street", "wet": -13}]}]},
+   "Melody": {"voices": [{"notes": "D5:2! D5:1 F5:2! E5:1 D5:2! A4:2 C5:1 D5:3! A4:2 | D5:2! D5:1 F5:2! G5:1 A5:2! G5:2 F5:1 E5:3! C5:2 | D5:2! D5:1 F5:2! E5:1 D5:2! Bb4:2 C5:1 D5:3! F5:2 | G5:2! F5:1 E5:2! D5:1 E5:2! C#5:2 E5:1 A4:3! -:2 |", "with": [{"play": "flute short", "drive": 4, "echo": [3, -12, 6], "hall": "street", "wet": -11}]}]}}},
+  {"word": "Afro", "name": "House", "bpm": 122, "key": "Dm", "bars": 4, "swing": 0.12, "about": "a dance floor in the dunes as the sun comes up", "parts": {
+   "Bass": {"duck": [4, 5, 2.5], "voices": [{"notes": "D2:3! -:3 D2:2 -:1 A1:1 C2:2 D2:4! | Bb1:3! -:3 Bb1:2 -:1 F2:1 D2:2 Bb1:4! | G1:3! -:3 G1:2 -:1 D2:1 F2:2 G1:4! | A1:3! -:3 A1:2 -:1 E2:1 G2:2 A1:2! C2:2 |", "with": [{"play": "house bass", "hold": 0.8}]}]},
+   "Chords": {"duck": [4, 6, 3], "voices": [
+    {"notes": "D3+C4+E4+A4:16 | D3+A3+C4+F4:16 | D3+Bb3+D4+A4:16 | E3+G3+C4+A4:16 |", "with": [{"play": "warm pad", "level": -3, "hall": "valley", "wet": -13}]},
+    {"notes": "-:3 F3+C4+E4+A4:1! -:2 F3+C4+E4+A4:1 -:3 F3+C4+E4+A4:1! -:2 F3+C4+E4+A4:2 -:1 | -:3 D4+F4+A4+C5:1! -:2 D4+F4+A4+C5:1 -:3 D4+F4+A4+C5:1! -:2 D4+F4+A4+C5:2 -:1 | -:3 D4+F4+A4+Bb4:1! -:2 D4+F4+A4+Bb4:1 -:3 D4+F4+A4+Bb4:1! -:2 D4+F4+A4+Bb4:2 -:1 | -:3 C4+E4+G4+A4:1! -:2 C4+E4+G4+A4:1 -:3 C4+E4+G4+A4:1! -:2 C4+E4+G4+A4:2 -:1 |", "with": [{"play": "club organ", "hold": 0.8, "level": 0, "echo": [3, -13, 6], "hall": "plate", "wet": -12}]}]},
+   "Melody": {"loose": 0.004, "voices": [{"notes": "A4:2! D5:1 F5:2 E5:1 D5:2! A4:1 C5:2 D5:1 A4:2 D4:2 | Bb4:2! D5:1 F5:2 E5:1 D5:2! Bb4:1 C5:2 D5:1 F4:2 Bb4:2 | Bb4:2! D5:1 G5:2 F5:1 D5:2! Bb4:1 A4:2 Bb4:1 G4:2 D4:2 | C5:2! E5:1 G5:2 E5:1 C5:2! A4:1 G4:2 A4:1 C5:2 E5:2 |", "with": [{"play": "mbira", "echo": [3, -13, 6], "hall": "patio", "wet": -11}]}]}}},
+  {"word": "Afro", "name": "Amapiano", "bpm": 112, "key": "Fm", "bars": 4, "swing": 0.14, "about": "a slow Sunday in a township garden", "parts": {
+   "Bass": {"voices": [{"notes": "F1:3! F1:4 C2:3 Eb2:3 F2:3! | Bb1:3! Bb1:4 Db2:3 F2:3 Bb1:3! | Db2:3! Db2:4 Ab1:3 C2:3 Db2:3! | C2:3! C2:4 G1:3 Bb1:3 E2:1! C2:1 G1:1 |", "with": [{"play": "log drum", "hold": 0.9, "hall": "box", "wet": -17}]}]},
+   "Chords": {"voices": [
+    {"notes": "F2+C3:16 | Bb2+F3:16 | Db3+Ab3:16 | C3+G3:16 |", "with": [{"play": "soft keys", "softly": true, "hold": 0.95, "level": -4, "chorus": [0.5, 3], "hall": "plate", "wet": -15}]},
+    {"notes": "Ab3+C4+Eb4+G4:6! -:1 Ab3+C4+Eb4+G4:3 -:2 Ab3+C4+Eb4+G4:4 | Ab3+C4+Db4+F4:6! -:1 Ab3+C4+Db4+F4:3 -:2 Ab3+Db4+F4+C5:4 | Ab3+C4+Eb4+F4:6! -:1 Ab3+C4+Eb4+F4:3 -:2 Ab3+C4+F4+Ab4:4 | G3+Bb3+Db4+E4:6! -:1 G3+Bb3+Db4+E4:3 -:2 Bb3+Db4+E4+G4:4 |", "with": [{"play": "soft keys", "hold": 0.92, "level": 0, "chorus": [0.5, 3], "hall": "plate", "wet": -13}]}]},
+   "Melody": {"loose": 0.004, "voices": [{"notes": "-:3 C5:1 Eb5:2 G5:4! F5:2 Eb5:4 | -:3 Db5:1 F5:2 Ab5:4! G5:2 F5:4 | -:3 Eb5:1 F5:2 C6:4! Ab5:2 F5:4 | -:3 E5:1 G5:2 Bb5:4! Ab5:2 G5:4 |", "with": [{"play": "vibraphone", "hold": 0.95, "release": 0.3, "echo": [3, -14, 6], "hall": "ballroom", "wet": -13}]}]}}},
+  {"word": "Afro", "name": "Beats", "bpm": 104, "key": "C#m", "bars": 4, "swing": 0.1, "about": "a warm night with every window of the city open", "parts": {
+   "Bass": {"voices": [{"notes": "A1:5! -:1 A1:2 -:2 E2:2 A1:4! | B1:5! -:1 B1:2 -:2 F#2:2 B1:4! | C#2:5! -:1 C#2:2 -:2 G#1:2 C#2:4! | G#1:5! -:1 G#1:2 -:2 D#2:2 G#1:2! B1:2 |", "with": [{"play": "soft sub", "hold": 0.9}]}]},
+   "Chords": {"voices": [{"notes": "E3+A3+C#4+G#4:1! -:2 E3+A3+C#4+G#4:1 -:2 E3+A3+C#4+G#4:2! -:2 E3+A3+C#4+G#4:1 -:1 E3+A3+C#4+G#4:2! -:2 | F#3+B3+D#4+F#4:1! -:2 F#3+B3+D#4+F#4:1 -:2 F#3+B3+D#4+F#4:2! -:2 F#3+B3+D#4+F#4:1 -:1 F#3+B3+D#4+F#4:2! -:2 | E3+B3+C#4+G#4:1! -:2 E3+B3+C#4+G#4:1 -:2 E3+B3+C#4+G#4:2! -:2 E3+B3+C#4+G#4:1 -:1 E3+B3+C#4+G#4:2! -:2 | F#3+B3+D#4+G#4:1! -:2 F#3+B3+D#4+G#4:1 -:2 F#3+B3+D#4+G#4:2! -:2 F#3+B3+D#4+G#4:1 -:1 F#3+B3+D#4+B4:2! -:2 |", "with": [
+     {"play": "soft keys", "hold": 0.9, "level": 0, "chorus": [0.5, 3], "hall": "plate", "wet": -13},
+     {"play": "beach pluck", "hold": 0.6, "up": 12, "level": -7, "echo": [3, -14, 6], "hall": "plate", "wet": -12}]}]},
+   "Melody": {"loose": 0.004, "voices": [{"notes": "E5:1! -:1 C#5:1 E5:2 G#5:1 F#5:2! E5:2 C#5:2 B4:2 C#5:2 | D#5:1! -:1 B4:1 D#5:2 F#5:1 E5:2! D#5:2 B4:2 F#4:2 B4:2 | E5:1! -:1 C#5:1 E5:2 G#5:1 B5:2! G#5:2 E5:2 C#5:2 E5:2 | D#5:1! -:1 B4:1 D#5:2 F#5:1 D#5:2! B4:2 G#4:4 -:2 |", "with": [{"play": "marimba", "echo": [3, -14, 6], "hall": "patio", "wet": -12}]}]}}},
+  {"word": "Afro", "name": "Highlife", "bpm": 118, "key": "D", "bars": 4, "about": "a dance band by the harbour, with nowhere else to be", "loose": 0.005, "parts": {
+   "Bass": {"voices": [{"notes": "D2:3! D2:3 F#2:2 A2:4! B2:2 A2:2 | G1:3! G1:3 B1:2 D2:4! E2:2 D2:2 | A1:3! A1:3 C#2:2 E2:4! F#2:2 E2:2 | D2:3! D2:3 F#2:2 A2:2! F#2:2 E2:2 C#2:2 |", "with": [{"play": "round bass", "hold": 0.85}, {"play": "double bass", "hold": 0.85, "release": 0.08, "cut": [250, 4500], "level": -8}]}]},
+   "Chords": {"voices": [{"notes": "F#4+A4+D5:2! F#4+A4+D5:1 F#4+A4+D5:2! F#4+A4+D5:1 F#4+A4+D5:2 F#4+A4+D5:2! F#4+A4+D5:2 F#4+A4+D5:2! F#4+A4+D5:2 | G4+B4+D5:2! G4+B4+D5:1 G4+B4+D5:2! G4+B4+D5:1 G4+B4+D5:2 G4+B4+D5:2! G4+B4+D5:2 G4+B4+D5:2! G4+B4+D5:2 | E4+A4+C#5:2! E4+A4+C#5:1 E4+A4+C#5:2! E4+A4+C#5:1 E4+A4+C#5:2 E4+A4+C#5:2! E4+A4+C#5:2 G4+A4+C#5:2! G4+A4+C#5:2 | F#4+A4+D5:2! F#4+A4+D5:1 F#4+A4+D5:2! F#4+A4+D5:1 F#4+A4+D5:2 F#4+A4+D5:4! -:2 F#4+A4+D5:2 |", "with": [
+     {"play": "strumstick", "hold": 0.8, "release": 0.07, "level": 0, "pan": -0.2, "hall": "patio", "wet": -13},
+     {"play": "club organ", "hold": 0.7, "up": -12, "level": -8, "pan": 0.2, "hall": "patio", "wet": -13}]}]},
+   "Arp": {"voices": [{"notes": "F#5:2! D5:1 A4:2 D5:1 F#5:2! E5:1 D5:1 A4:2 F#4:1 A4:1 D5:2 | G5:2! D5:1 B4:2 D5:1 G5:2! F#5:1 D5:1 B4:2 G4:1 B4:1 D5:2 | E5:2! C#5:1 A4:2 C#5:1 E5:2! F#5:1 E5:1 C#5:2 A4:1 C#5:1 E5:2 | F#5:2! D5:1 A4:2 D5:1 F#5:1! G5:1 F#5:1 E5:1 D5:2! -:2 D4:2 |", "with": [{"play": "strumstick", "hold": 1.0, "release": 0.25, "echo": [3, -16, 7], "hall": "patio", "wet": -12}]}]},
+   "Melody": {"drive": 2, "voices": [
+    {"notes": "A4:2! D5:2 F#5:3! E5:1 D5:4 -:4 | B4:2! D5:2 G5:3! F#5:1 D5:4 -:4 | C#5:2! E5:2 A5:3! G5:1 E5:2 F#5:2 G5:2 E5:2 | F#5:6! D5:2 D5:4! -:4 |", "with": [
+     {"play": "trumpets short", "level": -1, "pan": 0.15, "hall": "ballroom", "wet": -12},
+     {"play": "trumpets", "hold": 0.92, "release": 0.08, "level": -3, "pan": 0.15, "hall": "ballroom", "wet": -12}]},
+    {"notes": "F#4:2! A4:2 D5:3! C#5:1 A4:4 -:4 | G4:2! B4:2 D5:3! D5:1 B4:4 -:4 | A4:2! C#5:2 E5:3! E5:1 C#5:2 D5:2 E5:2 C#5:2 | D5:6! A4:2 A4:4! -:4 |", "with": [
+     {"play": "trumpets short", "level": -4, "pan": 0.35, "hall": "ballroom", "wet": -12},
+     {"play": "trumpets", "hold": 0.92, "release": 0.08, "level": -6, "pan": 0.35, "hall": "ballroom", "wet": -12}]},
+    {"notes": "D3:4! A3:4! F#3:4 -:4 | G3:4! B3:4! G3:4 -:4 | A3:4! C#4:4! A3:4 C#4:4 | D4:6! A3:2 D3:4! -:4 |", "with": [
+     {"play": "trombones short", "level": -4, "pan": -0.25, "hall": "ballroom", "wet": -12},
+     {"play": "trombones", "hold": 0.9, "release": 0.08, "level": -4, "pan": -0.25, "hall": "ballroom", "wet": -12}]}]}}},
+  {"word": "Afro", "name": "Bembe", "bpm": 112, "key": "E", "bars": 4, "steps": 3, "about": "thumb pianos in a circle, three beats against four", "loose": 0.005, "parts": {
+   "Bass": {"voices": [{"notes": "E2:3! -:2 E2:1 B1:3! E2:2 G#1:1 | A1:3! -:2 A1:1 E2:3! C#2:2 A1:1 | C#2:3! -:2 C#2:1 G#1:3! E2:2 C#2:1 | B1:3! -:2 B1:1 F#2:3! D#2:2 B1:1 |", "with": [{"play": "double bass", "hold": 0.92, "release": 0.1, "bands": [[1000, 3, "high"]], "level": 0, "hall": "patio", "wet": -17}, {"play": "soft sub", "hold": 0.85, "level": -8}]}]},
+   "Chords": {"voices": [{"notes": "B3+E4+G#4:3! B3+E4+G#4:3 B3+E4+G#4:2! E4+G#4+B4:2 E4+G#4+B4:2 | A3+C#4+E4:3! A3+C#4+E4:3 A3+C#4+E4:2! C#4+E4+A4:2 C#4+E4+A4:2 | G#3+C#4+E4:3! G#3+C#4+E4:3 G#3+C#4+E4:2! C#4+E4+G#4:2 C#4+E4+G#4:2 | F#3+B3+D#4:3! F#3+B3+D#4:3 F#3+B3+D#4:2! B3+D#4+F#4:2 B3+D#4+F#4:2 |", "with": [{"play": "marimba", "hall": "patio", "wet": -12}]}]},
+   "Arp": {"voices": [
+    {"notes": "E3:3! B3:3 E3:3! G#3:3 | A3:3! E3:3 A3:3! E3:3 | G#3:3! E3:3 G#3:3! E3:3 | F#3:3! B3:3 F#3:3! B3:3 |", "with": [{"play": "low mbira", "level": 0, "pan": -0.15, "hall": "patio", "wet": -13}]},
+    {"notes": "-:1 G#4:2! B4:2 E4:2 G#4:2! B4:2 E4:1 | -:1 A4:2! C#5:2 E4:2 A4:2! C#5:2 E4:1 | -:1 G#4:2! C#5:2 E4:2 G#4:2! C#5:2 E4:1 | -:1 F#4:2! B4:2 D#4:2 F#4:2! B4:2 D#4:1 |", "with": [{"play": "low mbira", "level": -1, "pan": 0.2, "hall": "patio", "wet": -13}]}]},
+   "Melody": {"voices": [{"notes": "B4:2! E5:1 G#5:2 F#5:1 E5:3! C#5:1 B4:2 | C#5:2! E5:1 A5:2 G#5:1 E5:3! C#5:1 B4:2 | E5:2! G#5:1 C#6:2 B5:1 G#5:3! F#5:1 E5:2 | F#5:2! D#5:1 B4:2 C#5:1 D#5:3! -:3 |", "with": [{"play": "balafon", "hall": "patio", "wet": -12}]}]}}}
+ ]
+}

@@ -8,8 +8,9 @@ A folder holds what makes a pack and says where it comes from, and no sounds: `r
 |---|---|---|---|
 | Phazite Cinematic | `styles/cinematic` | 107 | Made, not released |
 | Phazite Synthwave | `styles/synthwave` | 128 | Made, not released |
+| Phazite Latin and Afro | `styles/latin-afro` | 208 | Made, not released |
 | Phazite Textures | `shared/textures` | 156 | Made, not released |
-| House, Hip-Hop, Trap, Drum and Bass, Techno, Live Band, Latin and Afro | | about 95 each | Planned |
+| House, Hip-Hop, Trap, Drum and Bass, Techno, Live Band | | about 95 each | Planned |
 
 ## Folders
 
@@ -39,4 +40,4 @@ Phazite's browser sorts sounds by the words in their names and folders, so a nam
 - A few sounds of one kind are numbered (1, 2), never lettered: an A or a B at the end would be read as a note.
 - A word that means another kind of sound to Phazite stays out. "Metal", "Wood", "Glass" and "Door" make a sound foley, "Bell", "Pad" and "Organ" a synth, "Ride" and "Crash" a cymbal, "Break" a loop.
 - Names have letters, digits, spaces and `# ( ) ' & -` only, as some computers refuse others. No maker's name or trademark goes in them.
-- A style's word is short: "DnB" for Drum and Bass. It is another word than the pack's where that one would mislead Phazite: the sounds of Phazite Synthwave are called "Retrowave", as "Synthwave" would make a synth of every kick.
+- A style's word is short: "DnB" for Drum and Bass. It is another word than the pack's where that one would mislead Phazite: the sounds of Phazite Synthwave are called "Retrowave", as "Synthwave" would make a synth of every kick. Phazite Latin and Afro is two styles in one pack, so it has a word for each: "Latin" and "Afro".
