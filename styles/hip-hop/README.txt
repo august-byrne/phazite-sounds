@@ -1,0 +1,80 @@
+Phazite Hip-Hop
+===============
+
+256 free sounds for hip-hop, from a dusty cellar to a block party: loud and quiet drums, basses, electric pianos,
+horns, strings, a turntable, and eighteen beats from 75 to 106 BPM, fourteen of them with music to go with them, as
+44.1 kHz FLAC files. They work in Phazite and in any other program that reads FLAC.
+
+
+What is in it
+-------------
+
+  Drums     fourteen kicks and eighteen snares, clean, dusty and from the end of a tape; claps, hats, rides and crashes;
+            congas, bongos, a tambourine, a shaker, a cowbell, side sticks, snapping fingers, and a pen on a table
+  Bass      fourteen basses, all of them on A: a double bass, a bass guitar that is fingered, picked, muted and slapped,
+            subs, two 808s, and a slow and shiny one from the west
+  Chords    two electric pianos, a grand, an old upright, an organ, guitars, a harp, a vibraphone, a music box and
+            strings, and six stabs; all in A minor, or in the D minor and the E7 that go with it
+  Vocals    long and short notes of two singers, a choir made of them, somebody who hums, and three shouts
+  FX        seven scratches and two phrases of them, a turntable that stops and one that starts, a rewind, a needle,
+            horns that fall off their chairs, impacts, reverses, a riser, a siren and a street full of people
+  Textures  the dust of a record, the end of its side, the hiss of a cassette, a subway platform, a pad and slow
+            strings, which run on without a seam when you loop them
+  Loops     eighteen drum beats, each with a version without its low drums and a fill; and fourteen pieces of music,
+            each with its bass, its chords and one or two tunes as loops
+
+The styles: Boom Bap, Golden, Jazz, Lo-Fi, Soul, Dusty, West, Bounce, Block Party, Trip, Noir, Funk, Loose and Chill.
+Four more beats are a drummer's own loops, slowed down and cut up: Cellar Break, Backroom Break, Staircase Break and
+Rooftop Break.
+
+A beat and a piece of music with the same name go together: "Hip-Hop Jazz Percussion 88 BPM" with the bass, chords and
+melody of "Hip-Hop Jazz". The breaks go with the music of their tempo: Cellar with Funk, Backroom with Golden,
+Staircase with Boom Bap, Rooftop with Trip. The beats are played on the drums of this pack, so you can build on them
+with the same sounds. The versions called "Light" leave the lows to a kick and a bass of your own.
+
+A loop's name says its tempo, and its key if it has notes: "Hip-Hop Jazz Bass 88 BPM Fm". It lasts whole bars at that
+tempo. Next to each loop with notes is a MIDI file of them: drag that in to play them with an instrument of your own.
+A sound with a note or a chord at the end of its name ("Bass Hip-Hop Round A1") is tuned to it.
+
+The end of a kick is a low note too. "Golden", "West" and "Machine" end on an A, "Knock" on a B, "Lo-Fi" on a G, "Boom"
+on an F sharp, "Round" on an F and "Bounce" on an E. Tune the kick to your bass if the two rub.
+
+
+Use them in anything
+--------------------
+
+Every sound here is dedicated to the public domain under CC0 1.0 Universal (LICENSE.txt). You can use them in
+any song, sell what you make with them, and change them, without asking or giving credit.
+
+
+Where they come from
+--------------------
+
+One in five of the sounds, with most of the basses, are synthesized by the program that makes this pack. No drum
+machine, synthesizer or preset was recorded for them, and nothing was sampled from a record: what sounds as if it were
+was played for this pack and then worn down, and the scratches are made of the pack's own sounds. The beats and the
+music were written for Phazite. All of that is dedicated to the public domain under CC0 1.0 as well.
+
+The rest is made from recordings that people have dedicated to the public domain under CC0:
+  - pianos, a harp, a vibraphone, claps, congas, bongos, shakers, triangles, cowbells, claves, a guiro, a woodblock and
+    some of the drums from the Versilian Community Sample Library, by Versilian Studios:
+    https://github.com/sgossner/VCSL
+  - strings, trumpets, trombones, horns, a flute and a double bass from VSCO 2 Community Edition, by Versilian Studios
+    (Sam Gossner) and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
+  - a cajon from Gogodze Phu Vol I, by Karoryfer Lecolds:
+    https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-i
+  - the drums and the drum loops of RytmenPinnen, the bass guitar of kubriel, the nylon guitar of j_e_f_f_g, the
+    tonewheel organ of hammondman, the voices of davidkyoku, maurolupo, MadamVicious, druki and jukkis111 and his
+    friends, the claps of meisterleise, lafashion and jimmygu3, records without music by dayvonjersen, Groschi and
+    musicvision31, a platform by derjuli, a crowd by Adam_N, and most of the snares, hats and cymbals, by minorr,
+    stomachache, captain k man, Heigh-hoo, bigjoedrummer, tvfs, RutgerMuller, zinzan_101, Matias.Reccius, Sajmund,
+    pjcohen, trivialAccapella, shpira, folktelemetry, CBeeching and beskhu, from FSD50K, a collection of Freesound's
+    sounds by Eduardo Fonseca and others at the Music Technology Group of Universitat Pompeu Fabra:
+    https://zenodo.org/records/4060432
+    Each clip in FSD50K has a licence of its own, and only clips under CC0 are used here.
+Credit isn't required, but they deserve it.
+
+sources.json says how each sound was made. It links to every recording at the version it was taken from, and says
+what shows that it is CC0.
+
+How the sounds are made: https://github.com/august-byrne/phazite-sounds
