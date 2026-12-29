@@ -43,7 +43,7 @@ Times are in seconds, pitches in semitones, levels in decibels, notes as Phazite
 | `collections` | The libraries, by a short name: `title`, `author`, `url` (where people see a file) and `download` (where `fetch.py` gets it), both pinned to a version and completed by the file's path, and `licenceEvidence` (`{file}` in it stands for the file's name, `{page}` for the recording's page). |
 | `recordings` | Recordings with an author or a title of their own, by a short name: `take` (`"collection:path"`), `title`, `author`, `note`, and `page`, the address of the page that shows its licence, where the collection's evidence asks for one. |
 | `halls` | Rooms: `seconds` until they are quiet, `size` (1), `dark` (5000: above this many hertz they die sooner), `late` (0.02: until they answer), `early` (−3: their first echoes), `low_cut` (90). `gate` cuts one off after so many seconds, as the drums of the 1980s have it. |
-| `kits`, `beats` | Drums, and the loops they play. |
+| `kits`, `breaks`, `beats` | Drums, drum loops that someone played, and the loops that are made of both. |
 | `instruments`, `synths`, `sets` | Recorded instruments and synthesised ones, and the pieces of music they play. |
 | `sounds` | Everything else. |
 
@@ -73,12 +73,17 @@ What is done to a layer, in this order:
 | `pitch` | Plays it faster or slower, so many semitones up or down. |
 | `beside` | Mixes in a copy, so many semitones away. |
 | `stretch` | Smears it out to so many seconds at the same pitch. |
+| `grains` | `[seconds, times]`: makes it so many times as long at the same pitch, in grains of so many seconds, with the buzz of the first samplers that could. |
 | `reverse` | `true` plays it backwards. |
 | `glide` | A curve of semitones: its pitch as it moves. |
 | `cut` | `[low, high]`: takes out what is below and above, in hertz; either may be `null`. |
 | `bands` | `[[hertz, level, width], ...]`: an equaliser. The width is a Q, or `"low"` or `"high"` for a shelf. |
 | `open`, `thin` | A curve of hertz: a low-pass or a high-pass that moves. `sharp` is its resonance (0.8). |
+| `vowels` | `[[seconds, "a"], ...]`: makes it speak, moving from each of `i`, `e`, `a`, `o` and `u` to the next. What is below 100 Hz stays as it is. |
+| `phaser` | `[hertz, octaves, times a second, sharp]`: four notches that wander so many octaves around a frequency. The nearer `sharp` is to 1, the more only what is between them is left. The lows stay here too. |
 | `drive` | Pushes it so many decibels into a soft limit. |
+| `squash` | Evens out its loud parts, by about so many decibels. |
+| `crush` | `[samples a second, bits]`: makes it as coarse as an old sampler does. |
 | `shape` | A curve of levels. |
 | `pulse` | `[times a second, depth]`: makes it tremble. |
 | `rise`, `fall` | Fades it in and out. |
@@ -114,6 +119,13 @@ A kit has recordings for `hard`, `medium` and `soft` hits, which take turns, a `
 | `loose` | Each hit or note is late by up to so many seconds. |
 
 A line has a `kit` and its `hits`, a mark for every step: `X` accented, `x` a hit, `o` a soft one, `r` two half as long, `.` nothing. Spaces and `|` are for the eye. A shorter pattern repeats. A line can also have a `level`, any of the words for a layer's sound and place, and `duck` (`[decibels, 16ths]`), which turns it down by so much at every hit of the beat's first line, its kick, and up again within so many 16ths.
+
+A break is a drum loop that someone played and gave to CC0: a `take`, the `bpm` it was played at, a `level`, and any of the words for a layer's sound that leave its length alone (its `pitch` too: each piece is cut after it). `render.py` finds where the hits on its 16ths begin, however early or late they were played, so that each piece of it starts with its hit, exactly on time. A line plays it with a `break` and `chops` instead of a `kit` and `hits`:
+
+- `"0:4 10:2 12:4 -:2 0:4 |"`: the step of the break where each piece starts, counted from 0, and how many steps it lasts (halves too). `-` is a rest, and a `|` stands where a bar ends. A shorter pattern repeats.
+- After a piece, in this order: `?` plays it softly, `+3` or `-2` so many semitones higher or lower, `<` backwards.
+
+A piece never runs into the hit that follows it in the break: one that has to last longer dies away in its own mirror image.
 
 ### Sets
 

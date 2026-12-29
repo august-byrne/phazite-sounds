@@ -35,7 +35,7 @@ class Renderer:
     def __init__(self, folder, sources):
         self.pack = recipes.Pack(folder)
         self.sources = Path(sources)
-        self.halls, self.own = {}, {}
+        self.halls, self.own, self.breaks = {}, {}, {}
 
     def render(self, sound):
         """A sound of the pack, how loud it is and how much its peaks were turned down."""
@@ -187,8 +187,37 @@ class Renderer:
                 self.hits[line["kit"], take] = audio.leveled(sound, LAYER + kit.get("level", 0.0))
             late = at + random.uniform(0.0, beat.get("loose", 0.0)) * (at > 0)
             lines[number].append(late_by(self.hits[line["kit"], take] * strength * gain(random.uniform(-0.7, 0.7)), late))
+        for number, line in enumerate(beat["lines"]):
+            if "break" in line:
+                lines[number].append(self.chopped(line, beat, random))
         played = [(self.put(self.toned(mixed(hits), line, random), line), line) for hits, line in zip(lines, beat["lines"]) if hits]
         return mixed([self.pushed(sound, beat, *line["duck"]) if "duck" in line else sound for sound, line in played])
+
+    def broken(self, name, random):
+        """A break as its table makes it, and at which of its samples each of its steps begins."""
+        if name not in self.breaks:
+            table = self.pack.breaks[name]
+            played = self.recording(table["take"], {"start": 0.0, **table})
+            begins = audio.hits_on(played, 60.0 / table["bpm"] / recipes.STEPS) / 2.0 ** (table.get("pitch", 0.0) / 12.0)
+            self.breaks[name] = audio.leveled(self.toned(played, table, random), LAYER + table.get("level", 0.0)), begins.astype(int)
+        return self.breaks[name]
+
+    def chopped(self, line, beat, random):
+        """A line of a beat that plays a break in pieces: each starts with the hit on its first step, exactly on time, and
+        lasts until the next one starts, but never into the hit that follows it in the break."""
+        steps = beat.get("steps", recipes.STEPS)
+        sound, begins = self.broken(line["break"], random)
+        moment = lambda at: samples((at + recipes.late(beat, at)) * 60.0 / beat["bpm"] / steps)
+        result = np.zeros((moment(beat["bars"] * recipes.BEATS * steps), 2))
+        for at, length, first, strength, up, backwards in recipes.chops(line["chops"], beat["bars"], beat["file"], steps):
+            last = first + int(np.ceil(length))
+            if last > len(begins):
+                raise recipes.Mistake(f"{beat['file']}: the break {line['break']} has {len(begins)} steps, and none from {first} to {last}")
+            start, end = moment(at), min(moment(at + length), len(result))
+            until = begins[first] + int((end - start) * 2.0 ** (up / 12.0)) + 1
+            until = min(until, begins[last] - samples(0.002) if last < len(begins) else len(sound))
+            result[start:end] += audio.slice_of(sound, begins[first], until, end - start, up, backwards) * strength
+        return result
 
     def pushed(self, sound, beat, depth, back):
         """A line of a beat that gives way to the beat's first one, also where it rings on into the loop's start."""
@@ -227,6 +256,8 @@ class Renderer:
             sound = mixed([sound, audio.repitch(sound, table["beside"])])
         if "stretch" in table:
             sound = audio.stretch(sound, table["stretch"], random)
+        if "grains" in table:
+            sound = audio.grained(sound, *table["grains"])
         if table.get("reverse"):
             sound = sound[::-1]
         if "glide" in table:
@@ -238,8 +269,16 @@ class Renderer:
         for name, kind in (("open", "lowpass"), ("thin", "highpass")):
             if name in table:
                 sound = audio.sweep(sound, kind, audio.curve(table[name], len(sound), logarithmic=True), table.get("sharp", 0.8))
+        if "vowels" in table:
+            sound = audio.spoken(sound, table["vowels"])
+        if "phaser" in table:
+            sound = audio.phased(sound, *table["phaser"])
         if "drive" in table:
             sound = audio.driven(sound, table["drive"])
+        if "squash" in table:
+            sound = audio.squashed(sound, table["squash"])
+        if "crush" in table:
+            sound = audio.crushed(sound, *table["crush"])
         if "shape" in table:
             sound = sound * gain(audio.curve(table["shape"], len(sound)))[:, None]
         if "pulse" in table:

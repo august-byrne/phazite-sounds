@@ -13,6 +13,7 @@ import soundfile
 from scipy import ndimage, signal
 
 RATE = 44100
+VOWELS = {"i": (270, 2290, 3010), "e": (530, 1840, 2480), "a": (730, 1090, 2440), "o": (570, 840, 2410), "u": (300, 870, 2240)}  # Where a voice rings in each, in hertz (Peterson and Barney, 1952)
 
 
 def seeded(text):
@@ -85,6 +86,21 @@ def stretch(sound, seconds, random, window=0.35):
         turns = np.stack([turn, turn + other], axis=1)
         result[number * hop : number * hop + size] += np.fft.irfft(spectrum * np.exp(1j * turns), axis=0) * shape[:, None]
     return result[size // 2 : size // 2 + samples(seconds)] / 2.0
+
+
+def grained(sound, grain, times):
+    """The sound `times` as long at the same pitch, as the first samplers stretched it: in grains of `grain` seconds, each
+    played that many times before the next one, with the buzz that this makes."""
+    size, cross = samples(grain), samples(grain) // 6
+    rise = (np.arange(cross) + 0.5) / cross
+    shape = np.concatenate([rise, np.ones(size - cross), rise[::-1]])[:, None]
+    count, padded = int(np.ceil(len(sound) / size) * times), np.pad(sound, ((0, 2 * size), (0, 0)))
+    result = np.zeros((count * size + cross, 2))
+    for number in range(count):
+        start = int(number / times) * size
+        result[number * size : (number + 1) * size + cross] += padded[start : start + size + cross] * shape
+    result[:cross] = padded[:cross]  # Its beginning as it is, so that a drum still hits at once
+    return result
 
 
 def first_sound(sound, below=-36.0):
@@ -225,6 +241,53 @@ def sweep(sound, kind, hertz, width=0.8, twice=True, steps=3):
             passed = signal.sosfilt(np.vstack([section, biquad(kind, 2.0**step)]) if twice else section, sound, axis=0)
             result += passed * share[:, None]
     return result
+
+
+def shaped(sound, level, size=1024):
+    """The sound through a filter that is drawn anew for every moment: `level` gives how much of each frequency is left, for
+    a row of hertz and a column of seconds, on the left (0) or the right (1). What is below 100 Hz stays as it is."""
+    hop, window, padded = size // 4, np.sqrt(np.hanning(size + 1)[:-1]), np.pad(sound, ((size, size), (0, 0)))
+    starts, result = np.arange(0, len(padded) - size + 1, hop), np.zeros((len(padded), 2))
+    pitch, time = np.maximum(np.fft.rfftfreq(size, 1 / RATE), 1.0)[None, :], (starts[:, None] - size / 2) / RATE
+    own = np.clip(np.log2(pitch / 100.0), 0.0, 1.0)
+    for side in (0, 1):
+        parts = np.fft.rfft(np.lib.stride_tricks.sliding_window_view(padded[:, side], size)[::hop] * window, axis=1)
+        parts = np.fft.irfft(parts * (1.0 - own + own * level(pitch, time, side)), size, axis=1) * window
+        for start, part in zip(starts, parts):
+            result[start : start + size, side] += part / 2.0
+    return result[size : size + len(sound)]
+
+
+def phased(sound, hertz, octaves, speed, sharp):
+    """The sound through a phaser: four notches that wander up and down by so many `octaves` around `hertz`, `speed` times
+    a second, the right side a little ahead. The nearer `sharp` is to 1, the more only what is between them is left."""
+    def level(pitch, time, side):
+        turn = np.exp(-16j * np.arctan(pitch / (hertz * 2.0 ** (octaves * np.sin(2 * np.pi * speed * time + 0.5 * side)))))
+        return np.abs((1.0 + turn) * (1.0 - sharp) / (1.0 - sharp * turn)) / 2.0
+    return shaped(sound, level)
+
+
+def spoken(sound, vowels):
+    """The sound as if a mouth formed it: `vowels` holds [seconds, "a"], ..., and it moves from each to the next."""
+    times, names = zip(*vowels)
+    def level(pitch, time, _):
+        result = 0.05
+        for number, (loud, wide) in enumerate(((1.0, 90.0), (0.8, 110.0), (0.4, 170.0))):
+            where = np.exp(np.interp(time, times, np.log([VOWELS[name][number] for name in names])))
+            result = result + loud / np.sqrt(1.0 + ((pitch / where - where / pitch) * where / wide) ** 2)
+        return result
+    return shaped(sound, level)
+
+
+def crushed(sound, hertz, bits):
+    """The sound as an old sampler plays it: `hertz` samples a second, each held until the next one, of so many `bits`."""
+    top = np.abs(sound).max()
+    if top <= 0:
+        return sound
+    finer, steps = signal.resample_poly(sound / top, 4, 1, axis=0), 2.0 ** (bits - 1)
+    each = 4.0 * RATE / hertz
+    kept = finer[(np.floor(np.arange(len(finer)) / each) * each).astype(int)]
+    return signal.resample_poly(np.round(kept * steps) / steps, 1, 4, axis=0) * top
 
 
 def driven(sound, amount):
@@ -501,6 +564,43 @@ def squashed(sound, amount):
 def _followed(value, seconds):
     keep = np.exp(-1.0 / (seconds * RATE))
     return signal.lfilter([1.0 - keep], [1.0, -keep], value)
+
+
+# Breaks ---------------------------------------------------------------------------------------------------------------
+
+
+def hits_on(sound, step):
+    """Where a loop that someone played has its hits: for every `step` of so many seconds, the sample at which the hit on
+    it begins, as early or late as it was played. A step without one is as early or late as the hits around it say."""
+    hop, rise = samples(0.001), 0.0
+    for low, high, near in ((40, 130, samples(0.016)), (180, 1200, samples(0.008)), (3000, 14000, samples(0.008))):
+        band = signal.sosfilt(signal.butter(2, (low, high), "band", fs=RATE, output="sos"), sound.mean(axis=1))  # Not heard before a hit
+        sums = np.cumsum(np.pad(band**2, (near + 1, near)))
+        loud = np.cbrt(np.maximum(sums[near:] - sums[:-near], 0.0))
+        rise = rise + np.maximum(loud[near:] - loud[:-near], 0.0)[::hop] / max(loud.max(), 1e-9)  # Just after each moment, against just before it
+    count, found, last = int(round(len(sound) / RATE / step)), {}, 0.0
+    for number in range(count):
+        at, far = number * step * RATE / hop, 0.42 * step * RATE / hop
+        places = np.arange(max(0, int(at - far)), min(len(rise), int(at + far) + 1))
+        if len(places):  # The strongest beginning near the step, sooner one that is as late as the last hit
+            score = rise[places] * np.exp(-0.5 * ((places - at - last) / (0.55 * far)) ** 2)
+            best = int(np.argmax(score))
+            if score[best] > 0.15:
+                last = places[best] - at
+                found[number] = last * hop
+    late = np.interp(np.arange(count), list(found), list(found.values())) if found else np.zeros(count)
+    return np.maximum(0, np.arange(count) * step * RATE + late - samples(0.002)).astype(int)
+
+
+def slice_of(sound, start, end, length, up=0.0, backwards=False):
+    """A piece of a break from one sample to another, made `length` samples long: what is too long is cut off, and what is
+    too short dies away in its own mirror image, so that no hole is heard before the next one."""
+    piece = repitch(sound[start:end], up)[:length]
+    if len(piece) < length:
+        more = min(length - len(piece), len(piece) - 1)
+        piece = faded(np.pad(piece, ((0, more), (0, 0)), "reflect"), 0.0, more / RATE)
+        piece = np.pad(piece, ((0, length - len(piece)), (0, 0)))
+    return faded(piece[::-1] if backwards else piece, 0.0005, 0.003)
 
 
 # Seams ----------------------------------------------------------------------------------------------------------------

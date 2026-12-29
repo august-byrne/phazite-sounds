@@ -123,6 +123,64 @@ class Sounds(unittest.TestCase):
             self.assertAlmostEqual(level(at), down, delta=0.05)
         self.assertTrue(np.array_equal(audio.ducked_by(np.ones((RATE, 2)), [0.0, 0.5, 1.0], 6, 0.3), audio.ducked(np.ones((RATE, 2)), 0.5, 6, 0.3)))
 
+    def test_grains_make_a_drum_longer_at_the_same_pitch_and_keep_its_hit(self):
+        drum = sine(330) * np.exp(-TIME * 3)[:, None]
+        long = audio.grained(drum, 0.04, 2)
+        self.assertAlmostEqual(len(long) / len(drum), 2, delta=0.02)
+        self.assertTrue(np.array_equal(long[:200], drum[:200]))
+        self.assertAlmostEqual(strongest(long[: 2 * RATE]), 330, delta=14)  # Within the buzz of its 25 grains a second
+        self.assertLess(np.abs(audio.grained(drum, 0.04, 1)[: len(drum)] - drum).max(), 1e-9)
+
+    def test_a_filter_drawn_for_every_moment_leaves_the_lows_alone(self):
+        power = lambda sound: np.sqrt((sound[RATE // 2 : -RATE // 2] ** 2).mean())
+        rough = audio.noise(3.0, 0, audio.seeded("a filter"))
+        self.assertLess(np.abs(audio.shaped(rough, lambda pitch, time, side: 1.0 + 0.0 * time * pitch) - rough).max(), 1e-9)
+        silent = lambda sound: audio.shaped(sound, lambda pitch, time, side: 0.0 * time * pitch)
+        self.assertGreater(power(silent(sine(60))), 0.95 * power(sine(60)))
+        self.assertLess(power(silent(sine(1000))), 0.001)
+        half = audio.shaped(sine(1000), lambda pitch, time, side: (time < 1.5) * (1.0 if side else 0.5))
+        self.assertAlmostEqual(np.abs(half[RATE // 2 : RATE, 0]).max(), 0.5, delta=0.01)
+        self.assertAlmostEqual(np.abs(half[RATE // 2 : RATE, 1]).max(), 1.0, delta=0.01)
+        self.assertLess(np.abs(half[2 * RATE : -RATE // 10]).max(), 0.001)
+
+    def test_a_phaser_takes_notches_out_and_leaves_what_is_between_them(self):
+        level = lambda hertz, sharp: audio.decibels(np.abs(audio.phased(sine(hertz), 2000, 0, 0.1, sharp)[RATE // 2 : RATE]).max())
+        self.assertLess(level(2000 * np.tan(3 * np.pi / 16), 0.0), -25)  # The second of its notches
+        self.assertGreater(level(2000 * np.tan(2 * np.pi / 16), 0.0), -0.5)  # Between the first and the second
+        self.assertLess(level(2000 * np.tan(2.5 * np.pi / 16), 0.8), level(2000 * np.tan(2.5 * np.pi / 16), 0.0) - 6)
+
+    def test_a_mouth_moves_from_vowel_to_vowel(self):
+        said = audio.spoken(audio.noise(3.0, 0, audio.seeded("a voice")), [[0, "i"], [1, "i"], [2, "a"]])
+        level = lambda start, low, high: audio.decibels(np.sqrt((audio.cut(said, low, high, order=4)[audio.samples(start) :][:RATE] ** 2).mean()))
+        self.assertGreater(level(0.0, 2100, 2500), level(0.0, 950, 1250) + 6)
+        self.assertGreater(level(2.0, 950, 1250), level(2.0, 2900, 3300) + 6)
+
+    def test_an_old_sampler_holds_each_sample_and_knows_few_steps(self):
+        level = lambda sound, hertz: audio.decibels(np.abs(np.fft.rfft(sound[RATE // 2 :][:RATE, 0] * np.hanning(RATE)))[hertz] * 4 / RATE)
+        self.assertAlmostEqual(level(audio.crushed(sine(1000), 11025, 12), 10025), -20.1, delta=0.5)  # Its mirror image: sin(x) / x, at 10025 / 11025
+        self.assertLess(level(sine(1000), 10025), -90)
+        self.assertLess(audio.decibels(np.abs(audio.crushed(sine(100), RATE, 4) - sine(100)).max()), audio.decibels(1 / 8))
+        self.assertGreater(audio.decibels(np.abs(audio.crushed(sine(100), RATE, 4) - sine(100)).max()), audio.decibels(1 / 32))
+
+    def test_a_loop_that_someone_played_is_cut_at_its_hits(self):
+        late, step = (0, 20, -15, 10, 30, 25, -20, 5), 60 / 130 / 4
+        loop, hit = np.zeros((audio.samples(16 * step), 2)), sine(180, 0.1) * np.exp(-TIME[: RATE // 10] * 60)[:, None]
+        for number, by in enumerate(late):
+            loop[audio.samples(2 * number * step + by / 1000 + 0.005) :][: len(hit)] += hit
+        found = audio.hits_on(loop + 0.0003 * audio.noise(16 * step, 3, audio.seeded("a room"))[: len(loop)], step) / RATE - np.arange(16) * step
+        self.assertTrue(np.allclose(found[::2] * 1000, np.array(late) + 5 - 2, atol=3), found[::2] * 1000)  # 2 ms before each hit
+        self.assertAlmostEqual(found[7] * 1000, 23, delta=3)  # Between a hit 10 ms late and one 30 ms late
+
+    def test_a_slice_fills_its_time(self):
+        drum = sine(200) * np.exp(-TIME * 8)[:, None]
+        for length in (1000, 9000, 30000):
+            self.assertEqual(len(audio.slice_of(drum, 0, 8820, length)), length)
+        filled = audio.slice_of(drum, 0, 8820, 12000)
+        self.assertGreater(np.abs(filled[8820:9500]).max(), 0.15)
+        self.assertAlmostEqual(strongest(np.pad(audio.slice_of(drum, 0, 8820, 6000, up=7), ((0, 60000), (0, 0)))), 200 * 2 ** (7 / 12), delta=4)
+        backwards = np.abs(audio.slice_of(drum, 0, 8820, 8820, backwards=True)[:, 0])
+        self.assertGreater(backwards[-1000:].max(), 3 * backwards[:1000].max())
+
     def test_the_lows_are_in_the_middle(self):
         one_side = sine(50) * [1.0, 0.0]
         left, right = np.sqrt((audio.low_in_the_middle(one_side)[RATE:] ** 2).mean(axis=0))
@@ -254,6 +312,13 @@ class Recipes(unittest.TestCase):
         self.assertEqual(recipes.strokes("X... r...", 1, "here"), [(0, 1.0), (4, 0.55), (4.5, 0.45), (8, 1.0), (12, 0.55), (12.5, 0.45)])
         self.assertRaises(recipes.Mistake, recipes.strokes, "X.X", 1, "here")
 
+    def test_a_break_is_played_in_pieces(self):
+        self.assertEqual(recipes.chops("4:4 0:2? 6:1.5+3 -:0.5 12:4-2< -:4 |", 1, "here"),
+                         [(0, 4, 4, 1.0, 0, False), (4, 2, 0, 0.5, 0, False), (6, 1.5, 6, 1.0, 3, False), (8, 4, 12, 1.0, -2, True)])
+        self.assertEqual([at for at, *_ in recipes.chops("0:4 4:4", 2, "here")], [0, 4, 8, 12, 16, 20, 24, 28])
+        for wrong in ("0:4 4:4 | 0:8", "0:3", "0:16 |  0:8", "x:16", "0:0 0:16", "-:4? 0:12", "0:16!", "-:16"):
+            self.assertRaises(recipes.Mistake, recipes.chops, wrong, 1, "here")
+
     def test_a_roll_ends_halfway_to_the_next_step(self):
         self.assertEqual([recipes.late({"feel": [0, 0.1, -0.2, -0.4]}, at) for at in (0, 1, 7, 7.5)], [0, 0.1, -0.4, -0.2])
         self.assertEqual([recipes.late({"swing": 0.4}, at) for at in (1, 1.5, 2, 2.5)], [0.4, 0.2, 0, 0.2])
@@ -269,6 +334,7 @@ class Packs(unittest.TestCase):
         "collections": {"here": {"title": "Made here", "author": "The tests", "url": "https://example.com/a/", "download": "https://example.com/b/", "licenceEvidence": "CC0"}},
         "halls": {"room": {"seconds": 0.5}, "gate": {"seconds": 1.5, "gate": 0.2}},
         "kits": {"click": {"hard": ["here:click.wav"]}, "own": {"hard": ["Drums/Thump"]}},
+        "breaks": {"late": {"take": "here:late.wav", "bpm": 90, "pitch": 5}},
         "instruments": {"tone": {"take": "here:tone {note}.wav", "notes": "A3", "loud": 1}, "string": {"take": "here:tone {note}.wav", "notes": "A3", "loud": 1, "short": True},
                         "bow": {"take": "here:slow {note}.wav", "notes": "A3", "loud": 1}, "ready bow": {"take": "here:slow {note}.wav", "notes": "A3", "loud": 1, "early": 0.05}},
         "synths": {"acid": {"mono": True, "waves": [["saw", 0, 0, 0]], "slide": 0.05, "filter": [1500, 0.1, 0.5]}, "beep": {"waves": [["pulse", 0, 0, 0], ["saw", 0, 5, -6]], "voices": 2, "adsr": [0.002, 0.1, 0.5, 0.05], "filter": [1500, 1.0, 0.5], "sweep": [1.0, 0.002, 0.1, 0.3, 0.05]}},
@@ -285,6 +351,8 @@ class Packs(unittest.TestCase):
                   {"word": "Other", "name": "Triple", "bpm": 120, "bars": 1, "steps": 3, "about": "three to a beat", "lines": [{"kit": "click", "hits": "X.."}], "fill": [{"kit": "click", "hits": "X.XX.X..X..."}]},
                   {"name": "Pumping", "bpm": 120, "bars": 1, "about": "a click and what gives way to it", "lines": [{"kit": "click", "hits": "X... X... X... X...", "low": True}, {"kit": "own", "hits": "..X. ..X. ..X. X.X.", "duck": [40, 2]}],
                    "fill": [{"kit": "click", "hits": "X... .... .... ...."}, {"kit": "own", "hits": "X... X... X... X...", "duck": [40, 2]}]},
+                  {"name": "Chopped", "bpm": 120, "bars": 1, "about": "a break in a new order", "lines": [{"break": "late", "chops": "4:4 0:2 0:2 12:4 -:4 |", "low": True}, {"kit": "own", "hits": ".... .... .... ...X"}],
+                   "fill": [{"break": "late", "chops": "0:1 0:1 0:1 0:1 4:4< 8:8+3 |"}]},
                   {"name": "Early", "bpm": 120, "bars": 1, "feel": [0, 0, -0.2, -0.4], "about": "a feel of its own", "lines": [{"kit": "click", "hits": "X..X"}], "fill": [{"kit": "click", "hits": "X.X. X... X... X..."}]}],
         "sets": [{"name": "Even", "bpm": 120, "key": "D", "bars": 1, "about": "a tone", "parts": {
             "Bass": {"voices": [{"notes": "D4:16 |", "with": [{"play": "tone"}]}]},
@@ -307,6 +375,10 @@ class Packs(unittest.TestCase):
         soundfile.write(folder / "here" / "tone A3.wav", 0.4 * sine(220 * 2 ** (-30 / 1200)), RATE)
         soundfile.write(folder / "here" / "slow A3.wav", 0.4 * sine(220) * np.minimum(TIME / 0.2, 1)[:, None], RATE)
         soundfile.write(folder / "here" / "opposite.wav", 0.4 * sine(330) * [1, -1], RATE)
+        loop = np.zeros((audio.samples(16 * 60 / 90 / 4), 2))  # A bar at 90 BPM, of four tones that are each 25 ms late
+        for beat, hertz in enumerate((200, 300, 400, 500)):
+            loop[audio.samples(beat * 60 / 90 + 0.025) :][: RATE // 4] = 0.4 * sine(hertz, 0.25) * np.exp(-TIME[: RATE // 4] * 14)[:, None]
+        soundfile.write(folder / "here" / "late.wav", loop, RATE)
         cls.renderer = render.Renderer(folder, folder)
         cls.made = {sound["file"]: cls.renderer.render(sound)[0] for sound in cls.renderer.pack.sounds}
 
@@ -373,6 +445,17 @@ class Packs(unittest.TestCase):
         file = Path(self.place.name) / "slides.mid"
         render.write_midi(file, self.renderer.pack, part)
         self.assertIn(b"\x90\x39\x70" + render.variable(30) + b"\x80\x3e\0" + render.variable(450) + b"\x80\x39\0\0\x90\x39\x5a", file.read_bytes())
+
+    def test_a_break_is_cut_at_its_hits_and_played_in_its_new_order_on_time(self):
+        beat = next(sound for sound in self.renderer.pack.sounds if sound["file"].endswith("Chopped Percussion 120 BPM"))
+        self.assertEqual(self.renderer.pack.takes(beat), ["here:late.wav"])
+        loop, up = self.made[beat["file"]], 2 ** (5 / 12)
+        for step, hertz in ((0, 300), (4, 200), (6, 200), (8, 500)):
+            piece = loop[audio.samples(step / 8) :][: audio.samples(0.24)]
+            self.assertAlmostEqual(strongest(np.pad(piece, ((0, RATE), (0, 0)))), hertz * up, delta=6)
+            self.assertLess(np.argmax(np.abs(piece).max(axis=1) > 0.3 * np.abs(piece).max()) / RATE, 0.008)
+        self.assertLess(np.abs(loop[audio.samples(1.52) : audio.samples(1.87)]).max(), 0.02 * np.abs(loop).max())
+        self.assertEqual(len(self.made["Loops/Drums/Test Chopped Percussion Fill 120 BPM"]), 2 * RATE)
 
     def test_a_line_of_a_beat_gives_way_to_the_first_one(self):
         light, fill = (self.made[f"Loops/Drums/Test Pumping Percussion {name} 120 BPM"] for name in ("Light", "Fill"))
@@ -464,6 +547,12 @@ class Packs(unittest.TestCase):
         self.refused(lambda pack: pack["beats"][0].update(feel=[0, 0, 0.1]), "feel")
         self.refused(lambda pack: pack["beats"][0].update(feel=[0.1, 0, 0, 0]), "feel")
         self.refused(lambda pack: pack["beats"][2]["lines"][0].update(hits="X...."), "12 steps")
+        self.refused(lambda pack: pack["beats"][4]["lines"][0].update({"break": "later"}), "later")
+        self.refused(lambda pack: pack["beats"][4]["lines"][0].update(kit="click"), "or a \"break\"")
+        self.refused(lambda pack: pack["beats"][4]["lines"][0].update(chops="4:4 0:5 |"), "after 9 of 16")
+        self.refused(lambda pack: pack["beats"][4]["lines"][1].update(duck=[6, 2]), "its kick")
+        self.refused(lambda pack: pack["breaks"]["late"].update(stretch=2), "stretch")
+        self.refused(lambda pack: pack["sounds"][0]["layers"][0].update(vowels=[[0, "y"]]), "vowels")
 
     def test_a_licence_that_only_a_recordings_page_shows_needs_that_page(self):
         def seen(pack):
@@ -472,7 +561,7 @@ class Packs(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             pack = json.loads(json.dumps(self.RECIPES))
             seen(pack)
-            pack["instruments"], pack["sets"], pack["sounds"] = {}, [], pack["sounds"][:1]  # No other recording, as none has a page
+            pack["instruments"], pack["breaks"], pack["sets"], pack["sounds"], pack["beats"] = {}, {}, [], pack["sounds"][:1], pack["beats"][:1]  # No other recording, as none has a page
             pack["recordings"] = {"a click": {"take": "here:click.wav", "title": "Click", "author": "Someone", "page": "https://example.com/click"}}
             pack["kits"]["click"]["hard"] = ["a click"]
             (Path(folder) / "recipes.json").write_text(json.dumps(pack), encoding="utf-8")
