@@ -200,7 +200,7 @@
   {"file": "Drums/Kicks/Kick Techno Rumble", "about": "a kick and the dark rumble that rolls out from under it", "seconds": 1.5, "fade": 0.7, "drive": 3, "layers": [
    {"thump": [225, 43.65], "bend": 0.026, "seconds": 0.42, "glide": [[0, 24], [0.005, 0]], "drive": 5, "level": 0},
    {"noise": 0, "seconds": 0.01, "cut": [3000, 12000], "fall": 0.008, "level": -15},
-   {"take": "Bass/Bass Techno Rumble F1", "shape": [[0, -18], [0.12, -10], [0.3, 0]], "level": -5}]},
+   {"take": "Bass/Bass Techno Rumble F1", "shape": [[0, -18], [0.12, -10], [0.3, 0]], "level": -8}]},
   {"file": "Drums/Kicks/Kick Techno Tight", "about": "a dry tap that leaves room for a rolling bass", "seconds": 0.2, "fade": 0.05, "drive": 8, "layers": [
    {"thump": [240, 58], "bend": 0.018, "seconds": 0.24, "glide": [[0, 18], [0.005, 0]], "level": 0},
    {"noise": 1, "seconds": 0.01, "cut": [1800, 10000], "fall": 0.008, "level": -14}]},
@@ -420,8 +420,9 @@
    {"play": "reese", "notes": "A1", "seconds": 2.7, "level": 0}]},
   {"file": "Bass/Bass Techno Rolling A1", "about": "a sixteenth long, to fill the gaps between the kicks", "seconds": 0.28, "fade": 0.05, "drive": 5, "cut": [20, null], "layers": [
    {"play": "rolling bass", "notes": "A1", "seconds": 0.11, "level": 0}]},
-  {"file": "Bass/Bass Techno Rumble F1", "about": "a kick's echo in a dark hall and nothing else: lay it under a kick, and let the kick push it away", "seconds": 1.6, "fade": 0.6, "drive": 9, "cut": [30, 150], "layers": [
-   {"thump": [105, 43.65], "bend": 0.03, "seconds": 0.5, "cut": [null, 220], "hall": "rumble", "wet": 20, "level": -20}]},
+  {"file": "Bass/Bass Techno Rumble F1", "about": "a kick's echo in a dark hall and nothing else: lay it under a kick, and let the kick push it away", "seconds": 1.6, "fade": 0.6, "drive": 12, "cut": [34, 200], "layers": [
+   {"thump": [46, 43.65], "bend": 0.02, "seconds": 0.5, "hall": "rumble", "wet": 20, "level": -20},
+   {"thump": [105, 43.65], "bend": 0.03, "seconds": 0.5, "cut": [null, 220], "hall": "rumble", "wet": 20, "level": -26}]},
   {"file": "Bass/Bass Techno Warehouse A1", "about": "a narrow pulse with a bite", "seconds": 0.5, "fade": 0.08, "drive": 7, "cut": [20, null], "layers": [
    {"play": "warehouse bass", "notes": "A1", "seconds": 0.32, "level": 0}]},
   {"file": "Chords/Chord Techno Keys Am", "about": "soft pulses, a minor ninth", "seconds": 1.95, "fade": 0.55, "layers": [
@@ -541,7 +542,7 @@
    {"kit": "tom low", "hits": "................ ...........x...x", "low": true, "level": -6, "pan": -0.15}]},
   {"name": "Warehouse", "bpm": 134, "bars": 4, "about": "a kick with its shadow under it, one clap in a big hall, and steel in the distance", "drive": 4, "squash": 3, "lines": [
    {"kit": "kick on F#", "hits": "X...X...X...X...", "low": true, "level": 0},
-   {"kit": "rumble on F#", "hits": "X...X...X...X...", "low": true, "level": -4, "duck": [28, 3]},
+   {"kit": "rumble on F#", "hits": "X...X...X...X...", "low": true, "level": -9, "duck": [28, 3]},
    {"kit": "hall clap", "hits": "....X........... ....X........... ....X........... ....X.......x...", "level": -6},
    {"kit": "burst", "hits": "........X.......", "level": -13},
    {"kit": "hard hat", "hits": "..X...X...X...X.", "level": -9},
@@ -550,7 +551,7 @@
    {"kit": "sheet", "hits": "................ ..........x..... ................ ..........x..x..", "level": -12, "pan": -0.35, "hall": "warehouse", "wet": -6},
    {"kit": "knock", "hits": "...x..o....x..o.", "level": -13, "pan": 0.3, "hall": "room", "wet": -12}], "fill": [
    {"kit": "kick on F#", "hits": "X...X...X...X... X...X...........", "low": true, "level": 0},
-   {"kit": "rumble on F#", "hits": "X...X...X...X... X...X...........", "low": true, "level": -4, "duck": [28, 3]},
+   {"kit": "rumble on F#", "hits": "X...X...X...X... X...X...........", "low": true, "level": -9, "duck": [28, 3]},
    {"kit": "hall clap", "hits": "....X........... ....X...X..X..X.", "level": -6},
    {"kit": "burst", "hits": "........X....... ........X.......", "level": -11},
    {"kit": "hard hat", "hits": "..X...X...X...X. ..X...X.........", "level": -9},
@@ -558,7 +559,7 @@
    {"kit": "sheet", "hits": "................ ..........x..x.x", "level": -13, "pan": -0.35, "hall": "warehouse", "wet": -6}]},
   {"name": "Rumble", "bpm": 136, "bars": 4, "about": "little more than a kick and the rumble that rolls between its beats", "drive": 4, "squash": 3, "lines": [
    {"kit": "kick on F", "hits": "X...X...X...X...", "low": true, "level": 0},
-   {"kit": "rumble", "hits": "X...X...X...X...", "low": true, "level": -1, "duck": [30, 3.4]},
+   {"kit": "rumble", "hits": "X...X...X...X...", "low": true, "level": -7.5, "duck": [30, 3.4]},
    {"kit": "short ride", "hits": "X.o.X.o.X.o.X.o.", "level": -12, "pan": 0.12},
    {"kit": "shaker", "hits": "..X...X...X...X.", "level": -12, "pan": -0.15},
    {"kit": "dry clap", "hits": "....X.......X...", "level": -10, "hall": "bunker", "wet": -9},
@@ -566,7 +567,7 @@
    {"kit": "rim", "hits": "................ ..........x..... ................ ..........x..x..", "level": -13, "pan": -0.3, "echo": [3, -8, 4], "hall": "tunnel", "wet": -10},
    {"kit": "tom low", "hits": "................ .............o.x", "low": true, "level": -9}], "fill": [
    {"kit": "kick on F", "hits": "X...X...X...X... X...X...X.......", "low": true, "level": 0},
-   {"kit": "rumble", "hits": "X...X...X...X... X...X...X.......", "low": true, "level": -1, "duck": [30, 3.4]},
+   {"kit": "rumble", "hits": "X...X...X...X... X...X...X.......", "low": true, "level": -7.5, "duck": [30, 3.4]},
    {"kit": "short ride", "hits": "X.o.X.o.X.o.X.o. X.o.X.o.........", "level": -12, "pan": 0.12},
    {"kit": "dry clap", "hits": "....X.......X... ....X.......X.XX", "level": -9, "hall": "bunker", "wet": -9},
    {"kit": "shaker", "hits": "..X...X...X...X. ..X...X.xxxxxxxx", "level": -12, "pan": -0.15},

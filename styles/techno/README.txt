@@ -30,7 +30,7 @@ tempo. Next to each loop with notes is a MIDI file of them: drag that in to play
 A sound with a note or a chord at the end of its name ("Bass Techno Rolling A1") is tuned to it.
 
 The end of a kick is a low note too. "Deep" and "Rumble" end on an F, "Detroit", "Hard" and "Punch" on a G, "Dub" on a
-G sharp and "Long" on an A. Tune the kick to your bass if the two rub.
+G sharp, "Distorted" and "Long" on an A. Tune the kick to your bass if the two rub.
 
 "Bass Techno Rumble F1" is what the rumble under a kick is made of: a kick's echo in a dark hall. Play it with every
 kick, and let the kick push it away with a compressor. "Techno Rumble Percussion 136 BPM" does just that.
