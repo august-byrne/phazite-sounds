@@ -12,7 +12,8 @@ A folder holds what makes a pack and says where it comes from, and no sounds: `r
 | Phazite Techno | `styles/techno` | 196 | Made, not released |
 | Phazite DnB | `styles/drum-and-bass` | 262 | Made, not released |
 | Phazite Textures | `shared/textures` | 156 | Made, not released |
-| House, Hip-Hop, Trap, Live Band | | about 95 each | Planned |
+| Phazite House | `styles/house` | 237 | Made, not released |
+| Hip-Hop, Trap, Live Band | | about 240 each | Planned |
 
 ## Folders
 
@@ -23,6 +24,7 @@ Every style has the same folders, so that people find a sound in the same place 
 | `Drums/Kicks`, `Snares`, `Claps`, `Hats`, `Cymbals`, `Percussion` | Drum hits. Toms go with the percussion. |
 | `Bass` | Bass notes to play in a sampler |
 | `Chords` | Chords and stabs |
+| `Vocals` | Voices: held notes, short ones, choirs and shouts |
 | `FX` | Risers, impacts, whooshes, reverses |
 | `Textures` | Drones and noises that loop without a seam |
 | `Loops/Drums`, `Bass`, `Chords`, `Melody` | Loops of whole bars. Bass, chords and melody have a MIDI file each. An arpeggio and a synth's lead go with the melodies. |

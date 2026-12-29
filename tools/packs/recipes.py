@@ -6,6 +6,7 @@ renderer (render.py) does. tools/packs/README.md explains the recipes; the table
 """
 import json
 import re
+from fractions import Fraction
 from pathlib import Path
 from urllib.parse import quote
 
@@ -143,25 +144,26 @@ def taken(layer):
 
 def score(text, bars, where, steps=STEPS):
     """The notes of a voice, each (first step, length in steps, [MIDI notes], strength, whether it slides into the next).
-    Written as "D3:4 F3+A3:2! D3:1~ E3:1 |": a note or a chord, how many steps it lasts, ! for a strong one or ? for a soft
-    one, ~ if it slides, - for a rest, | after each bar."""
-    notes, step, bar = [], 0, BEATS * steps
+    Written as "D3:4 F3+A3:2! D3:1~ E3:1 |": a note or a chord, how many steps it lasts (0.5 and 2/3 are fine too), ! for a
+    strong one or ? for a soft one, ~ if it slides, - for a rest, | after each bar."""
+    notes, step, bar = [], Fraction(0), BEATS * steps
+    plain = lambda number: int(number) if number == int(number) else float(number)
     for token in text.split():
         if token == "|":
             if step % bar:
-                raise Mistake(f"{where}: a bar line after {step % bar} of {bar} steps, in bar {step // bar + 1}")
+                raise Mistake(f"{where}: a bar line after {plain(step % bar)} of {bar} steps, in bar {step // bar + 1}")
             continue
-        found = re.fullmatch(r"([^:]+):(\d+)([!?]?)(~?)", token)
-        if not found:
+        found = re.fullmatch(r"([^:]+):(\d+(?:\.\d+|/[1-9]\d*)?)([!?]?)(~?)", token)
+        length = Fraction(found[2]) if found else 0
+        if not length:
             raise Mistake(f"{where}: can't read \"{token}\"")
-        length = int(found[2])
         if found[1] != "-":
-            notes.append((step, length, [midi(name) for name in found[1].split("+")], {"!": 1.0, "": 0.7, "?": 0.35}[found[3]], bool(found[4])))
-        elif notes and notes[-1][4] and sum(notes[-1][:2]) == step:
+            notes.append((plain(step), plain(length), [midi(name) for name in found[1].split("+")], {"!": 1.0, "": 0.7, "?": 0.35}[found[3]], bool(found[4])))
+        elif notes and notes[-1][4] and not rested:
             raise Mistake(f"{where}: a note slides into a rest, in bar {step // bar + 1}")
-        step += length
+        step, rested = step + length, found[1] == "-"
     if step != bars * bar:
-        raise Mistake(f"{where}: lasts {step} steps, not {bars * bar}")
+        raise Mistake(f"{where}: lasts {plain(step)} steps, not {bars * bar}")
     if notes and notes[-1][4]:
         raise Mistake(f"{where}: its last note has none to slide into")
     return notes

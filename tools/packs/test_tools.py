@@ -355,8 +355,12 @@ class Recipes(unittest.TestCase):
     def test_a_score_is_read_bar_by_bar(self):
         self.assertEqual(recipes.score("C4:8! E4+G4:4? -:4 |", 1, "here"), [(0, 8, [60], 1.0, False), (8, 4, [64, 67], 0.35, False)])
         self.assertEqual(recipes.score("C4:4!~ G4:12 |", 1, "here"), [(0, 4, [60], 1.0, True), (4, 12, [67], 0.7, False)])
-        for wrong in ("C4:8 |", "C4:12 E4:8", "H4:16", "C4:4~ -:4 E4:8", "C4:16~"):
+        for wrong in ("C4:8 |", "C4:12 E4:8", "H4:16", "C4:4~ -:4 E4:8", "C4:16~", "C4:0 E4:16", "C4:1/0 E4:16", "C4:8 E4:7.5 |"):
             self.assertRaises(recipes.Mistake, recipes.score, wrong, 1, "here")
+
+    def test_a_note_can_last_a_part_of_a_step(self):
+        self.assertEqual(recipes.score("D4:0.5? E4:15.5 | " + "C4:2/3 " * 6 + "-:12 |", 2, "here")[:4],
+                         [(0, 0.5, [62], 0.35, False), (0.5, 15.5, [64], 0.7, False), (16, 2 / 3, [60], 0.7, False), (16 + 2 / 3, 2 / 3, [60], 0.7, False)])
 
     def test_a_drum_line_repeats_and_rolls(self):
         self.assertEqual(recipes.strokes("X... r...", 1, "here"), [(0, 1.0), (4, 0.55), (4.5, 0.45), (8, 1.0), (12, 0.55), (12.5, 0.45)])
