@@ -1,0 +1,2069 @@
+{
+ "about": "Where each of these sounds came from. All of them are CC0 1.0: in the public domain, free to use in any way, in any song, without credit. Made by tools/packs/render.py in https://github.com/august-byrne/phazite-sounds from recipes.json; see README.txt.",
+ "pack": "Phazite Synthwave",
+ "version": 1,
+ "date": "2026-12-29",
+ "sounds": [
+  {
+   "file": "Drums/Kicks/Kick Retrowave Arena.flac",
+   "licence": "CC0-1.0",
+   "about": "a kick in an empty stadium",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7024054e68261d2cca0ee58fdf9d6f23b54370792d04aa2c1ccf41acc090bd2b"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Kicks/Kick Retrowave Club.flac",
+   "licence": "CC0-1.0",
+   "about": "a round kick for four to the floor",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Kicks/Kick Retrowave Dark.flac",
+   "licence": "CC0-1.0",
+   "about": "a kick driven until it growls",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Kicks/Kick Retrowave Deep.flac",
+   "licence": "CC0-1.0",
+   "about": "a soft knock and a long, low tail",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Kicks/Kick Retrowave Gated.flac",
+   "licence": "CC0-1.0",
+   "about": "a big drum in a room whose door slams shut",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7024054e68261d2cca0ee58fdf9d6f23b54370792d04aa2c1ccf41acc090bd2b"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Kicks/Kick Retrowave Punch.flac",
+   "licence": "CC0-1.0",
+   "about": "a short, hard kick with a knock in it",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Kicks/Kick Retrowave Soft.flac",
+   "licence": "CC0-1.0",
+   "about": "a muffled kick for slow songs",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v5_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v5_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "642aaf3375eaff1307973f7de3ccbf74d18e71fb3cf9412e021b08fc3bf1981c"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Kicks/Kick Retrowave Tight.flac",
+   "licence": "CC0-1.0",
+   "about": "a dry tap of a kick that leaves room for the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Snares/Snare Retrowave Arena.flac",
+   "licence": "CC0-1.0",
+   "about": "a snare that rolls round an empty stadium",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ea0adea05227c09002fb7305613cb2877003dc3ba3467d3b2d60c20f5664d59a"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Snares/Snare Retrowave Crisp.flac",
+   "licence": "CC0-1.0",
+   "about": "a thin, bright snare made of two tones and hiss",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Snares/Snare Retrowave Electric.flac",
+   "licence": "CC0-1.0",
+   "about": "an electronic drum: a falling tone and hiss that closes",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Snares/Snare Retrowave Gated.flac",
+   "licence": "CC0-1.0",
+   "about": "the snare of a thousand ballads: a huge room, cut off short",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ea0adea05227c09002fb7305613cb2877003dc3ba3467d3b2d60c20f5664d59a"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Snares/Snare Retrowave Gated Deep.flac",
+   "licence": "CC0-1.0",
+   "about": "a low, wide snare whose room is cut off late",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2a522774cab32b7c8ad6ea8d40ce5a4a36720c9735a653b4ee9c1c0c5294e61d"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Snares/Snare Retrowave Reverse.flac",
+   "licence": "CC0-1.0",
+   "about": "a snare in an empty stadium, played backwards into the next beat",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "92246f90e1a2d11e24280207976d449d3a41c3b9cbdc4e502d94b6d7efb128ac"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Snares/Snare Retrowave Tight.flac",
+   "licence": "CC0-1.0",
+   "about": "a dry, dampened snare",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare4_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5d3a3a632bd2da7f3edc698de86ebcb5f596d4397990312598bca36b6c75e0e7"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Snares/Snare Retrowave Wide.flac",
+   "licence": "CC0-1.0",
+   "about": "a snare and hands together, spread out by a chorus",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v7_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v7_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e63d9ebb2d1f85456d7554448b52330031051bc45db36f5fe08ef5f5149421e6"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr2",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5ae64e838b76d0658cc541f07c3c7dcfd4b08815a915f32843a8279bf2c33b9a"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Claps/Clap Retrowave Electric.flac",
+   "licence": "CC0-1.0",
+   "about": "a drum machine's clap: hiss in four quick bursts",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Claps/Clap Retrowave Gated.flac",
+   "licence": "CC0-1.0",
+   "about": "a row of hands in the room with the slamming door",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4c9f3fe4a34733b9be6ed9ce5e5aad48b19c1029ae9c6dd1b96294a847539e3f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr3",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e8c13dc41f31b479f8e3ec49e9dfc49c17d299cce36eedb657fe170f0e6fcb44"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr5",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr5.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7117311949d6640fb0d016bfe780fe3351924c49f48e876433893f4287f692ba"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Claps/Clap Retrowave Tight.flac",
+   "licence": "CC0-1.0",
+   "about": "one dry clap",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr4",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3415613351d0af8de674ebc3e8200784c2ffc691da60698cb81ba03704ad748a"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Claps/Clap Retrowave Wide.flac",
+   "licence": "CC0-1.0",
+   "about": "claps from every side, with a bright tail",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4c9f3fe4a34733b9be6ed9ce5e5aad48b19c1029ae9c6dd1b96294a847539e3f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr2",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5ae64e838b76d0658cc541f07c3c7dcfd4b08815a915f32843a8279bf2c33b9a"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr5",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr5.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7117311949d6640fb0d016bfe780fe3351924c49f48e876433893f4287f692ba"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr6",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr6.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b48d77c53e31f251b4304cf68daec2a85260becd1a93b81010b93adb7cdcfb46"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Hats/Hat Retrowave Closed.flac",
+   "licence": "CC0-1.0",
+   "about": "a drum machine's closed hat",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Hats/Hat Retrowave Closed Soft.flac",
+   "licence": "CC0-1.0",
+   "about": "the closed hat, darker and shorter",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Hats/Hat Retrowave Half Open.flac",
+   "licence": "CC0-1.0",
+   "about": "the same hat, not quite closed",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Hats/Hat Retrowave Open.flac",
+   "licence": "CC0-1.0",
+   "about": "a drum machine's open hat",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Hats/Hat Retrowave Stick.flac",
+   "licence": "CC0-1.0",
+   "about": "a real hi-hat, closed and played with a stick",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitC_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ccaf3b3a353c22d7aac00c261229c42a1ef083285069f4c76dbafba454b46edd"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Hats/Hat Retrowave Stick Open.flac",
+   "licence": "CC0-1.0",
+   "about": "a real hi-hat, open and splashy",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitO_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitO_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa492ec14cc6924b43ad5fcf9e9a0f406d926998835bde2eb5847cd15ad25be7"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Cymbals/Cymbal Retrowave Crash.flac",
+   "licence": "CC0-1.0",
+   "about": "a bright, hissing crash",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_fff1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_fff1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "993ceb041adaad19c88042e9d6e66707c30eda6e44a5a263d68bb4a3cdb2ca02"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Cymbals/Cymbal Retrowave Crash Gated.flac",
+   "licence": "CC0-1.0",
+   "about": "a crash that the mixing desk cuts off short",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: cymbal_crash2_fff1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Clash%20Cymbals%202/cymbal_crash2_fff1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "54e030aaee7201d6b6e42f74ba6a7a699b24c3075869d28baa097332f1b4e0ba"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Cymbals/Cymbal Retrowave Reverse.flac",
+   "licence": "CC0-1.0",
+   "about": "a crash backwards, for one bar at 100 BPM",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb2_hit_f1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%202/susCymb2_hit_f1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f34e43ec6f1118040096ff565fc8b15b1a9cc6f5eb3b5cd277045bacf8724c9b"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Cymbals/Cymbal Retrowave Ride.flac",
+   "licence": "CC0-1.0",
+   "about": "a glassy ride made of pulses",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Cymbals/Cymbal Retrowave Splash.flac",
+   "licence": "CC0-1.0",
+   "about": "a small, quick crash",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb2_hit_f1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%202/susCymb2_hit_f1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f34e43ec6f1118040096ff565fc8b15b1a9cc6f5eb3b5cd277045bacf8724c9b"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Perc Retrowave Clave.flac",
+   "licence": "CC0-1.0",
+   "about": "a clean, high tick",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Perc Retrowave Conga.flac",
+   "licence": "CC0-1.0",
+   "about": "a drum machine's idea of a conga",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Perc Retrowave Cowbell.flac",
+   "licence": "CC0-1.0",
+   "about": "two pulses that make a cowbell",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Perc Retrowave Rimshot.flac",
+   "licence": "CC0-1.0",
+   "about": "a hard, short knock on a rim",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Perc Retrowave Shaker.flac",
+   "licence": "CC0-1.0",
+   "about": "one stroke of a shaker, crisp and small",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Down_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Down_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cf4cb388ffcff5a042149e0645123b089ae85e8342876421e817dce55ce66a5a"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Perc Retrowave Tambourine.flac",
+   "licence": "CC0-1.0",
+   "about": "a tambourine in a bright plate",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Tamb1_Hit_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Tambourine%201/Tamb1_Hit_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "885ebf1d70f8e888f576682e4e4112b92b69649162f392c83b3379c91a09cf41"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Perc Retrowave Zap.flac",
+   "licence": "CC0-1.0",
+   "about": "a tone that falls from high to low in an instant",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Tom Retrowave Electric Floor.flac",
+   "licence": "CC0-1.0",
+   "about": "the lowest of four electronic toms",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Tom Retrowave Electric High.flac",
+   "licence": "CC0-1.0",
+   "about": "an electronic tom: a tone that falls as it fades",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Tom Retrowave Electric Low.flac",
+   "licence": "CC0-1.0",
+   "about": "the third of four electronic toms",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Tom Retrowave Electric Mid.flac",
+   "licence": "CC0-1.0",
+   "about": "the second of four electronic toms",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Tom Retrowave Gated High.flac",
+   "licence": "CC0-1.0",
+   "about": "a real tom in the room with the slamming door",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "021ae3ad142c891d2f8422f74bbbff24d258a72edcc3d9c4ff0d8107f1686512"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Tom Retrowave Gated Low.flac",
+   "licence": "CC0-1.0",
+   "about": "the floor tom of the same three",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: TomL_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Stick/TomL_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d1cb91ccf2817e4c6f2e839530980554f63c232a3fa98f84a383a6cb1c4a98bd"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Tom Retrowave Gated Mid.flac",
+   "licence": "CC0-1.0",
+   "about": "the middle tom of the same three",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1a0774d0a255ffdd96610161be75003b7bb0d533b84aedc99ce3b567b21a051f"
+    }
+   ]
+  },
+  {
+   "file": "Bass/Bass Retrowave Bounce A1.flac",
+   "licence": "CC0-1.0",
+   "about": "a short, round pulse for octaves that bounce",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Retrowave Dark A1.flac",
+   "licence": "CC0-1.0",
+   "about": "two saws driven hard, with a filter that snaps shut",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Retrowave Growl A1.flac",
+   "licence": "CC0-1.0",
+   "about": "a bass whose filter opens and closes as it is held",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Retrowave Rolling A1.flac",
+   "licence": "CC0-1.0",
+   "about": "one of the sixteen short notes in a bar that rolls",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Retrowave Rubber A1.flac",
+   "licence": "CC0-1.0",
+   "about": "a bass made of bent sines, soft and elastic",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Retrowave Slap A1.flac",
+   "licence": "CC0-1.0",
+   "about": "a digital slap: a hard front and a hollow tail",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Retrowave Sub A1.flac",
+   "licence": "CC0-1.0",
+   "about": "almost a sine, to go under another bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Retrowave Warm A1.flac",
+   "licence": "CC0-1.0",
+   "about": "a soft triangle for slow lines",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Retrowave Wide A1.flac",
+   "licence": "CC0-1.0",
+   "about": "many saws beside each other over one steady low tone",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Chord Retrowave Bells Am.flac",
+   "licence": "CC0-1.0",
+   "about": "a glassy chord that rings on",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Chord Retrowave Brass Am.flac",
+   "licence": "CC0-1.0",
+   "about": "a synthesizer playing the brass section, held",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Chord Retrowave Brass C.flac",
+   "licence": "CC0-1.0",
+   "about": "the same brass on C major",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Chord Retrowave Brass F.flac",
+   "licence": "CC0-1.0",
+   "about": "the same brass on F major",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Chord Retrowave Brass G.flac",
+   "licence": "CC0-1.0",
+   "about": "the same brass on G major",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Chord Retrowave Keys Am.flac",
+   "licence": "CC0-1.0",
+   "about": "a digital electric piano, soft and bright at once",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Chord Retrowave Orchestra Hit Am.flac",
+   "licence": "CC0-1.0",
+   "about": "a real orchestra on one short chord, squeezed into an old sampler and gated",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_Spic_D3_v2_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_D3_v2_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "36105c7bc208181a10b41a468aab1e8ca4f31a9eae43834dd90d8d533a48e650"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_Spic_F#3_v2_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_F%233_v2_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c310364866ff7e0c15a442bf23ba2d4b2bc874682d35a44817d1b00d19e215a7"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_Spic_A3_v2_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_A3_v2_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f64465f4248514f785abab573a3b1440ee016b525f6550612c0fcb189e67ba47"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_Spic_F#3_v2_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_F%233_v2_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b24b5f833660b73c9ea8beade5faa73989a7016916cf5f1bece93bdb4938b221"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_Spic_C4_v2_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_C4_v2_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "a14e9795677e0c418f1e18f7b640bc27b8cb3aef4cfef766e18caf38549ffe56"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_Spic_E4_v2_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_E4_v2_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4acf30d89e77aedaa2c69d0ae8a475abe98539134c8b72985f860658daa8630d"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_Spic_G4_v2_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_G4_v2_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3345451be62b9bdfbbf6bb03f22f410484abb75585992336d530215fc4df7141"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_Spic_B4_v2_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_B4_v2_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "94f256b01d2c37eb429336d32385d8b05072e4e896f387731178d2a33a7a9b78"
+    },
+    {
+     "title": "VSCO 2 Community Edition: spic_G1_v2_RR1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Cello%20Section/spic/spic_G1_v2_RR1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7f536c013e9e24c0cde3577416bf27111b741fd331a0d041ff75e53eaa6102fa"
+    },
+    {
+     "title": "VSCO 2 Community Edition: spic_B1_v2_RR2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Cello%20Section/spic/spic_B1_v2_RR2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d59af5e67b221405d69294434f72b2e3523cbf88f378bc888136839a5f4eff7a"
+    },
+    {
+     "title": "VSCO 2 Community Edition: spic_F2_v2_RR2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Cello%20Section/spic/spic_F2_v2_RR2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f00536e596eadd7b61f944f812e7d08683ee0d7ddfedac6573516657585dfbbe"
+    },
+    {
+     "title": "VSCO 2 Community Edition: spic_D2_v2_RR1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Cello%20Section/spic/spic_D2_v2_RR1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c647723304b5f4b2d3af02739017e38bc4e85244c15355ebd6f8443c1445b5ab"
+    },
+    {
+     "title": "VSCO 2 Community Edition: spic_A2_v2_RR1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Cello%20Section/spic/spic_A2_v2_RR1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "a0f0d6a225e5a31debd902b518b96987b322e064bd38c29f891196c06ed4b7be"
+    },
+    {
+     "title": "VSCO 2 Community Edition: spic_C3_v2_RR2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Cello%20Section/spic/spic_C3_v2_RR2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "8ac75e28eaeaf48e92c536bf16b01eaa6b21172a0072cf96650a0e80cb443438"
+    },
+    {
+     "title": "VSCO 2 Community Edition: MOHorn_stac_A2_v3_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/F%20Horn/stac/MOHorn_stac_A2_v3_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "71941b2d1ee773e2330aba86d0dc02985cac76cd3ea59d2f6a083935dc8d8410"
+    },
+    {
+     "title": "VSCO 2 Community Edition: MOHorn_stac_C3_v3_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/F%20Horn/stac/MOHorn_stac_C3_v3_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "404a4a516d397bc64f2dd1986dc3efa69ab361763ff814c562ce29e6d64ba3d8"
+    },
+    {
+     "title": "VSCO 2 Community Edition: MOHorn_stac_C3_v3_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/F%20Horn/stac/MOHorn_stac_C3_v3_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7ea5a48590310d32b29aa3046f7ca2708b8f233067352001e6043095d6dac1b6"
+    },
+    {
+     "title": "VSCO 2 Community Edition: MOHorn_stac_D4_v3_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/F%20Horn/stac/MOHorn_stac_D4_v3_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "39dd7864c154d126a549eb075e67a8e2b4894bf4341b7593365625f917a627fe"
+    },
+    {
+     "title": "VSCO 2 Community Edition: Sum_SHTrumpet_stac_A#3_v3_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A%233_v3_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "24860bfae8f7825130698c1ea73e129c63d8c817edf59c57c99a9116fe11f024"
+    },
+    {
+     "title": "VSCO 2 Community Edition: Sum_SHTrumpet_stac_A#3_v3_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A%233_v3_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "59e1d452e4ad11beeb4416afc7200633efc2603c9b1a398364a2d3602f0105a2"
+    },
+    {
+     "title": "VSCO 2 Community Edition: Sum_SHTrumpet_stac_F4_v3_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F4_v3_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "437da7831e11cab33263eadefc015b8eea4cd3fad81ebcdea6597b50198d4520"
+    },
+    {
+     "title": "VSCO 2 Community Edition: tenortbn_stac_A#1_v4_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/stac/tenortbn_stac_A%231_v4_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5f825bebf5638d1216e50bcad6a265628fc8472e10c52808319a6d0544f75ea5"
+    },
+    {
+     "title": "VSCO 2 Community Edition: tenortbn_stac_F2_v4_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/stac/tenortbn_stac_F2_v4_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "8477fa7bfa3ed4c6f0cf656a10b52813b98fca6d77151c2cee9150a446b0fae5"
+    },
+    {
+     "title": "VSCO 2 Community Edition: tenortbn_stac_A#2_v3_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/stac/tenortbn_stac_A%232_v3_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c8749500734290d012793a583429dd7da7c95578176d9acd98825a09549e6b55"
+    }
+   ]
+  },
+  {
+   "file": "Chords/Chord Retrowave Pad Am.flac",
+   "licence": "CC0-1.0",
+   "about": "a warm pad that opens slowly",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Chord Retrowave Pluck Am.flac",
+   "licence": "CC0-1.0",
+   "about": "a plucked chord and its echoes, from side to side",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Chord Retrowave Stab Am.flac",
+   "licence": "CC0-1.0",
+   "about": "a short, hard chord",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Chord Retrowave Strings Am.flac",
+   "licence": "CC0-1.0",
+   "about": "the thin, sweet strings of an ensemble machine",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Downlifter Retrowave Long.flac",
+   "licence": "CC0-1.0",
+   "about": "hiss and saws falling for two bars, into a wide room",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Downlifter Retrowave Power.flac",
+   "licence": "CC0-1.0",
+   "about": "a machine losing its power",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Impact Retrowave Deep.flac",
+   "licence": "CC0-1.0",
+   "about": "a drop to the floor under a slammed door",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    },
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7024054e68261d2cca0ee58fdf9d6f23b54370792d04aa2c1ccf41acc090bd2b"
+    }
+   ]
+  },
+  {
+   "file": "FX/Impact Retrowave Neon.flac",
+   "licence": "CC0-1.0",
+   "about": "a crash, a low note and a chord of light",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_fff1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_fff1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "993ceb041adaad19c88042e9d6e66707c30eda6e44a5a263d68bb4a3cdb2ca02"
+    }
+   ]
+  },
+  {
+   "file": "FX/Laser Retrowave Fall.flac",
+   "licence": "CC0-1.0",
+   "about": "a long shot that rings from side to side",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Laser Retrowave Quick.flac",
+   "licence": "CC0-1.0",
+   "about": "three quick shots",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Reverse Retrowave Cymbal.flac",
+   "licence": "CC0-1.0",
+   "about": "a crash backwards that stops dead on the next downbeat, for two bars at 100 BPM",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_fff1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_fff1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "993ceb041adaad19c88042e9d6e66707c30eda6e44a5a263d68bb4a3cdb2ca02"
+    }
+   ]
+  },
+  {
+   "file": "FX/Reverse Retrowave Swell Am.flac",
+   "licence": "CC0-1.0",
+   "about": "a brass chord in a stadium, played backwards",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Riser Retrowave Long 4 Bars 100 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "saws climbing an octave through an opening filter, for four bars at 100 BPM",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Riser Retrowave Pulse 2 Bars 120 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a pulsing climb for two bars at 120 BPM",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Stinger Retrowave Title Am.flac",
+   "licence": "CC0-1.0",
+   "about": "the title comes up: toms, a crash and a wall of brass",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_fff1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_fff1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "993ceb041adaad19c88042e9d6e66707c30eda6e44a5a263d68bb4a3cdb2ca02"
+    }
+   ]
+  },
+  {
+   "file": "FX/Sweep Retrowave Down 1 Bar 100 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a filter closing on hiss, for one bar at 100 BPM",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Sweep Retrowave Up 1 Bar 100 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a filter opening on hiss, for one bar at 100 BPM",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Tape Stop Retrowave Am.flac",
+   "licence": "CC0-1.0",
+   "about": "a chord whose tape is stopped by hand",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Whoosh Retrowave Passing Car.flac",
+   "licence": "CC0-1.0",
+   "about": "a fast car goes by in the night, from left to right",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Textures/Retrowave Drone Engine A.flac",
+   "licence": "CC0-1.0",
+   "about": "a big machine idling under the floor",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Textures/Retrowave Empty Channel.flac",
+   "licence": "CC0-1.0",
+   "about": "the snow and buzz of a television with nothing on",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Textures/Retrowave Pad Horizon A.flac",
+   "licence": "CC0-1.0",
+   "about": "a wide, warm pad on an open fifth: neither major nor minor",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Textures/Retrowave Pad Stars A.flac",
+   "licence": "CC0-1.0",
+   "about": "small glass notes that come and go in the dark",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Textures/Retrowave Pulse 100 BPM A.flac",
+   "licence": "CC0-1.0",
+   "about": "a low note that beats in eighths at 100 BPM, darker and brighter by turns",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Textures/Retrowave Tape Hiss.flac",
+   "licence": "CC0-1.0",
+   "about": "a worn cassette with nothing on it: hiss, a little hum and dust",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Drums/Retrowave Arcade Percussion 120 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "four to the floor, with claps, a cowbell and stray shots",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Drums/Retrowave Arcade Percussion Light 120 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "four to the floor, with claps, a cowbell and stray shots, without the low drums",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Drums/Retrowave Arcade Percussion Fill 120 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "four to the floor, with claps, a cowbell and stray shots, as a fill",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Drums/Retrowave Blackout Percussion 110 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a heavy march of a dark kick and a deep gated snare",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2a522774cab32b7c8ad6ea8d40ce5a4a36720c9735a653b4ee9c1c0c5294e61d"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomL_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Stick/TomL_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d1cb91ccf2817e4c6f2e839530980554f63c232a3fa98f84a383a6cb1c4a98bd"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Blackout Percussion Light 110 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a heavy march of a dark kick and a deep gated snare, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2a522774cab32b7c8ad6ea8d40ce5a4a36720c9735a653b4ee9c1c0c5294e61d"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomL_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Stick/TomL_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d1cb91ccf2817e4c6f2e839530980554f63c232a3fa98f84a383a6cb1c4a98bd"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Blackout Percussion Fill 110 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a heavy march of a dark kick and a deep gated snare, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2a522774cab32b7c8ad6ea8d40ce5a4a36720c9735a653b4ee9c1c0c5294e61d"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "021ae3ad142c891d2f8422f74bbbff24d258a72edcc3d9c4ff0d8107f1686512"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1a0774d0a255ffdd96610161be75003b7bb0d533b84aedc99ce3b567b21a051f"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomL_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Stick/TomL_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d1cb91ccf2817e4c6f2e839530980554f63c232a3fa98f84a383a6cb1c4a98bd"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Boulevard Percussion 92 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "slow and wide, with real toms that answer the snare",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7024054e68261d2cca0ee58fdf9d6f23b54370792d04aa2c1ccf41acc090bd2b"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2a522774cab32b7c8ad6ea8d40ce5a4a36720c9735a653b4ee9c1c0c5294e61d"
+    },
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitC_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ccaf3b3a353c22d7aac00c261229c42a1ef083285069f4c76dbafba454b46edd"
+    },
+    {
+     "title": "Versilian Community Sample Library: Tamb1_Hit_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Tambourine%201/Tamb1_Hit_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "885ebf1d70f8e888f576682e4e4112b92b69649162f392c83b3379c91a09cf41"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "021ae3ad142c891d2f8422f74bbbff24d258a72edcc3d9c4ff0d8107f1686512"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1a0774d0a255ffdd96610161be75003b7bb0d533b84aedc99ce3b567b21a051f"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomL_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Stick/TomL_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d1cb91ccf2817e4c6f2e839530980554f63c232a3fa98f84a383a6cb1c4a98bd"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Boulevard Percussion Light 92 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "slow and wide, with real toms that answer the snare, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2a522774cab32b7c8ad6ea8d40ce5a4a36720c9735a653b4ee9c1c0c5294e61d"
+    },
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitC_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ccaf3b3a353c22d7aac00c261229c42a1ef083285069f4c76dbafba454b46edd"
+    },
+    {
+     "title": "Versilian Community Sample Library: Tamb1_Hit_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Tambourine%201/Tamb1_Hit_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "885ebf1d70f8e888f576682e4e4112b92b69649162f392c83b3379c91a09cf41"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "021ae3ad142c891d2f8422f74bbbff24d258a72edcc3d9c4ff0d8107f1686512"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1a0774d0a255ffdd96610161be75003b7bb0d533b84aedc99ce3b567b21a051f"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomL_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Stick/TomL_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d1cb91ccf2817e4c6f2e839530980554f63c232a3fa98f84a383a6cb1c4a98bd"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Boulevard Percussion Fill 92 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "slow and wide, with real toms that answer the snare, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7024054e68261d2cca0ee58fdf9d6f23b54370792d04aa2c1ccf41acc090bd2b"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2a522774cab32b7c8ad6ea8d40ce5a4a36720c9735a653b4ee9c1c0c5294e61d"
+    },
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitC_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ccaf3b3a353c22d7aac00c261229c42a1ef083285069f4c76dbafba454b46edd"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "021ae3ad142c891d2f8422f74bbbff24d258a72edcc3d9c4ff0d8107f1686512"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1a0774d0a255ffdd96610161be75003b7bb0d533b84aedc99ce3b567b21a051f"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomL_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Stick/TomL_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d1cb91ccf2817e4c6f2e839530980554f63c232a3fa98f84a383a6cb1c4a98bd"
+    },
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_fff1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_fff1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "993ceb041adaad19c88042e9d6e66707c30eda6e44a5a263d68bb4a3cdb2ca02"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Comet Percussion 128 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "fast and light: a dance floor in orbit",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4c9f3fe4a34733b9be6ed9ce5e5aad48b19c1029ae9c6dd1b96294a847539e3f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr2",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5ae64e838b76d0658cc541f07c3c7dcfd4b08815a915f32843a8279bf2c33b9a"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr5",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr5.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7117311949d6640fb0d016bfe780fe3351924c49f48e876433893f4287f692ba"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr6",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr6.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b48d77c53e31f251b4304cf68daec2a85260becd1a93b81010b93adb7cdcfb46"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare4_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5d3a3a632bd2da7f3edc698de86ebcb5f596d4397990312598bca36b6c75e0e7"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Comet Percussion Light 128 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "fast and light: a dance floor in orbit, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4c9f3fe4a34733b9be6ed9ce5e5aad48b19c1029ae9c6dd1b96294a847539e3f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr2",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5ae64e838b76d0658cc541f07c3c7dcfd4b08815a915f32843a8279bf2c33b9a"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr5",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr5.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7117311949d6640fb0d016bfe780fe3351924c49f48e876433893f4287f692ba"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr6",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr6.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b48d77c53e31f251b4304cf68daec2a85260becd1a93b81010b93adb7cdcfb46"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare4_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5d3a3a632bd2da7f3edc698de86ebcb5f596d4397990312598bca36b6c75e0e7"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Comet Percussion Fill 128 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "fast and light: a dance floor in orbit, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4c9f3fe4a34733b9be6ed9ce5e5aad48b19c1029ae9c6dd1b96294a847539e3f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr2",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5ae64e838b76d0658cc541f07c3c7dcfd4b08815a915f32843a8279bf2c33b9a"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr5",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr5.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7117311949d6640fb0d016bfe780fe3351924c49f48e876433893f4287f692ba"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr6",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr6.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b48d77c53e31f251b4304cf68daec2a85260becd1a93b81010b93adb7cdcfb46"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare4_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5d3a3a632bd2da7f3edc698de86ebcb5f596d4397990312598bca36b6c75e0e7"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Midnight Percussion 100 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a night drive: a punchy kick, the gated snare and steady hats",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ea0adea05227c09002fb7305613cb2877003dc3ba3467d3b2d60c20f5664d59a"
+    },
+    {
+     "title": "Versilian Community Sample Library: Tamb1_Hit_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Tambourine%201/Tamb1_Hit_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "885ebf1d70f8e888f576682e4e4112b92b69649162f392c83b3379c91a09cf41"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Midnight Percussion Light 100 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a night drive: a punchy kick, the gated snare and steady hats, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ea0adea05227c09002fb7305613cb2877003dc3ba3467d3b2d60c20f5664d59a"
+    },
+    {
+     "title": "Versilian Community Sample Library: Tamb1_Hit_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Tambourine%201/Tamb1_Hit_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "885ebf1d70f8e888f576682e4e4112b92b69649162f392c83b3379c91a09cf41"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Midnight Percussion Fill 100 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a night drive: a punchy kick, the gated snare and steady hats, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ea0adea05227c09002fb7305613cb2877003dc3ba3467d3b2d60c20f5664d59a"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Sunset Percussion 84 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a soft kick, an electric snare and a shaker by the sea",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v5_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v5_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "642aaf3375eaff1307973f7de3ccbf74d18e71fb3cf9412e021b08fc3bf1981c"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Down_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Down_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cf4cb388ffcff5a042149e0645123b089ae85e8342876421e817dce55ce66a5a"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Sunset Percussion Light 84 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a soft kick, an electric snare and a shaker by the sea, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Down_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Down_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cf4cb388ffcff5a042149e0645123b089ae85e8342876421e817dce55ce66a5a"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Sunset Percussion Fill 84 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a soft kick, an electric snare and a shaker by the sea, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v5_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v5_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "642aaf3375eaff1307973f7de3ccbf74d18e71fb3cf9412e021b08fc3bf1981c"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Down_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Down_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cf4cb388ffcff5a042149e0645123b089ae85e8342876421e817dce55ce66a5a"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Bass/Retrowave Arcade Bass 120 BPM Em.flac",
+   "licence": "CC0-1.0",
+   "about": "coins, neon and one more life: bouncing octaves under a bright pulse: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Retrowave Arcade Chords 120 BPM Em.flac",
+   "licence": "CC0-1.0",
+   "about": "coins, neon and one more life: bouncing octaves under a bright pulse: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Arcade Arp 120 BPM Em.flac",
+   "licence": "CC0-1.0",
+   "about": "coins, neon and one more life: bouncing octaves under a bright pulse: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Arcade Melody 120 BPM Em.flac",
+   "licence": "CC0-1.0",
+   "about": "coins, neon and one more life: bouncing octaves under a bright pulse: the melody",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Retrowave Blackout Bass 110 BPM Dm.flac",
+   "licence": "CC0-1.0",
+   "about": "the power is out and something is awake: a bass that never lets go and a low, angry lead: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Retrowave Blackout Chords 110 BPM Dm.flac",
+   "licence": "CC0-1.0",
+   "about": "the power is out and something is awake: a bass that never lets go and a low, angry lead: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Blackout Arp 110 BPM Dm.flac",
+   "licence": "CC0-1.0",
+   "about": "the power is out and something is awake: a bass that never lets go and a low, angry lead: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Blackout Melody 110 BPM Dm.flac",
+   "licence": "CC0-1.0",
+   "about": "the power is out and something is awake: a bass that never lets go and a low, angry lead: the melody",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Retrowave Boulevard Bass 92 BPM F#m.flac",
+   "licence": "CC0-1.0",
+   "about": "palm trees and slow cars: a wall of brass, plucked echoes and a lead that takes its time: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Retrowave Boulevard Chords 92 BPM F#m.flac",
+   "licence": "CC0-1.0",
+   "about": "palm trees and slow cars: a wall of brass, plucked echoes and a lead that takes its time: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Boulevard Arp 92 BPM F#m.flac",
+   "licence": "CC0-1.0",
+   "about": "palm trees and slow cars: a wall of brass, plucked echoes and a lead that takes its time: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Boulevard Melody 92 BPM F#m.flac",
+   "licence": "CC0-1.0",
+   "about": "palm trees and slow cars: a wall of brass, plucked echoes and a lead that takes its time: the melody",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Retrowave Comet Bass 128 BPM Gm.flac",
+   "licence": "CC0-1.0",
+   "about": "a dance floor in orbit: octaves that never touch the ground, strings and a glass lead: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Retrowave Comet Chords 128 BPM Gm.flac",
+   "licence": "CC0-1.0",
+   "about": "a dance floor in orbit: octaves that never touch the ground, strings and a glass lead: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Comet Arp 128 BPM Gm.flac",
+   "licence": "CC0-1.0",
+   "about": "a dance floor in orbit: octaves that never touch the ground, strings and a glass lead: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Comet Melody 128 BPM Gm.flac",
+   "licence": "CC0-1.0",
+   "about": "a dance floor in orbit: octaves that never touch the ground, strings and a glass lead: the melody",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Retrowave Midnight Bass 100 BPM Am.flac",
+   "licence": "CC0-1.0",
+   "about": "the road at night: a rolling bass, a slow pad and a lead that looks back: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Retrowave Midnight Chords 100 BPM Am.flac",
+   "licence": "CC0-1.0",
+   "about": "the road at night: a rolling bass, a slow pad and a lead that looks back: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Midnight Arp 100 BPM Am.flac",
+   "licence": "CC0-1.0",
+   "about": "the road at night: a rolling bass, a slow pad and a lead that looks back: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Midnight Melody 100 BPM Am.flac",
+   "licence": "CC0-1.0",
+   "about": "the road at night: a rolling bass, a slow pad and a lead that looks back: the melody",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Retrowave Sunset Bass 84 BPM F.flac",
+   "licence": "CC0-1.0",
+   "about": "the sea turns pink: electric keys, glass drops and a soft lead: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Retrowave Sunset Chords 84 BPM F.flac",
+   "licence": "CC0-1.0",
+   "about": "the sea turns pink: electric keys, glass drops and a soft lead: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Sunset Arp 84 BPM F.flac",
+   "licence": "CC0-1.0",
+   "about": "the sea turns pink: electric keys, glass drops and a soft lead: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Sunset Melody 84 BPM F.flac",
+   "licence": "CC0-1.0",
+   "about": "the sea turns pink: electric keys, glass drops and a soft lead: the melody",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  }
+ ]
+}

@@ -7,8 +7,9 @@ A folder holds what makes a pack and says where it comes from, and no sounds: `r
 | Pack | Folder | Sounds | State |
 |---|---|---|---|
 | Phazite Cinematic | `styles/cinematic` | 107 | Made, not released |
+| Phazite Synthwave | `styles/synthwave` | 128 | Made, not released |
 | Phazite Textures | `shared/textures` | 156 | Made, not released |
-| House, Hip-Hop, Synthwave, Trap, Drum and Bass, Techno, Live Band, Latin and Afro | | about 95 each | Planned |
+| House, Hip-Hop, Trap, Drum and Bass, Techno, Live Band, Latin and Afro | | about 95 each | Planned |
 
 ## Folders
 
@@ -16,16 +17,16 @@ Every style has the same folders, so that people find a sound in the same place 
 
 | Folder | What it holds |
 |---|---|
-| `Drums/Kicks`, `Snares`, `Claps`, `Hats`, `Cymbals`, `Percussion` | Drum hits |
+| `Drums/Kicks`, `Snares`, `Claps`, `Hats`, `Cymbals`, `Percussion` | Drum hits. Toms go with the percussion. |
 | `Bass` | Bass notes to play in a sampler |
 | `Chords` | Chords and stabs |
 | `FX` | Risers, impacts, whooshes, reverses |
 | `Textures` | Drones and noises that loop without a seam |
-| `Loops/Drums`, `Bass`, `Chords`, `Melody` | Loops of whole bars. Bass, chords and melody have a MIDI file each. |
+| `Loops/Drums`, `Bass`, `Chords`, `Melody` | Loops of whole bars. Bass, chords and melody have a MIDI file each. An arpeggio goes with the melodies. |
 
 Phazite Textures has its own: `Textures/` for sounds that run on (`Weather`, `Water`, `Nature`, `Places`, `Machines`), and `Foley/` for short ones (`Steps`, `Doors`, `Desk`, `Kitchen`, `Clothes`, `Workshop`).
 
-A style's beats come as three loops: all of the beat, a light one without its low drums, and a fill. Its music comes in sets whose bass, chords and melody fit together.
+A style's beats come as three loops: all of the beat, a light one without its low drums, and a fill. Its music comes in sets whose bass, chords and melody fit together. A beat and a set with the same name go together too.
 
 ## Names
 
@@ -37,4 +38,4 @@ Phazite's browser sorts sounds by the words in their names and folders, so a nam
 - A few sounds of one kind are numbered (1, 2), never lettered: an A or a B at the end would be read as a note.
 - A word that means another kind of sound to Phazite stays out. "Metal", "Wood", "Glass" and "Door" make a sound foley, "Bell", "Pad" and "Organ" a synth, "Ride" and "Crash" a cymbal, "Break" a loop.
 - Names have letters, digits, spaces and `# ( ) ' & -` only, as some computers refuse others. No maker's name or trademark goes in them.
-- A style's word is short: "DnB" for Drum and Bass.
+- A style's word is short: "DnB" for Drum and Bass. It is another word than the pack's where that one would mislead Phazite: the sounds of Phazite Synthwave are called "Retrowave", as "Synthwave" would make a synth of every kick.
