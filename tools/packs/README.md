@@ -10,7 +10,7 @@ They make every pack in `styles/` and `shared/` from its `recipes.json` and from
 | `test_tools.py` | Tests the tools, without any download. |
 | `recipes.py` | Reads recipes, and stops at a word it doesn't know. Its tables list all that a recipe may hold. |
 | `audio.py` | The sound itself: tuning, filters, halls, echoes, levels, seams. |
-| `synth.py` | The synthesiser: waves, a filter that moves, envelopes. |
+| `synth.py` | The synthesiser: waves and plucked strings, a filter that moves, envelopes. |
 
 (The Phazite Sounds pack in `pack/` is made by Phazite's `phazite_soundkit`, as the [main README](../../README.md) says.)
 
@@ -75,7 +75,9 @@ What is done to a layer, in this order:
 | `stretch` | Smears it out to so many seconds at the same pitch. |
 | `grains` | `[seconds, times]`: makes it so many times as long at the same pitch, in grains of so many seconds, with the buzz of the first samplers that could. |
 | `reverse` | `true` plays it backwards. |
+| `scratch` | A curve of places in the sound, in seconds: how a hand moves it back and forth, as a record. It is lower and quieter where the hand is slower, and stops where it turns round. |
 | `glide` | A curve of semitones: its pitch as it moves. |
+| `wow` | `[cents, times a second]`: its pitch wanders, as on a worn tape. |
 | `cut` | `[low, high]`: takes out what is below and above, in hertz; either may be `null`. |
 | `bands` | `[[hertz, level, width], ...]`: an equaliser. The width is a Q, or `"low"` or `"high"` for a shelf. |
 | `open`, `thin` | A curve of hertz: a low-pass or a high-pass that moves. `sharp` is its resonance (0.8). |
@@ -118,7 +120,7 @@ A kit has recordings for `hard`, `medium` and `soft` hits, which take turns, a `
 | `feel` | How late each of a beat's steps is (`[0, 0, -0.1, -0.15]`), as a share of a step, for music that swings in a way of its own. Less than 0 is early. |
 | `loose` | Each hit or note is late by up to so many seconds. |
 
-A line has a `kit` and its `hits`, a mark for every step: `X` accented, `x` a hit, `o` a soft one, `r` two half as long, `.` nothing. Spaces and `|` are for the eye. A shorter pattern repeats. A line can also have a `level`, any of the words for a layer's sound and place, and `duck` (`[decibels, 16ths]`), which turns it down by so much at every hit of the beat's first line, its kick, and up again within so many 16ths. A line that holds both lows and highs, as a break does, can have a `light` instead of being `low`: so many hertz, below which the light loop leaves it out.
+A line has a `kit` and its `hits`, a mark for every step: `X` accented, `x` a hit, `o` a soft one, `.` nothing. For rolls, `r` is two hits in the time of one step, `t` three and `f` four, and `T` three in the time of two steps, the next of which is a `.`. Spaces and `|` are for the eye. A shorter pattern repeats. A line can also have a `level`, any of the words for a layer's sound and place, and `duck` (`[decibels, 16ths]`), which turns it down by so much at every hit of the beat's first line, its kick, and up again within so many 16ths. A line that holds both lows and highs, as a break does, can have a `light` instead of being `low`: so many hertz, below which the light loop leaves it out.
 
 A break is a drum loop that someone played and gave to CC0: a `take`, the `bpm` it was played at, a `level`, and any of the words for a layer's sound that leave its length alone (its `pitch` too: each piece is cut after it). `render.py` finds where the hits on its 16ths begin, however early or late they were played, so that each piece of it starts with its hit, exactly on time. A line plays it with a `break` and `chops` instead of a `kit` and `hits`:
 
@@ -131,17 +133,18 @@ A piece never runs into the hit that follows it in the break: one that has to la
 
 An instrument has a `take` with `{note}`, `{layer}` or `{turn}` in it, the `notes` it was recorded at (`"C2 E2 G#2"`, or `"C2:3"` for one that has only layer 3), and `loud` and `soft`, the layers to use. `octave` says how far its file names are from Phazite's octaves, `turns` which takes of a note alternate, `short` that its notes ring for as long as they were recorded, `early` how many seconds of a slow start are left out so that its notes don't come late, `untuned` that its tuning isn't corrected, and `level` how loud it is. Any of the words for a layer's sound go here too.
 
-A set has a `name`, a `bpm`, a `key` (`"Dm"`), `bars`, an `about`, the words above as a beat has them, and `parts`: `Bass`, `Chords`, `Arp`, `Lead` and `Melody`, each a loop with a MIDI file. A `Lead` is a melody that a synth plays; it and an arp go in the folder of the melodies. A part has `voices`, each with `notes` and who plays them, `with`: an instrument or a synth (`play`), `up` so many semitones, holding its notes for `hold` of their length (1), `softly` or not, and any of the words for a layer's sound and place. A synth can have a `turn` (`[[beat, octaves], ...]`): how far its filter's knob is turned up as the loop goes on. An instrument also has a number of `players` and lets go over `release` seconds (0.35); the notes of a `short` one are stopped at their end only if the player has a `release`. `duck` (`[16ths, decibels, 16ths]`) turns a part down every so many 16ths, by so much, and up again within the last number, as if the kick pushed it away. A part can be `loose` by its own number.
+A set has a `name`, a `bpm`, a `key` (`"Dm"`), `bars`, an `about`, the words above as a beat has them, and `parts`: `Bass`, `Chords`, `Arp`, `Lead` and `Melody`, each a loop with a MIDI file. A `Lead` is a melody that a synth plays; it and an arp go in the folder of the melodies. A part has `voices`, each with `notes` and who plays them, `with`: an instrument or a synth (`play`), `up` so many semitones, holding its notes for `hold` of their length (1), `softly` or not, with a `strum` of so many seconds from each note of a chord to the next, in the order they are written (from high to low for a stroke upwards), and any of the words for a layer's sound and place. A synth can have a `turn` (`[[beat, octaves], ...]`): how far its filter's knob is turned up as the loop goes on. An instrument also has a number of `players` and lets go over `release` seconds (0.35); the notes of a `short` one are stopped at their end only if the player has a `release`. `duck` (`[16ths, decibels, 16ths]`) turns a part down every so many 16ths, by so much, and up again within the last number, as if the kick pushed it away. A part can be `loose` by its own number.
 
 `notes` is written `"D3:4 F3+A3:2! -:2 |"`: a note, or a chord joined with `+`, and how many steps it lasts; `!` strong, `?` soft, `~` sliding into the next (on a synth that is `mono`), `-` a rest, `|` the end of each bar. Notes that don't fill their bars stop the renderer.
 
 ### Synths
 
-A synth is a table of numbers under `synths`, by a name that no instrument has:
+A synth is a table of numbers under `synths`, by a name that no instrument has. It has `waves`, or a `string`:
 
 | Word | What it holds |
 |---|---|
 | `waves` | `[[shape, semitones, cents, level], ...]`: `saw`, `pulse`, `triangle`, `sine` or `noise`, each so far above the note. |
+| `string` | A string that is plucked, as a guitar's or a bass guitar's, in a table of its own (below). `voices`, `spread`, `wide`, `drift`, `in_step`, `duty`, `fm` and `mono` are for `waves` alone. |
 | `voices`, `spread`, `wide`, `drift` | How many of each wave play together (1), how many cents from the first to the middle (10), how far from side to side (0.6), and by how many cents each wanders (2). |
 | `in_step` | `true` starts all the waves of a note together, so that every note of a bass is as strong as the last. Without it they start anywhere, as an old synthesiser's do. |
 | `mono` | `true` plays a voice as one tone that runs on, through a steeper filter that sings where it stands as its resonance nears 1: an acid bass. A note marked `~` slides into the next one (`slide`) without starting it anew. Such a synth plays no chords, and has no `vibrato`, `bend` or `wide`. |
@@ -153,3 +156,15 @@ A synth is a table of numbers under `synths`, by a name that no instrument has:
 | `vibrato` | `[cents, times a second, after]`. |
 | `bend`, `slide` | `[semitones, seconds]`: how far off a note starts and how soon it is in tune; and how many seconds it slides from the note before. |
 | `level` | How loud it is, and any of the words for a layer's sound. |
+
+What a `string` holds:
+
+| Word | What it is |
+|---|---|
+| `pluck`, `pickup` | Where it is plucked (0.13) and where its pickup stands, as a share of its length: near the bridge both are thin and bright, and halfway along they are hollow. Without a `pickup` it is heard through its bridge, as an acoustic guitar is. |
+| `pick` | How hard the pick is: it has no edge above so many hertz (5000), so 2000 is a thumb. A strong note is brighter. |
+| `rings` | `[seconds, partial]`: how long a C4 rings until it has died away (5), with lower notes ringing longer and higher ones shorter, and which of its partials rings half as long (6): 4 for nylon or old strings, 12 for new steel ones. A palm on the strings is a short one, such as `[0.8, 3]`, and a dead note `[0.05, 4]`. |
+| `stiff` | How far its upper partials are sharp (0.0001). |
+| `scrape` | How loud the pick's own noise is, if it has any. |
+
+A `bend` such as `[0.1, 0.08]` is a string that is struck hard, and the last number of `adsr` how soon a finger stops it. An amplifier is a `drive` on the whole chord, and its loudspeaker the `cut` and `bands` that follow; an acoustic guitar's body is a very small hall.

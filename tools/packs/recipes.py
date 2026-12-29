@@ -22,7 +22,7 @@ VOWELS = "a list of seconds and vowels, each i, e, a, o or u"
 READ = {"start": NUMBER, "length": NUMBER, "side": SIDE}
 TONE = {
     "pitch": NUMBER, "beside": NUMBER, "stretch": NUMBER, "grains": TWO, "reverse": FLAG,
-    "glide": PAIRS, "cut": NUMBERS, "bands": "bands", "open": PAIRS, "thin": PAIRS, "sharp": NUMBER, "vowels": VOWELS, "phaser": FOUR,
+    "scratch": PAIRS, "glide": PAIRS, "wow": TWO, "cut": NUMBERS, "bands": "bands", "open": PAIRS, "thin": PAIRS, "sharp": NUMBER, "vowels": VOWELS, "phaser": FOUR,
     "drive": NUMBER, "squash": NUMBER, "crush": TWO, "shape": PAIRS, "pulse": NUMBERS, "rise": NUMBER, "fall": NUMBER,
 }
 PLACE = {"ensemble": FLAG, "chorus": TWO, "echo": THREE, "width": NUMBER, "pan": NUMBER, "hall": TEXT, "wet": NUMBER,
@@ -49,14 +49,16 @@ LINE = {"kit": TEXT, "hits": TEXT, "break": TEXT, "chops": TEXT, "low": FLAG, "l
 SET = {**GROUP, "key": TEXT, "parts": TABLE, **WHOLE_SOUND}
 PART = {"voices": TABLES, "duck": THREE, "loose": NUMBER, **WHOLE_SOUND}
 VOICE = {"notes": TEXT, "with": TABLES}
-PLAYER = {"play": TEXT, "up": WHOLE, "players": WHOLE, "hold": NUMBER, "release": NUMBER, "softly": FLAG, "turn": PAIRS, **TONE, **PLACE}
+PLAYER = {"play": TEXT, "up": WHOLE, "players": WHOLE, "strum": NUMBER, "hold": NUMBER, "release": NUMBER, "softly": FLAG, "turn": PAIRS,
+          **TONE, **PLACE}
 KIT = {"hard": TEXTS, "medium": TEXTS, "soft": TEXTS, "level": NUMBER, **READ, **TONE}
-BREAK = {"take": TEXT, "bpm": NUMBER, "level": NUMBER, **READ, **{word: kind for word, kind in TONE.items() if word not in ("stretch", "grains", "reverse", "glide")}}
+BREAK = {"take": TEXT, "bpm": NUMBER, "level": NUMBER, **READ, **{word: kind for word, kind in TONE.items() if word not in ("stretch", "grains", "reverse", "scratch", "glide", "wow")}}
 INSTRUMENT = {"take": TEXT, "notes": TEXT, "octave": WHOLE, "loud": WHOLE, "soft": WHOLE, "turns": NUMBERS, "short": FLAG,
               "early": NUMBER, "untuned": FLAG, "level": NUMBER, **READ, **TONE}
-SYNTH = {"waves": WAVES, "voices": WHOLE, "spread": NUMBER, "wide": NUMBER, "drift": NUMBER, "in_step": FLAG, "duty": THREE,
+SYNTH = {"waves": WAVES, "string": TABLE, "voices": WHOLE, "spread": NUMBER, "wide": NUMBER, "drift": NUMBER, "in_step": FLAG, "duty": THREE,
          "fm": FOURS, "adsr": FOUR, "filter": THREE, "sweep": FIVE, "touch": NUMBER, "sway": TWO, "vibrato": THREE, "bend": TWO,
          "slide": NUMBER, "mono": FLAG, "level": NUMBER, **TONE}
+STRING = {"pluck": NUMBER, "pickup": NUMBER, "pick": NUMBER, "rings": TWO, "stiff": NUMBER, "scrape": NUMBER}
 COLLECTION = {"title": TEXT, "author": TEXT, "url": TEXT, "download": TEXT, "licenceEvidence": TEXT}
 RECORDING = {"take": TEXT, "title": TEXT, "author": TEXT, "page": TEXT, "note": TEXT}
 HALL = {"seconds": NUMBER, "size": NUMBER, "dark": NUMBER, "late": NUMBER, "early": NUMBER, "low_cut": NUMBER, "gate": NUMBER}
@@ -66,6 +68,10 @@ TOP = {"about": TEXT, "pack": TABLE, "collections": TABLE, "recordings": TABLE, 
 PARTS = ("Bass", "Chords", "Arp", "Lead", "Melody")  # What a set of music may hold; an Arp and a Lead go in the Melody folder
 
 SHAPES = ("saw", "pulse", "triangle", "sine", "noise")  # A synth's waves
+OF_WAVES = ("voices", "spread", "wide", "drift", "in_step", "duty", "fm", "mono")  # What a synth with a string has no use for
+MARKS = {"X": [(0, 1.0)], "x": [(0, 0.65)], "o": [(0, 0.3)], ".": [], "r": [(0, 0.55), (1 / 2, 0.45)],  # A drum line's: (steps later, strength) of its hits
+         "t": [(0, 0.6), (1 / 3, 0.47), (2 / 3, 0.53)], "f": [(0, 0.6), (1 / 4, 0.46), (1 / 2, 0.54), (3 / 4, 0.5)],
+         "T": [(0, 0.62), (2 / 3, 0.5), (4 / 3, 0.56)]}
 NAMES = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
 
 
@@ -177,18 +183,15 @@ def lighter(line):
 
 def strokes(text, bars, where, steps=STEPS):
     """The hits of a drum line, each (step, strength), as Phazite Sounds' recipes write them: X accented, x a hit, o a
-    ghost note, r two half as long, . nothing. A shorter pattern is repeated."""
+    ghost note, r two half as long, . nothing; and t three and f four in the time of a step, and T three in the time of
+    this one and the next, which is a rest. A shorter pattern is repeated."""
     pattern = pattern_of(text)
     whole = bars * BEATS * steps
-    if not pattern or set(pattern) - set("Xxor.") or whole % len(pattern):
-        raise Mistake(f"{where}: \"hits\" must hold X x o r . only, and fit {whole} steps a whole number of times")
-    hits = []
-    for step, mark in enumerate(pattern * (whole // len(pattern))):
-        if mark == "r":
-            hits += [(step, 0.55), (step + 0.5, 0.45)]
-        elif mark != ".":
-            hits.append((step, {"X": 1.0, "x": 0.65, "o": 0.3}[mark]))
-    return hits
+    if not pattern or set(pattern) - set(MARKS) or whole % len(pattern):
+        raise Mistake(f"{where}: \"hits\" must hold {' '.join(MARKS)} only, and fit {whole} steps a whole number of times")
+    if re.search(r"T[^.]", pattern + pattern[0]):
+        raise Mistake(f"{where}: a T lasts two steps, so the next one is a rest")
+    return [(step + later, strength) for step, mark in enumerate(pattern * (whole // len(pattern))) for later, strength in MARKS[mark]]
 
 
 def chops(text, bars, where, steps=STEPS):
@@ -214,10 +217,10 @@ def chops(text, bars, where, steps=STEPS):
 
 
 def late(group, at):
-    """How many steps late a beat's or a set's swing or feel makes the step `at`. The second half of a roll, half a step
-    on, comes halfway to the next one."""
+    """How many steps late a beat's or a set's swing or feel makes the step `at`. What is between two steps, as the second
+    half of a roll is, stays as far on its way from the one to the other."""
     if at % 1:
-        return (late(group, at - 0.5) + late(group, at + 0.5)) / 2
+        return late(group, at // 1) * (1 - at % 1) + late(group, at // 1 + 1) * (at % 1)
     if "feel" in group:
         return group["feel"][int(at) % len(group["feel"])]
     return group.get("swing", 0.0) if at % 2 == 1 else 0.0
@@ -242,13 +245,20 @@ class Pack:
         for part, allowed, needed in (("collections", COLLECTION, tuple(COLLECTION)), ("recordings", RECORDING, ("take", "title", "author")),
                                       ("halls", HALL, ("seconds",)), ("kits", KIT, ("hard",)), ("breaks", BREAK, ("take", "bpm")),
                                       ("instruments", INSTRUMENT, ("take", "notes", "loud")),
-                                      ("synths", SYNTH, ("waves",))):
+                                      ("synths", SYNTH, ())):
             setattr(self, part, self.data.get(part, {}))
             for name, table in getattr(self, part).items():
                 _look(table, allowed, f"{part}: {name}", needed)
         for name in self.instruments.keys() & self.synths.keys():
             raise Mistake(f"synths: {name}: an instrument has this name too")
         for name, table in self.synths.items():
+            if ("waves" in table) == ("string" in table):
+                raise Mistake(f"synths: {name}: needs its \"waves\", or a \"string\"")
+            if "string" in table:
+                _look(table["string"], STRING, f"synths: {name}: string")
+                for word in OF_WAVES:
+                    if word in table:
+                        raise Mistake(f"synths: {name}: \"{word}\" is for a synth with \"waves\"")
             for word in ("vibrato", "bend", "wide"):
                 if table.get("mono") and word in table:
                     raise Mistake(f"synths: {name}: \"{word}\" is for a synth that isn't \"mono\"")
@@ -481,11 +491,12 @@ class Pack:
                 for number, (at, length, notes, strength, slides) in enumerate(score(voice["notes"], sound["bars"], sound["file"], steps)):
                     for player in voice["with"]:
                         loud = min(strength, 0.4) if player.get("softly") else strength
-                        for note in notes:
+                        for place, note in enumerate(notes):
                             up = note + player.get("up", 0)
                             takes = [] if player["play"] in self.synths else [self.chosen(player["play"], up, loud, number + who, who) for who in range(player.get("players", 1))]
-                            swung = late(sound, at) * step
-                            yield at * step + swung, length * step + late(sound, at + length) * step - swung, up, strength, player, takes, slides
+                            swung, strummed = late(sound, at) * step, place * player.get("strum", 0.0)
+                            yield (at * step + swung + strummed, length * step + late(sound, at + length) * step - swung - strummed, up, strength, player,
+                                   takes, slides)
 
     def takes(self, sound):
         """The recordings a sound is made from, each once, in the order they are used."""

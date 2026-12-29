@@ -260,8 +260,12 @@ class Renderer:
             sound = audio.grained(sound, *table["grains"])
         if table.get("reverse"):
             sound = sound[::-1]
+        if "scratch" in table:
+            sound = audio.scratched(sound, table["scratch"])
         if "glide" in table:
             sound = audio.glide(sound, audio.curve(table["glide"], len(sound) * 4))
+        if "wow" in table:
+            sound = audio.wavering(sound, *table["wow"], random)
         if "cut" in table:
             sound = audio.cut(sound, *table["cut"])
         if "bands" in table:

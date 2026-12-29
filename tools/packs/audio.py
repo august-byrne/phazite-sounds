@@ -10,7 +10,7 @@ from fractions import Fraction
 
 import numpy as np
 import soundfile
-from scipy import ndimage, signal
+from scipy import interpolate, ndimage, signal
 
 RATE = 44100
 VOWELS = {"i": (270, 2290, 3010), "e": (530, 1840, 2480), "a": (730, 1090, 2440), "o": (570, 840, 2410), "u": (300, 870, 2240)}  # Where a voice rings in each, in hertz (Peterson and Barney, 1952)
@@ -67,6 +67,26 @@ def glide(sound, semitones):
     places = np.concatenate([[0.0], np.cumsum(2.0 ** (semitones / 12.0))[:-1]])
     places = places[places < len(sound) - 1]
     return np.stack([ndimage.map_coordinates(sound[:, c], [places], order=3) for c in (0, 1)], axis=1)
+
+
+def wavering(sound, cents, speed, random):
+    """The sound from a tape or a record that doesn't run evenly: its pitch wanders by about so many `cents`, back and forth
+    `speed` times a second, never twice in the same way."""
+    time = np.arange(2 * len(sound)) / RATE
+    waves = [(size, speed * times * random.uniform(0.9, 1.1), random.uniform(0, 2 * np.pi)) for size, times in ((0.6, 1.0), (0.3, 1.7), (0.35, 0.43))]
+    return glide(sound, cents / 100.0 * sum(size * np.sin(2 * np.pi * often * time + turn) for size, often, turn in waves))
+
+
+def scratched(sound, places):
+    """The sound as a record that a hand moves: `places` holds [[seconds, where in the sound], ...], in seconds too. The hand
+    goes smoothly from one to the next and stops where it turns round, and a slower record is lower and quieter."""
+    times, where = (np.array(values, dtype=float) for values in zip(*places))
+    fine = np.arange(4 * samples(times[-1])) / (4 * RATE)  # Four times the rate, as a fast hand makes a high sound
+    path = interpolate.PchipInterpolator(times, where)
+    at, speed = path(fine) * 2 * RATE, np.abs(path.derivative()(fine))
+    source = resample(sound, Fraction(1, 2))
+    read = [ndimage.map_coordinates(source[:, c], [at], order=3, mode="constant") * np.minimum(speed, 1.0) for c in (0, 1)]
+    return resample(np.stack(read, axis=1), 4)
 
 
 def stretch(sound, seconds, random, window=0.35):

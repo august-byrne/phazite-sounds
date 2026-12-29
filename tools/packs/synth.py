@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: CC0-1.0
-"""The synthesiser that plays the "synths" of a pack's recipes.json: waves, a filter that opens and closes, and envelopes.
+"""The synthesiser that plays the "synths" of a pack's recipes.json: waves or a plucked string, a filter that opens and closes,
+and envelopes.
 
 A synth is a table of numbers (README.md, "Synths"). Its waves are made at twice the rate, with their corners rounded, so
 that high notes stay clean, and are then filtered; what is random in a note (where its waves start, how they drift) comes
@@ -17,6 +18,7 @@ from audio import RATE, gain, samples
 
 FINE = 2 * RATE  # The rate at which waves are made
 STEPS = 6  # Filters an octave, for one that moves (audio.sweep)
+BLOCK = 512  # How many samples of a string are worked out at once
 IN_STEP = {"saw": 0.0, "pulse": 0.0, "triangle": 0.25, "sine": 0.5}  # Where each wave starts for its lowest harmonic to add to the others'
 
 
@@ -88,12 +90,54 @@ def waves(synth, pitch, time, random):
     return result
 
 
+def plucked(string, pitch, strength, random):
+    """A string plucked once, as a guitar's pickup or its bridge hears it, on a `pitch` for every sample.
+
+    It is worked out partial by partial. How strong each is depends on where the string is plucked ("pluck") and where the
+    pickup stands ("pickup"), both as a share of its length: a partial that stands still there isn't heard. A "pick" of so
+    many hertz has no edge above them, and a harder one, or a harder stroke, sounds brighter. A stiff string's partials
+    are a little sharp ("stiff"). Each dies away on its own: "rings" holds how many seconds a C4 lasts, and which partial
+    lasts half as long; a lower string lasts longer. The string swings up and down and from side to side, at almost the
+    same pitch, and the two don't die away together, so that a note first falls fast and then sings on."""
+    note, length = float(pitch[-1]) + random.normal(0, 0.015), len(pitch)
+    moves = np.ptp(pitch) > 1e-9
+    if moves:
+        length = int(length * 2.0 ** (max(0.0, (pitch - pitch[-1]).max()) / 12.0)) + 4
+    hertz, stiff = 440.0 * 2.0 ** ((note - 69) / 12), string.get("stiff", 0.0001)
+    number = np.arange(1, int(0.45 * RATE / hertz) + 1)
+    high = hertz * number * np.sqrt((1 + stiff * number**2) / (1 + stiff))
+    number, high = number[high < 0.45 * RATE], high[high < 0.45 * RATE]
+
+    def heard(share):  # Never nothing at all, as a finger, a pick and a magnet each have a width
+        swing = np.sin(np.pi * number * share)
+        return np.copysign(np.sqrt(swing**2 + 0.003), swing)
+
+    size = heard(string.get("pluck", 0.13) * random.uniform(0.92, 1.08)) / number
+    if "pickup" in string:
+        size = size * heard(string["pickup"])
+    edge = string.get("pick", 5000.0) * 2.0 ** (1.6 * (strength - 0.7))
+    size = size / np.sqrt(1 + (high / edge) ** 4) * gain(random.normal(0, 1.0, len(number)))
+    lasts, half = string.get("rings", [5.0, 6.0])
+    fades = 6.91 / (lasts * np.sqrt(261.6 / hertz)) * (1 + (number / half) ** 1.7)
+    beside = 2.0 ** (random.uniform(0.3, 0.9) / 1200)
+    size = np.concatenate([0.8 * size, 0.45 * size])
+    turns = (2j * np.pi * np.concatenate([high, high * beside]) - np.concatenate([fades / 0.7, fades / 1.5])) / RATE
+    starts = np.exp(np.outer(np.arange(-(-length // BLOCK)) * BLOCK, turns)) * size
+    result = (starts @ np.exp(np.outer(turns, np.arange(BLOCK)))).imag.ravel()[:length]
+    if "scrape" in string:  # The pick's own noise, as it leaves the string
+        burst = random.standard_normal(min(length, samples(0.03)))
+        burst = np.diff(burst, prepend=0.0) * np.exp(-np.arange(len(burst)) / RATE * 350.0)
+        result[: len(burst)] += burst / 1.6 * np.abs(result[: samples(0.05)]).max() * gain(string["scrape"])
+    result = np.repeat(result[:, None], 2, axis=1)
+    return audio.glide(result, pitch - pitch[-1]) if moves else result
+
+
 def play(synth, note, seconds, strength, random, before=None, turn=None):
     """A MIDI note held for `seconds`, as loud as the synth makes it; `before` is the note it slides from, and `turn` says
     how many octaves the filter's knob is turned up so many seconds after the note starts."""
     shape = synth.get("adsr", [0.003, 0.2, 1.0, 0.1])
-    length = samples(seconds + shape[3])
-    time = np.arange(2 * length) / FINE
+    length, times = samples(seconds + shape[3]), 1 if "string" in synth else 2
+    time = np.arange(times * length) / (times * RATE)
     pitch = np.full(len(time), float(note))
     if before is not None and synth.get("slide"):
         pitch += (before - note) * np.exp(-4.6 * time / synth["slide"])
@@ -103,7 +147,11 @@ def play(synth, note, seconds, strength, random, before=None, turn=None):
     if "vibrato" in synth:
         cents, speed, after = synth["vibrato"]
         pitch += cents / 100 * np.clip((time - after) / 0.4, 0, 1) * np.sin(2 * np.pi * speed * (time - after))
-    result = audio.resample(waves(synth, pitch, time, random), 2)[:length]
+    if "string" in synth:
+        result = plucked(synth["string"], pitch, strength, random)
+        result = np.pad(result, ((0, length - len(result)), (0, 0)))
+    else:
+        result = audio.resample(waves(synth, pitch, time, random), 2)[:length]
     result = filtered(result, synth, note, seconds, strength, turn) * envelope(shape, seconds, length)[:, None]
     return audio.faded(result, fall=min(0.01, 0.5 * shape[3]))
 
