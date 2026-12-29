@@ -136,7 +136,9 @@
   "violins trembling": {"take": "strings:Violin Section/Trem/VlnEns_Trem_{note}_v{layer}.wav", "notes": "G2 A2 B2 D3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "cut": [140, null]},
   "voice": {"take": "voice {note}", "notes": "C3 C4 F#4 G#4", "loud": 1, "cut": [110, null], "bands": [[3500, 3, "high"]]},
   "tuba": {"take": "brass:Tuba/sus/Tuba3_sus_{note}_v{layer}_rr1_Mid.wav", "notes": "A#0 D#1 F1 A#1 D2 F2 A#2", "octave": 1, "loud": 3, "soft": 1, "side": "left", "cut": [30, null]},
-  "horns": {"take": "brass:F Horn/sus/MOHorn_sus_{note}_v{layer}_1.wav", "notes": "A0:1 C1:3 D#1:3 G1:3 A#1:3 D2:4 F2:3 A2:3 C3:4 D4:1 F4:1", "octave": 1, "loud": 3, "soft": 1, "cut": [70, null]}
+  "horns": {"take": "brass:F Horn/sus/MOHorn_sus_{note}_v{layer}_1.wav", "notes": "A0:1 C1:3 D#1:3 G1:3 A#1:3 D2:4 F2:3 A2:3 C3:4 D4:1 F4:1", "octave": 1, "loud": 3, "soft": 1, "cut": [70, null]},
+  "violins late": {"take": "strings:Violin Section/susVib/VlnEns_susVib_{note}_v{layer}.wav", "notes": "G2 A2 B2 D3 F#3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "cut": [140, null], "early": 0.15},
+  "cellos late": {"take": "strings:Cello Section/susvib/susvib_{note}_v{layer}_1.wav", "notes": "C1 E1 G1 B1 D2 F2 A2 C3 E3 G3 B3 D4 F4", "octave": 1, "loud": 3, "soft": 1, "cut": [60, null], "early": 0.15}
  },
  "synths": {
   "clean guitar": {"string": {"pluck": 0.14, "pickup": 0.16, "pick": 6500, "rings": [6, 8], "stiff": 0.0001, "scrape": -24}, "bend": [0.1, 0.08], "adsr": [0.0005, 0.1, 1.0, 0.07], "filter": [4200, 1.1, 0]},
@@ -456,12 +458,12 @@
    {"take": "lighter", "length": 0.42, "fall": 0.2, "cut": [500, null], "bands": [[3500, 4, "high"]], "level": 0}]},
   {"file": "Drums/Percussion/Perc Trap Lock", "about": "a lock that isn't sure whether to open", "loudness": -18, "seconds": 0.28, "fade": 0.1, "drive": 7, "squash": 3, "layers": [
    {"take": "lock", "pitch": 2, "length": 0.24, "fall": 0.08, "cut": [250, null], "bands": [[3500, 6, "high"]], "level": 0}]},
-  {"file": "Drums/Percussion/Perc Trap Scissors", "about": "a haircut on the off-beat", "loudness": -20, "seconds": 0.42, "fade": 0.08, "drive": 5, "squash": 3, "layers": [
-   {"take": "scissors", "length": 0.42, "fall": 0.06, "cut": [900, null], "level": 0}]},
+  {"file": "Drums/Percussion/Perc Trap Scissors", "about": "a haircut on the off-beat", "loudness": -20, "seconds": 0.16, "fade": 0.05, "drive": 5, "squash": 3, "layers": [
+   {"take": "scissors", "start": 0.337, "length": 0.15, "rise": 0.002, "fall": 0.06, "cut": [900, null], "level": 0}]},
   {"file": "Drums/Percussion/Perc Trap Shutter", "about": "somebody has taken a picture", "loudness": -19, "seconds": 0.22, "fade": 0.08, "drive": 7, "squash": 3, "layers": [
    {"take": "shutter", "length": 0.2, "fall": 0.08, "cut": [250, null], "bands": [[3000, 9, "high"]], "level": 0}]},
   {"file": "Drums/Percussion/Perc Trap Spray", "about": "a can that wants to be shaken", "loudness": -20, "seconds": 0.18, "fade": 0.07, "drive": 5, "squash": 3, "layers": [
-   {"take": "spray can", "start": 0.695, "length": 0.16, "fall": 0.06, "cut": [1200, null], "level": 0}]},
+   {"take": "spray can", "start": 0.711, "length": 0.16, "rise": 0.002, "fall": 0.06, "cut": [1200, null], "level": 0}]},
   {"file": "Drums/Percussion/Perc Trap Squeak", "about": "the bed, the door or your chair: nobody will tell", "loudness": -19, "seconds": 0.23, "fade": 0.05, "drive": 6, "squash": 3, "layers": [
    {"take": "squeak", "start": 0.49, "length": 0.22, "fall": 0.05, "cut": [900, 9000], "bands": [[2200, 4, 1.0]], "level": 0}]},
   {"file": "Drums/Percussion/Perc Trap Zap", "about": "a spark between two notes", "loudness": -18, "seconds": 0.1, "fade": 0.04, "drive": 5, "layers": [
@@ -478,12 +480,12 @@
    {"take": "metals:Shaker, Small/Mid_ShakerHighFaster_Down_rr1.wav", "length": 0.1, "fall": 0.05, "cut": [2000, null], "width": 0.4, "level": 0}]},
   {"file": "Drums/Percussion/Snap Trap Dark", "about": "a snap in a long coat", "loudness": -17, "seconds": 0.4, "fade": 0.18, "drive": 8, "squash": 3, "hall": "studio", "wet": -11, "layers": [
    {"take": "snap wet", "pitch": -4, "length": 0.2, "fall": 0.1, "cut": [260, 5000], "level": 0}]},
-  {"file": "Drums/Percussion/Snap Trap Dry", "about": "one finger that knows what it wants", "loudness": -17, "seconds": 0.13, "fade": 0.055, "drive": 9, "squash": 4, "layers": [
-   {"take": "snap two", "pitch": 2, "length": 0.1, "fall": 0.05, "cut": [600, null], "bands": [[3500, 4, "high"]], "level": 0}]},
+  {"file": "Drums/Percussion/Snap Trap Dry", "about": "one finger that knows what it wants", "loudness": -17, "seconds": 0.05, "fade": 0.02, "drive": 9, "squash": 4, "layers": [
+   {"take": "snap two", "pitch": 2, "length": 0.043, "fall": 0.02, "cut": [600, null], "bands": [[3500, 4, "high"]], "level": 0}]},
   {"file": "Drums/Percussion/Snap Trap Wide", "about": "fingers from ear to ear", "loudness": -17, "seconds": 0.7, "fade": 0.35, "drive": 6, "layers": [
    {"takes": ["snap one", "snap two", "snap three", "snap four"], "loose": 0.008, "wide": 1.0, "length": 0.14, "fall": 0.07, "cut": [500, null], "bands": [[3500, 3, "high"]], "hall": "plate", "wet": -10, "level": 0}]},
   {"file": "Drums/Percussion/Tambourine Trap Short", "about": "one jingle and a hand on it", "loudness": -19, "seconds": 0.18, "fade": 0.08, "drive": 3, "layers": [
-   {"take": "tambourine hit", "pitch": 1, "length": 0.16, "fall": 0.08, "cut": [1200, null], "width": 0.4, "level": 0}]},
+   {"take": "tambourine hit", "start": 0.189, "pitch": 1, "length": 0.16, "rise": 0.002, "fall": 0.08, "cut": [1200, null], "width": 0.4, "level": 0}]},
   {"file": "Drums/Percussion/Tom Trap High", "about": "a round, short note from a drum machine's top shelf", "seconds": 0.32, "fade": 0.13, "drive": 6, "layers": [
    {"thump": [300, 196], "bend": 0.03, "seconds": 0.34, "level": 0},
    {"noise": 1, "seconds": 0.03, "cut": [800, 6000], "level": -19}]},
@@ -679,8 +681,8 @@
    {"play": "dark bell", "notes": "C5 Eb5 G5", "seconds": 0.6, "strum": 0.12, "hall": "cave", "wet": 6, "level": 0},
    {"play": "ice bell", "notes": "C6 G6", "seconds": 0.5, "strum": 0.2, "hall": "cave", "wet": 6, "level": -8}]},
   {"file": "FX/Reverse Trap Strings Cm", "about": "a string section that breathes in", "seconds": 3.42857, "fade": 1.2, "backwards": true, "drive": 3, "squash": 3, "layers": [
-   {"play": "violins", "notes": "C5 Eb5 G5", "seconds": 0.5, "release": 0.3, "hall": "cave", "wet": 8, "level": 0},
-   {"play": "cellos", "notes": "C3 G3", "seconds": 0.5, "release": 0.3, "hall": "cave", "wet": 8, "level": -3}]},
+   {"play": "violins late", "notes": "C5 Eb5 G5", "seconds": 0.4, "release": 0.3, "hall": "cave", "wet": 8, "level": 0},
+   {"play": "cellos late", "notes": "C3 G3", "seconds": 0.4, "release": 0.3, "hall": "cave", "wet": 8, "level": -3}]},
   {"file": "FX/Rewind Trap Short", "about": "back to the beginning, quickly", "seconds": 0.56, "fade": 0.04, "drive": 7, "squash": 4, "layers": [
    {"take": "Chords/Chord Trap Strings Cm", "scratch": [[0, 1.9], [0.12, 1.7], [0.5, 0.0]], "cut": [180, null], "level": 0},
    {"take": "Bass/808 Trap Dirty C2", "scratch": [[0, 1.2], [0.12, 1.0], [0.5, 0.0]], "level": -3},
@@ -696,7 +698,7 @@
   {"file": "FX/Riser Trap Noise 1 Bar 140 BPM", "about": "a bar of noise with its shoulders going up", "seconds": 1.71429, "fade": 0.012, "layers": [
    {"noise": 0, "seconds": 1.8, "cut": [200, null], "open": [[0, 320], [1.71429, 15000]], "sharp": 2.4, "shape": [[0, -22], [1.71429, 0]], "chorus": [0.6, 6], "hall": "studio", "wet": -12, "level": 0}]},
   {"file": "FX/Riser Trap Pitch 2 Bars 140 BPM", "about": "a chord that is pulled up by its collar", "seconds": 3.42857, "fade": 0.012, "drive": 3, "cut": [50, null], "hall": "plate", "wet": -13, "layers": [
-   {"play": "rage lead", "notes": "C3 G3 C4", "seconds": 3.6, "glide": [[0, 0], [1.7, 3], [3.4286, 12]], "open": [[0, 260], [1.7, 1500], [3.4286, 12000]], "sharp": 1.4, "shape": [[0, -18], [3.4286, 0]], "pulse": [4.66667, 6], "level": 0},
+   {"play": "rage lead", "notes": "C3 G3 C4", "seconds": 4.8, "glide": [[0, 0], [1.7, 3], [3.4286, 12]], "open": [[0, 260], [1.7, 1500], [3.4286, 12000]], "sharp": 1.4, "shape": [[0, -40], [0.35, -17], [3.4286, 0]], "pulse": [4.66667, 6], "level": 0},
    {"noise": 0, "seconds": 3.5, "cut": [500, null], "open": [[0, 700], [3.4286, 14000]], "shape": [[0, -30], [3.4286, 0]], "level": -8}]},
   {"file": "FX/Riser Trap Strings Cm 2 Bars 140 BPM", "about": "the whole string section has seen it, and you haven't", "seconds": 3.42857, "fade": 0.03, "drive": 4, "squash": 3, "hall": "hall", "wet": -11, "cut": [90, null], "layers": [
    {"play": "violins trembling", "notes": "C5 Eb5 G5", "seconds": 3.6, "shape": [[0, -26], [2.2, -9], [3.4286, 0]], "level": 0},
@@ -723,7 +725,8 @@
    {"play": "dark pad", "notes": "C3 G3 C4 Eb4", "seconds": 26, "open": [[0, 420], [7, 1300], [13, 480], [19, 1500], [26, 420]], "sharp": 1.1, "hall": "cave", "wet": -7, "level": 0},
    {"play": "dark strings", "notes": "G4 C5", "seconds": 26, "chorus": [0.15, 5], "hall": "cave", "wet": -3, "level": -14}]},
   {"file": "Textures/Trap Low Tape C", "about": "a low note on a tape that was used for something else before", "loop": 19, "cross": 5, "drive": 4, "layers": [
-   {"tones": "C2", "partials": [[1, 0], [2, -3], [3, -7], [4, -10], [6, -18]], "beat": 0.07, "seconds": 25, "wow": [20, 0.3]},
+   {"tones": "C2", "partials": [[1, 0], [2, -3], [3, -7], [4, -10], [6, -18]], "seconds": 25, "wow": [20, 0.3]},
+   {"tones": "C2", "partials": [[1, 0], [2, -3], [3, -7]], "seconds": 26, "pitch": 0.03, "level": -9},
    {"noise": 1, "seconds": 25, "cut": [250, 9000], "width": 0.9, "shape": [[0, 0], [7, -2], [14, 0.5], [25, -1]], "level": -26},
    {"noise": 2.5, "seconds": 25, "cut": [60, 600], "width": 0.8, "level": -24}]},
   {"file": "Textures/Trap Night Train", "about": "cars, and a train that calls from very far away", "loop": 20.5, "cross": 5, "layers": [

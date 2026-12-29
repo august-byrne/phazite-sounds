@@ -413,7 +413,7 @@
   {"file": "Drums/Percussion/Snap House Group", "about": "a street corner that snaps along", "loudness": -17, "seconds": 0.7, "fade": 0.35, "drive": 2, "layers": [
    {"takes": ["snap one", "snap two", "snap three"], "loose": 0.008, "wide": 0.9, "length": 0.14, "fall": 0.07, "cut": [400, null], "hall": "club", "wet": -8, "level": 0}]},
   {"file": "Drums/Percussion/Tambourine House Flat", "about": "struck on the palm", "loudness": -18, "seconds": 0.3, "fade": 0.13, "drive": 2, "layers": [
-   {"take": "tambourine flat", "length": 0.24, "fall": 0.12, "cut": [900, null], "bands": [[8000, 2, "high"]], "width": 0.4, "hall": "room", "wet": -16, "level": 0}]},
+   {"take": "tambourine flat", "start": 0.189, "length": 0.24, "rise": 0.002, "fall": 0.12, "cut": [900, null], "bands": [[8000, 2, "high"]], "width": 0.4, "hall": "room", "wet": -16, "level": 0}]},
   {"file": "Drums/Percussion/Tambourine House Shake", "about": "shaken once, for the sixteenths", "loudness": -20, "seconds": 0.17, "fade": 0.06, "layers": [
    {"take": "metals:Tambourine 1/Tamb1_Shake_rr1_Mid.wav", "length": 0.16, "fall": 0.07, "cut": [1500, null], "width": 0.4, "level": 0}]},
   {"file": "Drums/Percussion/Tom House Disco High", "about": "an electronic tom that falls down the stairs", "seconds": 0.44, "fade": 0.18, "drive": 6, "hall": "plate", "wet": -16, "layers": [
