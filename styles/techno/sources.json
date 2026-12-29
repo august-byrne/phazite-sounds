@@ -1,0 +1,3280 @@
+{
+ "about": "Where each of these sounds came from. All of them are CC0 1.0: in the public domain, free to use in any way, in any song, without credit. Made by tools/packs/render.py in https://github.com/august-byrne/phazite-sounds from recipes.json; see README.txt.",
+ "pack": "Phazite Techno",
+ "version": 1,
+ "date": "2026-12-29",
+ "sounds": [
+  {
+   "file": "Drums/Kicks/Kick Techno Click.flac",
+   "licence": "CC0-1.0",
+   "about": "a small, low knock with a click on top, for sparse beats",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Kicks/Kick Techno Deep.flac",
+   "licence": "CC0-1.0",
+   "about": "a soft front and a long, low F",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Kicks/Kick Techno Detroit.flac",
+   "licence": "CC0-1.0",
+   "about": "an old drum machine's kick, played too loud",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Kicks/Kick Techno Distorted.flac",
+   "licence": "CC0-1.0",
+   "about": "a low A driven until it is nearly square",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7024054e68261d2cca0ee58fdf9d6f23b54370792d04aa2c1ccf41acc090bd2b"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Kicks/Kick Techno Dub.flac",
+   "licence": "CC0-1.0",
+   "about": "a round, muffled kick, heard from the next room",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Kicks/Kick Techno Hard.flac",
+   "licence": "CC0-1.0",
+   "about": "a clipped kick with a hollow knock, for 145 BPM and up",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Kicks/Kick Techno Industrial.flac",
+   "licence": "CC0-1.0",
+   "about": "a kick and a factory press that come down together",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "bmb0.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "suzenako",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/388553.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 388553 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "fb203afdf317baec3978565e45f3fdfbffef423a36564bdacb915168a51f5c18"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrakeDrum2_Hammer3_v3_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Brake%20Drum/BrakeDrum2_Hammer3_v3_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3a14ce55e4b27cfaa809e41bdcaf8f588c606cbf8eaebb642d61332cd576ed12"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Kicks/Kick Techno Long.flac",
+   "licence": "CC0-1.0",
+   "about": "a tone that hums on after the hit",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Kicks/Kick Techno Punch.flac",
+   "licence": "CC0-1.0",
+   "about": "a round, hard kick that fits most tracks",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Kicks/Kick Techno Rumble.flac",
+   "licence": "CC0-1.0",
+   "about": "a kick and the dark rumble that rolls out from under it",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Kicks/Kick Techno Tight.flac",
+   "licence": "CC0-1.0",
+   "about": "a dry tap that leaves room for a rolling bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Kicks/Kick Techno Top.flac",
+   "licence": "CC0-1.0",
+   "about": "only the front of a kick, to lay over another one",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7024054e68261d2cca0ee58fdf9d6f23b54370792d04aa2c1ccf41acc090bd2b"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Kicks/Kick Techno Warehouse.flac",
+   "licence": "CC0-1.0",
+   "about": "a big kick in an empty hall",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7024054e68261d2cca0ee58fdf9d6f23b54370792d04aa2c1ccf41acc090bd2b"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Snares/Snare Techno Crack.flac",
+   "licence": "CC0-1.0",
+   "about": "a real snare, squeezed until its room cracks",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Snares/Snare Techno Ghost.flac",
+   "licence": "CC0-1.0",
+   "about": "a quiet touch between the beats",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare4_HitSN_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_HitSN_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ef3d567a517ce2ccca8a933eac0cba1aca6bfc1129f17773d13da5fce769eff2"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Snares/Snare Techno Industrial.flac",
+   "licence": "CC0-1.0",
+   "about": "a snare with a sheet of steel in it",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ea0adea05227c09002fb7305613cb2877003dc3ba3467d3b2d60c20f5664d59a"
+    },
+    {
+     "title": "VSCO 2 Community Edition: metal_hit10",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Miscellania%20Raw/Misc%201/metal_hit10.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cae0324916126b27314c9a2e7f598d3e094c97b1b37d3e5b62f1680aecfaf8c2"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Snares/Snare Techno Machine.flac",
+   "licence": "CC0-1.0",
+   "about": "two falling tones and a burst of hiss: a drum machine's snare",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Snares/Snare Techno Rattle.flac",
+   "licence": "CC0-1.0",
+   "about": "mostly wires, for rolls that climb",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare4_HitSN_v5_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_HitSN_v5_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "866666951d39c38052d73e9d8cff693a75c1e6498770a15cfbd391699c1dfc59"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Snares/Snare Techno Warehouse.flac",
+   "licence": "CC0-1.0",
+   "about": "a snare at the far end of an empty hall",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v7_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v7_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e63d9ebb2d1f85456d7554448b52330031051bc45db36f5fe08ef5f5149421e6"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Claps/Clap Techno Classic.flac",
+   "licence": "CC0-1.0",
+   "about": "a drum machine's clap: three quick bursts and a short tail",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Claps/Clap Techno Dry.flac",
+   "licence": "CC0-1.0",
+   "about": "one tight clap without a room",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr4",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3415613351d0af8de674ebc3e8200784c2ffc691da60698cb81ba03704ad748a"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Claps/Clap Techno Dub.flac",
+   "licence": "CC0-1.0",
+   "about": "a clap that wanders off in echoes, each darker than the last",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Claps/Clap Techno Hard.flac",
+   "licence": "CC0-1.0",
+   "about": "a clap pushed until it bites",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr2",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5ae64e838b76d0658cc541f07c3c7dcfd4b08815a915f32843a8279bf2c33b9a"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Claps/Clap Techno Layered.flac",
+   "licence": "CC0-1.0",
+   "about": "a machine's clap with real hands over it",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4c9f3fe4a34733b9be6ed9ce5e5aad48b19c1029ae9c6dd1b96294a847539e3f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr3",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e8c13dc41f31b479f8e3ec49e9dfc49c17d299cce36eedb657fe170f0e6fcb44"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr6",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr6.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b48d77c53e31f251b4304cf68daec2a85260becd1a93b81010b93adb7cdcfb46"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Claps/Clap Techno Warehouse.flac",
+   "licence": "CC0-1.0",
+   "about": "one clap in an empty hall",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Claps/Clap Techno Wide.flac",
+   "licence": "CC0-1.0",
+   "about": "hands on every side of a bright plate",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4c9f3fe4a34733b9be6ed9ce5e5aad48b19c1029ae9c6dd1b96294a847539e3f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr2",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5ae64e838b76d0658cc541f07c3c7dcfd4b08815a915f32843a8279bf2c33b9a"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr5",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr5.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7117311949d6640fb0d016bfe780fe3351924c49f48e876433893f4287f692ba"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr6",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr6.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b48d77c53e31f251b4304cf68daec2a85260becd1a93b81010b93adb7cdcfb46"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Hats/Hat Techno Closed.flac",
+   "licence": "CC0-1.0",
+   "about": "a crisp closed hat: pulses and hiss",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Hats/Hat Techno Dusty.flac",
+   "licence": "CC0-1.0",
+   "about": "a dark little hat, all noise",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Hats/Hat Techno Grit.flac",
+   "licence": "CC0-1.0",
+   "about": "a real hat driven until it spits",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitC_v4_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v4_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "98325d2327a7165b12840951de3fd2297e59fcdd0a6a58176a5cb4a3ed1f2958"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Hats/Hat Techno Half Open.flac",
+   "licence": "CC0-1.0",
+   "about": "a hat that is not quite closed",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Hats/Hat Techno Hard.flac",
+   "licence": "CC0-1.0",
+   "about": "a loud, short open hat for the offbeat, clipped",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Hats/Hat Techno Open.flac",
+   "licence": "CC0-1.0",
+   "about": "the open hat between the kicks",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Hats/Hat Techno Open Long.flac",
+   "licence": "CC0-1.0",
+   "about": "an open hat that takes a whole beat to die away",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitO_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitO_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f71f21883f6fe5466d15610ef0e9241ba3851c821858a958f8a6a75bff774760"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Hats/Hat Techno Pedal.flac",
+   "licence": "CC0-1.0",
+   "about": "two cymbals that close on each other",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: HiHat_Close_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_Close_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4e4dbb4ddbeea653f95c2c229685fd5966ed9492fb8489d89d19dbd864f1a6b4"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Hats/Hat Techno Sizzle.flac",
+   "licence": "CC0-1.0",
+   "about": "a thin, high hiss with a slow front",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Hats/Hat Techno Stick.flac",
+   "licence": "CC0-1.0",
+   "about": "a real closed hat, dry and played with a stick",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitC_v3_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v3_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b65ca06ea4f8b5209fc8d98912094be1212911f21e01bd949cc9960db049d37c"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Hats/Hat Techno Tight.flac",
+   "licence": "CC0-1.0",
+   "about": "a tick of a hat, for sixteenths that don't stop",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Cymbals/Crash Techno Bright.flac",
+   "licence": "CC0-1.0",
+   "about": "a crash with a long hiss, for the first beat after a break",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_fff1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_fff1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "993ceb041adaad19c88042e9d6e66707c30eda6e44a5a263d68bb4a3cdb2ca02"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Cymbals/Crash Techno Dark.flac",
+   "licence": "CC0-1.0",
+   "about": "a low crash that a warehouse swallows",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb2_hit_fff1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%202/susCymb2_hit_fff1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "715edddcffc1e5aa7395c9ebe91b6396aa7665fa854b26d37e20953f046ac6f1"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Cymbals/Ride Techno Cup.flac",
+   "licence": "CC0-1.0",
+   "about": "the bell of a real ride, dry",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_bell_fff1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_bell_fff1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "6be90461233ba1900c1c02118cc0d00b50d0d534596ec0ae2fe5bc1e0ce0e715"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Cymbals/Ride Techno Dirty.flac",
+   "licence": "CC0-1.0",
+   "about": "a ride pushed into the red: one long wash when it plays eighths",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb2_hit_stick_mf1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%202/susCymb2_hit_stick_mf1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "665e7cad4a0deb1931a0f26589ea8af177527a47b65926586fd0b819f3c6362b"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Cymbals/Ride Techno Machine.flac",
+   "licence": "CC0-1.0",
+   "about": "a drum machine's ride: a clear ping over a steady hiss",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_stick_f1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_stick_f1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "bc03d2057fed2e56f0aa5f34d3fa42d859ba06150f6b9433409d3fce43342fcb"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Cymbals/Ride Techno Short.flac",
+   "licence": "CC0-1.0",
+   "about": "a ride cut short, for fast eighths",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_stick_mp1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_stick_mp1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "17294cefa7f50367d1d9ae885a5f63a52eab372b90aeb7c3a8b400942cc95b9f"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Clave Techno.flac",
+   "licence": "CC0-1.0",
+   "about": "a drum machine's clave: one hard, high tone",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Conga Techno High.flac",
+   "licence": "CC0-1.0",
+   "about": "a machine's conga with a real skin on top",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Quinto_HitN_v3_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Quinto_HitN_v3_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "07fe0922f97a57969a3cbb706126de2d09d23f42f6390a9a9adac027d7741c7e"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Conga Techno Low.flac",
+   "licence": "CC0-1.0",
+   "about": "the same, a fifth lower",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Tumba_HitN_v4_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Tumba_HitN_v4_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5504101dba1a22e133efb77147084e96565a7ff64535f94f2f3d8934f2b2895b"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Conga Techno Muted.flac",
+   "licence": "CC0-1.0",
+   "about": "a hand that stays on the skin",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Quinto_HitFM1_v2_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Quinto_HitFM1_v2_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "92f9d0ea6694eadedd1ee55495a794fba5a3fe9b228c7d7d5c787f3c03690051"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Cowbell Techno.flac",
+   "licence": "CC0-1.0",
+   "about": "two pulses that don't agree, short and hollow",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Anvil.flac",
+   "licence": "CC0-1.0",
+   "about": "a hammer on the horn of an anvil",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Anvil - Lokomo A 100 kg - Hammer on horn 1 time, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386102.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386102 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6f887a2f1b9a8b5d135e9b0c14a89f9606db49735a37a1942980077900cd6423"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Barrel.flac",
+   "licence": "CC0-1.0",
+   "about": "a steel drum, kicked",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Steel_Drum_Bangs.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "mickyman5000",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/340498.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 340498 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "b75deeaf65fa4b466fd5f7690d0f36e2a335545358436f0adf8bf9a66d435658"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Bleep.flac",
+   "licence": "CC0-1.0",
+   "about": "a test tone on a high A, a sixteenth long",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Blip.flac",
+   "licence": "CC0-1.0",
+   "about": "a drop of sound, high and short",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Burst.flac",
+   "licence": "CC0-1.0",
+   "about": "a blast of noise that an empty hall gives back",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Chain.flac",
+   "licence": "CC0-1.0",
+   "about": "a heavy chain that lands on concrete",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Metallic_Chain_Dropping_Onto_Wood.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "mickyman5000",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/340534.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 340534 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "7be5a14b435cc54838b9472d49ddf1ebdcc16f769b7b1085b879ea24609c5fad"
+    },
+    {
+     "title": "Wood_Metal_Chain_Smash_Hall.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "RutgerMuller",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/104003.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104003 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "133a4ac088db44a8409eb29211022ec4fe17c351c595627c043aa7478aa5d4e8"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Clank.flac",
+   "licence": "CC0-1.0",
+   "about": "a hammer on a steel bar, choked",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Anvil - Lokomo 125 kg - Hammer on 6mm steel 1 time, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386129.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386129 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1ec0e0fef9def8092f16f300b02ef2d7c77b0cd57efaf5bb093c975fa004f46a"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrakeDrum1_Hammer_v3_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Brake%20Drum/BrakeDrum1_Hammer_v3_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "a488e7cdca983fc53c4399fa0c492d582510dd48ee35e5336113b0041f8f55b1"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Click.flac",
+   "licence": "CC0-1.0",
+   "about": "next to nothing: a spark",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Knock.flac",
+   "licence": "CC0-1.0",
+   "about": "a knuckle on a thick door",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: wood_click_ff",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Ping.flac",
+   "licence": "CC0-1.0",
+   "about": "a struck tube on an A, and what a tunnel makes of it",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Pipe.flac",
+   "licence": "CC0-1.0",
+   "about": "a knuckle on a loose steel pipe",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "VSH-33-knuckle-thump-metal pipe-short-rattle.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "newagesoup",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/369135.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 369135 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "32e428332701c3c8af50bb16bd243fd94f32b38619cbb168354e7dd4b40a91a9"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Pop.flac",
+   "licence": "CC0-1.0",
+   "about": "a cork, or a bubble: down two octaves in a blink",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Press.flac",
+   "licence": "CC0-1.0",
+   "about": "a power hammer that lets its air go",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Power hammer - Billeter Klunz 50kg - Exhaust vent end, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386355.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386355 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "435c30e1b7b52e138aa74035d25d95b7cfb332d7a1f17bc69dcb5ab9f4b016c0"
+    },
+    {
+     "title": "Hose - Coupler remove, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386182.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386182 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "df89a4632b8b58ccf762f9ee06588de04c6b7fba866e45007e85cc4f9a9b276b"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Radiator.flac",
+   "licence": "CC0-1.0",
+   "about": "a tap on an old radiator, low and dull",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Metal Radiator Tapped.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "RutgerMuller",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/104370.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104370 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "47ac2eadfec8e0657f5059c25c2220e858a4f067c215671ea2e6e034b3b4c716"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Rivets.flac",
+   "licence": "CC0-1.0",
+   "about": "a quick burst of a riveting hammer",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Riveting hammer - Ingersoll Rand - Start 1b, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386332.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386332 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "f8085e1445653a395480bbc4680fa0c435f6af0348696ef1e24b4ab36353b5ba"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Sheet.flac",
+   "licence": "CC0-1.0",
+   "about": "a steel sheet hit with a bar",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Steel_Sheet_Hitting.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "mickyman5000",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/340494.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 340494 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "be613e169deb86bbd2b051ed7a235575491083258c0be89a6f4af43907354583"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Steam.flac",
+   "licence": "CC0-1.0",
+   "about": "a valve opens and shuts",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Hose - Coupler remove, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386182.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386182 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "df89a4632b8b58ccf762f9ee06588de04c6b7fba866e45007e85cc4f9a9b276b"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Tick.flac",
+   "licence": "CC0-1.0",
+   "about": "the smallest cymbal there could be",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Perc Techno Zap.flac",
+   "licence": "CC0-1.0",
+   "about": "an electric drum that falls through the floor",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Rim Techno Classic.flac",
+   "licence": "CC0-1.0",
+   "about": "a drum machine's rimshot: two short tones and a spark",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Rim Techno Dry.flac",
+   "licence": "CC0-1.0",
+   "about": "a real stick laid across a real drum",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare3M_Xstick_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_Xstick_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fad304d674fa84a73ec89235aa1b811c91edf155bed108315b68fbd69f652fce"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Rim Techno Dub.flac",
+   "licence": "CC0-1.0",
+   "about": "a rimshot that answers itself down a tunnel",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Shaker Techno Long.flac",
+   "licence": "CC0-1.0",
+   "about": "a slow swing forward",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerLowFaster_Down_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerLowFaster_Down_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4f8c887b138696c2dc47003d6b35a2be29da33e548afc4e43e07a4a60723ef65"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Shaker Techno Short.flac",
+   "licence": "CC0-1.0",
+   "about": "a flick of the wrist",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Up_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Up_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "45ae715ce4f64280c9d8fa7eacb4e7003127b93c59c08e95125b67b173cf98e0"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Tambourine Techno.flac",
+   "licence": "CC0-1.0",
+   "about": "a tambourine cut to a sixteenth",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Tamb1_Hit_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Tambourine%201/Tamb1_Hit_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "885ebf1d70f8e888f576682e4e4112b92b69649162f392c83b3379c91a09cf41"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Tom Techno Dull High.flac",
+   "licence": "CC0-1.0",
+   "about": "a real tom under a blanket, for rolling patterns",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: TomH_HitM_v3_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Mallet/TomH_HitM_v3_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f39c17ddb76504dcab90d0d14bbf2b722eda87eb533401a662a3ef454b76bea0"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Tom Techno Dull Low.flac",
+   "licence": "CC0-1.0",
+   "about": "the lowest of the three",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: TomL_HitM_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Mallet/TomL_HitM_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3da7679d836e8f019815dd3a290e3f7153cab4d0f8880dca0bc6679aa257592c"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Tom Techno Dull Mid.flac",
+   "licence": "CC0-1.0",
+   "about": "the one in the middle",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: TomH_HitM_v3_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Mallet/TomH_HitM_v3_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "835e8c61672c0ab87afab3c65de5c50f168fbebeac4013e2e919d4d7a1f4d360"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Tom Techno Floor.flac",
+   "licence": "CC0-1.0",
+   "about": "a machine's lowest tom, long enough to be a bass note on A",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Tom Techno High.flac",
+   "licence": "CC0-1.0",
+   "about": "a drum machine's tom, on E",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Tom Techno Low.flac",
+   "licence": "CC0-1.0",
+   "about": "a drum machine's tom, on a low E",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Tom Techno Mid.flac",
+   "licence": "CC0-1.0",
+   "about": "a drum machine's tom, on A",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Techno Acid A1.flac",
+   "licence": "CC0-1.0",
+   "about": "one note of an acid bass: a saw, and a filter that sings as it shuts",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Techno Acid Hard A1.flac",
+   "licence": "CC0-1.0",
+   "about": "the same with the filter wide open and too much drive",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Techno Deep A1.flac",
+   "licence": "CC0-1.0",
+   "about": "a round, plain low note for dub and slow tracks",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Techno Detroit A1.flac",
+   "licence": "CC0-1.0",
+   "about": "a warm bass synth with a quick front",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Techno Drone A1.flac",
+   "licence": "CC0-1.0",
+   "about": "a low engine that never quite settles",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Techno FM A1.flac",
+   "licence": "CC0-1.0",
+   "about": "a hard, hollow bass made of two sines that fight",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Techno Hard A1.flac",
+   "licence": "CC0-1.0",
+   "about": "a short, clipped bass for the offbeat",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Techno Machine A1.flac",
+   "licence": "CC0-1.0",
+   "about": "a motor with a loose bolt",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Techno Reese A1.flac",
+   "licence": "CC0-1.0",
+   "about": "two saws that drift against each other",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Techno Rolling A1.flac",
+   "licence": "CC0-1.0",
+   "about": "a sixteenth long, to fill the gaps between the kicks",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Techno Rumble F1.flac",
+   "licence": "CC0-1.0",
+   "about": "a kick's echo in a dark hall and nothing else: lay it under a kick, and let the kick push it away",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Bass/Bass Techno Warehouse A1.flac",
+   "licence": "CC0-1.0",
+   "about": "a narrow pulse with a bite",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Chord Techno Keys Am.flac",
+   "licence": "CC0-1.0",
+   "about": "soft pulses, a minor ninth",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Chord Techno Pad Am.flac",
+   "licence": "CC0-1.0",
+   "about": "a wide, slow pad",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Chord Techno Strings Am.flac",
+   "licence": "CC0-1.0",
+   "about": "string machine, minor seventh, the hope in the machine",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Stab Techno Bell Am.flac",
+   "licence": "CC0-1.0",
+   "about": "struck steel, tuned",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Stab Techno Detroit Am.flac",
+   "licence": "CC0-1.0",
+   "about": "a minor ninth from one finger",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Stab Techno Dub Am.flac",
+   "licence": "CC0-1.0",
+   "about": "a dark minor seventh, ready for your own echo",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Stab Techno Dub Echo Am.flac",
+   "licence": "CC0-1.0",
+   "about": "the same stab, and the echoes that follow it down a tunnel",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Stab Techno Hard Am.flac",
+   "licence": "CC0-1.0",
+   "about": "a stack of saws, clipped",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Stab Techno Organ Am.flac",
+   "licence": "CC0-1.0",
+   "about": "a dry organ, one short push",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Stab Techno Rave Am.flac",
+   "licence": "CC0-1.0",
+   "about": "the big, wobbling stab of a warehouse in 1991",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Stab Techno Warehouse Am.flac",
+   "licence": "CC0-1.0",
+   "about": "one short chord, and the empty hall that answers it",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Downlifter Techno Drop.flac",
+   "licence": "CC0-1.0",
+   "about": "a low tone that falls out of hearing",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Downlifter Techno Long.flac",
+   "licence": "CC0-1.0",
+   "about": "hiss and a chord that sink together",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Impact Techno Deep.flac",
+   "licence": "CC0-1.0",
+   "about": "one hit that empties the hall",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7024054e68261d2cca0ee58fdf9d6f23b54370792d04aa2c1ccf41acc090bd2b"
+    }
+   ]
+  },
+  {
+   "file": "FX/Impact Techno Factory.flac",
+   "licence": "CC0-1.0",
+   "about": "a steel door, an anvil and a drum in the same moment",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Reverberant Door Slamming, from FSD50K, a collection of Freesound's sounds",
+     "author": "FairhavenCollection",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/372901.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 372901 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "3c17d720b3c060127326224879f3473bd361aad9c4db4eebda9ddbf65c68c941"
+    },
+    {
+     "title": "Anvil - Lokomo 125 kg - Hammer on 6mm steel 1 time, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386129.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386129 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1ec0e0fef9def8092f16f300b02ef2d7c77b0cd57efaf5bb093c975fa004f46a"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrakeDrum1_Susp_v3_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Brake%20Drum/BrakeDrum1_Susp_v3_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "6f343377f2c70e587d5c9934db641ebe00beeee4f82d80cc0ae6704635f64f36"
+    }
+   ]
+  },
+  {
+   "file": "FX/Power Down Techno.flac",
+   "licence": "CC0-1.0",
+   "about": "the generator goes, and the music with it",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Reverse Techno Hall.flac",
+   "licence": "CC0-1.0",
+   "about": "an empty hall, backwards: put its end on the first beat",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Reverse Techno Swell Am.flac",
+   "licence": "CC0-1.0",
+   "about": "the dub stab and its hall, backwards",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Riser Techno Long 4 Bars 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "four bars of noise and saws that climb an octave",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Riser Techno Roll 2 Bars 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a snare roll that gets faster and higher",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare4_HitSN_v5_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_HitSN_v5_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "866666951d39c38052d73e9d8cff693a75c1e6498770a15cfbd391699c1dfc59"
+    }
+   ]
+  },
+  {
+   "file": "FX/Riser Techno Siren 4 Bars 140 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "one saw that climbs two octaves and shakes more and more",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Siren Techno Alarm.flac",
+   "licence": "CC0-1.0",
+   "about": "two tones, four times: something has gone wrong in the plant",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Siren Techno Megaphone.flac",
+   "licence": "CC0-1.0",
+   "about": "a megaphone's siren, one turn, at the back of the hall",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Megaphone siren.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Adam_N",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/326074.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 326074 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "bcb31de4627ea6d45e04d15ba9cd2af6ab8581dfe244d1538031d1daaa7f781a"
+    }
+   ]
+  },
+  {
+   "file": "FX/Steam Techno Long.flac",
+   "licence": "CC0-1.0",
+   "about": "a boiler that has had enough",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Hose - Coupler remove, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386182.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386182 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "df89a4632b8b58ccf762f9ee06588de04c6b7fba866e45007e85cc4f9a9b276b"
+    }
+   ]
+  },
+  {
+   "file": "FX/Sweep Techno Down 1 Bar 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a bar of noise, shutting",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Sweep Techno Up 1 Bar 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a bar of noise, opening",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Whoosh Techno Servo.flac",
+   "licence": "CC0-1.0",
+   "about": "the arm of a cutting machine that rushes past",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Laser_Machine_Diagonal_Shift_2.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "mickyman5000",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/340696.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 340696 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "34db9d2fa1d937c2a0501ea4c51a2a17b3bedd1b196e913b17e02956722c2c73"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Techno Conveyor.flac",
+   "licence": "CC0-1.0",
+   "about": "a machine in a cardboard factory that never stops",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "cardboard_factory_machine-014.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "lagezon",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/232882.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 232882 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "d90aaaa94506cce03c80c69127dbe2910a28547c1d3f5b5d9db2505e7ad1eb2d"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Techno Drone Power A.flac",
+   "licence": "CC0-1.0",
+   "about": "mains hum, tuned, with something moving behind it",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Textures/Techno Drone Steel A.flac",
+   "licence": "CC0-1.0",
+   "about": "two brake drums, bowed and slowed down until they hum",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BrakeDrum1_Bowed_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Brake%20Drum/BrakeDrum1_Bowed_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "898d3f1fa9a763af0442b088d8e0c8fcb0aaf80b7f032b6b54300d16d393581c"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrakeDrum2_Bowed_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Brake%20Drum/BrakeDrum2_Bowed_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9a12504e08f0464e3a423280e93767bf0d300e7cb31134d6b37a4307b19b9305"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Techno Party Through a Wall 128 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the kick and the bass get through the wall, and little else",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Techno Pumping Hiss 128 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "hiss that ducks under every kick, to lie over a beat",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Textures/Techno Run-out Groove.flac",
+   "licence": "CC0-1.0",
+   "about": "the end of a record, going round",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Vinyl Runout Groove 01.flac, from FSD50K, a collection of Freesound's sounds",
+     "author": "Groschi",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/423893.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 423893 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "c57b01b8cee87630fa77e87691368324c25f968e8e47493ef1e4f1368292b959"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Techno Rusty Crank.flac",
+   "licence": "CC0-1.0",
+   "about": "somebody turns an old machine by hand",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Turn crank_Squeak_Old_Metal_Machine_Loop.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "AslakHostaker",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/395041.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 395041 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "01e49ed80264f5982b1ebe51080b492fec40071d6b8a533f350d90a8ebfc161f"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Techno Warehouse Air.flac",
+   "licence": "CC0-1.0",
+   "about": "a big, empty room with the fans on",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Drums/Techno Detroit Percussion 126 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "four to the floor with a little swing, a ride that comes in halfway, and toms that answer the claps",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_stick_f1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_stick_f1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "bc03d2057fed2e56f0aa5f34d3fa42d859ba06150f6b9433409d3fce43342fcb"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Detroit Percussion Light 126 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "four to the floor with a little swing, a ride that comes in halfway, and toms that answer the claps, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_stick_f1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_stick_f1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "bc03d2057fed2e56f0aa5f34d3fa42d859ba06150f6b9433409d3fce43342fcb"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Detroit Percussion Fill 126 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "four to the floor with a little swing, a ride that comes in halfway, and toms that answer the claps, as a fill",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Drums/Techno Warehouse Percussion 134 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a kick with its shadow under it, one clap in a big hall, and steel in the distance",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    },
+    {
+     "title": "Versilian Community Sample Library: susCymb2_hit_stick_mf1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%202/susCymb2_hit_stick_mf1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "665e7cad4a0deb1931a0f26589ea8af177527a47b65926586fd0b819f3c6362b"
+    },
+    {
+     "title": "Steel_Sheet_Hitting.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "mickyman5000",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/340494.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 340494 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "be613e169deb86bbd2b051ed7a235575491083258c0be89a6f4af43907354583"
+    },
+    {
+     "title": "Versilian Community Sample Library: wood_click_ff",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Warehouse Percussion Light 134 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a kick with its shadow under it, one clap in a big hall, and steel in the distance, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb2_hit_stick_mf1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%202/susCymb2_hit_stick_mf1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "665e7cad4a0deb1931a0f26589ea8af177527a47b65926586fd0b819f3c6362b"
+    },
+    {
+     "title": "Steel_Sheet_Hitting.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "mickyman5000",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/340494.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 340494 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "be613e169deb86bbd2b051ed7a235575491083258c0be89a6f4af43907354583"
+    },
+    {
+     "title": "Versilian Community Sample Library: wood_click_ff",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Warehouse Percussion Fill 134 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a kick with its shadow under it, one clap in a big hall, and steel in the distance, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    },
+    {
+     "title": "Steel_Sheet_Hitting.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "mickyman5000",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/340494.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 340494 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "be613e169deb86bbd2b051ed7a235575491083258c0be89a6f4af43907354583"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Rumble Percussion 136 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "little more than a kick and the rumble that rolls between its beats",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    },
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_stick_mp1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_stick_mp1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "17294cefa7f50367d1d9ae885a5f63a52eab372b90aeb7c3a8b400942cc95b9f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Up_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Up_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "45ae715ce4f64280c9d8fa7eacb4e7003127b93c59c08e95125b67b173cf98e0"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr4",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3415613351d0af8de674ebc3e8200784c2ffc691da60698cb81ba03704ad748a"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Rumble Percussion Light 136 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "little more than a kick and the rumble that rolls between its beats, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_stick_mp1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_stick_mp1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "17294cefa7f50367d1d9ae885a5f63a52eab372b90aeb7c3a8b400942cc95b9f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Up_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Up_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "45ae715ce4f64280c9d8fa7eacb4e7003127b93c59c08e95125b67b173cf98e0"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr4",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3415613351d0af8de674ebc3e8200784c2ffc691da60698cb81ba03704ad748a"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Rumble Percussion Fill 136 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "little more than a kick and the rumble that rolls between its beats, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    },
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_stick_mp1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_stick_mp1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "17294cefa7f50367d1d9ae885a5f63a52eab372b90aeb7c3a8b400942cc95b9f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr4",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3415613351d0af8de674ebc3e8200784c2ffc691da60698cb81ba03704ad748a"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Up_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Up_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "45ae715ce4f64280c9d8fa7eacb4e7003127b93c59c08e95125b67b173cf98e0"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Acid Percussion 138 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a straight, bright beat that leaves the middle free for an acid line",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Acid Percussion Light 138 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a straight, bright beat that leaves the middle free for an acid line, without the low drums",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Drums/Techno Acid Percussion Fill 138 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a straight, bright beat that leaves the middle free for an acid line, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Dub Percussion 122 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a soft kick, and a rimshot that is mostly echo",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerLowFaster_Down_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerLowFaster_Down_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4f8c887b138696c2dc47003d6b35a2be29da33e548afc4e43e07a4a60723ef65"
+    },
+    {
+     "title": "Versilian Community Sample Library: Quinto_HitFM1_v2_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Quinto_HitFM1_v2_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "92f9d0ea6694eadedd1ee55495a794fba5a3fe9b228c7d7d5c787f3c03690051"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Dub Percussion Light 122 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a soft kick, and a rimshot that is mostly echo, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerLowFaster_Down_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerLowFaster_Down_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4f8c887b138696c2dc47003d6b35a2be29da33e548afc4e43e07a4a60723ef65"
+    },
+    {
+     "title": "Versilian Community Sample Library: Quinto_HitFM1_v2_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Quinto_HitFM1_v2_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "92f9d0ea6694eadedd1ee55495a794fba5a3fe9b228c7d7d5c787f3c03690051"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Dub Percussion Fill 122 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a soft kick, and a rimshot that is mostly echo, as a fill",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Drums/Techno Hypnotic Percussion 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "three dull toms take turns every third sixteenth, and never land in the same place twice",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomH_HitM_v3_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Mallet/TomH_HitM_v3_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f39c17ddb76504dcab90d0d14bbf2b722eda87eb533401a662a3ef454b76bea0"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomH_HitM_v3_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Mallet/TomH_HitM_v3_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "835e8c61672c0ab87afab3c65de5c50f168fbebeac4013e2e919d4d7a1f4d360"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomL_HitM_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Mallet/TomL_HitM_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3da7679d836e8f019815dd3a290e3f7153cab4d0f8880dca0bc6679aa257592c"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Hypnotic Percussion Light 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "three dull toms take turns every third sixteenth, and never land in the same place twice, without the low drums",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Drums/Techno Hypnotic Percussion Fill 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "three dull toms take turns every third sixteenth, and never land in the same place twice, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomH_HitM_v3_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Mallet/TomH_HitM_v3_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f39c17ddb76504dcab90d0d14bbf2b722eda87eb533401a662a3ef454b76bea0"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomH_HitM_v3_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Mallet/TomH_HitM_v3_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "835e8c61672c0ab87afab3c65de5c50f168fbebeac4013e2e919d4d7a1f4d360"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomL_HitM_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Mallet/TomL_HitM_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3da7679d836e8f019815dd3a290e3f7153cab4d0f8880dca0bc6679aa257592c"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Minimal Percussion 126 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "clicks, pops and a very small kick, with a lot of room between them",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr4",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3415613351d0af8de674ebc3e8200784c2ffc691da60698cb81ba03704ad748a"
+    },
+    {
+     "title": "Versilian Community Sample Library: wood_click_ff",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Minimal Percussion Light 126 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "clicks, pops and a very small kick, with a lot of room between them, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr4",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3415613351d0af8de674ebc3e8200784c2ffc691da60698cb81ba03704ad748a"
+    },
+    {
+     "title": "Versilian Community Sample Library: wood_click_ff",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Minimal Percussion Fill 126 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "clicks, pops and a very small kick, with a lot of room between them, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr4",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3415613351d0af8de674ebc3e8200784c2ffc691da60698cb81ba03704ad748a"
+    },
+    {
+     "title": "Versilian Community Sample Library: wood_click_ff",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Tribal Percussion 132 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "congas and toms in a circle around the kick",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Quinto_HitN_v3_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Quinto_HitN_v3_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "07fe0922f97a57969a3cbb706126de2d09d23f42f6390a9a9adac027d7741c7e"
+    },
+    {
+     "title": "Versilian Community Sample Library: Tumba_HitN_v4_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Tumba_HitN_v4_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5504101dba1a22e133efb77147084e96565a7ff64535f94f2f3d8934f2b2895b"
+    },
+    {
+     "title": "Versilian Community Sample Library: Quinto_HitFM1_v2_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Quinto_HitFM1_v2_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "92f9d0ea6694eadedd1ee55495a794fba5a3fe9b228c7d7d5c787f3c03690051"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Up_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Up_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "45ae715ce4f64280c9d8fa7eacb4e7003127b93c59c08e95125b67b173cf98e0"
+    },
+    {
+     "title": "Versilian Community Sample Library: Tamb1_Hit_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Tambourine%201/Tamb1_Hit_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "885ebf1d70f8e888f576682e4e4112b92b69649162f392c83b3379c91a09cf41"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Tribal Percussion Light 132 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "congas and toms in a circle around the kick, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Quinto_HitN_v3_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Quinto_HitN_v3_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "07fe0922f97a57969a3cbb706126de2d09d23f42f6390a9a9adac027d7741c7e"
+    },
+    {
+     "title": "Versilian Community Sample Library: Quinto_HitFM1_v2_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Quinto_HitFM1_v2_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "92f9d0ea6694eadedd1ee55495a794fba5a3fe9b228c7d7d5c787f3c03690051"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Up_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Up_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "45ae715ce4f64280c9d8fa7eacb4e7003127b93c59c08e95125b67b173cf98e0"
+    },
+    {
+     "title": "Versilian Community Sample Library: Tamb1_Hit_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Tambourine%201/Tamb1_Hit_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "885ebf1d70f8e888f576682e4e4112b92b69649162f392c83b3379c91a09cf41"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Tribal Percussion Fill 132 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "congas and toms in a circle around the kick, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Quinto_HitN_v3_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Quinto_HitN_v3_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "07fe0922f97a57969a3cbb706126de2d09d23f42f6390a9a9adac027d7741c7e"
+    },
+    {
+     "title": "Versilian Community Sample Library: Tumba_HitN_v4_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Tumba_HitN_v4_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5504101dba1a22e133efb77147084e96565a7ff64535f94f2f3d8934f2b2895b"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Up_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Up_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "45ae715ce4f64280c9d8fa7eacb4e7003127b93c59c08e95125b67b173cf98e0"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Industrial Percussion 140 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a shift on a factory floor: anvil, pipe, steam and a snare made of sheet steel",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "bmb0.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "suzenako",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/388553.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 388553 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "fb203afdf317baec3978565e45f3fdfbffef423a36564bdacb915168a51f5c18"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrakeDrum2_Hammer3_v3_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Brake%20Drum/BrakeDrum2_Hammer3_v3_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3a14ce55e4b27cfaa809e41bdcaf8f588c606cbf8eaebb642d61332cd576ed12"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ea0adea05227c09002fb7305613cb2877003dc3ba3467d3b2d60c20f5664d59a"
+    },
+    {
+     "title": "VSCO 2 Community Edition: metal_hit10",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Miscellania%20Raw/Misc%201/metal_hit10.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cae0324916126b27314c9a2e7f598d3e094c97b1b37d3e5b62f1680aecfaf8c2"
+    },
+    {
+     "title": "Anvil - Lokomo A 100 kg - Hammer on horn 1 time, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386102.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386102 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6f887a2f1b9a8b5d135e9b0c14a89f9606db49735a37a1942980077900cd6423"
+    },
+    {
+     "title": "Anvil - Lokomo 125 kg - Hammer on 6mm steel 1 time, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386129.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386129 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1ec0e0fef9def8092f16f300b02ef2d7c77b0cd57efaf5bb093c975fa004f46a"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrakeDrum1_Hammer_v3_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Brake%20Drum/BrakeDrum1_Hammer_v3_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "a488e7cdca983fc53c4399fa0c492d582510dd48ee35e5336113b0041f8f55b1"
+    },
+    {
+     "title": "VSH-33-knuckle-thump-metal pipe-short-rattle.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "newagesoup",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/369135.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 369135 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "32e428332701c3c8af50bb16bd243fd94f32b38619cbb168354e7dd4b40a91a9"
+    },
+    {
+     "title": "Power hammer - Billeter Klunz 50kg - Exhaust vent end, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386355.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386355 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "435c30e1b7b52e138aa74035d25d95b7cfb332d7a1f17bc69dcb5ab9f4b016c0"
+    },
+    {
+     "title": "Hose - Coupler remove, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386182.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386182 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "df89a4632b8b58ccf762f9ee06588de04c6b7fba866e45007e85cc4f9a9b276b"
+    },
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitC_v4_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v4_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "98325d2327a7165b12840951de3fd2297e59fcdd0a6a58176a5cb4a3ed1f2958"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Industrial Percussion Light 140 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a shift on a factory floor: anvil, pipe, steam and a snare made of sheet steel, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ea0adea05227c09002fb7305613cb2877003dc3ba3467d3b2d60c20f5664d59a"
+    },
+    {
+     "title": "VSCO 2 Community Edition: metal_hit10",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Miscellania%20Raw/Misc%201/metal_hit10.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cae0324916126b27314c9a2e7f598d3e094c97b1b37d3e5b62f1680aecfaf8c2"
+    },
+    {
+     "title": "Anvil - Lokomo A 100 kg - Hammer on horn 1 time, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386102.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386102 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6f887a2f1b9a8b5d135e9b0c14a89f9606db49735a37a1942980077900cd6423"
+    },
+    {
+     "title": "Anvil - Lokomo 125 kg - Hammer on 6mm steel 1 time, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386129.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386129 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1ec0e0fef9def8092f16f300b02ef2d7c77b0cd57efaf5bb093c975fa004f46a"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrakeDrum1_Hammer_v3_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Brake%20Drum/BrakeDrum1_Hammer_v3_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "a488e7cdca983fc53c4399fa0c492d582510dd48ee35e5336113b0041f8f55b1"
+    },
+    {
+     "title": "VSH-33-knuckle-thump-metal pipe-short-rattle.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "newagesoup",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/369135.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 369135 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "32e428332701c3c8af50bb16bd243fd94f32b38619cbb168354e7dd4b40a91a9"
+    },
+    {
+     "title": "Power hammer - Billeter Klunz 50kg - Exhaust vent end, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386355.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386355 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "435c30e1b7b52e138aa74035d25d95b7cfb332d7a1f17bc69dcb5ab9f4b016c0"
+    },
+    {
+     "title": "Hose - Coupler remove, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386182.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386182 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "df89a4632b8b58ccf762f9ee06588de04c6b7fba866e45007e85cc4f9a9b276b"
+    },
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitC_v4_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v4_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "98325d2327a7165b12840951de3fd2297e59fcdd0a6a58176a5cb4a3ed1f2958"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Industrial Percussion Fill 140 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a shift on a factory floor: anvil, pipe, steam and a snare made of sheet steel, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "bmb0.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "suzenako",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/388553.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 388553 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "fb203afdf317baec3978565e45f3fdfbffef423a36564bdacb915168a51f5c18"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrakeDrum2_Hammer3_v3_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Brake%20Drum/BrakeDrum2_Hammer3_v3_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3a14ce55e4b27cfaa809e41bdcaf8f588c606cbf8eaebb642d61332cd576ed12"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ea0adea05227c09002fb7305613cb2877003dc3ba3467d3b2d60c20f5664d59a"
+    },
+    {
+     "title": "VSCO 2 Community Edition: metal_hit10",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Miscellania%20Raw/Misc%201/metal_hit10.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cae0324916126b27314c9a2e7f598d3e094c97b1b37d3e5b62f1680aecfaf8c2"
+    },
+    {
+     "title": "Anvil - Lokomo 125 kg - Hammer on 6mm steel 1 time, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386129.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386129 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1ec0e0fef9def8092f16f300b02ef2d7c77b0cd57efaf5bb093c975fa004f46a"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrakeDrum1_Hammer_v3_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Brake%20Drum/BrakeDrum1_Hammer_v3_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "a488e7cdca983fc53c4399fa0c492d582510dd48ee35e5336113b0041f8f55b1"
+    },
+    {
+     "title": "Riveting hammer - Ingersoll Rand - Start 1b, from FSD50K, a collection of Freesound's sounds",
+     "author": "ldezem",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/386332.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 386332 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "f8085e1445653a395480bbc4680fa0c435f6af0348696ef1e24b4ab36353b5ba"
+    },
+    {
+     "title": "Metallic_Chain_Dropping_Onto_Wood.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "mickyman5000",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/340534.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 340534 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "7be5a14b435cc54838b9472d49ddf1ebdcc16f769b7b1085b879ea24609c5fad"
+    },
+    {
+     "title": "Wood_Metal_Chain_Smash_Hall.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "RutgerMuller",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/104003.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104003 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "133a4ac088db44a8409eb29211022ec4fe17c351c595627c043aa7478aa5d4e8"
+    },
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitC_v4_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v4_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "98325d2327a7165b12840951de3fd2297e59fcdd0a6a58176a5cb4a3ed1f2958"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Hard Percussion 150 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "fast, clipped and straight ahead",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb2_hit_stick_mf1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%202/susCymb2_hit_stick_mf1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "665e7cad4a0deb1931a0f26589ea8af177527a47b65926586fd0b819f3c6362b"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr2",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5ae64e838b76d0658cc541f07c3c7dcfd4b08815a915f32843a8279bf2c33b9a"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare4_HitSN_v5_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_HitSN_v5_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "866666951d39c38052d73e9d8cff693a75c1e6498770a15cfbd391699c1dfc59"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Hard Percussion Light 150 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "fast, clipped and straight ahead, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb2_hit_stick_mf1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%202/susCymb2_hit_stick_mf1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "665e7cad4a0deb1931a0f26589ea8af177527a47b65926586fd0b819f3c6362b"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr2",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5ae64e838b76d0658cc541f07c3c7dcfd4b08815a915f32843a8279bf2c33b9a"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare4_HitSN_v5_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_HitSN_v5_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "866666951d39c38052d73e9d8cff693a75c1e6498770a15cfbd391699c1dfc59"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Hard Percussion Fill 150 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "fast, clipped and straight ahead, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: susCymb2_hit_stick_mf1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%202/susCymb2_hit_stick_mf1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "665e7cad4a0deb1931a0f26589ea8af177527a47b65926586fd0b819f3c6362b"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr2",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5ae64e838b76d0658cc541f07c3c7dcfd4b08815a915f32843a8279bf2c33b9a"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Broken Percussion 135 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the kick stays off half the beats, and the snare holds it all together",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7024054e68261d2cca0ee58fdf9d6f23b54370792d04aa2c1ccf41acc090bd2b"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare4_HitSN_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_HitSN_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ef3d567a517ce2ccca8a933eac0cba1aca6bfc1129f17773d13da5fce769eff2"
+    },
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitC_v3_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v3_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b65ca06ea4f8b5209fc8d98912094be1212911f21e01bd949cc9960db049d37c"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare3M_Xstick_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_Xstick_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fad304d674fa84a73ec89235aa1b811c91edf155bed108315b68fbd69f652fce"
+    },
+    {
+     "title": "Versilian Community Sample Library: wood_click_ff",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75"
+    },
+    {
+     "title": "Steel_Sheet_Hitting.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "mickyman5000",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/340494.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 340494 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "be613e169deb86bbd2b051ed7a235575491083258c0be89a6f4af43907354583"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Broken Percussion Light 135 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the kick stays off half the beats, and the snare holds it all together, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare4_HitSN_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_HitSN_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ef3d567a517ce2ccca8a933eac0cba1aca6bfc1129f17773d13da5fce769eff2"
+    },
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitC_v3_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v3_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b65ca06ea4f8b5209fc8d98912094be1212911f21e01bd949cc9960db049d37c"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare3M_Xstick_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_Xstick_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fad304d674fa84a73ec89235aa1b811c91edf155bed108315b68fbd69f652fce"
+    },
+    {
+     "title": "Versilian Community Sample Library: wood_click_ff",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75"
+    },
+    {
+     "title": "Steel_Sheet_Hitting.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "mickyman5000",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/340494.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 340494 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "be613e169deb86bbd2b051ed7a235575491083258c0be89a6f4af43907354583"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Broken Percussion Fill 135 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the kick stays off half the beats, and the snare holds it all together, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7024054e68261d2cca0ee58fdf9d6f23b54370792d04aa2c1ccf41acc090bd2b"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare4_HitSN_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_HitSN_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ef3d567a517ce2ccca8a933eac0cba1aca6bfc1129f17773d13da5fce769eff2"
+    },
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitC_v3_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v3_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b65ca06ea4f8b5209fc8d98912094be1212911f21e01bd949cc9960db049d37c"
+    },
+    {
+     "title": "Versilian Community Sample Library: wood_click_ff",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Melodic Percussion 124 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a round kick and quiet, busy percussion for a long night",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4c9f3fe4a34733b9be6ed9ce5e5aad48b19c1029ae9c6dd1b96294a847539e3f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr3",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e8c13dc41f31b479f8e3ec49e9dfc49c17d299cce36eedb657fe170f0e6fcb44"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr6",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr6.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b48d77c53e31f251b4304cf68daec2a85260becd1a93b81010b93adb7cdcfb46"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Up_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Up_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "45ae715ce4f64280c9d8fa7eacb4e7003127b93c59c08e95125b67b173cf98e0"
+    },
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitC_v3_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v3_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b65ca06ea4f8b5209fc8d98912094be1212911f21e01bd949cc9960db049d37c"
+    },
+    {
+     "title": "Versilian Community Sample Library: Quinto_HitN_v3_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Quinto_HitN_v3_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "07fe0922f97a57969a3cbb706126de2d09d23f42f6390a9a9adac027d7741c7e"
+    },
+    {
+     "title": "Versilian Community Sample Library: Tumba_HitN_v4_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Tumba_HitN_v4_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5504101dba1a22e133efb77147084e96565a7ff64535f94f2f3d8934f2b2895b"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare3M_Xstick_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_Xstick_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fad304d674fa84a73ec89235aa1b811c91edf155bed108315b68fbd69f652fce"
+    },
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_bell_fff1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_bell_fff1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "6be90461233ba1900c1c02118cc0d00b50d0d534596ec0ae2fe5bc1e0ce0e715"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Melodic Percussion Light 124 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a round kick and quiet, busy percussion for a long night, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4c9f3fe4a34733b9be6ed9ce5e5aad48b19c1029ae9c6dd1b96294a847539e3f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr3",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e8c13dc41f31b479f8e3ec49e9dfc49c17d299cce36eedb657fe170f0e6fcb44"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr6",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr6.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b48d77c53e31f251b4304cf68daec2a85260becd1a93b81010b93adb7cdcfb46"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Up_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Up_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "45ae715ce4f64280c9d8fa7eacb4e7003127b93c59c08e95125b67b173cf98e0"
+    },
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitC_v3_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v3_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b65ca06ea4f8b5209fc8d98912094be1212911f21e01bd949cc9960db049d37c"
+    },
+    {
+     "title": "Versilian Community Sample Library: Quinto_HitN_v3_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Quinto_HitN_v3_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "07fe0922f97a57969a3cbb706126de2d09d23f42f6390a9a9adac027d7741c7e"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare3M_Xstick_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_Xstick_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fad304d674fa84a73ec89235aa1b811c91edf155bed108315b68fbd69f652fce"
+    },
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_bell_fff1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_bell_fff1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "6be90461233ba1900c1c02118cc0d00b50d0d534596ec0ae2fe5bc1e0ce0e715"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Techno Melodic Percussion Fill 124 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a round kick and quiet, busy percussion for a long night, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4c9f3fe4a34733b9be6ed9ce5e5aad48b19c1029ae9c6dd1b96294a847539e3f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr3",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e8c13dc41f31b479f8e3ec49e9dfc49c17d299cce36eedb657fe170f0e6fcb44"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr6",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr6.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b48d77c53e31f251b4304cf68daec2a85260becd1a93b81010b93adb7cdcfb46"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Up_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Up_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "45ae715ce4f64280c9d8fa7eacb4e7003127b93c59c08e95125b67b173cf98e0"
+    },
+    {
+     "title": "Versilian Community Sample Library: Quinto_HitN_v3_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Quinto_HitN_v3_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "07fe0922f97a57969a3cbb706126de2d09d23f42f6390a9a9adac027d7741c7e"
+    },
+    {
+     "title": "Versilian Community Sample Library: Tumba_HitN_v4_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Tumba_HitN_v4_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5504101dba1a22e133efb77147084e96565a7ff64535f94f2f3d8934f2b2895b"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Bass/Techno Detroit Bass 126 BPM Cm.flac",
+   "licence": "CC0-1.0",
+   "about": "the night shift, and a string machine that believes in tomorrow: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Techno Detroit Chords 126 BPM Cm.flac",
+   "licence": "CC0-1.0",
+   "about": "the night shift, and a string machine that believes in tomorrow: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Techno Detroit Lead 126 BPM Cm.flac",
+   "licence": "CC0-1.0",
+   "about": "the night shift, and a string machine that believes in tomorrow: the lead",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Techno Warehouse Bass 134 BPM F#m.flac",
+   "licence": "CC0-1.0",
+   "about": "four in the morning, one red light, and nobody looks at the time: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Techno Warehouse Chords 134 BPM F#m.flac",
+   "licence": "CC0-1.0",
+   "about": "four in the morning, one red light, and nobody looks at the time: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Techno Warehouse Arp 134 BPM F#m.flac",
+   "licence": "CC0-1.0",
+   "about": "four in the morning, one red light, and nobody looks at the time: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Techno Rumble Bass 136 BPM Fm.flac",
+   "licence": "CC0-1.0",
+   "about": "the floor moves before the music starts: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Techno Rumble Arp 136 BPM Fm.flac",
+   "licence": "CC0-1.0",
+   "about": "the floor moves before the music starts: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Techno Acid Bass 138 BPM Am.flac",
+   "licence": "CC0-1.0",
+   "about": "two small silver boxes talk over each other until the sun comes up: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Techno Acid Chords 138 BPM Am.flac",
+   "licence": "CC0-1.0",
+   "about": "two small silver boxes talk over each other until the sun comes up: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Techno Acid Lead 138 BPM Am.flac",
+   "licence": "CC0-1.0",
+   "about": "two small silver boxes talk over each other until the sun comes up: the lead",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Techno Dub Bass 122 BPM G#m.flac",
+   "licence": "CC0-1.0",
+   "about": "fog over the harbour, and one chord that takes all night to fade: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Techno Dub Chords 122 BPM G#m.flac",
+   "licence": "CC0-1.0",
+   "about": "fog over the harbour, and one chord that takes all night to fade: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Techno Hypnotic Bass 130 BPM D#m.flac",
+   "licence": "CC0-1.0",
+   "about": "the same three notes, until they stop being the same: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Techno Hypnotic Arp 130 BPM D#m.flac",
+   "licence": "CC0-1.0",
+   "about": "the same three notes, until they stop being the same: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Techno Minimal Bass 126 BPM Em.flac",
+   "licence": "CC0-1.0",
+   "about": "somebody is tapping on a pipe, two floors down: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Techno Minimal Arp 126 BPM Em.flac",
+   "licence": "CC0-1.0",
+   "about": "somebody is tapping on a pipe, two floors down: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Techno Tribal Bass 132 BPM Dm.flac",
+   "licence": "CC0-1.0",
+   "about": "drums around a fire, and somebody has brought an organ: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Techno Tribal Chords 132 BPM Dm.flac",
+   "licence": "CC0-1.0",
+   "about": "drums around a fire, and somebody has brought an organ: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Techno Tribal Arp 132 BPM Dm.flac",
+   "licence": "CC0-1.0",
+   "about": "drums around a fire, and somebody has brought an organ: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Techno Industrial Bass 140 BPM C#m.flac",
+   "licence": "CC0-1.0",
+   "about": "the line speeds up, and nobody has touched the switch: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Techno Industrial Chords 140 BPM C#m.flac",
+   "licence": "CC0-1.0",
+   "about": "the line speeds up, and nobody has touched the switch: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Techno Industrial Arp 140 BPM C#m.flac",
+   "licence": "CC0-1.0",
+   "about": "the line speeds up, and nobody has touched the switch: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Techno Hard Bass 150 BPM Gm.flac",
+   "licence": "CC0-1.0",
+   "about": "no breaks, no words, and the ceiling is dripping: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Techno Hard Chords 150 BPM Gm.flac",
+   "licence": "CC0-1.0",
+   "about": "no breaks, no words, and the ceiling is dripping: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Techno Hard Lead 150 BPM Gm.flac",
+   "licence": "CC0-1.0",
+   "about": "no breaks, no words, and the ceiling is dripping: the lead",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Techno Broken Bass 135 BPM A#m.flac",
+   "licence": "CC0-1.0",
+   "about": "streetlights through the window of the last train: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Techno Broken Chords 135 BPM A#m.flac",
+   "licence": "CC0-1.0",
+   "about": "streetlights through the window of the last train: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Techno Broken Arp 135 BPM A#m.flac",
+   "licence": "CC0-1.0",
+   "about": "streetlights through the window of the last train: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Techno Melodic Bass 124 BPM Bm.flac",
+   "licence": "CC0-1.0",
+   "about": "the road out of town at the hour when the birds begin: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Techno Melodic Chords 124 BPM Bm.flac",
+   "licence": "CC0-1.0",
+   "about": "the road out of town at the hour when the birds begin: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Techno Melodic Arp 124 BPM Bm.flac",
+   "licence": "CC0-1.0",
+   "about": "the road out of town at the hour when the birds begin: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Techno Melodic Lead 124 BPM Bm.flac",
+   "licence": "CC0-1.0",
+   "about": "the road out of town at the hour when the birds begin: the lead",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  }
+ ]
+}

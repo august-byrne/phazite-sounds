@@ -71,8 +71,7 @@ class Renderer:
     def layer(self, layer, random):
         kind = recipes.layer_kind(layer)
         if kind in ("take", "takes"):
-            takes = [layer["take"]] if kind == "take" else layer["takes"]
-            sounds = [audio.leveled(self.toned(self.recording(take, layer), layer, random), LAYER) for take in takes]
+            sounds = [audio.leveled(self.toned(self.recording(take, layer), layer, random), LAYER) for take in recipes.taken(layer)]
             loose, wide, played = layer.get("loose", 0.0), layer.get("wide", 0.0), []
             for at, level in layer.get("times", [[0.0, 0.0]]):
                 for number, sound in enumerate(sounds):
@@ -101,8 +100,8 @@ class Renderer:
         return self.put(sound, layer)
 
     def recording(self, take, table):
-        """A recording from where it is to start, or the part of it that `table` names, or its one `side`; or one of the
-        pack's own sounds."""
+        """A recording from where it is to start, or the part of it that `table` names, or its one `side`; or, just the
+        same, one of the pack's own sounds, which start at once."""
         if "side" in table:
             sound = self.recording(take, {word: value for word, value in table.items() if word != "side"})
             return np.repeat(sound[:, [0 if table["side"] == "left" else 1]], 2, axis=1)
@@ -111,7 +110,7 @@ class Renderer:
                 kept = self.hits, self.samples, self.step
                 self.own[take] = self.render(self.pack.own[take])[0]
                 self.hits, self.samples, self.step = kept
-            return self.own[take]
+            return self.own[take][samples(table.get("start", 0.0)) :][: samples(table["length"]) if "length" in table else None]
         collection, path, _ = self.pack.place(take)
         file = self.sources / collection / path
         if "start" in table:
@@ -134,15 +133,24 @@ class Renderer:
                 played.append(late_by(sound, number * layer.get("strum", 0.0)))
         return mixed(played)
 
-    def tone(self, name, note, seconds, strength, random, before=None):
+    def tone(self, name, note, seconds, strength, random, before=None, turn=None):
         """A synth's MIDI note held for `seconds`, leveled as an instrument's: by how loud the note is when it is held for
-        two seconds, so that a short one isn't made louder. `before` is the note it slides from."""
+        two seconds, so that a short one isn't made louder. `before` is the note it slides from, `turn` how its filter's
+        knob is turned meanwhile."""
         patch = self.pack.synths[name]
+        if patch.get("mono"):
+            return self.line(name, [(0.0, seconds, note, strength, False)], random, turn)
         if (name, note) not in self.samples:
             steady = audio.seeded(f"{name} {note}")
             loud = audio.loudest(self.toned(synth.play(patch, note, 2.0, 0.7, steady), patch, steady))
             self.samples[name, note] = gain(LAYER + patch.get("level", 0.0) - loud)
-        return self.toned(synth.play(patch, note, seconds, strength, random, before), patch, random) * self.samples[name, note]
+        return self.toned(synth.play(patch, note, seconds, strength, random, before, turn), patch, random) * self.samples[name, note]
+
+    def line(self, name, notes, random, turn=None):
+        """A whole voice on a synth that is "mono", leveled as one sound."""
+        patch, (start, held, *_) = self.pack.synths[name], notes[-1]
+        sound = synth.line(patch, notes, samples(start + held + patch.get("adsr", [0.1])[-1]), random, turn)
+        return audio.leveled(self.toned(sound, patch, random), LAYER + patch.get("level", 0.0), 0.4)
 
     def note(self, name, note, chosen, seconds, who, random, release=None):
         """An instrument's MIDI note, in tune and leveled, from the recording `chosen` for it: held for `seconds`, or as
@@ -179,21 +187,34 @@ class Renderer:
                 self.hits[line["kit"], take] = audio.leveled(sound, LAYER + kit.get("level", 0.0))
             late = at + random.uniform(0.0, beat.get("loose", 0.0)) * (at > 0)
             lines[number].append(late_by(self.hits[line["kit"], take] * strength * gain(random.uniform(-0.7, 0.7)), late))
-        return mixed([self.put(self.toned(mixed(hits), line, random), line) for hits, line in zip(lines, beat["lines"]) if hits])
+        played = [(self.put(self.toned(mixed(hits), line, random), line), line) for hits, line in zip(lines, beat["lines"]) if hits]
+        return mixed([self.pushed(sound, beat, *line["duck"]) if "duck" in line else sound for sound, line in played])
+
+    def pushed(self, sound, beat, depth, back):
+        """A line of a beat that gives way to the beat's first one, also where it rings on into the loop's start."""
+        whole, kicks = beat["bars"] * recipes.BEATS * 60.0 / beat["bpm"], self.pack.kicks(beat)
+        again = range(int(len(sound) / RATE / whole) + 1)
+        return audio.ducked_by(sound, [kick + turn * whole for turn in again for kick in kicks], depth, back * self.step)
 
     def part(self, part, random):
         """The voices of a part, each played by every one of its players."""
-        lines, last = {}, {}
-        for at, seconds, note, strength, player, takes in self.pack.events(part):
+        lines, last, alone = {}, {}, {}
+        for at, seconds, note, strength, player, takes, slides in self.pack.events(part):
             held, (ended, before) = seconds * player.get("hold", 1.0), last.get(id(player), (-1.0, None))
             last[id(player)] = at + seconds, note
+            if self.pack.synths.get(player["play"], {}).get("mono"):  # It plays its voice in one go, below
+                late = at + random.uniform(0.0, part.get("loose", 0.0)) * (at > 0)
+                alone.setdefault(id(player), (player, []))[1].append((late, held, note, strength, slides))
+                continue
             for who, take in enumerate(takes or [None]):
                 if take:
                     sound = self.note(player["play"], note, take, held, who, random, player.get("release"))
                 else:
-                    sound = self.tone(player["play"], note, held, strength, random, before if abs(ended - at) < 1e-6 else None)
+                    sound = self.tone(player["play"], note, held, strength, random, before if abs(ended - at) < 1e-6 else None, turned(player, part, at))
                 late = at + random.uniform(0.0, part.get("loose", 0.0)) * (at > 0)
                 lines.setdefault(id(player), (player, []))[1].append(late_by(sound * strength, late))
+        for player, notes in alone.values():
+            lines[id(player)] = player, [self.line(player["play"], notes, random, turned(player, part))]
         return mixed([self.put(self.toned(mixed(notes), player, random), player) for player, notes in lines.values()])
 
     # What is done to them ---------------------------------------------------------------------------------------------
@@ -261,6 +282,15 @@ class Renderer:
         return through(sound * gain(more), lambda whole: audio.limited(whole, CEILING)), max(0.0, peak + more - CEILING)
 
 
+def turned(player, part, start=0.0):
+    """How many octaves a player's "turn" opens its filter, so many seconds after `start`: straight from point to point,
+    over the beats of the loop."""
+    if "turn" not in player:
+        return None
+    beats, octaves = zip(*player["turn"])
+    return lambda time: np.interp((start + time) * part["bpm"] / 60.0, beats, octaves)
+
+
 def mixed(sounds):
     result = np.zeros((max(map(len, sounds)), 2))
     for sound in sounds:
@@ -294,9 +324,11 @@ def write_midi(path, pack, part):
     steps, beat, moments = part.get("steps", recipes.STEPS), 480, []  # 480 ticks to a beat
     tick = lambda at: round((at + recipes.late(part, at)) * beat / steps)
     for voice in part["voices"]:
-        for at, length, notes, strength in recipes.score(voice["notes"], part["bars"], part["file"], steps):
+        score = recipes.score(voice["notes"], part["bars"], part["file"], steps)
+        for number, (at, length, notes, strength, slides) in enumerate(score):
+            over = beat // 16 if slides and score[number + 1][2] != notes else 0  # A note that slides is held a little into the next
             for note in notes:
-                moments += [(tick(at), 1, note, int(40 + 72 * strength)), (tick(at + length), 0, note, 0)]
+                moments += [(tick(at), 1, note, int(40 + 72 * strength)), (tick(at + length) + over, 0, note, 0)]
     sharps, minor = recipes.signature(part["key"])
     title = part["file"].rpartition("/")[2].encode("ascii")
     track = b"\0\xff\x03" + bytes([len(title)]) + title

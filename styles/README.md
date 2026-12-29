@@ -9,8 +9,9 @@ A folder holds what makes a pack and says where it comes from, and no sounds: `r
 | Phazite Cinematic | `styles/cinematic` | 107 | Made, not released |
 | Phazite Synthwave | `styles/synthwave` | 128 | Made, not released |
 | Phazite Latin and Afro | `styles/latin-afro` | 208 | Made, not released |
+| Phazite Techno | `styles/techno` | 196 | Made, not released |
 | Phazite Textures | `shared/textures` | 156 | Made, not released |
-| House, Hip-Hop, Trap, Drum and Bass, Techno, Live Band | | about 95 each | Planned |
+| House, Hip-Hop, Trap, Drum and Bass, Live Band | | about 95 each | Planned |
 
 ## Folders
 

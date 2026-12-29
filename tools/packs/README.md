@@ -55,7 +55,7 @@ Each has a `file` (its folder and name, without `.flac`), an `about`, and `layer
 
 | Layer | What it is |
 |---|---|
-| `take` | A recording: its name, or `"collection:path"`. |
+| `take` | A recording: its name, or `"collection:path"`. Or one of the pack's own sounds, by its `file`. |
 | `takes` | Several recordings at once, each up to `loose` seconds late, spread `wide` (0 to 1) from side to side. |
 | `play` | An instrument's or a synth's `notes` (`"D3 F3 A3"`), held for `seconds`, each note `strum` seconds after the last, `softly` or not; an instrument's by a number of `players`, and with a `release` as in a set. |
 | `thump` | A drum's body: a sine that falls from one frequency to another (`[120, 45]`), `bend` seconds fast (0.05), dying away in `seconds`. |
@@ -113,15 +113,15 @@ A kit has recordings for `hard`, `medium` and `soft` hits, which take turns, a `
 | `feel` | How late each of a beat's steps is (`[0, 0, -0.1, -0.15]`), as a share of a step, for music that swings in a way of its own. Less than 0 is early. |
 | `loose` | Each hit or note is late by up to so many seconds. |
 
-A line has a `kit` and its `hits`, a mark for every step: `X` accented, `x` a hit, `o` a soft one, `r` two half as long, `.` nothing. Spaces and `|` are for the eye. A shorter pattern repeats.
+A line has a `kit` and its `hits`, a mark for every step: `X` accented, `x` a hit, `o` a soft one, `r` two half as long, `.` nothing. Spaces and `|` are for the eye. A shorter pattern repeats. A line can also have a `level`, any of the words for a layer's sound and place, and `duck` (`[decibels, 16ths]`), which turns it down by so much at every hit of the beat's first line, its kick, and up again within so many 16ths.
 
 ### Sets
 
 An instrument has a `take` with `{note}`, `{layer}` or `{turn}` in it, the `notes` it was recorded at (`"C2 E2 G#2"`, or `"C2:3"` for one that has only layer 3), and `loud` and `soft`, the layers to use. `octave` says how far its file names are from Phazite's octaves, `turns` which takes of a note alternate, `short` that its notes ring for as long as they were recorded, `early` how many seconds of a slow start are left out so that its notes don't come late, `untuned` that its tuning isn't corrected, and `level` how loud it is. Any of the words for a layer's sound go here too.
 
-A set has a `name`, a `bpm`, a `key` (`"Dm"`), `bars`, an `about`, the words above as a beat has them, and `parts`: `Bass`, `Chords`, `Arp`, `Lead` and `Melody`, each a loop with a MIDI file. A `Lead` is a melody that a synth plays; it and an arp go in the folder of the melodies. A part has `voices`, each with `notes` and who plays them, `with`: an instrument or a synth (`play`), `up` so many semitones, holding its notes for `hold` of their length (1), `softly` or not, and any of the words for a layer's sound and place. An instrument also has a number of `players` and lets go over `release` seconds (0.35); the notes of a `short` one are stopped at their end only if the player has a `release`. `duck` (`[16ths, decibels, 16ths]`) turns a part down every so many 16ths, by so much, and up again within the last number, as if the kick pushed it away. A part can be `loose` by its own number.
+A set has a `name`, a `bpm`, a `key` (`"Dm"`), `bars`, an `about`, the words above as a beat has them, and `parts`: `Bass`, `Chords`, `Arp`, `Lead` and `Melody`, each a loop with a MIDI file. A `Lead` is a melody that a synth plays; it and an arp go in the folder of the melodies. A part has `voices`, each with `notes` and who plays them, `with`: an instrument or a synth (`play`), `up` so many semitones, holding its notes for `hold` of their length (1), `softly` or not, and any of the words for a layer's sound and place. A synth can have a `turn` (`[[beat, octaves], ...]`): how far its filter's knob is turned up as the loop goes on. An instrument also has a number of `players` and lets go over `release` seconds (0.35); the notes of a `short` one are stopped at their end only if the player has a `release`. `duck` (`[16ths, decibels, 16ths]`) turns a part down every so many 16ths, by so much, and up again within the last number, as if the kick pushed it away. A part can be `loose` by its own number.
 
-`notes` is written `"D3:4 F3+A3:2! -:2 |"`: a note, or a chord joined with `+`, and how many steps it lasts; `!` strong, `?` soft, `-` a rest, `|` the end of each bar. Notes that don't fill their bars stop the renderer.
+`notes` is written `"D3:4 F3+A3:2! -:2 |"`: a note, or a chord joined with `+`, and how many steps it lasts; `!` strong, `?` soft, `~` sliding into the next (on a synth that is `mono`), `-` a rest, `|` the end of each bar. Notes that don't fill their bars stop the renderer.
 
 ### Synths
 
@@ -132,10 +132,11 @@ A synth is a table of numbers under `synths`, by a name that no instrument has:
 | `waves` | `[[shape, semitones, cents, level], ...]`: `saw`, `pulse`, `triangle`, `sine` or `noise`, each so far above the note. |
 | `voices`, `spread`, `wide`, `drift` | How many of each wave play together (1), how many cents from the first to the middle (10), how far from side to side (0.6), and by how many cents each wanders (2). |
 | `in_step` | `true` starts all the waves of a note together, so that every note of a bass is as strong as the last. Without it they start anywhere, as an old synthesiser's do. |
+| `mono` | `true` plays a voice as one tone that runs on, through a steeper filter that sings where it stands as its resonance nears 1: an acid bass. A note marked `~` slides into the next one (`slide`) without starting it anew. Such a synth plays no chords, and has no `vibrato`, `bend` or `wide`. |
 | `duty` | `[share, sway, speed]`: how much of the time a pulse is up (0.5), and how far and how often a second that moves. |
 | `fm` | `[[times the pitch, amount, seconds, left], ...]`: sines that bend the synth's sines, from an `amount` to what is `left` after so many seconds: bells, electric pianos, hard basses. |
 | `adsr` | `[seconds, seconds, level, seconds]`: how a note rises, sinks to a level (0 to 1) and dies away when its key goes up. |
-| `filter` | `[hertz, sharp, follows]`: a low-pass, where it stands for a C4, its resonance, and how much of the way it follows the notes (0 to 1). |
+| `filter` | `[hertz, sharp, follows]`: a low-pass, where it stands for a C4, its resonance (0.7 has none, 2 a lot; from 0 to 1 for a synth that is `mono`), and how much of the way it follows the notes (0 to 1). |
 | `sweep`, `touch`, `sway` | How many octaves an envelope of its own opens the filter (`[octaves, seconds, seconds, level, seconds]`), how many more a strong note does, and how far and how often a second it moves by itself. |
 | `vibrato` | `[cents, times a second, after]`. |
 | `bend`, `slide` | `[semitones, seconds]`: how far off a note starts and how soon it is in tune; and how many seconds it slides from the note before. |

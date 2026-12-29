@@ -7,6 +7,7 @@ from pathlib import Path
 
 import numpy as np
 import soundfile
+from scipy import ndimage
 
 import audio
 import check
@@ -115,6 +116,13 @@ class Sounds(unittest.TestCase):
             self.assertAlmostEqual(loop[kick * RATE // 2 + audio.samples(0.35), 0], 1.0)
         self.assertLess(np.abs(np.diff(loop[:, 0])).max(), 0.01)
 
+    def test_a_sound_gives_way_to_kicks_wherever_they_are(self):
+        sound = audio.ducked_by(np.ones((2 * RATE, 2)), [0.25, 1.0], 12, 0.3)
+        level = lambda seconds: float(audio.decibels(sound[audio.samples(seconds), 0]))
+        for at, down in ((0.0, 0), (0.25, -12), (0.4, -6), (0.6, 0), (1.0, -12), (1.9, 0)):
+            self.assertAlmostEqual(level(at), down, delta=0.05)
+        self.assertTrue(np.array_equal(audio.ducked_by(np.ones((RATE, 2)), [0.0, 0.5, 1.0], 6, 0.3), audio.ducked(np.ones((RATE, 2)), 0.5, 6, 0.3)))
+
     def test_the_lows_are_in_the_middle(self):
         one_side = sine(50) * [1.0, 0.0]
         left, right = np.sqrt((audio.low_in_the_middle(one_side)[RATE:] ** 2).mean(axis=0))
@@ -152,6 +160,48 @@ class Synths(unittest.TestCase):
         self.assertAlmostEqual(strongest(note(recipes.midi("A3"))[RATE : 2 * RATE]), 440, delta=0.5)
         self.assertLess(strongest(note(recipes.midi("A3"))[: RATE // 20]), 330)
         self.assertGreater(strongest(note(None)[: RATE // 20]), 420)
+
+    def test_a_line_runs_on_where_a_note_slides(self):
+        patch = {"mono": True, "waves": [["sine", 0, 0, 0]], "drift": 0, "slide": 0.05, "adsr": [0.003, 0.2, 0.0, 0.01]}
+        line = lambda slides: synth.line(patch, [(0.0, 0.5, 57, 0.7, slides), (0.5, 0.5, 69, 0.7, False)], 2 * RATE, audio.seeded("a line"))
+        level = lambda sound, seconds: np.sqrt((sound[audio.samples(seconds) :][:2205] ** 2).mean())
+        slid, played = line(True), line(False)
+        self.assertGreater(level(played, 0.5), 20 * level(slid, 0.5))  # The envelope that a slide leaves alone has died away
+        self.assertAlmostEqual(strongest(played[audio.samples(0.55) : audio.samples(0.9)]), 440, delta=1)
+        self.assertLess(np.abs(np.diff(played[:, 0])).max(), 0.1)  # No click where the second note starts
+        patch["adsr"] = [0.003, 0.2, 1.0, 0.01]
+        glides = line(True)[audio.samples(0.5) :]
+        self.assertLess(strongest(glides[: audio.samples(0.01)]), 330)
+        self.assertAlmostEqual(strongest(glides[audio.samples(0.1) : audio.samples(0.4)]), 440, delta=1)
+
+    def test_a_strong_note_of_a_line_is_louder_and_brighter(self):
+        patch = {"mono": True, "waves": [["saw", 0, 0, 0]], "drift": 0, "filter": [500, 0.8, 0.0], "touch": 4}
+        line = synth.line(patch, [(0.0, 0.5, 45, 0.35, False), (0.5, 0.5, 45, 1.0, False)], RATE, audio.seeded("accents"))
+        weak, strong = line[2205 : RATE // 2 - 2205, 0], line[RATE // 2 + 2205 : -2205, 0]
+        centre = lambda part: np.average(np.fft.rfftfreq(len(part), 1 / RATE), weights=np.abs(np.fft.rfft(part * np.hanning(len(part)))))
+        self.assertGreater(np.sqrt((strong**2).mean()), 2 * np.sqrt((weak**2).mean()))
+        self.assertGreater(centre(strong), 2 * centre(weak))
+
+    def test_a_ladder_sings_where_it_stands(self):
+        noise = audio.seeded("a quiet noise").standard_normal(synth.FINE) * 0.01
+        power = lambda sound: np.abs(np.fft.rfft(sound)) ** 2  # One hertz apart
+        gains = {sharp: ndimage.uniform_filter1d(power(synth.ladder(noise, np.full(len(noise), 1000.0), sharp)), 60) / ndimage.uniform_filter1d(power(noise), 60) for sharp in (0.0, 0.95)}
+        self.assertAlmostEqual(np.argmax(gains[0.95][100:20000]) + 100, 1000, delta=60)
+        self.assertGreater(10 * np.log10(gains[0.95][1000] / gains[0.95][100]), 20)
+        self.assertLess(10 * np.log10(gains[0.0][4000] / gains[0.0][100]), -40)
+        loud = synth.ladder(100 * noise, np.full(len(noise), 1000.0), 1.0)
+        self.assertLess(np.abs(loud).max(), 2)  # It never gets out of hand
+
+    def test_a_knob_that_turns_opens_the_filter(self):
+        for mono in (False, True):
+            with self.subTest(mono=mono):
+                patch, turn = {"waves": [["saw", 0, 0, 0]], "drift": 0, "filter": [300, 0.7, 0.0], "adsr": [0.003, 0.1, 1.0, 0.01]}, lambda time: 4.0 * (time > 0.5)
+                if mono:
+                    note = synth.line(patch, [(0.0, 1.0, 45, 0.7, False)], RATE, audio.seeded("a knob"), turn)
+                else:
+                    note = synth.play(patch, 45, 1.0, 0.7, audio.seeded("a knob"), None, turn)
+                highs = np.sqrt((audio.cut(note, 1500, order=6) ** 2).mean(axis=1))
+                self.assertGreater(highs[audio.samples(0.6) : audio.samples(0.9)].mean(), 5 * highs[audio.samples(0.1) : audio.samples(0.4)].mean())
 
     def test_voices_are_spread_evenly_from_side_to_side(self):
         for voices in range(2, 6):
@@ -195,8 +245,9 @@ class Recipes(unittest.TestCase):
             self.assertRaises(recipes.Mistake, recipes.signature, wrong)
 
     def test_a_score_is_read_bar_by_bar(self):
-        self.assertEqual(recipes.score("C4:8! E4+G4:4? -:4 |", 1, "here"), [(0, 8, [60], 1.0), (8, 4, [64, 67], 0.35)])
-        for wrong in ("C4:8 |", "C4:12 E4:8", "H4:16"):
+        self.assertEqual(recipes.score("C4:8! E4+G4:4? -:4 |", 1, "here"), [(0, 8, [60], 1.0, False), (8, 4, [64, 67], 0.35, False)])
+        self.assertEqual(recipes.score("C4:4!~ G4:12 |", 1, "here"), [(0, 4, [60], 1.0, True), (4, 12, [67], 0.7, False)])
+        for wrong in ("C4:8 |", "C4:12 E4:8", "H4:16", "C4:4~ -:4 E4:8", "C4:16~"):
             self.assertRaises(recipes.Mistake, recipes.score, wrong, 1, "here")
 
     def test_a_drum_line_repeats_and_rolls(self):
@@ -220,9 +271,10 @@ class Packs(unittest.TestCase):
         "kits": {"click": {"hard": ["here:click.wav"]}, "own": {"hard": ["Drums/Thump"]}},
         "instruments": {"tone": {"take": "here:tone {note}.wav", "notes": "A3", "loud": 1}, "string": {"take": "here:tone {note}.wav", "notes": "A3", "loud": 1, "short": True},
                         "bow": {"take": "here:slow {note}.wav", "notes": "A3", "loud": 1}, "ready bow": {"take": "here:slow {note}.wav", "notes": "A3", "loud": 1, "early": 0.05}},
-        "synths": {"beep": {"waves": [["pulse", 0, 0, 0], ["saw", 0, 5, -6]], "voices": 2, "adsr": [0.002, 0.1, 0.5, 0.05], "filter": [1500, 1.0, 0.5], "sweep": [1.0, 0.002, 0.1, 0.3, 0.05]}},
+        "synths": {"acid": {"mono": True, "waves": [["saw", 0, 0, 0]], "slide": 0.05, "filter": [1500, 0.1, 0.5]}, "beep": {"waves": [["pulse", 0, 0, 0], ["saw", 0, 5, -6]], "voices": 2, "adsr": [0.002, 0.1, 0.5, 0.05], "filter": [1500, 1.0, 0.5], "sweep": [1.0, 0.002, 0.1, 0.3, 0.05]}},
         "sounds": [
             {"file": "Drums/Thump", "about": "a made drum", "layers": [{"thump": [120, 50], "seconds": 0.5}, {"noise": 3, "seconds": 0.2, "level": -9, "hall": "room"}]},
+            {"file": "Drums/Thump Backwards", "about": "the made drum, backwards", "fade": 0.002, "layers": [{"take": "Drums/Thump", "length": 0.3, "reverse": True}]},
             {"file": "Textures/Hum D", "about": "a made drone", "loop": 2, "cross": 0.5, "layers": [{"saws": "D2 A2", "seconds": 3}]},
             {"file": "Textures/Hiss", "about": "a made hiss", "loop": 2, "cross": 0.5, "apart": [1, 0.6], "layers": [{"noise": 3, "seconds": 3}]},
             {"file": "Drums/One Side", "about": "one of two microphones that cancel each other", "layers": [{"take": "here:opposite.wav", "side": "right", "length": 0.5}]},
@@ -231,13 +283,17 @@ class Packs(unittest.TestCase):
         "beats": [{"name": "Even", "bpm": 120, "bars": 2, "about": "a click", "lines": [{"kit": "click", "hits": "X..."}], "fill": [{"kit": "click", "hits": "X.X.X.X.X.X.X.X."}]},
                   {"name": "Own", "bpm": 120, "bars": 1, "about": "the pack's own drum", "lines": [{"kit": "own", "hits": "X..."}], "fill": [{"kit": "own", "hits": "X.X.X.X.X.X.X.X."}]},
                   {"word": "Other", "name": "Triple", "bpm": 120, "bars": 1, "steps": 3, "about": "three to a beat", "lines": [{"kit": "click", "hits": "X.."}], "fill": [{"kit": "click", "hits": "X.XX.X..X..."}]},
+                  {"name": "Pumping", "bpm": 120, "bars": 1, "about": "a click and what gives way to it", "lines": [{"kit": "click", "hits": "X... X... X... X...", "low": True}, {"kit": "own", "hits": "..X. ..X. ..X. X.X.", "duck": [40, 2]}],
+                   "fill": [{"kit": "click", "hits": "X... .... .... ...."}, {"kit": "own", "hits": "X... X... X... X...", "duck": [40, 2]}]},
                   {"name": "Early", "bpm": 120, "bars": 1, "feel": [0, 0, -0.2, -0.4], "about": "a feel of its own", "lines": [{"kit": "click", "hits": "X..X"}], "fill": [{"kit": "click", "hits": "X.X. X... X... X..."}]}],
         "sets": [{"name": "Even", "bpm": 120, "key": "D", "bars": 1, "about": "a tone", "parts": {
             "Bass": {"voices": [{"notes": "D4:16 |", "with": [{"play": "tone"}]}]},
             "Arp": {"duck": [4, 6, 2], "voices": [{"notes": "D5:4 A5:4 D5:4 A5:4 |", "with": [{"play": "beep", "hold": 0.8, "chorus": [0.5, 3], "echo": [2, -12, 6]}]}]},
             "Lead": {"voices": [{"notes": "A4:16 |", "with": [{"play": "beep"}]}]}}},
                  {"word": "Other", "name": "Late", "bpm": 120, "key": "D", "bars": 1, "swing": 0.4, "about": "a swung tone", "parts": {
-            "Bass": {"voices": [{"notes": "D4:1 -:4 D4:3 -:8 |", "with": [{"play": "beep"}]}]}}}],
+            "Bass": {"voices": [{"notes": "D4:1 -:4 D4:3 -:8 |", "with": [{"play": "beep"}]}]}}},
+                 {"word": "Other", "name": "Sliding", "bpm": 120, "key": "D", "bars": 1, "about": "a line that slides", "parts": {
+            "Bass": {"voices": [{"notes": "D3:4 D4:4~ A3:4!~ A3:4 |", "with": [{"play": "acid", "hold": 0.5, "turn": [[0, -1], [4, 1]]}]}]}}}],
     }
 
     @classmethod
@@ -301,6 +357,28 @@ class Packs(unittest.TestCase):
         file = Path(self.place.name) / "late.mid"
         render.write_midi(file, self.renderer.pack, part)
         self.assertIn(b"\0\x90\x3e\x5a" + render.variable(168) + b"\x80\x3e\0" + render.variable(480) + b"\x90\x3e\x5a" + render.variable(312) + b"\x80\x3e\0", file.read_bytes())
+
+    def test_a_layer_uses_a_sound_of_the_pack_itself(self):
+        drum, backwards = self.made["Drums/Thump"][:, 0], self.made["Drums/Thump Backwards"][:, 0]
+        self.assertAlmostEqual(len(backwards) / RATE, 0.3, delta=0.01)
+        self.assertGreater(np.corrcoef(drum[200:4000], backwards[-4000:-200][::-1])[0, 1], 0.95)
+
+    def test_a_line_that_slides_is_one_tone_and_its_notes_overlap_in_the_midi_file(self):
+        part = next(sound for sound in self.renderer.pack.sounds if sound["file"] == "Loops/Bass/Other Sliding Bass 120 BPM D")
+        loop = self.made[part["file"]]
+        level = lambda beats: np.sqrt((loop[audio.samples(beats / 2) :][:2205] ** 2).mean())
+        self.assertLess(level(0.75), 0.02 * level(0.25))  # Held for half its length
+        self.assertGreater(level(1.75), 0.1 * level(1.25))  # Held until it slides
+        self.assertAlmostEqual(strongest(loop[audio.samples(1.2) : audio.samples(1.6)]), 220, delta=2)
+        file = Path(self.place.name) / "slides.mid"
+        render.write_midi(file, self.renderer.pack, part)
+        self.assertIn(b"\x90\x39\x70" + render.variable(30) + b"\x80\x3e\0" + render.variable(450) + b"\x80\x39\0\0\x90\x39\x5a", file.read_bytes())
+
+    def test_a_line_of_a_beat_gives_way_to_the_first_one(self):
+        light, fill = (self.made[f"Loops/Drums/Test Pumping Percussion {name} 120 BPM"] for name in ("Light", "Fill"))
+        near = lambda loop, beat: np.abs(audio.cut(loop, None, 150, order=4)[audio.samples(beat / 2) :][: audio.samples(0.12)]).max()  # The drum, not the click
+        self.assertLess(near(light, 3.0), 0.1 * near(light, 2.5))  # Where the kick would be that a light loop leaves out
+        self.assertLess(near(fill, 0), 0.1 * near(fill, 1))
 
     def test_an_instrument_plays_in_tune(self):
         self.assertAlmostEqual(strongest(self.made["Loops/Bass/Test Even Bass 120 BPM D"]), 440 * 2 ** (-7 / 12), delta=0.6)
@@ -373,6 +451,14 @@ class Packs(unittest.TestCase):
         self.refused(lambda pack: pack["sets"][0]["parts"]["Arp"]["voices"][0]["with"][0].update(players=2), "players")
         self.refused(lambda pack: pack["sets"][0]["parts"]["Arp"]["voices"][0]["with"][0].update(play="boop"), "boop")
         self.refused(lambda pack: pack["sets"][0]["parts"].update(Choir=pack["sets"][0]["parts"]["Bass"]), "Choir")
+        self.refused(lambda pack: pack["sets"][0]["parts"]["Lead"]["voices"][0].update(notes="A4:8~ B4:8 |"), "slides")
+        self.refused(lambda pack: pack["sets"][2]["parts"]["Bass"]["voices"][0].update(notes="D3+A3:16 |"), "no chords")
+        self.refused(lambda pack: pack["synths"]["acid"].update(vibrato=[10, 5, 0]), "vibrato")
+        self.refused(lambda pack: pack["synths"]["acid"].update(filter=[1500, 1.2, 0.5]), "0 to 1")
+        self.refused(lambda pack: pack["synths"]["beep"].update(filter=[1500, 0, 0.5]), "more than 0")
+        self.refused(lambda pack: pack["sets"][0]["parts"]["Bass"]["voices"][0]["with"][0].update(turn=[[0, 1]]), "turn")
+        self.refused(lambda pack: pack["sounds"][0]["layers"].append({"take": "Drums/Thump Backwards"}), "made from itself")
+        self.refused(lambda pack: pack["sounds"][0]["layers"].append({"take": "Drums/Nothing"}), "Drums/Nothing")
         self.refused(lambda pack: pack["beats"][0].update(steps=5), "steps")
         self.refused(lambda pack: pack["beats"][2].update(swing=0.2), "swing")
         self.refused(lambda pack: pack["beats"][0].update(feel=[0, 0, 0.1]), "feel")

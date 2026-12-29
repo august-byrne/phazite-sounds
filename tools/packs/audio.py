@@ -293,9 +293,20 @@ def echoed(sound, seconds, level, less, dark=3500.0):
 def ducked(loop, seconds, depth, back):
     """A loop turned down by `depth` decibels every `seconds`, as if a kick pushed it away, and up again within `back`."""
     since = (np.arange(len(loop)) / RATE) % seconds
+    return _pushed(loop, since, since - seconds, depth, back)
+
+
+def ducked_by(sound, kicks, depth, back):
+    """A sound turned down in the same way at each of the moments `kicks`, which are in order."""
+    time, kicks = np.arange(len(sound)) / RATE, np.concatenate([[-1e6], kicks, [1e6]])
+    number = np.searchsorted(kicks, time, "right")
+    return _pushed(sound, time - kicks[number - 1], time - kicks[number], depth, back)
+
+
+def _pushed(sound, since, until, depth, back):
     down = 0.5 + 0.5 * np.cos(np.pi * np.clip(since / back, 0.0, 1.0))
-    down = np.maximum(down, (since - seconds + 0.005) / 0.005)  # It goes down just before each kick, so that it doesn't click
-    return loop * gain(-depth * down)[:, None]
+    down = np.maximum(down, (until + 0.005) / 0.005)  # It goes down just before each kick, so that it doesn't click
+    return sound * gain(-depth * down)[:, None]
 
 
 # Halls ----------------------------------------------------------------------------------------------------------------
