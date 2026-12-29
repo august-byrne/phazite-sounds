@@ -34,7 +34,7 @@ WORDS = {
 KINDS = {
     "Drums/Kicks": {"Kick"}, "Drums/Snares": {"Snare"}, "Drums/Claps": {"Clap"}, "Drums/Hats": {"Hat"}, "Drums/Cymbals": {"Cymbal"},
     "Drums/Percussion": {"Percussion", "Tom"}, "Bass": {"Bass", "Synth"}, "Chords": {"Synth"}, "FX": {"FX", "Cymbal"},
-    "Textures": {"Synth"}, "Loops/Drums": {"Percussion"}, "Loops/Bass": {"Bass"}, "Loops/Chords": {"Synth"}, "Loops/Melody": set(),
+    "Textures": {"Synth"}, "Loops/Drums": {"Percussion"}, "Loops/Bass": {"Bass"}, "Loops/Chords": {"Synth"}, "Loops/Melody": {"Synth"},
     **{f"Textures/{group}": set() for group in ("Weather", "Water", "Nature", "Places", "Machines")},
     **{f"Foley/{group}": {"Foley"} for group in ("Steps", "Doors", "Desk", "Kitchen", "Clothes", "Workshop")},
 }

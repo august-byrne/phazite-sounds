@@ -21,6 +21,7 @@ import soundfile
 
 import audio
 import recipes
+import synth
 from audio import RATE, gain, samples
 
 LAYER = -20.0  # What every recording, note and made sound is leveled to, in LUFS, before its own "level"
@@ -34,11 +35,12 @@ class Renderer:
     def __init__(self, folder, sources):
         self.pack = recipes.Pack(folder)
         self.sources = Path(sources)
-        self.halls = {}
+        self.halls, self.own = {}, {}
 
     def render(self, sound):
         """A sound of the pack, how loud it is and how much its peaks were turned down."""
         random, self.hits, self.samples = audio.seeded(sound["file"]), {}, {}  # What a sound is made of, and nothing of the last one
+        self.step = 60.0 / sound.get("bpm", 120) / recipes.STEPS  # A 16th note, for echoes
         folder = sound["file"].rpartition("/")[0]
         loud = sound.get("loudness", self.pack.pack["folders"][folder])
         if sound["kind"] == "sound":
@@ -57,7 +59,11 @@ class Renderer:
             return self.loud(result, loud, audio.loudest, lambda whole, process: process(whole))
         length = round(sound["bars"] * recipes.BEATS * 60.0 / sound["bpm"] * RATE)
         played = self.beat(sound, random) if sound["kind"] == "beat" else self.part(sound, random)
-        loop = audio.around(audio.wrapped(played, length), lambda whole: self.bus(whole, sound))
+        loop = audio.wrapped(played, length)
+        if "duck" in sound:
+            every, depth, back = sound["duck"]
+            loop = audio.ducked(loop, every * self.step, depth, back * self.step)
+        loop = audio.around(loop, lambda whole: self.bus(whole, sound))
         return self.loud(loop, loud, audio.loudness, audio.around)
 
     # What sounds are made of ------------------------------------------------------------------------------------------
@@ -81,6 +87,8 @@ class Renderer:
                 sound = audio.thump(layer["seconds"], *layer["thump"], layer.get("bend", 0.05))
             elif kind == "noise":
                 sound = audio.noise(layer["seconds"], layer["noise"], random)
+            elif kind == "metal":
+                sound = synth.metal(layer["seconds"], layer["metal"], random)
             elif kind == "saws":
                 notes = [recipes.midi(name) for name in layer["saws"].split()]
                 sound = audio.saws(layer["seconds"], notes, layer.get("voices", 7), layer.get("spread", 12.0), random)
@@ -88,10 +96,18 @@ class Renderer:
                 notes = [recipes.midi(name) for name in layer["tones"].split()]
                 sound = audio.tones(layer["seconds"], notes, layer["partials"], random, layer.get("beat", 0.0))
             sound = audio.leveled(self.toned(sound, layer, random), LAYER)
+            if "times" in layer:
+                sound = mixed([late_by(sound * gain(level), at) for at, level in layer["times"]])
         return self.put(sound, layer)
 
     def recording(self, take, table):
-        """A recording from where it is to start, or the part of it that `table` names."""
+        """A recording from where it is to start, or the part of it that `table` names; or one of the pack's own sounds."""
+        if take in self.pack.own:
+            if take not in self.own:
+                kept = self.hits, self.samples, self.step
+                self.own[take] = self.render(self.pack.own[take])[0]
+                self.hits, self.samples, self.step = kept
+            return self.own[take]
         collection, path, _ = self.pack.place(take)
         file = self.sources / collection / path
         if "start" in table:
@@ -105,11 +121,24 @@ class Renderer:
         played = []
         for number, name in enumerate(layer["notes"].split()):
             for who in range(layer.get("players", 1)):
-                note = recipes.midi(name)
-                take = self.pack.chosen(layer["play"], note, 0.3 if layer.get("softly") else 1.0, number + who, who)
-                sound = self.note(layer["play"], note, take, layer["seconds"], who, random)
+                note, strength = recipes.midi(name), 0.3 if layer.get("softly") else 1.0
+                if layer["play"] in self.pack.synths:
+                    sound = self.tone(layer["play"], note, layer["seconds"], strength, random)
+                else:
+                    take = self.pack.chosen(layer["play"], note, strength, number + who, who)
+                    sound = self.note(layer["play"], note, take, layer["seconds"], who, random)
                 played.append(late_by(sound, number * layer.get("strum", 0.0)))
         return mixed(played)
+
+    def tone(self, name, note, seconds, strength, random, before=None):
+        """A synth's MIDI note held for `seconds`, leveled as an instrument's: by how loud the note is when it is held for
+        two seconds, so that a short one isn't made louder. `before` is the note it slides from."""
+        patch = self.pack.synths[name]
+        if (name, note) not in self.samples:
+            steady = audio.seeded(f"{name} {note}")
+            loud = audio.loudest(self.toned(synth.play(patch, note, 2.0, 0.7, steady), patch, steady))
+            self.samples[name, note] = gain(LAYER + patch.get("level", 0.0) - loud)
+        return self.toned(synth.play(patch, note, seconds, strength, random, before), patch, random) * self.samples[name, note]
 
     def note(self, name, note, chosen, seconds, who, random, release=0.35):
         """An instrument's MIDI note, in tune and leveled, from the recording `chosen` for it: held for `seconds`, or as
@@ -149,10 +178,15 @@ class Renderer:
 
     def part(self, part, random):
         """The voices of a part, each played by every one of its players."""
-        lines = {}
+        lines, last = {}, {}
         for at, seconds, note, strength, player, takes in self.pack.events(part):
-            for who, take in enumerate(takes):
-                sound = self.note(player["play"], note, take, seconds * player.get("hold", 1.0), who, random, player.get("release", 0.35))
+            held, (ended, before) = seconds * player.get("hold", 1.0), last.get(id(player), (-1.0, None))
+            last[id(player)] = at + seconds, note
+            for who, take in enumerate(takes or [None]):
+                if take:
+                    sound = self.note(player["play"], note, take, held, who, random, player.get("release", 0.35))
+                else:
+                    sound = self.tone(player["play"], note, held, strength, random, before if abs(ended - at) < 1e-6 else None)
                 late = at + random.uniform(0.0, part.get("loose", 0.0)) * (at > 0)
                 lines.setdefault(id(player), (player, []))[1].append(late_by(sound * strength, late))
         return mixed([self.put(self.toned(mixed(notes), player, random), player) for player, notes in lines.values()])
@@ -191,6 +225,11 @@ class Renderer:
         """Where a table's PLACE puts a sound."""
         if table.get("ensemble"):
             sound = audio.ensemble(sound)
+        if "chorus" in table:
+            sound = audio.chorus(sound, *table["chorus"])
+        if "echo" in table:
+            steps, level, less = table["echo"]
+            sound = audio.echoed(sound, steps * self.step, level, less)
         sound = audio.placed(sound, table.get("pan", 0.0), table.get("width", 1.0))
         return late_by(self.halled(sound, table) * gain(table.get("level", 0.0)), table.get("delay", 0.0))
 

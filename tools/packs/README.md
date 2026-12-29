@@ -9,7 +9,8 @@ They make every pack in `styles/` and `shared/` from its `recipes.json` and from
 | `check.py` | Checks the packs as they are committed: recipes, names, licences, sources. GitHub runs it on every push. |
 | `test_tools.py` | Tests the tools, without any download. |
 | `recipes.py` | Reads recipes, and stops at a word it doesn't know. Its tables list all that a recipe may hold. |
-| `audio.py` | The sound itself: tuning, filters, halls, synthesis, levels, seams. |
+| `audio.py` | The sound itself: tuning, filters, halls, echoes, levels, seams. |
+| `synth.py` | The synthesiser: waves, a filter that moves, envelopes. |
 
 (The Phazite Sounds pack in `pack/` is made by Phazite's `phazite_soundkit`, as the [main README](../../README.md) says.)
 
@@ -39,26 +40,27 @@ Times are in seconds, pitches in semitones, levels in decibels, notes as Phazite
 |---|---|
 | `about` | What the file is. |
 | `pack` | Its `name`, `version`, `date`, and `folders`: every folder with the loudness of its sounds, in LUFS. `word` is the style's word in the names of beats and sets. |
-| `collections` | The libraries, by a short name: `title`, `author`, `url` (where people see a file) and `download` (where `fetch.py` gets it), both pinned to a version and completed by the file's path, and `licenceEvidence` (`{file}` in it stands for the file's name). |
-| `recordings` | Recordings with an author or a title of their own, by a short name: `take` (`"collection:path"`), `title`, `author`, `note`. |
-| `halls` | Rooms: `seconds` until they are quiet, `size` (1), `dark` (5000: above this many hertz they die sooner), `late` (0.02: until they answer), `early` (−3: their first echoes), `low_cut` (90). |
+| `collections` | The libraries, by a short name: `title`, `author`, `url` (where people see a file) and `download` (where `fetch.py` gets it), both pinned to a version and completed by the file's path, and `licenceEvidence` (`{file}` in it stands for the file's name, `{page}` for the recording's page). |
+| `recordings` | Recordings with an author or a title of their own, by a short name: `take` (`"collection:path"`), `title`, `author`, `note`, and `page`, the address of the page that shows its licence, where the collection's evidence asks for one. |
+| `halls` | Rooms: `seconds` until they are quiet, `size` (1), `dark` (5000: above this many hertz they die sooner), `late` (0.02: until they answer), `early` (−3: their first echoes), `low_cut` (90). `gate` cuts one off after so many seconds, as the drums of the 1980s have it. |
 | `kits`, `beats` | Drums, and the loops they play. |
-| `instruments`, `sets` | Instruments, and the pieces of music they play. |
+| `instruments`, `synths`, `sets` | Recorded instruments and synthesised ones, and the pieces of music they play. |
 | `sounds` | Everything else. |
 
 A one-shot is as loud as its folder says in its loudest 400 ms, a loop as a whole (ITU-R BS.1770). No peak goes over −1 dB: the limiter takes at most 3 dB off, and a sound with sharper peaks than that stays quieter.
 
 ### Sounds
 
-Each has a `file` (its folder and name, without `.flac`), an `about`, and `layers`. Each layer has one of these, is made −20 LUFS loud, and is then mixed at its own `level`:
+Each has a `file` (its folder and name, without `.flac`), an `about`, and `layers`. Each layer has one of these, is made −20 LUFS loud, and is then mixed at its own `level`. Any of them plays several times with `times` (`[[seconds, level], ...]`).
 
 | Layer | What it is |
 |---|---|
-| `take` | A recording: its name, or `"collection:path"`. `times` (`[[seconds, level], ...]`) plays it several times. |
-| `takes` | Several recordings at once, each up to `loose` seconds late, spread `wide` (0 to 1) from side to side; and `times`. |
-| `play` | An instrument's `notes` (`"D3 F3 A3"`), held for `seconds`, by a number of `players`, each note `strum` seconds after the last, `softly` or not. |
+| `take` | A recording: its name, or `"collection:path"`. |
+| `takes` | Several recordings at once, each up to `loose` seconds late, spread `wide` (0 to 1) from side to side. |
+| `play` | An instrument's or a synth's `notes` (`"D3 F3 A3"`), held for `seconds`, each note `strum` seconds after the last, `softly` or not; an instrument's by a number of `players`. |
 | `thump` | A drum's body: a sine that falls from one frequency to another (`[120, 45]`), `bend` seconds fast (0.05), dying away in `seconds`. |
 | `noise` | Noise that falls by so many decibels an octave (0 white, 3 pink, 6 brown), for `seconds`. |
+| `metal` | Pulses at pitches that don't belong together (`[317, 465, 529]`, in hertz), for `seconds`: the hats, cymbals and cowbells of a drum machine. |
 | `saws` | Sawtooths on notes (`"D1 A1"`), `voices` each (7), `spread` cents apart (12), for `seconds`. |
 | `tones` | Sines on notes, with `partials` (`[[times the pitch, level], ...]`) and a slow `beat` in hertz, for `seconds`. |
 
@@ -80,7 +82,16 @@ What is done to a layer, in this order:
 | `pulse` | `[times a second, depth]`: makes it tremble. |
 | `rise`, `fall` | Fades it in and out. |
 
-Where a layer is put: `ensemble` (`true`: slowly wandering copies, for width), `width` (1 as it is, 0 in the middle), `pan` (−1 left to 1 right), `hall` with `wet` (how loud, −9), `level`, and `delay`.
+Where a layer is put, in this order:
+
+| Word | What it does |
+|---|---|
+| `ensemble` | `true` mixes in slowly wandering copies, for width. |
+| `chorus` | `[times a second, milliseconds]`: a copy on each side that comes a little late, now more and now less. |
+| `echo` | `[16ths, level, less]`: echoes from side to side, so many 16ths apart (at the loop's tempo, or at 120 BPM in a one-shot), the first at a `level` and each next one so many decibels quieter. |
+| `width`, `pan` | 1 leaves it as wide as it is, 0 puts it in the middle; −1 is left, 1 is right. |
+| `hall`, `wet` | The room it is in, and how loud that is (−9). |
+| `level`, `delay` | How loud it is, and how many seconds later it plays. |
 
 What is done to the whole sound: `drive`, `squash` (evens out its loud parts, by about so many decibels), `cut`, `bands`, `hall` with `wet`, `width`. Below 110 Hz every sound is the same on both sides, and neither side is louder than the other. Then either:
 
@@ -91,7 +102,7 @@ What is done to the whole sound: `drive`, `squash` (evens out its loud parts, by
 
 ### Beats
 
-A kit has recordings for `hard`, `medium` and `soft` hits, which take turns, a `level`, and any of the words for a layer's sound. A beat has a `name`, a `bpm`, `bars`, an `about`, `lines` and a `fill` (lines too), and makes three loops: all of it, a light one without the lines marked `low`, and the fill. `swing` makes every other 16th late, by so much of a 16th, and `loose` each hit by up to so many seconds.
+A kit has recordings for `hard`, `medium` and `soft` hits, which take turns, a `level`, and any of the words for a layer's sound. It can play one of the pack's own sounds too, by its `file`, so that a beat has the pack's own drums. A beat has a `name`, a `bpm`, `bars`, an `about`, `lines` and a `fill` (lines too), and makes three loops: all of it, a light one without the lines marked `low`, and the fill. `swing` makes every other 16th late, by so much of a 16th, and `loose` each hit by up to so many seconds.
 
 A line has a `kit` and its `hits`, a mark for every 16th: `X` accented, `x` a hit, `o` a soft one, `r` two 32nds, `.` nothing. Spaces and `|` are for the eye. A shorter pattern repeats.
 
@@ -99,6 +110,24 @@ A line has a `kit` and its `hits`, a mark for every 16th: `X` accented, `x` a hi
 
 An instrument has a `take` with `{note}`, `{layer}` or `{turn}` in it, the `notes` it was recorded at (`"C2 E2 G#2"`, or `"C2:3"` for one that has only layer 3), and `loud` and `soft`, the layers to use. `octave` says how far its file names are from Phazite's octaves, `turns` which takes of a note alternate, `short` that its notes ring for as long as they were recorded, `untuned` that its tuning isn't corrected, `side` that only its `"left"` or `"right"` microphone is used, and `level` how loud it is. Any of the words for a layer's sound go here too.
 
-A set has a `name`, a `bpm`, a `key` (`"Dm"`), `bars`, an `about`, `loose` as a beat has it, and `parts`: `Bass`, `Chords` and `Melody`, each a loop with a MIDI file. A part has `voices`, each with `notes` and who plays them, `with`: an instrument (`play`), `up` so many semitones, by a number of `players`, holding its notes for `hold` of their length (1), letting go over `release` seconds (0.35), `softly` or not, and any of the words for a layer's sound and place.
+A set has a `name`, a `bpm`, a `key` (`"Dm"`), `bars`, an `about`, `loose` as a beat has it, and `parts`: `Bass`, `Chords`, `Arp` and `Melody`, each a loop with a MIDI file (an arp goes in the folder of the melodies). A part has `voices`, each with `notes` and who plays them, `with`: an instrument or a synth (`play`), `up` so many semitones, holding its notes for `hold` of their length (1), `softly` or not, and any of the words for a layer's sound and place. An instrument also has a number of `players` and lets go over `release` seconds (0.35). `duck` (`[16ths, decibels, 16ths]`) turns a part down every so many 16ths, by so much, and up again within the last number, as if the kick pushed it away.
 
 `notes` is written `"D3:4 F3+A3:2! -:2 |"`: a note, or a chord joined with `+`, and how many 16ths it lasts; `!` strong, `?` soft, `-` a rest, `|` the end of each bar. Notes that don't fill their bars stop the renderer.
+
+### Synths
+
+A synth is a table of numbers under `synths`, by a name that no instrument has:
+
+| Word | What it holds |
+|---|---|
+| `waves` | `[[shape, semitones, cents, level], ...]`: `saw`, `pulse`, `triangle`, `sine` or `noise`, each so far above the note. |
+| `voices`, `spread`, `wide`, `drift` | How many of each wave play together (1), how many cents from the first to the middle (10), how far from side to side (0.6), and by how many cents each wanders (2). |
+| `in_step` | `true` starts all the waves of a note together, so that every note of a bass is as strong as the last. Without it they start anywhere, as an old synthesiser's do. |
+| `duty` | `[share, sway, speed]`: how much of the time a pulse is up (0.5), and how far and how often a second that moves. |
+| `fm` | `[[times the pitch, amount, seconds, left], ...]`: sines that bend the synth's sines, from an `amount` to what is `left` after so many seconds: bells, electric pianos, hard basses. |
+| `adsr` | `[seconds, seconds, level, seconds]`: how a note rises, sinks to a level (0 to 1) and dies away when its key goes up. |
+| `filter` | `[hertz, sharp, follows]`: a low-pass, where it stands for a C4, its resonance, and how much of the way it follows the notes (0 to 1). |
+| `sweep`, `touch`, `sway` | How many octaves an envelope of its own opens the filter (`[octaves, seconds, seconds, level, seconds]`), how many more a strong note does, and how far and how often a second it moves by itself. |
+| `vibrato` | `[cents, times a second, after]`. |
+| `bend`, `slide` | `[semitones, seconds]`: how far off a note starts and how soon it is in tune; and how many seconds it slides from the note before. |
+| `level` | How loud it is, and any of the words for a layer's sound. |

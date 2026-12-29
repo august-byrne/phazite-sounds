@@ -14,6 +14,8 @@ STEPS = 4
 
 NUMBER, WHOLE, TEXT, FLAG = "a number", "a whole number", "a text", "true or false"
 PAIRS, NUMBERS, TEXTS, TABLE, TABLES = "a list of pairs", "a list of numbers", "a list of texts", "a table", "a list of tables"
+TWO, THREE, FOUR, FIVE = "a list of 2 numbers", "a list of 3 numbers", "a list of 4 numbers", "a list of 5 numbers"
+FOURS, WAVES = "a list of lists of 4 numbers", "a list of waves, each its shape, semitones, cents and decibels"
 
 # What is done to a recording or a made sound, and then where it is put, each in the order in which it is done.
 TONE = {
@@ -21,15 +23,17 @@ TONE = {
     "glide": PAIRS, "cut": NUMBERS, "bands": "bands", "open": PAIRS, "thin": PAIRS, "sharp": NUMBER, "drive": NUMBER,
     "shape": PAIRS, "pulse": NUMBERS, "rise": NUMBER, "fall": NUMBER,
 }
-PLACE = {"ensemble": FLAG, "width": NUMBER, "pan": NUMBER, "hall": TEXT, "wet": NUMBER, "level": NUMBER, "delay": NUMBER}
+PLACE = {"ensemble": FLAG, "chorus": TWO, "echo": THREE, "width": NUMBER, "pan": NUMBER, "hall": TEXT, "wet": NUMBER,
+         "level": NUMBER, "delay": NUMBER}
 LAYERS = {
     "take": {"take": TEXT, "times": PAIRS},
     "takes": {"takes": TEXTS, "loose": NUMBER, "wide": NUMBER, "times": PAIRS},
-    "play": {"play": TEXT, "notes": TEXT, "seconds": NUMBER, "players": WHOLE, "strum": NUMBER, "softly": FLAG},
-    "thump": {"thump": NUMBERS, "bend": NUMBER, "seconds": NUMBER},
-    "noise": {"noise": NUMBER, "seconds": NUMBER},
-    "saws": {"saws": TEXT, "voices": WHOLE, "spread": NUMBER, "seconds": NUMBER},
-    "tones": {"tones": TEXT, "partials": PAIRS, "beat": NUMBER, "seconds": NUMBER},
+    "play": {"play": TEXT, "notes": TEXT, "seconds": NUMBER, "players": WHOLE, "strum": NUMBER, "softly": FLAG, "times": PAIRS},
+    "thump": {"thump": TWO, "bend": NUMBER, "seconds": NUMBER, "times": PAIRS},
+    "noise": {"noise": NUMBER, "seconds": NUMBER, "times": PAIRS},
+    "metal": {"metal": NUMBERS, "seconds": NUMBER, "times": PAIRS},
+    "saws": {"saws": TEXT, "voices": WHOLE, "spread": NUMBER, "seconds": NUMBER, "times": PAIRS},
+    "tones": {"tones": TEXT, "partials": PAIRS, "beat": NUMBER, "seconds": NUMBER, "times": PAIRS},
 }
 WHOLE_SOUND = {  # What is done to a whole sound, once its layers are mixed
     "drive": NUMBER, "squash": NUMBER, "cut": NUMBERS, "bands": "bands", "hall": TEXT, "wet": NUMBER, "width": NUMBER,
@@ -40,19 +44,24 @@ BEAT = {"name": TEXT, "bpm": WHOLE, "bars": WHOLE, "swing": NUMBER, "loose": NUM
         "fill": TABLES, **WHOLE_SOUND}
 LINE = {"kit": TEXT, "hits": TEXT, "low": FLAG, **TONE, **PLACE}
 SET = {"name": TEXT, "bpm": WHOLE, "key": TEXT, "bars": WHOLE, "loose": NUMBER, "about": TEXT, "parts": TABLE, **WHOLE_SOUND}
-PART = {"voices": TABLES, **WHOLE_SOUND}
+PART = {"voices": TABLES, "duck": THREE, **WHOLE_SOUND}
 VOICE = {"notes": TEXT, "with": TABLES}
 PLAYER = {"play": TEXT, "up": WHOLE, "players": WHOLE, "hold": NUMBER, "release": NUMBER, "softly": FLAG, **TONE, **PLACE}
 KIT = {"hard": TEXTS, "medium": TEXTS, "soft": TEXTS, "level": NUMBER, **TONE}
 INSTRUMENT = {"take": TEXT, "notes": TEXT, "octave": WHOLE, "loud": WHOLE, "soft": WHOLE, "turns": NUMBERS, "short": FLAG,
               "untuned": FLAG, "side": TEXT, "level": NUMBER, **TONE}
+SYNTH = {"waves": WAVES, "voices": WHOLE, "spread": NUMBER, "wide": NUMBER, "drift": NUMBER, "in_step": FLAG, "duty": THREE,
+         "fm": FOURS, "adsr": FOUR, "filter": THREE, "sweep": FIVE, "touch": NUMBER, "sway": TWO, "vibrato": THREE, "bend": TWO,
+         "slide": NUMBER, "level": NUMBER, **TONE}
 COLLECTION = {"title": TEXT, "author": TEXT, "url": TEXT, "download": TEXT, "licenceEvidence": TEXT}
-RECORDING = {"take": TEXT, "title": TEXT, "author": TEXT, "note": TEXT}
-HALL = {"seconds": NUMBER, "size": NUMBER, "dark": NUMBER, "late": NUMBER, "early": NUMBER, "low_cut": NUMBER}
+RECORDING = {"take": TEXT, "title": TEXT, "author": TEXT, "page": TEXT, "note": TEXT}
+HALL = {"seconds": NUMBER, "size": NUMBER, "dark": NUMBER, "late": NUMBER, "early": NUMBER, "low_cut": NUMBER, "gate": NUMBER}
 PACK = {"name": TEXT, "word": TEXT, "version": WHOLE, "date": TEXT, "folders": TABLE}
 TOP = {"about": TEXT, "pack": TABLE, "collections": TABLE, "recordings": TABLE, "halls": TABLE, "instruments": TABLE,
-       "kits": TABLE, "sounds": TABLES, "beats": TABLES, "sets": TABLES}
+       "synths": TABLE, "kits": TABLE, "sounds": TABLES, "beats": TABLES, "sets": TABLES}
+PARTS = ("Bass", "Chords", "Arp", "Melody")  # What a set of music may hold; an Arp goes in the Melody folder
 
+SHAPES = ("saw", "pulse", "triangle", "sine", "noise")  # A synth's waves
 NAMES = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
 
 
@@ -62,13 +71,17 @@ class Mistake(Exception):
 
 def _right(value, kind):
     number = lambda v: isinstance(v, (int, float)) and not isinstance(v, bool)
+    numbers = lambda v, count: isinstance(v, list) and len(v) == count and all(map(number, v))
     return {
         NUMBER: lambda: number(value),
         WHOLE: lambda: isinstance(value, int) and not isinstance(value, bool),
         TEXT: lambda: isinstance(value, str) and value.strip() != "",
         FLAG: lambda: isinstance(value, bool),
         NUMBERS: lambda: isinstance(value, list) and value != [] and all(v is None or number(v) for v in value),
-        PAIRS: lambda: isinstance(value, list) and value != [] and all(isinstance(v, list) and len(v) == 2 and all(map(number, v)) for v in value),
+        **{kind: lambda count=count: numbers(value, count) for count, kind in enumerate((TWO, THREE, FOUR, FIVE), 2)},
+        PAIRS: lambda: isinstance(value, list) and value != [] and all(numbers(v, 2) for v in value),
+        FOURS: lambda: isinstance(value, list) and value != [] and all(numbers(v, 4) for v in value),
+        WAVES: lambda: isinstance(value, list) and value != [] and all(isinstance(v, list) and v[:1] and v[0] in SHAPES and numbers(v[1:], 3) for v in value),
         TEXTS: lambda: isinstance(value, list) and value != [] and all(isinstance(v, str) and v.strip() for v in value),
         TABLE: lambda: isinstance(value, dict),
         TABLES: lambda: isinstance(value, list) and all(isinstance(v, dict) for v in value),
@@ -163,15 +176,19 @@ class Pack:
             raise Mistake(f"{self.folder / 'recipes.json'}: {error}") from error
         _look(self.data, TOP, "recipes.json", ("about", "pack", "collections", "sounds"))
         self.pack = self.data["pack"]
-        _look(self.pack, PACK, "pack", ("name", "version", "date", "folders"))
+        _look(self.pack, PACK, "pack", ("name", "version", "date", "folders") + (("word",) if self.data.get("beats") or self.data.get("sets") else ()))
         for folder, loud in self.pack["folders"].items():
             if not _right(loud, NUMBER):
                 raise Mistake(f"pack: \"folders\" gives the loudness of each folder's sounds, in LUFS, not {folder}'s")
         for part, allowed, needed in (("collections", COLLECTION, tuple(COLLECTION)), ("recordings", RECORDING, ("take", "title", "author")),
-                                      ("halls", HALL, ("seconds",)), ("kits", KIT, ("hard",)), ("instruments", INSTRUMENT, ("take", "notes", "loud"))):
+                                      ("halls", HALL, ("seconds",)), ("kits", KIT, ("hard",)), ("instruments", INSTRUMENT, ("take", "notes", "loud")),
+                                      ("synths", SYNTH, ("waves",))):
             setattr(self, part, self.data.get(part, {}))
             for name, table in getattr(self, part).items():
                 _look(table, allowed, f"{part}: {name}", needed)
+        for name in self.instruments.keys() & self.synths.keys():
+            raise Mistake(f"synths: {name}: an instrument has this name too")
+        self.own = {sound["file"]: dict(sound, kind="sound") for sound in self.data["sounds"] if "file" in sound}  # What a kit may play besides recordings
         self._look_at_places()
         self.sounds = self._one_shots() + self._beats() + self._sets()
         names = [sound["file"].lower() for sound in self.sounds]
@@ -195,9 +212,8 @@ class Pack:
 
     def _everything_with_takes(self):
         for kit in self.kits.values():
-            yield [take for strength in ("hard", "medium", "soft") for take in kit.get(strength, [])]
-        for recording in self.recordings.values():
-            yield [recording["take"]]
+            yield [take for strength in ("hard", "medium", "soft") for take in kit.get(strength, []) if take not in self.own]
+        yield list(self.recordings)
 
     def _look_at_whole(self, table, where):
         if "hall" in table and table["hall"] not in self.halls:
@@ -209,15 +225,23 @@ class Pack:
 
     def _look_at_layer(self, layer, where):
         kind = layer_kind(layer, where)
-        _look(layer, {**LAYERS[kind], **TONE, **PLACE}, where, {"play": ("notes", "seconds"), "thump": ("seconds",), "noise": ("seconds",),
-                                                       "saws": ("seconds",), "tones": ("seconds", "partials")}.get(kind, ()))
+        _look(layer, {**LAYERS[kind], **TONE, **PLACE}, where, {"take": (), "takes": (), "play": ("notes", "seconds"),
+                                                       "tones": ("seconds", "partials")}.get(kind, ("seconds",)))
         self._look_at_whole(layer, where)
-        if kind == "play" and layer["play"] not in self.instruments:
-            raise Mistake(f"{where}: no instrument is called \"{layer['play']}\"")
+        if kind == "play":
+            self._look_at_player(layer, where)
         for take in [layer["take"]] if kind == "take" else layer.get("takes", []):
             self.place(take)
         for names in (layer.get("notes") if kind == "play" else layer.get(kind) if kind in ("saws", "tones") else "") .split():
             midi(names)
+
+    def _look_at_player(self, table, where):
+        """Whether an instrument or a synth has the name that a table says to "play"."""
+        if table["play"] not in self.instruments and table["play"] not in self.synths:
+            raise Mistake(f"{where}: no instrument or synth is called \"{table['play']}\"")
+        for word in ("players", "release"):
+            if word in table and table["play"] in self.synths:
+                raise Mistake(f"{where}: \"{word}\" is for an instrument: a synth has \"voices\" and \"adsr\"")
 
     def _one_shots(self):
         for sound in self.data["sounds"]:
@@ -262,8 +286,8 @@ class Pack:
             signature(group["key"])
             self._look_at_whole(group, where)
             for part, table in group["parts"].items():
-                if part not in ("Bass", "Chords", "Melody"):
-                    raise Mistake(f"{where}: a part is Bass, Chords or Melody, not {part}")
+                if part not in PARTS:
+                    raise Mistake(f"{where}: a part is {', '.join(PARTS)}, not {part}")
                 _look(table, PART, f"{where}: {part}", ("voices",))
                 self._look_at_whole(table, f"{where}: {part}")
                 for voice in table["voices"]:
@@ -272,11 +296,10 @@ class Pack:
                     for player in voice["with"]:
                         _look(player, PLAYER, f"{where}: {part}", ("play",))
                         self._look_at_whole(player, f"{where}: {part}")
-                        if player["play"] not in self.instruments:
-                            raise Mistake(f"{where}: {part}: no instrument is called \"{player['play']}\"")
+                        self._look_at_player(player, f"{where}: {part}")
                 whole = {key: value for key, value in group.items() if key != "parts"}
                 loops.append({**whole, **table, "kind": "part", "part": part, "about": f"{group['about']}: the {part.lower()}",
-                              "file": f"Loops/{part}/{self.pack['word']} {group['name']} {part} {group['bpm']} BPM {group['key']}"})
+                              "file": f"Loops/{'Melody' if part == 'Arp' else part}/{self.pack['word']} {group['name']} {part} {group['bpm']} BPM {group['key']}"})
         return loops
 
     # Where recordings are ---------------------------------------------------------------------------------------------
@@ -289,16 +312,19 @@ class Pack:
             raise Mistake(f"\"{take}\" is neither a recording's name nor a collection's path")
         if path.startswith("/") or ".." in path.split("/") or "\\" in path:
             raise Mistake(f"\"{take}\" leaves its collection's folder")
+        if "{page}" in self.collections[collection]["licenceEvidence"] and not (recording and "page" in recording):
+            raise Mistake(f"\"{take}\" needs the \"page\" that shows its licence")
         return collection, path, recording
 
     def source(self, take):
         """What sources.json says of a recording, but for its SHA-256."""
         collection, path, recording = self.place(take)
         about = self.collections[collection]
+        evidence = about["licenceEvidence"].replace("{file}", path.rsplit("/", 1)[-1].rsplit(".", 1)[0])
         return {"title": f"{recording['title']}, from {about['title']}" if recording else f"{about['title']}: {path.rsplit('/', 1)[-1].rsplit('.', 1)[0]}",
                 "author": recording["author"] if recording else about["author"],
                 "url": about["url"] + quote(path), "licence": "CC0-1.0",
-                "licenceEvidence": about["licenceEvidence"].replace("{file}", path.rsplit("/", 1)[-1].rsplit(".", 1)[0])}
+                "licenceEvidence": evidence.replace("{page}", recording["page"]) if recording and "page" in recording else evidence}
 
     def address(self, take):
         """Where a recording is downloaded from."""
@@ -324,7 +350,7 @@ class Pack:
 
     def events(self, sound):
         """What a loop plays: for a beat (seconds, strength, line, take), for a part (seconds, length, MIDI note,
-        strength, player's table, [(take, its own note), ...])."""
+        strength, player's table, [(take, its own note), ...]); a synth needs no takes."""
         step = 60.0 / sound["bpm"] / STEPS
         if sound["kind"] == "beat":
             for number, line in enumerate(sound["lines"]):
@@ -342,20 +368,21 @@ class Pack:
                         loud = min(strength, 0.4) if player.get("softly") else strength
                         for note in notes:
                             up = note + player.get("up", 0)
-                            takes = [self.chosen(player["play"], up, loud, number + who, who) for who in range(player.get("players", 1))]
+                            takes = [] if player["play"] in self.synths else [self.chosen(player["play"], up, loud, number + who, who) for who in range(player.get("players", 1))]
                             yield at * step, length * step, up, strength, player, takes
 
     def takes(self, sound):
         """The recordings a sound is made from, each once, in the order they are used."""
         found = []
         if sound["kind"] == "beat":
-            found = [event[3] for event in self.events(sound)]
+            for take in dict.fromkeys(event[3] for event in self.events(sound)):
+                found += self.takes(self.own[take]) if take in self.own else [take]
         elif sound["kind"] == "part":
             found = [take for event in self.events(sound) for take, _ in event[5]]
         else:
             for layer in sound["layers"]:
                 found += [layer["take"]] if "take" in layer else layer.get("takes", [])
-                if "play" in layer:
+                if layer.get("play") in self.instruments:
                     for number, note in enumerate(layer["notes"].split()):
                         found += [self.chosen(layer["play"], midi(note), 0.3 if layer.get("softly") else 1.0, number + who, who)[0]
                                   for who in range(layer.get("players", 1))]

@@ -211,11 +211,11 @@ def equalise(sound, bands):
     return sound
 
 
-def sweep(sound, kind, hertz, width=0.8, twice=True):
+def sweep(sound, kind, hertz, width=0.8, twice=True, steps=3):
     """The sound through a filter that moves: `hertz` has its frequency at every sample. It is mixed at each moment from
-    fixed filters a third of an octave apart, so it has the sound of a real filter and never clicks."""
+    fixed filters, `steps` of them an octave, so it has the sound of a real filter and never clicks."""
     low, high = np.log2(hertz.min()), np.log2(hertz.max())
-    steps = np.linspace(low, high, max(2, int(np.ceil((high - low) * 3)) + 1)) if high > low else np.array([low])
+    steps = np.linspace(low, high, max(2, int(np.ceil((high - low) * steps)) + 1)) if high > low else np.array([low])
     place = np.interp(np.log2(hertz), steps, np.arange(len(steps)))
     result = np.zeros_like(sound)
     for number, step in enumerate(steps):
@@ -266,13 +266,46 @@ def ensemble(sound, seconds=0.018, depth=0.0025, speed=0.6):
     return result
 
 
+def chorus(sound, speed, depth):
+    """The sound with a copy beside it that comes a few milliseconds late, by `depth` milliseconds more and then less,
+    `speed` times a second, and on the right the other way round than on the left: the width of old synthesisers."""
+    place = np.arange(len(sound))
+    sway = 2.0 / np.pi * np.arcsin(np.sin(2 * np.pi * speed * place / RATE))
+    result = sound * 0.75
+    for side, way in ((0, 1.0), (1, -1.0)):
+        late = (0.0035 + 0.0005 * depth * (1.0 + way * sway)) * RATE
+        result[:, side] += 0.65 * ndimage.map_coordinates(sound[:, side], [np.maximum(place - late, 0)], order=3)
+    return result
+
+
+def echoed(sound, seconds, level, less, dark=3500.0):
+    """The sound with echoes `seconds` apart, on one side and then on the other: the first at `level` decibels, each next
+    one `less` decibels quieter and darker than the last, until they are too quiet to hear."""
+    count = max(1, int((level + 50.0) / less) + 1)
+    result = np.pad(sound, ((0, samples(seconds * count)), (0, 0)))
+    echo = np.repeat(sound.mean(axis=1, keepdims=True), 2, axis=1)
+    for number in range(count):
+        echo, at = cut(echo, 160.0, dark, order=1), samples(seconds * (number + 1))
+        result[at : at + len(echo)] += placed(echo, 0.75 * (-1) ** (number + 1)) * gain(level - less * number)
+    return result
+
+
+def ducked(loop, seconds, depth, back):
+    """A loop turned down by `depth` decibels every `seconds`, as if a kick pushed it away, and up again within `back`."""
+    since = (np.arange(len(loop)) / RATE) % seconds
+    down = 0.5 + 0.5 * np.cos(np.pi * np.clip(since / back, 0.0, 1.0))
+    down = np.maximum(down, (since - seconds + 0.005) / 0.005)  # It goes down just before each kick, so that it doesn't click
+    return loop * gain(-depth * down)[:, None]
+
+
 # Halls ----------------------------------------------------------------------------------------------------------------
 
 
-def hall(seconds, size=1.0, dark=5000.0, late=0.02, early=-3.0, low_cut=90.0):
+def hall(seconds, size=1.0, dark=5000.0, late=0.02, early=-3.0, low_cut=90.0, gate=None):
     """A hall's answer to a click, made from noise: `seconds` until its middle dies away by 60 dB, `size` how far its
     walls are, `dark` where its highs die twice as fast, `late` until it answers, `early` how loud its first reflections
-    are. It has four paths, from each side to each side, so a sound on one side still fills the hall."""
+    are, `gate` after how many seconds it is cut off, if it is. It has four paths, from each side to each side, so a sound
+    on one side still fills the hall."""
     random = seeded(f"hall {seconds} {size} {dark}")
     length = samples(seconds * 1.25 + late)
     time = np.arange(length) / RATE
@@ -307,6 +340,8 @@ def hall(seconds, size=1.0, dark=5000.0, late=0.02, early=-3.0, low_cut=90.0):
     paths = np.pad(paths, ((samples(late), 0), (0, 0)))[:length]
     paths = faded(paths[:, :2], fall=seconds * 0.2), faded(paths[:, 2:], fall=seconds * 0.2)
     paths = np.concatenate(paths, axis=1)
+    if gate:
+        paths = faded(paths[: samples(late + gate)], fall=0.02)
     return paths / np.sqrt((paths**2).sum(axis=0).mean() * 2)
 
 

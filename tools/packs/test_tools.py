@@ -9,8 +9,10 @@ import numpy as np
 import soundfile
 
 import audio
+import check
 import recipes
 import render
+import synth
 from audio import RATE
 
 TIME = np.arange(3 * RATE) / RATE
@@ -86,10 +88,98 @@ class Sounds(unittest.TestCase):
         sound[1200] = 1.0
         self.assertEqual(audio.wrapped(sound, 1000)[200, 0], 1.0)
 
+    def test_a_gated_hall_stops_short(self):
+        open_hall, gated = audio.hall(2.0), audio.hall(2.0, gate=0.3)
+        self.assertEqual(len(gated), audio.samples(0.02 + 0.3))
+        self.assertGreater(len(open_hall), 2 * RATE)
+
+    def test_echoes_come_on_time_from_side_to_side_and_die_away(self):
+        click = np.zeros((100, 2))
+        click[0] = 1.0
+        echoes = audio.echoed(click, 0.1, -6, 6)
+        power = [(echoes[at : at + 500] ** 2).sum(axis=0) for at in range(audio.samples(0.1), audio.samples(0.45), audio.samples(0.1))]
+        self.assertEqual([left > right for left, right in power], [True, False, True, False])
+        self.assertTrue(all(sum(one) > 2 * sum(next_one) for one, next_one in zip(power, power[1:])))
+        self.assertLess(np.abs(echoes[200 : audio.samples(0.1) - 1]).max(), 1e-9)
+
+    def test_a_chorus_makes_one_microphone_wide_and_keeps_its_length(self):
+        loop = both(audio.noise(1.0, 3, audio.seeded("one microphone"))[:, 0])
+        wide = audio.chorus(loop, 0.6, 4)
+        self.assertEqual(len(wide), len(loop))
+        self.assertLess(np.corrcoef(wide.T)[0, 1], 0.95)
+
+    def test_a_ducked_loop_gives_way_to_each_kick(self):
+        loop = audio.ducked(np.ones((2 * RATE, 2)), 0.5, 6, 0.3)
+        for kick in range(4):
+            self.assertAlmostEqual(audio.decibels(loop[kick * RATE // 2, 0]), -6, delta=0.01)
+            self.assertAlmostEqual(loop[kick * RATE // 2 + audio.samples(0.35), 0], 1.0)
+        self.assertLess(np.abs(np.diff(loop[:, 0])).max(), 0.01)
+
     def test_the_lows_are_in_the_middle(self):
         one_side = sine(50) * [1.0, 0.0]
         left, right = np.sqrt((audio.low_in_the_middle(one_side)[RATE:] ** 2).mean(axis=0))
         self.assertLess(abs(audio.decibels(left / right)), 4)
+
+
+class Synths(unittest.TestCase):
+    """synth.py"""
+
+    def test_every_wave_is_in_tune(self):
+        for shape in ("saw", "pulse", "triangle", "sine"):
+            with self.subTest(shape):
+                note = synth.play({"waves": [[shape, 0, 0, 0]], "drift": 0}, recipes.midi("A4"), 2.0, 0.7, audio.seeded(shape))
+                self.assertAlmostEqual(strongest(note), 440, delta=0.2)
+
+    def test_high_notes_stay_clean(self):
+        for shape in ("saw", "pulse"):
+            with self.subTest(shape):
+                note = synth.play({"waves": [[shape, 0, 0, 0]], "drift": 0}, recipes.midi("C7"), 2.0, 0.7, audio.seeded(shape))[RATE // 2 : 3 * RATE // 2]
+                power = np.abs(np.fft.rfft(note[:, 0] * np.blackman(len(note)))) ** 2  # One hertz apart
+                pitch, hertz = 440 * 2 ** (27 / 12), np.arange(len(power))
+                harmonics = np.abs(hertz / pitch - np.round(hertz / pitch)) * pitch < 5
+                self.assertLess(10 * np.log10(power[(hertz > 50) & ~harmonics].sum() / power[harmonics].sum()), -40)
+
+    def test_an_envelope_rises_sinks_and_dies_away(self):
+        level = synth.envelope([0.1, 0.2, 0.5, 0.1], 0.6, RATE)
+        self.assertEqual(level[0], 0.0)
+        self.assertAlmostEqual(level.max(), 1.0, delta=0.01)
+        self.assertAlmostEqual(level[audio.samples(0.55)], 0.5, delta=0.01)
+        self.assertLess(level[audio.samples(0.75)], 0.001)
+
+    def test_a_note_slides_from_the_one_before(self):
+        patch = {"waves": [["sine", 0, 0, 0]], "drift": 0, "slide": 0.5}
+        note = lambda before: synth.play(patch, recipes.midi("A4"), 2.0, 0.7, audio.seeded("a slide"), before)
+        self.assertAlmostEqual(strongest(note(recipes.midi("A3"))[RATE : 2 * RATE]), 440, delta=0.5)
+        self.assertLess(strongest(note(recipes.midi("A3"))[: RATE // 20]), 330)
+        self.assertGreater(strongest(note(None)[: RATE // 20]), 420)
+
+    def test_voices_are_spread_evenly_from_side_to_side(self):
+        for voices in range(2, 6):
+            with self.subTest(voices):
+                note = synth.play({"waves": [["saw", 0, 0, 0]], "voices": voices, "wide": 1.0}, recipes.midi("A3"), 3.0, 0.7, audio.seeded("a wide note"))
+                left, right = np.sqrt((note**2).mean(axis=0))
+                self.assertLess(abs(audio.decibels(left / right)), 1.0)
+                self.assertLess(abs(np.corrcoef(note.T)[0, 1]), 0.7)
+
+    def test_notes_that_start_in_step_are_all_as_strong(self):
+        random, patch = audio.seeded("a line"), {"waves": [["saw", 0, -9, 0], ["saw", 0, 9, 0], ["pulse", 0, 0, 0], ["sine", 0, 0, 0]], "in_step": True}
+        loud = [audio.decibels(np.sqrt((synth.play(patch, recipes.midi("A1"), 0.15, 0.7, random) ** 2).mean())) for _ in range(12)]
+        self.assertLess(max(loud) - min(loud), 1.0)
+
+    def test_metal_begins_without_a_click(self):
+        hit = synth.metal(0.2, [317, 465, 529], audio.seeded("a hat"))
+        self.assertLess(np.abs(hit[0]).max(), 0.02)
+        self.assertGreater(np.abs(hit).max(), 0.5)
+
+
+class Names(unittest.TestCase):
+    """check.py"""
+
+    def test_a_name_says_what_phazite_takes_a_sound_for(self):
+        for name, kinds in (("Kick Retrowave Deep", {"Kick"}), ("Kick Synthwave Deep", {"Kick", "Synth"}), ("Tom Retrowave Gated Low", {"Tom"}),
+                            ("Retrowave Midnight Arp 100 BPM Am", {"Synth"}), ("Retrowave Midnight Percussion 100 BPM", {"Percussion"}), ("Rain Window", set())):
+            with self.subTest(name):
+                self.assertEqual(check.kinds(name), kinds)
 
 
 class Recipes(unittest.TestCase):
@@ -120,18 +210,23 @@ class Packs(unittest.TestCase):
     RECIPES = {
         "about": "A pack for the tests.",
         "pack": {"name": "Test", "word": "Test", "version": 1, "date": "2026-12-28",
-                 "folders": {"Drums": -16, "Textures": -24, "Loops/Drums": -18, "Loops/Bass": -20}},
+                 "folders": {"Drums": -16, "Textures": -24, "Loops/Drums": -18, "Loops/Bass": -20, "Loops/Melody": -20}},
         "collections": {"here": {"title": "Made here", "author": "The tests", "url": "https://example.com/a/", "download": "https://example.com/b/", "licenceEvidence": "CC0"}},
-        "halls": {"room": {"seconds": 0.5}},
-        "kits": {"click": {"hard": ["here:click.wav"]}},
+        "halls": {"room": {"seconds": 0.5}, "gate": {"seconds": 1.5, "gate": 0.2}},
+        "kits": {"click": {"hard": ["here:click.wav"]}, "own": {"hard": ["Drums/Thump"]}},
         "instruments": {"tone": {"take": "here:tone {note}.wav", "notes": "A3", "loud": 1}},
+        "synths": {"beep": {"waves": [["pulse", 0, 0, 0], ["saw", 0, 5, -6]], "voices": 2, "adsr": [0.002, 0.1, 0.5, 0.05], "filter": [1500, 1.0, 0.5], "sweep": [1.0, 0.002, 0.1, 0.3, 0.05]}},
         "sounds": [
             {"file": "Drums/Thump", "about": "a made drum", "layers": [{"thump": [120, 50], "seconds": 0.5}, {"noise": 3, "seconds": 0.2, "level": -9, "hall": "room"}]},
             {"file": "Textures/Hum D", "about": "a made drone", "loop": 2, "cross": 0.5, "layers": [{"saws": "D2 A2", "seconds": 3}]},
             {"file": "Textures/Hiss", "about": "a made hiss", "loop": 2, "cross": 0.5, "apart": [1, 0.6], "layers": [{"noise": 3, "seconds": 3}]},
+            {"file": "Drums/Two Taps", "about": "the same tap twice, in a gated hall", "layers": [{"metal": [317, 465], "seconds": 0.05, "times": [[0, 0], [0.5, -6]], "hall": "gate"}]},
         ],
-        "beats": [{"name": "Even", "bpm": 120, "bars": 2, "about": "a click", "lines": [{"kit": "click", "hits": "X..."}], "fill": [{"kit": "click", "hits": "X.X.X.X.X.X.X.X."}]}],
-        "sets": [{"name": "Even", "bpm": 120, "key": "D", "bars": 1, "about": "a tone", "parts": {"Bass": {"voices": [{"notes": "D4:16 |", "with": [{"play": "tone"}]}]}}}],
+        "beats": [{"name": "Even", "bpm": 120, "bars": 2, "about": "a click", "lines": [{"kit": "click", "hits": "X..."}], "fill": [{"kit": "click", "hits": "X.X.X.X.X.X.X.X."}]},
+                  {"name": "Own", "bpm": 120, "bars": 1, "about": "the pack's own drum", "lines": [{"kit": "own", "hits": "X..."}], "fill": [{"kit": "own", "hits": "X.X.X.X.X.X.X.X."}]}],
+        "sets": [{"name": "Even", "bpm": 120, "key": "D", "bars": 1, "about": "a tone", "parts": {
+            "Bass": {"voices": [{"notes": "D4:16 |", "with": [{"play": "tone"}]}]},
+            "Arp": {"duck": [4, 6, 2], "voices": [{"notes": "D5:4 A5:4 D5:4 A5:4 |", "with": [{"play": "beep", "hold": 0.8, "chorus": [0.5, 3], "echo": [2, -12, 6]}]}]}}}],
     }
 
     @classmethod
@@ -177,6 +272,25 @@ class Packs(unittest.TestCase):
     def test_an_instrument_plays_in_tune(self):
         self.assertAlmostEqual(strongest(self.made["Loops/Bass/Test Even Bass 120 BPM D"]), 440 * 2 ** (-7 / 12), delta=0.6)
 
+    def test_a_synth_plays_its_notes(self):
+        arp = self.made["Loops/Melody/Test Even Arp 120 BPM D"]
+        self.assertEqual(len(arp), 2 * RATE)
+        for beat, semitones in enumerate((5, 12, 5, 12)):
+            self.assertAlmostEqual(strongest(arp[beat * RATE // 2 :][: audio.samples(0.4)]), 440 * 2 ** (semitones / 12), delta=8)  # A chorus sways
+
+    def test_a_kit_plays_the_packs_own_sounds(self):
+        pack = self.renderer.pack
+        beat = next(sound for sound in pack.sounds if sound["file"].endswith("Test Own Percussion 120 BPM"))
+        self.assertEqual(pack.takes(beat), [])  # It is made of no recording, as its drum isn't
+        loop = np.abs(self.made[beat["file"]]).max(axis=1)
+        for hit in range(4):
+            self.assertLess(np.argmax(loop[hit * RATE // 2 : (hit + 1) * RATE // 2]) / RATE, 0.03)
+
+    def test_a_layer_can_play_more_than_once(self):
+        taps = np.abs(self.made["Drums/Two Taps"]).max(axis=1)
+        self.assertAlmostEqual(audio.decibels(taps[audio.samples(0.5) :].max() / taps[: audio.samples(0.4)].max()), -6, delta=0.5)
+        self.assertLess(len(taps) / RATE, 0.5 + 0.05 + 0.02 + 0.2 + 0.01)  # Its hall is cut off
+
     def test_midi_files_hold_the_notes(self):
         file = Path(self.place.name) / "part.mid"
         render.write_midi(file, self.renderer.pack, next(sound for sound in self.renderer.pack.sounds if sound["kind"] == "part"))
@@ -186,13 +300,37 @@ class Packs(unittest.TestCase):
         self.assertIn(bytes([0x90, 62]), data)
         self.assertTrue(data.endswith(b"\xff\x2f\0"))
 
-    def test_a_recipe_with_a_misspelt_word_is_refused(self):
+    def refused(self, change, why):
+        """Checks that the small pack isn't read once `change` has been made to it, and that the message says why."""
         wrong = json.loads(json.dumps(self.RECIPES))
-        wrong["sounds"][0]["layers"][0]["pich"] = 3
+        change(wrong)
         with tempfile.TemporaryDirectory() as folder:
             (Path(folder) / "recipes.json").write_text(json.dumps(wrong), encoding="utf-8")
-            with self.assertRaisesRegex(recipes.Mistake, "pich"):
+            with self.assertRaisesRegex(recipes.Mistake, why):
                 recipes.Pack(folder)
+
+    def test_a_recipe_with_a_mistake_is_refused(self):
+        self.refused(lambda pack: pack["sounds"][0]["layers"][0].update(pich=3), "pich")
+        self.refused(lambda pack: pack["pack"].pop("word"), "word")
+        self.refused(lambda pack: pack["kits"]["own"].update(hard=["Drums/Thumb"]), "Drums/Thumb")
+        self.refused(lambda pack: pack["synths"].update(tone=pack["synths"]["beep"]), "an instrument has this name too")
+        self.refused(lambda pack: pack["synths"]["beep"].update(waves=[["square", 0, 0, 0]]), "waves")
+        self.refused(lambda pack: pack["sets"][0]["parts"]["Arp"]["voices"][0]["with"][0].update(players=2), "players")
+        self.refused(lambda pack: pack["sets"][0]["parts"]["Arp"]["voices"][0]["with"][0].update(play="boop"), "boop")
+        self.refused(lambda pack: pack["sets"][0]["parts"].update(Choir=pack["sets"][0]["parts"]["Bass"]), "Choir")
+
+    def test_a_licence_that_only_a_recordings_page_shows_needs_that_page(self):
+        def seen(pack):
+            pack["collections"]["here"]["licenceEvidence"] = "{page} says CC0"
+        self.refused(seen, "page")
+        with tempfile.TemporaryDirectory() as folder:
+            pack = json.loads(json.dumps(self.RECIPES))
+            seen(pack)
+            pack["instruments"], pack["sets"] = {}, []
+            pack["recordings"] = {"a click": {"take": "here:click.wav", "title": "Click", "author": "Someone", "page": "https://example.com/click"}}
+            pack["kits"]["click"]["hard"] = ["a click"]
+            (Path(folder) / "recipes.json").write_text(json.dumps(pack), encoding="utf-8")
+            self.assertEqual(recipes.Pack(folder).source("a click")["licenceEvidence"], "https://example.com/click says CC0")
 
 
 if __name__ == "__main__":
