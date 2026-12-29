@@ -14,7 +14,8 @@ A folder holds what makes a pack and says where it comes from, and no sounds: `r
 | Phazite Textures | `shared/textures` | 156 | Made, not released |
 | Phazite House | `styles/house` | 237 | Made, not released |
 | Phazite Hip-Hop | `styles/hip-hop` | 256 | Made, not released |
-| Trap, Live Band | | about 240 each | Planned |
+| Phazite Trap | `styles/trap` | 269 | Made, not released |
+| Live Band | | about 240 | Planned |
 
 ## Folders
 
