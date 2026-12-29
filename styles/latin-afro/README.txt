@@ -59,9 +59,9 @@ Most of these sounds are made from recordings that are dedicated to the public d
 Credit isn't required, but they deserve it.
 
 No recording under CC0 was found of some instruments, so others stand in for them. The surdos, caixa, repique, tamborim,
-pandeiro, dunduns, talking drum, udu, guira and caxixi are made from frame drums, snares, congas, orchestra drums, the
-hand drums from Ghana, tambourines, a cabasa and shakers, some with a synthesized part. The cuica, the log drum, the
-air horn, the organ, the electric keys and most of the basses are synthesized.
+pandeiro, dunduns, talking drum, udu, guira, caxixi and the shake of the shekere are made from frame drums, snares,
+congas, orchestra drums, the hand drums from Ghana, tambourines, a cabasa and shakers, some with a synthesized part.
+The cuica, the log drum, the air horn, the organ, the electric keys and most of the basses are synthesized.
 
 The rhythms follow the traditions of each dance. The music was written for Phazite. All of that is dedicated to the
 public domain under CC0 1.0 as well.
