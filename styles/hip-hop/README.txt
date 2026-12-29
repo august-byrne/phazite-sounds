@@ -64,7 +64,7 @@ The rest is made from recordings that people have dedicated to the public domain
   - a cajon from Gogodze Phu Vol I, by Karoryfer Lecolds:
     https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-i
   - the drums and the drum loops of RytmenPinnen, the bass guitar of kubriel, the nylon guitar of j_e_f_f_g, the
-    tonewheel organ of hammondman, the voices of davidkyoku, maurolupo, MadamVicious, druki and jukkis111 and his
+    tonewheel organ of hammondman, the voices of davidkyoku, maurolupo, MadamVicious, druki and jukkis111 and
     friends, the claps of meisterleise, lafashion and jimmygu3, records without music by dayvonjersen, Groschi and
     musicvision31, a platform by derjuli, a crowd by Adam_N, and most of the snares, hats and cymbals, by minorr,
     stomachache, captain k man, Heigh-hoo, bigjoedrummer, tvfs, RutgerMuller, zinzan_101, Matias.Reccius, Sajmund,

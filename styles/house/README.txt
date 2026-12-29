@@ -59,7 +59,7 @@ The rest is made from recordings that people have dedicated to the public domain
     https://github.com/sgossner/VCSL
   - strings, a trumpet, trombones, a flute and a double bass from VSCO 2 Community Edition, by Versilian Studios (Sam
     Gossner) and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
-  - the voices of davidkyoku, maurolupo, druki and jukkis111 and his friends, the bass guitar of kubriel, the tonewheel
+  - the voices of davidkyoku, maurolupo, druki and jukkis111 and friends, the bass guitar of kubriel, the tonewheel
     organ of hammondman, the claps of meisterleise and lafashion, the crowds of BeeProductive and Adam_N, a record's
     lead-in by dayvonjersen, and most of the snares, hats and cymbals, by minorr, stomachache, pjcohen, shpira,
     CBeeching, bigjoedrummer, Heigh-hoo, Matias.Reccius, RytmenPinnen and beskhu, from FSD50K, a collection of
