@@ -12,11 +12,13 @@ A folder holds what makes a pack and says where it comes from, and no sounds: `r
 | Phazite Techno | `styles/techno` | 196 | Made, not released |
 | Phazite DnB | `styles/drum-and-bass` | 262 | Made, not released |
 | Phazite Textures | `shared/textures` | 156 | Made, not released |
-| Phazite House | `styles/house` | 237 | Made, not released |
+| Phazite House | `styles/house` | 386 | Made, not released |
 | Phazite Hip-Hop | `styles/hip-hop` | 256 | Made, not released |
 | Phazite Trap | `styles/trap` | 269 | Made, not released |
 | Phazite Live Band | `styles/live-band` | 310 | Made, not released |
 | Phazite Dubstep | `styles/dubstep` | 285 | Made, not released |
+
+Phazite House holds two of its relatives too: UK garage and bass house.
 
 ## Folders
 
@@ -47,5 +49,5 @@ Phazite's browser sorts sounds by the words in their names and folders, so a nam
 - A few sounds of one kind are numbered (1, 2), never lettered: an A or a B at the end would be read as a note.
 - A word that means another kind of sound to Phazite stays out. "Metal", "Wood", "Glass" and "Door" make a sound foley, "Bell", "Pad" and "Organ" a synth, "Ride" and "Crash" a cymbal, "Break" a loop.
 - Names have letters, digits, spaces and `# ( ) ' & -` only, as some computers refuse others. No maker's name or trademark goes in them.
-- A style's word is short: "DnB" for Drum and Bass. Phazite Latin and Afro is two styles in one pack, so it has a word for each: "Latin" and "Afro".
+- A style's word is short: "DnB" for Drum and Bass. Phazite Latin and Afro is two styles in one pack, so it has a word for each: "Latin" and "Afro". In Phazite House, the sounds of UK garage say "UKG" and all others "House".
 - Phazite reads a pack's name too, as it is the folder that the sounds are in. "Phazite Drum and Bass" would make a bass of every kick in it, and "Phazite Synthwave" a synth, so those two are Phazite DnB and Phazite Retrowave. "DnB" is never the last word of a name, where it would be read as the note B.
