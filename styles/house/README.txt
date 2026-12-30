@@ -59,6 +59,10 @@ The rest is made from recordings that people have dedicated to the public domain
     https://github.com/sgossner/VCSL
   - strings, a trumpet, trombones, a flute and a double bass from VSCO 2 Community Edition, by Versilian Studios (Sam
     Gossner) and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
+  - an electric guitar from Black And Green Guitars, by Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood:
+    https://github.com/sfzinstruments/karoryfer.black-and-green-guitars
+  - strokes on strings that a hand holds still from Shinyguitar, by Drogomir Smolken (Karoryfer Samples):
+    https://github.com/sfzinstruments/karoryfer.shinyguitar
   - the voices of davidkyoku, maurolupo, druki and jukkis111 and friends, the bass guitar of kubriel, the tonewheel
     organ of hammondman, the claps of meisterleise and lafashion, the crowds of BeeProductive and Adam_N, a record's
     lead-in by dayvonjersen, and most of the snares, hats and cymbals, by minorr, stomachache, pjcohen, shpira,

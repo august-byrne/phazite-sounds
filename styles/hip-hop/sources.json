@@ -1677,10 +1677,75 @@
   {
    "file": "Chords/Chord Hip-Hop Guitar Am9.flac",
    "licence": "CC0-1.0",
-   "about": "a hollow guitar, thumbed",
-   "made": "synthesized by tools/packs/render.py",
+   "about": "a hollow guitar, in no hurry",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Shinyguitar: electric/a2_vl4_rr1_2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/a2_vl4_rr1_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "6f7599b1d32d750372e163294536d9913797305e642de5bb873601f2f1100739"
+    },
+    {
+     "title": "Shinyguitar: acoustic/a2_vl4_rr1_1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/acoustic/a2_vl4_rr1_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9c99ffc7051083d40141ed1b677f1b387329e98f2be646ea21918b162c10b3bb"
+    },
+    {
+     "title": "Shinyguitar: electric/gb3_vl4_rr1_2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/gb3_vl4_rr1_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "851ae50f8a44630ccfb7da684b0c1b0a004e224660d0dd5ee7a93d44a9d82101"
+    },
+    {
+     "title": "Shinyguitar: acoustic/gb3_vl4_rr1_1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/acoustic/gb3_vl4_rr1_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1895a1d27b5144868b8cb305fe68cdbef057e38d599e9d2e64d6672d3648423b"
+    },
+    {
+     "title": "Shinyguitar: electric/c4_vl4_rr1_2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/c4_vl4_rr1_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cd6e454520d8233d761f683d03b3781a3b78613548cbd5f58d247397620aa28c"
+    },
+    {
+     "title": "Shinyguitar: acoustic/c4_vl4_rr1_1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/acoustic/c4_vl4_rr1_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "713db2d000c5adb612b6e7898112f1f1f83f961842f01fe4382fef9810d36c8d"
+    },
+    {
+     "title": "Shinyguitar: electric/eb4_vl4_rr1_2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/eb4_vl4_rr1_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "6aa29a146318b4dd54d8387cc6539bd675ef846c973bc0874c66bc1833c68c20"
+    },
+    {
+     "title": "Shinyguitar: acoustic/eb4_vl4_rr1_1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/acoustic/eb4_vl4_rr1_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f6965dfec30193a74168641dbee4e0624b9ce0afd8b727f4826cb750000fc3bf"
+    }
+   ]
   },
   {
    "file": "Chords/Chord Hip-Hop Harp Am9.flac",
@@ -1816,9 +1881,50 @@
    "file": "Chords/Chord Hip-Hop Nylon Am9.flac",
    "licence": "CC0-1.0",
    "about": "nylon strings, from low to high",
-   "made": "synthesized by tools/packs/render.py",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringA_Vel01Finger_A2_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "10834e5ed177df1e368dff62c7eb7267c856e12d7107fbc13cbc1e881bcd537c"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringD_Vel01Finger_E3_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "cc5cfaced7bf7ca5a7edd89bd9b061fc1ac4b3ed983691bf4a57d6b2d106fce1"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringG_Vel01Finger_G3_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "4434af6ec9c04e7d5bd67ac7fdbd54e1221eee146abe42402bc7802d091e1c1e"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringB_Vel01Finger_B3_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "f322079c449fa0f4b931f615e04b43f595ed86c890af9b9b80063e555a691307"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringHighE_Vel01Finger_E4_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "c4d25d2b5b03e48ad0b30d3ad3d7579bc77f16deb124c2ee6a0f343473a6ab3d"
+    }
+   ]
   },
   {
    "file": "Chords/Chord Hip-Hop Organ Am7.flac",
@@ -8859,9 +8965,90 @@
    "file": "Loops/Melody/Hip-Hop Trip Melody 80 BPM C#m.flac",
    "licence": "CC0-1.0",
    "about": "a tremolo, a cigarette in an ashtray and a very long corridor: the melody",
-   "made": "synthesized by tools/packs/render.py",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Black And Green Guitars: twang_ab5_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_ab5_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "42c2369b36d505fe517cb8dacad4f3209581567ceb05a76e3152974bd52e7790"
+    },
+    {
+     "title": "Black And Green Guitars: twang_e5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_e5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "372036c52fd3911fcf8deebbb36d04b937cb2ad532b5a24a6c7b46e8d1e5188f"
+    },
+    {
+     "title": "Black And Green Guitars: twang_eb5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_eb5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9a04391f1c4e9d3c8742557b0c095447a956610566539f185e97323b5b6a1644"
+    },
+    {
+     "title": "Black And Green Guitars: twang_db5_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_db5_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "353068ab5303cc9c0328054efba79d7be2a63d3efa946584f7e165c489c8a5b4"
+    },
+    {
+     "title": "Black And Green Guitars: twang_f5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_f5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1d61da938c8057b34412373bab33c5c371c79d49539175ec49ca91e25423e25f"
+    },
+    {
+     "title": "Black And Green Guitars: twang_a5_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_a5_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "be0ecb30ad6efcc78098b4d1c9654b791b9efd0dd910b72db0caf57f0542d156"
+    },
+    {
+     "title": "Black And Green Guitars: twang_g5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_g5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9622d7e6ed203cff5fbaa1c3a639fb62d0dbab2b5c8130ea0f12c4b893bedefe"
+    },
+    {
+     "title": "Black And Green Guitars: twang_eb5_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_eb5_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "a23edd7232eb76c8db26586862cafd2c6f82e8d208b57b4c67d6459fc487386f"
+    },
+    {
+     "title": "Black And Green Guitars: twang_c5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_c5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5e56976caf93d92cfdb827fee46b35f8479632dca9a64db7a615a5c025ad71d5"
+    },
+    {
+     "title": "Black And Green Guitars: twang_gb5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_gb5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "98537afa30e18b4189999493a000e4275b58f9b976301a65d57636bcb3c43d8d"
+    }
+   ]
   },
   {
    "file": "Loops/Bass/Hip-Hop Noir Bass 75 BPM Bm.flac",
@@ -9082,6 +9269,302 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
+     "title": "Black And Green Guitars: twang_e4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_e4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d06d8548f6123bb1c85f4eea7a45f027b0a6aa032ae21b3b185f82cd31cd7c65"
+    },
+    {
+     "title": "Black And Green Guitars: twang_ab4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_ab4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f7b2a291586763839858ba0534baa417bd7f31db1a6abd7e2bed5ccea78d4890"
+    },
+    {
+     "title": "Black And Green Guitars: twang_d5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_d5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2d49d8fecfcb3a0feca7a313b323390733d8a9b4045d51df9e97222b416defc1"
+    },
+    {
+     "title": "Black And Green Guitars: twang_gb5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_gb5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "98537afa30e18b4189999493a000e4275b58f9b976301a65d57636bcb3c43d8d"
+    },
+    {
+     "title": "Black And Green Guitars: twang_b5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_b5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "10120575173c3545ac6fbab6974400256a2ae5116718017431f17b128422faa7"
+    },
+    {
+     "title": "Shinyguitar: mute_strings1_rr1_2",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/mute_strings1_rr1_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "de65b178971a7b6bb510a2c9ae48769082ae5e33505e1712005e41d862ef8862"
+    },
+    {
+     "title": "Black And Green Guitars: twang_bb5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_bb5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3ce26f90c14ac69ad9eb67994a64a9359badc34b583a4772ebb738b239e462f1"
+    },
+    {
+     "title": "Black And Green Guitars: twang_f5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_f5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1d61da938c8057b34412373bab33c5c371c79d49539175ec49ca91e25423e25f"
+    },
+    {
+     "title": "Black And Green Guitars: twang_db5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_db5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c1628db6280e4a67b949fdbd44d126079cb6ffbbd4d912747d8b8ef136fecb8e"
+    },
+    {
+     "title": "Black And Green Guitars: twang_g4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_g4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "922ffabb48b463ac56780f9d14c8f9b0ee132e5f906e8d6c69832d2b944a13d1"
+    },
+    {
+     "title": "Shinyguitar: mute_strings2_rr2_2",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/mute_strings2_rr2_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "0de27facfe6138c464fdd526d801865517a688a9f76e8e9841a056c5e19ec332"
+    },
+    {
+     "title": "Black And Green Guitars: twang_eb4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_eb4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "025dbc80ffcaf7f41912e16e23dc2d60a3f1eded5fa15b6d96a17229405b71da"
+    },
+    {
+     "title": "Black And Green Guitars: twang_a4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_a4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "80fc0e4d38312e82cf07229a627ba85c34667ed62cf6b7667d859f4d3b388431"
+    },
+    {
+     "title": "Black And Green Guitars: twang_eb5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_eb5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9a04391f1c4e9d3c8742557b0c095447a956610566539f185e97323b5b6a1644"
+    },
+    {
+     "title": "Black And Green Guitars: twang_g5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_g5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9622d7e6ed203cff5fbaa1c3a639fb62d0dbab2b5c8130ea0f12c4b893bedefe"
+    },
+    {
+     "title": "Black And Green Guitars: twang_c6_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_c6_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ac0ca44973efd05bc387b0b17d3b762eb6073a4ecbfb03a7e6a62258ded96f4d"
+    },
+    {
+     "title": "Shinyguitar: mute_strings1_rr3_2",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/mute_strings1_rr3_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5831c03a5faaeb1dadb10ef896a4966d26a8fe2a314a7deef685f95566cf150c"
+    },
+    {
+     "title": "Shinyguitar: mute_strings2_rr4_2",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/mute_strings2_rr4_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "0c34fee6b1a242ddec96d4a7d4d14f511880db743b416801543fcf19291c1e02"
+    },
+    {
+     "title": "Black And Green Guitars: twang_f4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_f4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "72d2f2e3381c0f6da8f592ff7e5e8ef605beabe83405c5b7346492f088e0c90a"
+    },
+    {
+     "title": "Shinyguitar: mute_strings1_rr5_2",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/mute_strings1_rr5_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dc36c1de414d7b125143ff2510fea139497c9426f7271edecfd4ca5ee11f09a"
+    },
+    {
+     "title": "Shinyguitar: mute_strings2_rr1_2",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/mute_strings2_rr1_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3214609e51e0e2dbc878a4d149164ae455978da476948af613f237b7f3333d9a"
+    },
+    {
+     "title": "Shinyguitar: mute_strings1_rr2_2",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/mute_strings1_rr2_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "8d4803f10c773c079ff82d7c19cef6ed59f896d8b4c82a846917d706849f8e05"
+    },
+    {
+     "title": "Shinyguitar: mute_strings2_rr3_2",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/mute_strings2_rr3_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c94e13300795100626b5f09c975c8c029c518cd43ecf3dd2ef0e820f97e6cbff"
+    },
+    {
+     "title": "Shinyguitar: mute_strings1_rr4_2",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/mute_strings1_rr4_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "045a9e43f58fabb52e70c9c097ec46f6e8645d876f633493617dba46fec11f68"
+    },
+    {
+     "title": "Shinyguitar: mute_strings2_rr5_2",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/mute_strings2_rr5_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "16582dc8387991d26a1cc5eca06795f470a7a25bb4270ce3dabe1eb66df77cf0"
+    },
+    {
+     "title": "Black And Green Guitars: twang_a3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_a3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b13e6cb9b7e990758225a0e15936b38ba01d86eb7fabd410a68c510e9d8bc30b"
+    },
+    {
+     "title": "Black And Green Guitars: twang_db4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_db4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e18f2f0c9d55b1033b76bda34f50345b5c3beb157a996d028039e50e5a192cd3"
+    },
+    {
+     "title": "Black And Green Guitars: twang_b4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_b4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "a2f21a41e5530531c5b9ae1aaa90ac0ed7e5795fdffe06ce7776c7b81ffcc36f"
+    },
+    {
+     "title": "Black And Green Guitars: twang_e5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_e5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "372036c52fd3911fcf8deebbb36d04b937cb2ad532b5a24a6c7b46e8d1e5188f"
+    },
+    {
+     "title": "Black And Green Guitars: twang_bb4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_bb4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1d4a3437b006b9cd7a92810a53d91dd15c07a1737716a5b9feef44cadcfe39c4"
+    },
+    {
+     "title": "Black And Green Guitars: twang_gb4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_gb4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "671957f418eb9affc322441cffd8d4f5744b2645732396c74c923dd12d111b2a"
+    },
+    {
+     "title": "Black And Green Guitars: twang_c4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_c4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "095fc01bcb6adb8f8c7b3b006f7b2739c4f1d5c2f294cc9adb697999a3887c2c"
+    },
+    {
+     "title": "Black And Green Guitars: twang_ab3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_ab3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "29cdd79ebbe0daac998786e1c2c08a5788c71479bf16471bf4f9ca95c309569a"
+    },
+    {
+     "title": "Black And Green Guitars: twang_d4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_d4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "47c34c657a85cba0fd8e8c7f3b5e2ded762870a062e5f87b85c97cb732556888"
+    },
+    {
+     "title": "Black And Green Guitars: twang_c5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_c5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5e56976caf93d92cfdb827fee46b35f8479632dca9a64db7a615a5c025ad71d5"
+    },
+    {
+     "title": "Black And Green Guitars: twang_bb3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_bb3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ae0608e4b26a1ec6e2559bd4820c48e563150504352327f3fb21ce641a111595"
+    },
+    {
+     "title": "Black And Green Guitars: twang_b3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_b3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7c27c916b85f145b0bf4fce72b7c0f1f7ada9870899c58036ae15b9da3417e29"
+    },
+    {
      "title": "f3.wav, from FSD50K, a collection of Freesound's sounds",
      "author": "hammondman",
      "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/245073.wav",
@@ -9296,9 +9779,186 @@
    "file": "Loops/Melody/Hip-Hop Loose Melody 86 BPM G.flac",
    "licence": "CC0-1.0",
    "about": "late, later, and exactly right: the melody",
-   "made": "synthesized by tools/packs/render.py",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Shinyguitar: electric/eb5_vl4_rr1_2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/eb5_vl4_rr1_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c610149995ee29ad1d13534c5b9dc6afeb96988777476fbd43ac328fdbc8e2e5"
+    },
+    {
+     "title": "Shinyguitar: acoustic/eb5_vl4_rr1_1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/acoustic/eb5_vl4_rr1_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e8becce8a87abef591baed4f8e07379e40ee6f0c4fee8361fe298f54c1ccaada"
+    },
+    {
+     "title": "Shinyguitar: electric/gb5_vl3_rr1_2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/gb5_vl3_rr1_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "dae5a47a0a0d10e847e96524fade66756902a15823432b29223cc84971d88357"
+    },
+    {
+     "title": "Shinyguitar: acoustic/gb5_vl3_rr1_1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/acoustic/gb5_vl3_rr1_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "635456c316f2c86997702eee00a68decb04f67d2e63c2dc3c30b3689595e60b4"
+    },
+    {
+     "title": "Shinyguitar: electric/eb5_vl3_rr1_2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/eb5_vl3_rr1_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ba4c52652950cccf809ca9151278024882b51bef137056a42cdf036a4dac7180"
+    },
+    {
+     "title": "Shinyguitar: acoustic/eb5_vl3_rr1_1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/acoustic/eb5_vl3_rr1_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9c405ad2d5a4859a8cbb66526d70bc277a1682bd17cd7296cfa81f0610c208de"
+    },
+    {
+     "title": "Shinyguitar: electric/c5_vl2_rr1_2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/c5_vl2_rr1_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4e4f0f1a68b8b2f140e2a1fb19d2d714656b2bd41978b62b9fa57684ac65185e"
+    },
+    {
+     "title": "Shinyguitar: acoustic/c5_vl2_rr1_1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/acoustic/c5_vl2_rr1_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "84051ad0042396b83a72f2341c58238f46ba2c28b9ea4ec1cd8db45e1e132a53"
+    },
+    {
+     "title": "Shinyguitar: electric/a4_vl3_rr1_2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/a4_vl3_rr1_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "24267a7b5223a4958ff95564a1a6f642b178fdfe8d78d656d2b7b18704e24b36"
+    },
+    {
+     "title": "Shinyguitar: acoustic/a4_vl3_rr1_1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/acoustic/a4_vl3_rr1_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "faeda4085d3f5a8b3a890b1c8fa9185faa3133acbc3a58423432161861f9b693"
+    },
+    {
+     "title": "Shinyguitar: electric/eb5_vl3_rr2_2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/eb5_vl3_rr2_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1c017e544bd5f7398ab4943faa31a4fca1141b7480a018c71299283f8e0aad90"
+    },
+    {
+     "title": "Shinyguitar: acoustic/eb5_vl3_rr2_1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/acoustic/eb5_vl3_rr2_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "0f47a63a4e380121035e447a8ff9977c825e1b49dba13add64c04777c940b3f8"
+    },
+    {
+     "title": "Shinyguitar: electric/c5_vl4_rr1_2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/c5_vl4_rr1_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "db75033480258a0ca18e2f120facb110b7c6c6dd5390ea875220cacd2d26d024"
+    },
+    {
+     "title": "Shinyguitar: acoustic/c5_vl4_rr1_1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/acoustic/c5_vl4_rr1_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "6865f50da674c7ca0fabf04c26ff4f5358fa17e6fcef8878dbe416e9cae3fd5f"
+    },
+    {
+     "title": "Shinyguitar: electric/c5_vl3_rr2_2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/c5_vl3_rr2_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5559a729dabe850c5c1ca79ff055ced547b988261834ed557dc2fe1320f6aa14"
+    },
+    {
+     "title": "Shinyguitar: acoustic/c5_vl3_rr2_1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/acoustic/c5_vl3_rr2_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b58b3691febecc953978f98d918e2e46e543200f5e2c92f1b5c2e247d0f32553"
+    },
+    {
+     "title": "Shinyguitar: electric/a4_vl2_rr1_2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/a4_vl2_rr1_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ef61646f78c34269a6f8ede35e9f0e43e578b3a1b2d581fa4fda2187827595f0"
+    },
+    {
+     "title": "Shinyguitar: acoustic/a4_vl2_rr1_1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/acoustic/a4_vl2_rr1_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d6303b4169046808deb79a311372a267246547abeee1f8546da77d6be605664a"
+    },
+    {
+     "title": "Shinyguitar: electric/c5_vl4_rr2_2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/c5_vl4_rr2_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ddc6270e4f64ea21e612f09f8ee2879e159e6b82d7e169b4bf583b1c2e54170c"
+    },
+    {
+     "title": "Shinyguitar: acoustic/c5_vl4_rr2_1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/acoustic/c5_vl4_rr2_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ce90b89b41fc488bfd674797466b758667ef63bc4cd0d7d8fcc4ed7670414a31"
+    },
+    {
+     "title": "Shinyguitar: electric/gb4_vl3_rr1_2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/gb4_vl3_rr1_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "be1b2364b45881ecdca41d4037b9b241f49d3621e9089d09ece80f299fccc1c8"
+    },
+    {
+     "title": "Shinyguitar: acoustic/gb4_vl3_rr1_1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/acoustic/gb4_vl3_rr1_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "0f58455166afa02e564ba2138e4f653c911a2923baef5ec075a629f289003ac2"
+    }
+   ]
   },
   {
    "file": "Loops/Bass/Hip-Hop Chill Bass 82 BPM D.flac",
@@ -9312,17 +9972,339 @@
    "file": "Loops/Chords/Hip-Hop Chill Chords 82 BPM D.flac",
    "licence": "CC0-1.0",
    "about": "a guitar on a balcony, some time after the last bus: the chords",
-   "made": "synthesized by tools/packs/render.py",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringD_Vel01Finger_D3_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "894312b8a37d78e6e3d18cc2e0dd1ed59e615fa07999a2794a93ca34d7ea0d48"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringG_Vel01Finger_A3_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "ca8880df692bb0665d420ead3a1fb31c3b17789320ea28a64d05644ca5dc2e25"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringB_Vel01Finger_Cs4_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "d548d8c63b677932f6a6833d151d4e5be6aa2b49827f0833f632449693d77fc5"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringHighE_Vel01Finger_Fs4_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "2ec688dc3fe9dc88ca23da36d07ce57e6f382a6d7e13a011487fb18093009f64"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringD_Vel01Finger_Ds3_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "d9abd900f5e19a3705e8cade09ab930e336ab83348ae443b5f487fe7b9a2403c"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringG_Vel01Finger_Gs3_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "a862dcfd1d08085cfc5da43420f152f5ba4db01b96a02de9f741fcfd17fcefd7"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringB_Vel01Finger_C4_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "8e126a801ea6d30ea46e2cb52b3ac714eb0aa60f67401c14f281e44a000ed84c"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringHighE_Vel01Finger_F4_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "2ec01e617a3e1521481f323c975004a3605c64449a5fccf7f3e7b36539a97214"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringD_Vel01Finger_E3_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "cc5cfaced7bf7ca5a7edd89bd9b061fc1ac4b3ed983691bf4a57d6b2d106fce1"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringG_Vel01Finger_As3_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "888d1f4bb6de160a4cab8d20350bb99df4a39a611620049f0c8ed8f69fdc6992"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringB_Vel01Finger_D4_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "a51ca264d3ede3a1c08e9da8078bb6b2663c8003d7171c2b639180db466a9cd0"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringHighE_Vel01Finger_G4_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "b60da68aed9161ae752dcd778d5d1fe0d8b8b1f66c566ed397bc115a6db11574"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringA_Vel01Finger_B2_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "28389e6f84c5036ac61768eec5837aa010c49014f4e6bddfe8fca67914b291f3"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringA_Vel01Finger_As2_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "f3c2f298239dd29212d96001834fde59fd399642a086239e87d6a40499cd977c"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringA_Vel01Finger_C3_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "58d01423d4c7b51e509ff24e8a0b68744f6e40bc785f88598e5faadf41485655"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringB_Vel01Finger_Ds4_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "c0a6c8767e6b6e188b78b2f1abeb6f88797fe8e72df6945176641e410ec692c3"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringLowE_Vel01Finger_G2_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "b9ecbff3ad61f9401a9fdd07c873c6340f320d321ed3708b4dfe147ff2dcc7ef"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringD_Vel01Finger_Fs3_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "4d4c03f59e9caf7cbd757dfef9b418a603f1cdd6acb781c60ed0a37fd8b8ce06"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringB_Vel01Finger_B3_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "f322079c449fa0f4b931f615e04b43f595ed86c890af9b9b80063e555a691307"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringLowE_Vel01Finger_Fs2_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "141efc81b1cf0fc2bd68bb3ac364727862b9480817cf22c7a24ebd3a1ca3066b"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringD_Vel01Finger_F3_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "841210f3b07d03712c2e165c59a2fa9843d62fdac734ee848a2b4558dc69080d"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringLowE_Vel01Finger_Gs2_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "f602c14139c81f5811b36bef6cdbda2a28b411e891949a6d5d34c29c143f7db5"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringA_Vel01Finger_A2_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "10834e5ed177df1e368dff62c7eb7267c856e12d7107fbc13cbc1e881bcd537c"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringG_Vel01Finger_G3_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "4434af6ec9c04e7d5bd67ac7fdbd54e1221eee146abe42402bc7802d091e1c1e"
+    }
+   ]
   },
   {
    "file": "Loops/Melody/Hip-Hop Chill Arp 82 BPM D.flac",
    "licence": "CC0-1.0",
    "about": "a guitar on a balcony, some time after the last bus: the arp",
-   "made": "synthesized by tools/packs/render.py",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringB_Vel01Finger_D4_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "a51ca264d3ede3a1c08e9da8078bb6b2663c8003d7171c2b639180db466a9cd0"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringHighE_Vel01Finger_Cs5_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "b26a9c12ab306d6842fd6b047e9b52c6586d849553c236ec7928efdaead9b069"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringHighE_Vel01Finger_A4_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "aa8a0e4039a917d9d8efb5828ebef17691a0ca2cb21c3102bc995346ba7d58b6"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringHighE_Vel01Finger_E5_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "ffc6b72f3a0c7eefa74c5232001f69da62bb9ddaaf5d36546216f9a99e72bb5e"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringHighE_Vel01Finger_C5_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "184337d5dd1efed6e6fcd25bd4f5b5923c855a8606b063db9f21f94c509b7f21"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringHighE_Vel01Finger_Fs5_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "b75be55dcb55c407627eb2e0fc3fc2ea34014e5b18bcc5173cc0077b0a15c7a1"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringHighE_Vel01Finger_Ds5_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "647c2e5d0e446bf5be4c1bfc532ca876460f0e6436cd134b3dd1b0dd4bb11101"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringHighE_Vel01Finger_D5_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "1d1e00604cb3e13487ddb5afaebb9011c8a0a659cac14883c1054691b5cf3a65"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringB_Vel01Finger_Cs4_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "d548d8c63b677932f6a6833d151d4e5be6aa2b49827f0833f632449693d77fc5"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringHighE_Vel01Finger_Gs4_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "956621698554ad11ea877caa8fbbb291aa8fd812c9f464cb71789a009dbaa6ec"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringHighE_Vel01Finger_Fs4_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "2ec688dc3fe9dc88ca23da36d07ce57e6f382a6d7e13a011487fb18093009f64"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringHighE_Vel01Finger_As4_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "3bb6a95498be2bf407c054f67fd76fda59c9349e8dccd1531be3240ca1dd9a32"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringB_Vel01Finger_Ds4_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "c0a6c8767e6b6e188b78b2f1abeb6f88797fe8e72df6945176641e410ec692c3"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringHighE_Vel01Finger_B4_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "962ce03365f758d8c35f1333f6d068b3f8b219672968faaf60fa6e20325d68c0"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringHighE_Vel01Finger_G4_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "b60da68aed9161ae752dcd778d5d1fe0d8b8b1f66c566ed397bc115a6db11574"
+    },
+    {
+     "title": "Meta Nylon Guitar: INSGuitarNylon_StringHighE_Vel01Finger_F5_01.wav",
+     "author": "Meta (Meta Open Sound)",
+     "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code",
+     "sha256": "15c2605d9619c532146c4b485bb5294a632504a9b8b831824080528f52813c86"
+    }
+   ]
   },
   {
    "file": "Loops/Melody/Hip-Hop Chill Melody 82 BPM D.flac",

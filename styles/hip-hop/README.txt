@@ -63,7 +63,13 @@ The rest is made from recordings that people have dedicated to the public domain
     (Sam Gossner) and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
   - a cajon from Gogodze Phu Vol I, by Karoryfer Lecolds:
     https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-i
-  - the drums and the drum loops of RytmenPinnen, the bass guitar of kubriel, the nylon guitar of j_e_f_f_g, the
+  - a hollow guitar, and strokes on strings that a hand holds still, from Shinyguitar, by Drogomir Smolken (Karoryfer
+    Samples): https://github.com/sfzinstruments/karoryfer.shinyguitar
+  - a clean electric guitar from Black And Green Guitars, by Drogomir Smolken (Karoryfer Samples), recorded by Brian
+    Wood: https://github.com/sfzinstruments/karoryfer.black-and-green-guitars
+  - a nylon guitar from Meta Nylon Guitar, by Meta (Meta Open Sound):
+    https://github.com/facebookincubator/Meta-open-sound
+  - the drums and the drum loops of RytmenPinnen, the bass guitar of kubriel, a nylon guitar of j_e_f_f_g, the
     tonewheel organ of hammondman, the voices of davidkyoku, maurolupo, MadamVicious, druki and jukkis111 and
     friends, the claps of meisterleise, lafashion and jimmygu3, records without music by dayvonjersen, Groschi and
     musicvision31, a platform by derjuli, a crowd by Adam_N, and most of the snares, hats and cymbals, by minorr,

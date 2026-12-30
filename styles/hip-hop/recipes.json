@@ -44,7 +44,11 @@
   "clips": {"title": "FSD50K, a collection of Freesound's sounds", "author": "The authors that each sound names",
    "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/",
    "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/",
-   "licenceEvidence": "The licence of clip {file} in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)"}
+   "licenceEvidence": "The licence of clip {file} in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)"},
+  "strokes": {"title": "Shinyguitar", "author": "Drogomir Smolken (Karoryfer Samples)",
+   "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/",
+   "download": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.shinyguitar/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"}
  },
  "recordings": {
   "bass guitar F#1": {"take": "clips:dev/266464.wav", "title": "30.wav", "author": "kubriel"},
@@ -142,8 +146,7 @@
   "plate": {"seconds": 1.5, "size": 0.4, "dark": 7000, "late": 0.008, "early": -9, "low_cut": 320},
   "hall": {"seconds": 2.8, "size": 1.2, "dark": 4200, "late": 0.02, "early": -8, "low_cut": 240},
   "cave": {"seconds": 5.0, "size": 1.4, "dark": 2600, "late": 0.03, "early": -14, "low_cut": 260},
-  "club": {"seconds": 1.3, "size": 0.9, "dark": 3200, "late": 0.012, "early": -3, "low_cut": 150},
-  "body": {"seconds": 0.16, "size": 0.05, "dark": 3500, "late": 0.002, "early": 0, "low_cut": 90}
+  "club": {"seconds": 1.3, "size": 0.9, "dark": 3200, "late": 0.012, "early": -3, "low_cut": 150}
  },
  "instruments": {
   "grand piano": {"take": "pianos:Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_{note}_vl{layer}_rr1.wav", "notes": "C2 D2 E2 F#2 G#2 A#2 C3 D3 E3 F#3 G#3 A#3 C4 D4 E4 F#4 G#4 A#4 C5 D5 E5 F#5 G#5 A#5 C6", "loud": 4, "soft": 2, "early": 0.006, "cut": [70, null], "bands": [[2500, 3, "high"]]},
@@ -166,13 +169,14 @@
   "horns short": {"take": "brass:F Horn/stac/MOHorn_stac_{note}_v{layer}_rr{turn}.wav", "notes": "C1:2 D#1:2 G1:2 A#1:3 D2:3 F2:3 A2:3 C3:3 D4:3", "octave": 1, "loud": 3, "turns": [1, 2], "short": true, "cut": [70, null]},
   "voice": {"take": "voice {note}", "notes": "C3 C4 F#4 G#4", "loud": 1, "cut": [110, null], "bands": [[3500, 3, "high"]]},
   "violins late": {"take": "strings:Violin Section/susVib/VlnEns_susVib_{note}_v{layer}.wav", "notes": "G2 A2 B2 D3 F#3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "cut": [140, null], "early": 0.15},
-  "cellos late": {"take": "strings:Cello Section/susvib/susvib_{note}_v{layer}_1.wav", "notes": "C1 E1 G1 B1 D2 F2 A2 C3 E3 G3 B3 D4 F4", "octave": 1, "loud": 3, "soft": 1, "cut": [60, null], "early": 0.15}
+  "cellos late": {"take": "strings:Cello Section/susvib/susvib_{note}_v{layer}_1.wav", "notes": "C1 E1 G1 B1 D2 F2 A2 C3 E3 G3 B3 D4 F4", "octave": 1, "loud": 3, "soft": 1, "cut": [60, null], "early": 0.15},
+  "nylon guitar": {"pack": "guitars", "file": "Nylon-String Guitar.sfz", "velocities": [60, 85, 105]},
+  "jazz guitar": {"pack": "guitars", "file": "Jazz Guitar.sfz"},
+  "funk guitar": {"pack": "guitars", "file": "Clean Electric Guitar.sfz", "velocities": [60, 80, 95], "cut": [110, null]},
+  "spy guitar": {"pack": "guitars", "file": "Clean Electric Guitar.sfz", "vibrato": [9, 5.0, 0.3]},
+  "dead guitar": {"take": "strokes:electric/mute_strings{layer}_rr{turn}_2.wav", "notes": "E4", "loud": 1, "soft": 2, "turns": [1, 2, 3, 4, 5], "short": true, "stroke": true, "cut": [250, null], "bands": [[2800, 8, 0.8]]}
  },
  "synths": {
-  "funk guitar": {"string": {"pluck": 0.09, "pickup": 0.2, "pick": 9000, "rings": [3, 12], "stiff": 0.0001, "scrape": -12}, "bend": [0.12, 0.08], "adsr": [0.0005, 0.1, 1.0, 0.12], "filter": [4800, 1.3, 0]},
-  "dead guitar": {"string": {"pluck": 0.09, "pickup": 0.12, "pick": 9000, "rings": [0.05, 4], "stiff": 0.0001, "scrape": -8}, "adsr": [0.0005, 0.1, 1.0, 0.03], "filter": [4800, 1.2, 0]},
-  "jazz guitar": {"string": {"pluck": 0.2, "pickup": 0.3, "pick": 2600, "rings": [4, 5], "stiff": 0.0001}, "bend": [0.06, 0.06], "adsr": [0.001, 0.1, 1.0, 0.1], "filter": [2300, 0.9, 0]},
-  "nylon guitar": {"string": {"pluck": 0.22, "pick": 2400, "rings": [4.5, 4.5], "stiff": 3e-05, "scrape": -30}, "adsr": [0.001, 0.1, 1.0, 0.12], "cut": [70, null], "bands": [[100, 4, 1.6], [200, 4, 1.6], [400, 2, 1.4], [7000, -5, "high"]]},
   "picked bass": {"string": {"pluck": 0.12, "pickup": 0.17, "pick": 3800, "rings": [4, 9], "stiff": 0.00012, "scrape": -24}, "bend": [0.12, 0.05], "adsr": [0.0008, 0.1, 1.0, 0.05], "cut": [34, null], "bands": [[85, 3, 1.0], [700, 3, 0.8]], "drive": 4},
   "muted bass": {"string": {"pluck": 0.2, "pickup": 0.22, "pick": 1500, "rings": [0.8, 3], "stiff": 0.0001}, "bend": [0.1, 0.05], "adsr": [0.001, 0.1, 1.0, 0.05], "cut": [34, null], "bands": [[85, 3, 1.0]], "drive": 4},
   "tine keys": {"in_step": true, "waves": [["sine", 0, 0, 0], ["sine", 12, 0, -14], ["triangle", 0, 4, -6]], "fm": [[1, 0.9, 1.5, 0.4], [14, 0.3, 0.05, 0.0]], "drift": 3, "adsr": [0.0015, 2.4, 0.0, 0.2], "cut": [80, null]},
@@ -184,7 +188,6 @@
   "west brass": {"in_step": true, "waves": [["saw", 0, -5, 0], ["saw", 0, 6, -1]], "voices": 2, "spread": 8, "wide": 0.6, "drift": 3, "adsr": [0.02, 0.3, 0.7, 0.1], "filter": [900, 1.0, 0.4], "sweep": [1.9, 0.03, 0.2, 0.4, 0.1], "touch": 0.8, "cut": [150, null]},
   "block lead": {"in_step": true, "waves": [["pulse", 0, 0, 0], ["pulse", 0, 8, -3]], "voices": 2, "spread": 6, "wide": 0.5, "drift": 2, "duty": [0.35, 0.1, 0.6], "adsr": [0.003, 0.2, 0.6, 0.07], "filter": [2600, 1.4, 0.4], "sweep": [1.4, 0.002, 0.12, 0.2, 0.08], "slide": 0.03, "vibrato": [12, 5.6, 0.2], "cut": [200, null]},
   "bounce brass": {"in_step": true, "waves": [["saw", 0, -7, 0], ["saw", 0, 7, 0], ["pulse", 0, 0, -4]], "voices": 3, "spread": 11, "wide": 0.8, "drift": 3, "adsr": [0.004, 0.22, 0.55, 0.08], "filter": [1800, 1.0, 0.35], "sweep": [1.6, 0.004, 0.14, 0.2, 0.07], "drive": 4, "cut": [140, null]},
-  "spy guitar": {"string": {"pluck": 0.1, "pickup": 0.08, "pick": 5200, "rings": [7, 9], "stiff": 0.0001, "scrape": -24}, "bend": [0.12, 0.08], "adsr": [0.0005, 0.1, 1.0, 0.12], "vibrato": [9, 5.0, 0.3], "filter": [4200, 1.0, 0]},
   "round bass": {"in_step": true, "waves": [["sine", 0, 0, 0], ["triangle", 0, 0, -4], ["saw", 0, 0, -20]], "drift": 0, "adsr": [0.005, 0.8, 0.7, 0.07], "filter": [520, 0.8, 0.4], "sweep": [0.8, 0.002, 0.12, 0.2, 0.06], "touch": 0.6, "slide": 0.03, "drive": 5, "cut": [28, null]},
   "sub bass": {"in_step": true, "waves": [["sine", 0, 0, 0], ["triangle", 0, 0, -11]], "drift": 0, "adsr": [0.006, 1.2, 0.85, 0.08], "slide": 0.05, "drive": 5, "cut": [26, null]},
   "dusty bass": {"in_step": true, "waves": [["triangle", 0, 0, 0], ["pulse", 0, 0, -9]], "drift": 2, "adsr": [0.004, 0.5, 0.5, 0.06], "filter": [380, 0.9, 0.5], "sweep": [0.9, 0.001, 0.08, 0.1, 0.05], "drive": 8, "crush": [14000, 10], "cut": [32, 1800]},
@@ -523,7 +526,7 @@
    {"play": "west bass", "notes": "A1", "seconds": 0.8, "level": 0}]},
   {"file": "Bass/Bass Hip-Hop Worm A1", "about": "crawls up to its note", "seconds": 1.1, "fade": 0.2, "drive": 5, "cut": [24, null], "layers": [
    {"play": "west bass", "notes": "A1", "seconds": 0.9, "glide": [[0, -7], [0.1, 0]], "vowels": [[0, "u"], [0.3, "o"], [0.8, "u"]], "level": 0}]},
-  {"file": "Chords/Chord Hip-Hop Guitar Am9", "about": "a hollow guitar, thumbed", "seconds": 2.2, "fade": 0.7, "drive": 5, "squash": 2, "hall": "room", "wet": -11, "layers": [
+  {"file": "Chords/Chord Hip-Hop Guitar Am9", "about": "a hollow guitar, in no hurry", "seconds": 2.2, "fade": 0.7, "drive": 5, "squash": 2, "hall": "room", "wet": -11, "layers": [
    {"play": "jazz guitar", "notes": "A2 G3 B3 C4 E4", "seconds": 1.7, "strum": 0.018, "level": 0}]},
   {"file": "Chords/Chord Hip-Hop Harp Am9", "about": "a harp that is gone before you can ask", "seconds": 3.0, "fade": 1.1, "drive": 4, "hall": "studio", "wet": -11, "layers": [
    {"play": "harp", "notes": "A2 E3 B3 C4 G4 B4 E5", "seconds": 2.4, "strum": 0.045, "crush": [26000, 12], "level": 0}]},
@@ -544,7 +547,7 @@
    {"noise": 1.2, "seconds": 2.4, "cut": [300, 6000], "level": -29}]},
   {"file": "Chords/Chord Hip-Hop Music Box Am", "about": "a music box that somebody left running", "seconds": 2.8, "fade": 1.0, "drive": 3, "hall": "room", "wet": -10, "layers": [
    {"play": "music box", "notes": "A4 C5 E5 A5", "seconds": 1.6, "strum": 0.06, "wow": [18, 0.8], "level": 0}]},
-  {"file": "Chords/Chord Hip-Hop Nylon Am9", "about": "nylon strings, from low to high", "seconds": 2.4, "fade": 0.8, "squash": 2, "hall": "body", "wet": -6, "layers": [
+  {"file": "Chords/Chord Hip-Hop Nylon Am9", "about": "nylon strings, from low to high", "seconds": 2.4, "fade": 0.8, "squash": 2, "hall": "room", "wet": -12, "layers": [
    {"play": "nylon guitar", "notes": "A2 E3 G3 B3 E4", "seconds": 1.9, "strum": 0.032, "level": 0}]},
   {"file": "Chords/Chord Hip-Hop Organ Am7", "about": "a tonewheel organ, with two hands and no hurry", "seconds": 1.9, "fade": 0.6, "hall": "room", "wet": -11, "layers": [
    {"play": "tonewheel organ", "notes": "A3 C4 E4 G4", "seconds": 1.4, "release": 0.08, "level": 0}]},
@@ -1026,7 +1029,7 @@
     {"notes": "E3+G#3+B3+D#4:10! E3+G#3+B3+D#4:2? -:4 | E3+G#3+A3+C#4:6! -:2 E3+G#3+A3+C#4:6 -:2 | E3+A3+C#4+G#4:10! E3+A3+C#4+G#4:2? -:4 | D#3+F#3+A3+C4:6! -:2 D#3+F#3+A3+C4:6 -:2 |", "with": [{"play": "reed keys", "hold": 0.98, "pulse": [5.33, 9], "drive": 6, "echo": [3, -13, 5], "crush": [26000, 12], "level": 0}]},
     {"notes": "C#3+G#3:16 | A2+E3:16 | F#2+C#3:16 | G#2+D#3:16 |", "with": [{"play": "cellos", "release": 0.4, "cut": [80, 3500], "crush": [26000, 12], "level": -7}]}]},
    "Melody": {"loose": 0.005, "drive": 3, "voices": [
-    {"notes": "G#4:4! A4:1 G#4:3 E4:4 D#4:2 E4:2 | C#4:8! -:4 E4:2 G#4:2 | A4:4! B4:1 A4:3 G#4:4 F#4:2 E4:2 | D#4:6! C4:2 D#4:4 F#4:4 |", "with": [{"play": "spy guitar", "hold": 1.05, "pulse": [6.2, 5], "drive": 6, "echo": [3, -10, 5], "hall": "plate", "wet": -8, "level": 0}]}]}}},
+    {"notes": "G#4:4!~ A4:1~ G#4:3 E4:4~ D#4:2 E4:2 | C#4:8! -:4 E4:2~ G#4:2 | A4:4!~ B4:1~ A4:3 G#4:4~ F#4:2 E4:2 | D#4:6! C4:2~ D#4:4 F#4:4 |", "with": [{"play": "spy guitar", "hold": 1.05, "pulse": [6.2, 5], "drive": 6, "echo": [3, -10, 5], "hall": "plate", "wet": -8, "level": 0}]}]}}},
   {"name": "Noir", "bpm": 75, "key": "Bm", "bars": 4, "about": "a detective, a street lamp and a trumpet that has given up", "swing": 0.33, "parts": {
    "Bass": {"cut": [24, null], "drive": 3, "squash": 5, "hall": "room", "wet": -15, "voices": [
     {"notes": "B1:4! D2:4 F#2:4 D2:4 | E2:4! G2:4 B2:4 G2:4 | C#2:4! E2:4 G2:4 E2:4 | F#2:4! E2:4 C#2:4 A#1:3 C2:1 |", "with": [{"play": "contrabass", "hold": 0.95, "release": 0.08, "cut": [36, null], "bands": [[900, 3, 0.8]], "level": 0}]}]},
@@ -1038,9 +1041,9 @@
   {"name": "Funk", "bpm": 102, "key": "E", "bars": 4, "about": "a guitar, a thumb and four horns in a very small room", "swing": 0.12, "loose": 0.003, "parts": {
    "Bass": {"cut": [24, null], "drive": 3, "squash": 5, "voices": [
     {"notes": "E1:2! -:1 E2:1 -:1 D2:1 E2:1 -:1 E1:1! -:1 G1:1 G#1:1 B1:2 D2:2 | E1:2! -:1 E2:1 -:1 D2:1 E2:1 -:1 A1:2! B1:1 C#2:1 D2:2 C#2:2 | A1:2! -:1 A2:1 -:1 G2:1 A2:1 -:1 A1:1! -:1 C2:1 C#2:1 E2:2 G2:2 | B1:2! -:1 B2:1 -:1 A2:1 B2:1 -:1 B1:2! A1:1 G1:1 F#1:2 B1:2 |", "with": [{"play": "slap bass", "hold": 0.8, "level": 0}]}]},
-   "Chords": {"drive": 10, "squash": 3, "cut": [70, null], "hall": "room", "wet": -12, "voices": [
-    {"notes": "E3+Ab3+D4+F#4+B4:2! -:1 B4+F#4+D4+Ab3:1? -:2 E3+Ab3+D4+F#4+B4:2! -:1 B4+F#4+D4+Ab3:1? E3+Ab3+D4+F#4+B4:1! -:3 B4+F#4+D4+Ab3:1? -:1 | E3+Ab3+D4+F#4+B4:2! -:1 B4+F#4+D4+Ab3:1? -:2 E3+Ab3+D4+F#4+B4:2! -:1 B4+F#4+D4+Ab3:1? -:1 B4+F#4+D4+Ab3:1? E3+Ab3+D4+F#4+B4:1! -:1 B4+F#4+D4+Ab3:1? -:1 | A2+C#3+G3+B3+E4:2! -:1 E4+B3+G3+C#3:1? -:2 A2+C#3+G3+B3+E4:2! -:1 E4+B3+G3+C#3:1? A2+C#3+G3+B3+E4:1! -:3 E4+B3+G3+C#3:1? -:1 | B2+Eb3+A3+C#4+F#4:2! -:1 F#4+C#4+A3+Eb3:1? -:2 B2+Eb3+A3+C#4+F#4:2! -:1 F#4+C#4+A3+Eb3:1? -:1 F#4+C#4+A3+Eb3:1? B2+Eb3+A3+C#4+F#4:1! -:1 F#4+C#4+A3+Eb3:1? -:1 |", "with": [{"play": "funk guitar", "strum": 0.007, "hold": 1.0, "level": 0}, {"play": "dead guitar", "up": -7, "strum": 0.005, "hold": 1.0, "level": -2}]},
-    {"notes": "-:2 Ab3+D4+F#4+B4:1 -:1 Ab3+D4+F#4+B4:1 Ab3+D4+F#4+B4:1 -:2 Ab3+D4+F#4+B4:1 -:2 Ab3+D4+F#4+B4:1 -:1 Ab3+D4+F#4+B4:1 -:1 Ab3+D4+F#4+B4:1 | -:2 Ab3+D4+F#4+B4:1 -:1 Ab3+D4+F#4+B4:1 Ab3+D4+F#4+B4:1 -:2 Ab3+D4+F#4+B4:1 -:1 Ab3+D4+F#4+B4:1 -:2 Ab3+D4+F#4+B4:1 -:1 Ab3+D4+F#4+B4:1 | -:2 C#3+G3+B3+E4:1 -:1 C#3+G3+B3+E4:1 C#3+G3+B3+E4:1 -:2 C#3+G3+B3+E4:1 -:2 C#3+G3+B3+E4:1 -:1 C#3+G3+B3+E4:1 -:1 C#3+G3+B3+E4:1 | -:2 Eb3+A3+C#4+F#4:1 -:1 Eb3+A3+C#4+F#4:1 Eb3+A3+C#4+F#4:1 -:2 Eb3+A3+C#4+F#4:1 -:1 Eb3+A3+C#4+F#4:1 -:2 Eb3+A3+C#4+F#4:1 -:1 Eb3+A3+C#4+F#4:1 |", "with": [{"play": "dead guitar", "strum": 0.005, "level": 0}]},
+   "Chords": {"drive": 4, "squash": 3, "cut": [70, null], "hall": "room", "wet": -12, "voices": [
+    {"notes": "E3+Ab3+D4+F#4+B4:2! -:1 B4+F#4+D4+Ab3:1? -:2 E3+Ab3+D4+F#4+B4:2! -:1 B4+F#4+D4+Ab3:1? E3+Ab3+D4+F#4+B4:1! -:3 B4+F#4+D4+Ab3:1? -:1 | E3+Ab3+D4+F#4+B4:2! -:1 B4+F#4+D4+Ab3:1? -:2 E3+Ab3+D4+F#4+B4:2! -:1 B4+F#4+D4+Ab3:1? -:1 B4+F#4+D4+Ab3:1? E3+Ab3+D4+F#4+B4:1! -:1 B4+F#4+D4+Ab3:1? -:1 | A2+C#3+G3+B3+E4:2! -:1 E4+B3+G3+C#3:1? -:2 A2+C#3+G3+B3+E4:2! -:1 E4+B3+G3+C#3:1? A2+C#3+G3+B3+E4:1! -:3 E4+B3+G3+C#3:1? -:1 | B2+Eb3+A3+C#4+F#4:2! -:1 F#4+C#4+A3+Eb3:1? -:2 B2+Eb3+A3+C#4+F#4:2! -:1 F#4+C#4+A3+Eb3:1? -:1 F#4+C#4+A3+Eb3:1? B2+Eb3+A3+C#4+F#4:1! -:1 F#4+C#4+A3+Eb3:1? -:1 |", "with": [{"play": "funk guitar", "strum": 0.007, "hold": 1.0, "level": 0}, {"play": "dead guitar", "hold": 1.0, "level": -2}]},
+    {"notes": "-:2 Ab3+D4+F#4+B4:1 -:1 Ab3+D4+F#4+B4:1 Ab3+D4+F#4+B4:1 -:2 Ab3+D4+F#4+B4:1 -:2 Ab3+D4+F#4+B4:1 -:1 Ab3+D4+F#4+B4:1 -:1 Ab3+D4+F#4+B4:1 | -:2 Ab3+D4+F#4+B4:1 -:1 Ab3+D4+F#4+B4:1 Ab3+D4+F#4+B4:1 -:2 Ab3+D4+F#4+B4:1 -:1 Ab3+D4+F#4+B4:1 -:2 Ab3+D4+F#4+B4:1 -:1 Ab3+D4+F#4+B4:1 | -:2 C#3+G3+B3+E4:1 -:1 C#3+G3+B3+E4:1 C#3+G3+B3+E4:1 -:2 C#3+G3+B3+E4:1 -:2 C#3+G3+B3+E4:1 -:1 C#3+G3+B3+E4:1 -:1 C#3+G3+B3+E4:1 | -:2 Eb3+A3+C#4+F#4:1 -:1 Eb3+A3+C#4+F#4:1 Eb3+A3+C#4+F#4:1 -:2 Eb3+A3+C#4+F#4:1 -:1 Eb3+A3+C#4+F#4:1 -:2 Eb3+A3+C#4+F#4:1 -:1 Eb3+A3+C#4+F#4:1 |", "with": [{"play": "dead guitar", "level": 0}]},
     {"notes": "E3+G#3+D4:16 | E3+G#3+D4:16 | E3+G3+C#4:16 | D#3+A3+C#4:16 |", "with": [{"play": "tonewheel organ", "hold": 0.97, "cut": [180, 5000], "level": -18}]}]},
    "Melody": {"drive": 6, "squash": 5, "hall": "studio", "wet": -11, "voices": [
     {"notes": "-:4 B4+D5+G#5:1! -:1 B4+D5+G#5:2! -:8 | -:6 B4+D5+G#5:1! B4+D5+G5:1 B4+D5+G#5:2! -:6 | -:4 C#5+E5+G5:1! -:1 C#5+E5+A5:2! -:8 | B4+D#5+A5:1! -:1 B4+D#5+A5:1! -:1 A4+D#5+F#5:1! -:1 B4+D#5+A5:4! -:6 |", "with": [{"play": "trumpets short", "players": 2, "level": 0}, {"play": "trombones short", "up": -12, "players": 2, "level": -2}]}]}}},
@@ -1050,15 +1053,15 @@
    "Chords": {"loose": 0.008, "squash": 4, "hall": "room", "wet": -13, "duck": [4, 3, 3], "voices": [
     {"notes": "E3+G3+B3+D4:5! -:1 E3+G3+B3+D4:2? -:1 E3+G3+B3+D4:5 -:2 | D3+A3+B3+F#4:5! -:3 D3+G#3+B3+F4:5! -:3 | C3+G3+B3+E4:5! -:1 C3+G3+B3+E4:2? -:1 C3+G3+B3+E4:5 -:2 | C3+F#3+B3+E4:5! -:3 C3+F#3+A3+D4:5 -:3 |", "with": [{"play": "tine keys", "hold": 0.97, "pulse": [4.4, 3], "chorus": [0.7, 3], "drive": 5, "level": 0}]}]},
    "Melody": {"loose": 0.01, "drive": 5, "squash": 4, "voices": [
-    {"notes": "-:6 D5:1! E5:1 G5:4 E5:2 D5:2 | B4:6? -:4 G#4:2 B4:2 D5:2 | C5:4! E5:2 D5:2 C5:2 B4:2 A4:4? | B4:4! A4:2 F#4:2 E4:8? |", "with": [{"play": "jazz guitar", "hold": 1.05, "echo": [3, -14, 5], "hall": "studio", "wet": -10, "level": 0}]}]}}},
+    {"notes": "-:6 D5:1!~ E5:1 G5:4 E5:2~ D5:2 | B4:6? -:4 G#4:2~ B4:2 D5:2 | C5:4! E5:2~ D5:2 C5:2~ B4:2 A4:4? | B4:4!~ A4:2 F#4:2~ E4:8? |", "with": [{"play": "jazz guitar", "hold": 1.05, "echo": [3, -14, 5], "hall": "studio", "wet": -10, "level": 0}]}]}}},
   {"name": "Chill", "bpm": 82, "key": "D", "bars": 4, "about": "a guitar on a balcony, some time after the last bus", "swing": 0.18, "parts": {
    "Bass": {"cut": [24, null], "drive": 3, "voices": [
     {"notes": "D2:6! -:2 D2:2 A1:2 D2:2 F#2:2 | B1:6! -:2 B1:2 F#1:2 B1:2 D2:2 | G1:6! -:2 G1:2 B1:2 D2:2 G1:2 | A1:6! -:2 A1:2 E2:2 C#2:2 A1:2 |", "with": [{"play": "round bass", "hold": 0.95, "level": 0}]}]},
    "Chords": {"loose": 0.006, "squash": 3, "voices": [
-    {"notes": "D3+A3+C#4+F#4:6! -:2 D3+A3+C#4+F#4:2? -:2 D3+A3+C#4+F#4:4 | B2+A3+C#4+D4:6! -:2 B2+A3+C#4+D4:2? -:2 B2+A3+C#4+D4:4 | G2+F#3+B3+D4:6! -:2 G2+F#3+B3+D4:2? -:2 G2+F#3+B3+D4:4 | A2+G3+B3+F#4:6! -:2 A2+G3+B3+F#4:2? -:2 A2+G3+B3+F#4:4 |", "with": [{"play": "nylon guitar", "hold": 1.05, "strum": 0.014, "hall": "body", "wet": -6, "level": 0}]},
+    {"notes": "D3+A3+C#4+F#4:6! -:2 D3+A3+C#4+F#4:2? -:2 D3+A3+C#4+F#4:4 | B2+A3+C#4+D4:6! -:2 B2+A3+C#4+D4:2? -:2 B2+A3+C#4+D4:4 | G2+F#3+B3+D4:6! -:2 G2+F#3+B3+D4:2? -:2 G2+F#3+B3+D4:4 | A2+G3+B3+F#4:6! -:2 A2+G3+B3+F#4:2? -:2 A2+G3+B3+F#4:4 |", "with": [{"play": "nylon guitar", "hold": 1.05, "strum": 0.014, "level": 0}]},
     {"notes": "F#4+A4:16 | F#4+A4:16 | F#4+B4:16 | G4+B4:16 |", "with": [{"play": "tape pad", "hall": "hall", "wet": -9, "level": -10}]}]},
    "Arp": {"loose": 0.007, "squash": 3, "hall": "studio", "wet": -14, "voices": [
-    {"notes": "D4:2! C#5:2 A4:2 E5:2? C#5:2! F#5:2 E5:2 C#5:2? | D4:2! A4:2 F#4:2 C#5:2? A4:2! D5:2 C#5:2 A4:2? | D4:2! B4:2 G4:2 D5:2? B4:2! F#5:2 D5:2 B4:2? | C#4:2! A4:2 G4:2 B4:2? A4:2! E5:2 B4:2 A4:2? |", "with": [{"play": "nylon guitar", "hold": 1.6, "cut": [120, null], "hall": "body", "wet": -7, "level": 0}]}]},
+    {"notes": "D4:2! C#5:2 A4:2 E5:2? C#5:2! F#5:2 E5:2 C#5:2? | D4:2! A4:2 F#4:2 C#5:2? A4:2! D5:2 C#5:2 A4:2? | D4:2! B4:2 G4:2 D5:2? B4:2! F#5:2 D5:2 B4:2? | C#4:2! A4:2 G4:2 B4:2? A4:2! E5:2 B4:2 A4:2? |", "with": [{"play": "nylon guitar", "hand": 16, "cut": [120, null], "level": 0}]}]},
    "Melody": {"loose": 0.01, "voices": [
     {"notes": "F#5:6! E5:2 C#5:4 A4:4 | B4:8? -:2 C#5:2 D5:2 E5:2 | F#5:4! A5:4 G5:2 F#5:2 E5:4 | E5:6! C#5:2 A4:8? |", "with": [{"play": "flute", "hold": 0.97, "release": 0.2, "echo": [3, -13, 5], "hall": "plate", "wet": -9, "level": 0}]}]}}}
  ]

@@ -1347,9 +1347,58 @@
    "file": "Chords/Chord House Guitar Am7.flac",
    "licence": "CC0-1.0",
    "about": "one stroke of a clean, muted guitar",
-   "made": "synthesized by tools/packs/render.py",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Black And Green Guitars: twang_a3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_a3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b13e6cb9b7e990758225a0e15936b38ba01d86eb7fabd410a68c510e9d8bc30b"
+    },
+    {
+     "title": "Black And Green Guitars: twang_e4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_e4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d06d8548f6123bb1c85f4eea7a45f027b0a6aa032ae21b3b185f82cd31cd7c65"
+    },
+    {
+     "title": "Black And Green Guitars: twang_g4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_g4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "922ffabb48b463ac56780f9d14c8f9b0ee132e5f906e8d6c69832d2b944a13d1"
+    },
+    {
+     "title": "Black And Green Guitars: twang_c5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_c5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5e56976caf93d92cfdb827fee46b35f8479632dca9a64db7a615a5c025ad71d5"
+    },
+    {
+     "title": "Black And Green Guitars: twang_e5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_e5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "372036c52fd3911fcf8deebbb36d04b937cb2ad532b5a24a6c7b46e8d1e5188f"
+    },
+    {
+     "title": "Shinyguitar: mute_strings1_rr1_2",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/mute_strings1_rr1_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "de65b178971a7b6bb510a2c9ae48769082ae5e33505e1712005e41d862ef8862"
+    }
+   ]
   },
   {
    "file": "Chords/Chord House Keys Am9.flac",
@@ -5334,9 +5383,202 @@
    "file": "Loops/Chords/House Disco Chords 122 BPM Am.flac",
    "licence": "CC0-1.0",
    "about": "platform shoes, a mirror ball and a string section that can't sit still: the chords",
-   "made": "synthesized by tools/packs/render.py",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Black And Green Guitars: twang_g4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_g4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "922ffabb48b463ac56780f9d14c8f9b0ee132e5f906e8d6c69832d2b944a13d1"
+    },
+    {
+     "title": "Black And Green Guitars: twang_c5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_c5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5e56976caf93d92cfdb827fee46b35f8479632dca9a64db7a615a5c025ad71d5"
+    },
+    {
+     "title": "Black And Green Guitars: twang_e5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_e5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "372036c52fd3911fcf8deebbb36d04b937cb2ad532b5a24a6c7b46e8d1e5188f"
+    },
+    {
+     "title": "Black And Green Guitars: twang_a5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_a5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "76ad3f59309cc50130fc13906fe0dd2e9575ff787a6acdbab6b04f50167952dd"
+    },
+    {
+     "title": "Black And Green Guitars: twang_ab5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_ab5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f4b9b9396a5ead019d54adeb2bbae1e5ad34ee27dfe2528158abbeac2ce68183"
+    },
+    {
+     "title": "Black And Green Guitars: twang_eb5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_eb5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9a04391f1c4e9d3c8742557b0c095447a956610566539f185e97323b5b6a1644"
+    },
+    {
+     "title": "Black And Green Guitars: twang_b4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_b4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "a2f21a41e5530531c5b9ae1aaa90ac0ed7e5795fdffe06ce7776c7b81ffcc36f"
+    },
+    {
+     "title": "Black And Green Guitars: twang_gb4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_gb4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "671957f418eb9affc322441cffd8d4f5744b2645732396c74c923dd12d111b2a"
+    },
+    {
+     "title": "Black And Green Guitars: twang_ab4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_ab4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f7b2a291586763839858ba0534baa417bd7f31db1a6abd7e2bed5ccea78d4890"
+    },
+    {
+     "title": "Black And Green Guitars: twang_db5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_db5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c1628db6280e4a67b949fdbd44d126079cb6ffbbd4d912747d8b8ef136fecb8e"
+    },
+    {
+     "title": "Black And Green Guitars: twang_f5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_f5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1d61da938c8057b34412373bab33c5c371c79d49539175ec49ca91e25423e25f"
+    },
+    {
+     "title": "Black And Green Guitars: twang_bb5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_bb5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3ce26f90c14ac69ad9eb67994a64a9359badc34b583a4772ebb738b239e462f1"
+    },
+    {
+     "title": "Black And Green Guitars: twang_a4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_a4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "80fc0e4d38312e82cf07229a627ba85c34667ed62cf6b7667d859f4d3b388431"
+    },
+    {
+     "title": "Black And Green Guitars: twang_bb4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_bb4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1d4a3437b006b9cd7a92810a53d91dd15c07a1737716a5b9feef44cadcfe39c4"
+    },
+    {
+     "title": "Black And Green Guitars: twang_gb5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_gb5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "98537afa30e18b4189999493a000e4275b58f9b976301a65d57636bcb3c43d8d"
+    },
+    {
+     "title": "Black And Green Guitars: twang_d5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_d5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2d49d8fecfcb3a0feca7a313b323390733d8a9b4045d51df9e97222b416defc1"
+    },
+    {
+     "title": "Black And Green Guitars: twang_f4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_f4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "72d2f2e3381c0f6da8f592ff7e5e8ef605beabe83405c5b7346492f088e0c90a"
+    },
+    {
+     "title": "Black And Green Guitars: twang_g5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_g5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9622d7e6ed203cff5fbaa1c3a639fb62d0dbab2b5c8130ea0f12c4b893bedefe"
+    },
+    {
+     "title": "Black And Green Guitars: twang_e4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_e4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d06d8548f6123bb1c85f4eea7a45f027b0a6aa032ae21b3b185f82cd31cd7c65"
+    },
+    {
+     "title": "Shinyguitar: mute_strings1_rr1_2",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/mute_strings1_rr1_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "de65b178971a7b6bb510a2c9ae48769082ae5e33505e1712005e41d862ef8862"
+    },
+    {
+     "title": "Shinyguitar: mute_strings1_rr2_2",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/mute_strings1_rr2_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "8d4803f10c773c079ff82d7c19cef6ed59f896d8b4c82a846917d706849f8e05"
+    },
+    {
+     "title": "Shinyguitar: mute_strings1_rr3_2",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/mute_strings1_rr3_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5831c03a5faaeb1dadb10ef896a4966d26a8fe2a314a7deef685f95566cf150c"
+    },
+    {
+     "title": "Shinyguitar: mute_strings1_rr4_2",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/mute_strings1_rr4_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "045a9e43f58fabb52e70c9c097ec46f6e8645d876f633493617dba46fec11f68"
+    },
+    {
+     "title": "Shinyguitar: mute_strings1_rr5_2",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/electric/mute_strings1_rr5_2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dc36c1de414d7b125143ff2510fea139497c9426f7271edecfd4ca5ee11f09a"
+    }
+   ]
   },
   {
    "file": "Loops/Melody/House Disco Melody 122 BPM Am.flac",

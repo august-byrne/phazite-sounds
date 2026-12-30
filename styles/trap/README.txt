@@ -57,6 +57,10 @@ The rest is made from recordings that people have dedicated to the public domain
     and hats from the Versilian Community Sample Library, by Versilian Studios: https://github.com/sgossner/VCSL
   - strings, trumpets, trombones, horns, a tuba, a flute, and pieces of metal and glass from VSCO 2 Community Edition,
     by Versilian Studios (Sam Gossner) and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
+  - a nylon guitar from Meta Nylon Guitar, by Meta (Meta Open Sound):
+    https://github.com/facebookincubator/Meta-open-sound
+  - an electric guitar from Black And Green Guitars, by Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood:
+    https://github.com/sfzinstruments/karoryfer.black-and-green-guitars
   - the voices of davidkyoku, maurolupo and adharca, of jukkis111 and friends and of fons and friends, the claps and
     snaps of meisterleise, lafashion and newagesoup, the coins, the water, the lock and the crowds of Adam_N, a lighter
     by 13FPanska_Kolar_Jan, a door by j1987, scissors by Daphne_in_Wonderland, a camera by _stubb, a spray can by

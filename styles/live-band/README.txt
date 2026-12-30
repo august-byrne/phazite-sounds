@@ -52,9 +52,10 @@ any song, sell what you make with them, and change them, without asking or givin
 Where they come from
 --------------------
 
-About one in eight of the sounds, with most of the strummed guitars and all of the guitar solos, are synthesized by the
-program that makes this pack. No synthesizer or preset was recorded for them, and nothing was sampled from a record. The
-beats and the music were written for Phazite. All of that is dedicated to the public domain under CC0 1.0 as well.
+A few of the sounds, such as an electric piano, the hum of an amplifier and a bass guitar that is picked or slapped, are
+synthesized by the program that makes this pack. No synthesizer or preset was recorded for them, and nothing was sampled
+from a record. The beats and the music were written for Phazite. All of that is dedicated to the public domain under CC0
+1.0 as well.
 
 The rest is made from recordings that people have dedicated to the public domain under CC0:
   - a grand piano, an upright piano, a vibraphone, a strumstick, claps, congas, shakers, a triangle, cowbells, a cabasa,
@@ -65,6 +66,14 @@ The rest is made from recordings that people have dedicated to the public domain
     https://github.com/sgossner/VSCO-2-CE
   - a cajon from Gogodze Phu Vol I, by Karoryfer Lecolds:
     https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-i
+  - the acoustic guitars from Meta Steel Guitar and Meta Nylon Guitar, by Meta (Meta Open Sound):
+    https://github.com/facebookincubator/Meta-open-sound
+  - the clean and muted electric guitars from Black And Green Guitars, by Drogomir Smolken (Karoryfer Samples), recorded
+    by Brian Wood: https://github.com/sfzinstruments/karoryfer.black-and-green-guitars
+  - the hollow guitar, and strokes on strings that a hand holds still, from Shinyguitar, by Drogomir Smolken (Karoryfer
+    Samples): https://github.com/sfzinstruments/karoryfer.shinyguitar
+  - the lead guitar from Electric Guitar FSBS (dist1), by FreePats:
+    https://github.com/freepats/electric-guitar-FSBS-dist1
   - the bass guitar of kubriel, a slap on a double bass by pjcohen, the guitars of stomachache, SpeedY and guitarmaster,
     the slides and guitar noises of FullMetalJedi, jlevenfeld and davidkyoku, the ukulele of heiskr, the harmonica of
     StevenT2112, the tonewheel organ and the accordion of hammondman, the voices of davidkyoku, maurolupo, druki,
