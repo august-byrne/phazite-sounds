@@ -7187,44 +7187,356 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "34.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "kubriel",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/266479.wav",
+     "title": "Black And Blue Basses: darkblack_bb2_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_bb2_f_rr1.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 266479 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "b9922decd21cbcc4a2f8dee8c5b72c8879f224515d19b04c6e3061b585ed2de7"
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "804f9fbad05d5c68292190ff3a5c6b7655ce68253f587bc89461ec9e3b7a5572"
     },
     {
-     "title": "37.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "kubriel",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/266484.wav",
+     "title": "Black And Blue Basses: darkblack_bb2_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_bb2_mf_rr2.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 266484 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "9e41415b8456158194ad55c67e30b3fa52f96d575eb573da42415df8c1e61f0f"
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cb57835797877a9d583f684d697a185aca171655410e7f73b664171a98d60ca1"
     },
     {
-     "title": "33.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "kubriel",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/266480.wav",
+     "title": "Black And Blue Basses: darkblack_d3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_d3_mf_rr1.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 266480 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "7ed9e4c53661747bd46653a6a60620c8c4cbb8a4811604a54056fe7be08041df"
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa80713090e86abdcecb854cc6013c5582cdce9608811417decc901d713d40bc"
     },
     {
-     "title": "47.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "kubriel",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/266475.wav",
+     "title": "Black And Blue Basses: darkblack_f3_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_f3_f_rr1.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 266475 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "83e5bd8d292e311a9e4fe5b94aa64d9469b7cba952c7ba144bef97d71be033c5"
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5ec1e0dbbeb21356bf53359bb59d8cc68ddde0ca6376f97d2d4cbf642fbbae35"
     },
     {
-     "title": "30.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "kubriel",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/266464.wav",
+     "title": "Black And Blue Basses: darkblack_d3_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_d3_mf_rr2.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 266464 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "ec0f84d46648f818cecca3580410d82c7f31fff846f3920e57712ddf8a86d5df"
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c39e78931738301bf31d202561b1840ce280d1a7aa79f7d8fabeb4cc954f50d0"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_c3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_c3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ab23f262cef3bbf1f889a06501d85362d263199ca9a7299d4129f861d307507d"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_bb2_mf_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_bb2_mf_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "591b723bc6313a9fe2ad9fc4aefae3c7d387e0543db2df6936c6733dc1d4a826"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_a2_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_a2_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "a6383986468556b968be25d1267dda49183b3bd0c2200f7369d6357750db9fef"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_a2_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_a2_mf_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b661dd37f6abc4abb1ad69fb34b69175e1d4a1899ed3c2575f57e5572ccd753e"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_c3_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_c3_mf_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cb1624cd8b7528ef127504ccc295565802d4aa7b702f24a83494bd4d7d5c8e78"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_e3_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_e3_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9cf98829175d9a5c474210f8bc36f5f68f912263a333a77521a4bc1a40168d14"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_g3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_g3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "83f1778bcf15a4fa73b3460ce4fd039079e62aad134bd1ddc25dbd76691cb378"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_e3_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_e3_mf_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4c2aad9b2958c576e746ac700eb262a96fed95f45c09ffded79e14f189a5e6ef"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_a2_mf_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_a2_mf_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "accd7fdd1e265c9617f05723a960862084d672eb9d23b0bfa0e0eb1bbf5e13de"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_d3_f_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_d3_f_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4051f93de69adfad3cee0e2b5fe05abb529f1197ec4eb6f6561ef14c09916749"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_d3_mf_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_d3_mf_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "46248ac89d46692ce0af457fae51cd887abb46847ab7671ebbab589a2f6519a4"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_f3_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_f3_mf_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cdf3b902caee68a3dc7686e1c7eb2862924dafeab28948c438ff6564963b51c8"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_a3_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_a3_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "a583dd7a5b02570d55f85280c34f664c3c24fdc8a405037c71dd3fc1df10283c"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_f3_mf_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_f3_mf_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c1f1e0532b485dfbcbfbd16314e2ac1735a5af512d4b98ea8709cf2f94fe486c"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_e3_mf_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_e3_mf_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "28648ccde86249d06ee3c912e5fe7da2bed6aad2bd831a389b23ca312add745d"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_c3_f_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_c3_f_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "0aa32c22aed80ef6d5294d19cc083370140646be0318e6264a706647a6f4a1e6"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_c3_mf_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_c3_mf_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3c6320aa5f900f868d547e01b3ea3fb3ae4a4ffb2e66437ce991bf121a98d9a3"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_g2_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_g2_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "0f73a2f48a9b4130ee0e161af1f1f49f3abf116a03f11f4049849a32fad64b71"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_f2_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_f2_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "6abaf665e04995b48625fe4cea42b785903cf1b7c0903dfb538f6c7638c5daff"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_a2_mf_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_a2_mf_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1d825ec0f8ccce238add27dce194a05944c5ec8360f327ac6c1306641b6b8bc6"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_a2_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_a2_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "6e19252339d62894add7e3881ce0952588d4b8d7ba3927e6371caf08ae15f56f"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_bb2_f_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_bb2_f_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "08862adcc84dafba7db781c192b909ec7a665096b7da79ca6048ac92cb8058d5"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_bb2_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_bb2_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "91523a4dbb723e008d3d129c07a5c97a58d428bb998e9d4530ffdb2688f701d1"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_f3_f_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_f3_f_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "40bdb06badd8d60501de6ed231431ec23c124d5258187125ef8deeded8172c7e"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_d3_mf_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_d3_mf_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c696ec5efa86ab019311b0b0869d3f78adf39134bac6d60de3b4fd511c274595"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_a2_f_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_a2_f_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e80a35eeb418f7a4ccc574300d5d58281c719f46f95a6c0c8484d2d3395f05df"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_c3_mf_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_c3_mf_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "32a14f51d49db3e4d1f09a88c3c9faeb1bd7c30b72f57b0f1c21dc5e253c6065"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_e3_f_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_e3_f_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "23469dd2352c0bb08ecafa054f666eeb8f5988e3089394ab5782594e62bf47d7"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_g3_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_g3_mf_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "855521454c455aac6bbc21d09ea5f81331f05bebf137ffd5af0b267cca30a771"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_gb3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_gb3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "925b2bddcd3ff19f20b666fa4c7557d515f1010e6489ed4cb1fdb7bb98b80375"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_g2_f_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_g2_f_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5d915966320d4f9684ceca7f8124ecffbd7c4a2f003d5db2ab0c2f3990aff8c2"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_g2_mf_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_g2_mf_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "38e0ea8d2dc441ad22f897b5c6214a6392c4964c9f462af90c322608b3db0b53"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_d3_f_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_d3_f_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "308ce555da5d71ff154260bfef5f28b0e3a43309bd9dac936e8132d3d2505ca3"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_f3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_f3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "943bf165bcc47f6c4bddba3573146c6e297fd135fd572bec7306abcbfdc271df"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_bb2_mf_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_bb2_mf_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "16a725db98a12ff09416b520ee6f353545d9ba73d4afb2c0cf740c5e51798b10"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_c3_f_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_c3_f_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7e89833962c0532478f5188cb8255cfaa332a143470a9ac99ac62a0c802eb547"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_g3_mf_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_g3_mf_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e7d853c9bca558edca107bd2c7cbcadb30dabfbe9eb3622d23e7116b739379c0"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_c3_f_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_c3_f_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1f8bb372ae007535a2f066af6c639e1086aaf512e3c5cca8cf276efed88d8825"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_e3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_e3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "89da37087d0d2e42a6ed04e77f766442c19fdf84e681e0863bb240eaa36b06a8"
     }
    ]
   },

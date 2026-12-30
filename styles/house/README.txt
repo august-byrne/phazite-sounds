@@ -63,7 +63,7 @@ The rest is made from recordings that people have dedicated to the public domain
     https://github.com/sfzinstruments/karoryfer.black-and-green-guitars
   - strokes on strings that a hand holds still from Shinyguitar, by Drogomir Smolken (Karoryfer Samples):
     https://github.com/sfzinstruments/karoryfer.shinyguitar
-  - a bass guitar that is played with a pick from Black And Blue Basses, by Drogomir Smolken (Karoryfer Samples):
+  - a bass guitar, fingered and picked, from Black And Blue Basses, by Drogomir Smolken (Karoryfer Samples):
     https://github.com/sfzinstruments/karoryfer.black-and-blue-basses
   - an electric piano by Jeff Learman, from the Discord SFZ GM Bank:
     https://github.com/sfzinstruments/Discord-SFZ-GM-Bank
