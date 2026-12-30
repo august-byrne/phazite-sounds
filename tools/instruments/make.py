@@ -92,10 +92,12 @@ def note_of(sounds, pack, recording):
 
 def hit_of(sounds, drum, mix, kit):
     """A hit as a kit's drum plays it, from what each of its mix's microphones heard; and what its region says of it."""
-    sound = hits.mixed(list(zip(sounds, mix["microphones"].values())))
-    sound = audio.equalise(audio.cut(sound, mix["under"]), mix.get("equalise", []))
+    sound = hits.mixed(list(zip(sounds, mix["microphones"].values())))[audio.samples(drum.get("from", 0)) :]
+    sound = audio.equalise(audio.cut(sound, mix["under"], mix.get("over")), mix.get("equalise", []))
     facts = {"natural": audio.loudest(sound)}  # How loud it was as it was played, beside the drum's other hits
-    sound = hits.started(sound, drum.get("hit", 0.1), *kit["start"])
+    hit = hits.struck(sound, drum.get("hit", 0.1))
+    sound = hits.coloured(sound, hit, mix, kit.get("room"))
+    sound = hits.started(sound, hit, kit["start"][0], drum.get("rise", kit["start"][1]))
     if "roll" in drum:
         sound, *facts["loop"] = hits.rolled(sound, *(drum["roll"][word] for word in ("start", "end", "cross")))
     else:
@@ -122,7 +124,7 @@ def make(number):
     paths, longest = places(pack, wanted_sources, recording), pack.instrument(recording).get("longest")
     sounds = [audio.read(path, seconds=longest + 1 if longest else None) for path in paths]  # No more than will be heard
     if isinstance(pack, instruments.Kits):
-        sound, facts = hit_of(sounds, pack.drums[recording.drum], pack.mix(recording), pack.instrument(recording))
+        sound, facts = hit_of(sounds, pack.drum(recording), pack.mix(recording), pack.instrument(recording))
     else:
         sound, facts = note_of([sound.mean(axis=1) for sound in sounds], pack, recording)
     name = pack.file(recording)
@@ -138,18 +140,19 @@ def number(value, places=2):
     return f"{value:.{places}f}".rstrip("0").rstrip(".") or "0"
 
 
-def head(pack, one):
+def head(pack, instrument):
     """What an SFZ file says of itself."""
-    source, words = one["source"], pack.pack
+    one, words = pack.instruments[instrument], pack.pack
     lines = [f"// {one['file'].removesuffix('.sfz')}, an instrument of {words['name']} {words['version']}.", "//"]
-    lines += [f"// {line}" for line in wrapped(f"{one['about']} From {source['title']}, by {source['author']}: {source['url']}")]
+    for number_, source in enumerate(pack.used(instrument)):
+        lines += [f"// {line}" for line in wrapped(f"{'And from' if number_ else one['about'] + ' From'} {source['title']}, by {source['author']}: {source['url']}")]
     return lines + ["// Written by tools/instruments/make.py in https://github.com/august-byrne/phazite-sounds from recipe.json.", "// Public domain: CC0 1.0 (LICENSE.txt).", ""]
 
 
 def notes_sfz(pack, instrument, facts):
     """The SFZ file of an instrument whose notes were recorded, from what make() said of each recording."""
     one, keys = pack.instruments[instrument], pack.keys(instrument)
-    lines = head(pack, one)
+    lines = head(pack, instrument)
     lines += ["<control>", f"default_path=Samples/{one['folder']}/", "", "<global>", f"amp_veltrack={number(one['velocity'])}", f"ampeg_release={number(one['release'], 3)}"]
     lines += [f"seq_length={len(pack.turns(instrument, 0, pack.notes(instrument)[0]))}"] + (["ampeg_sustain=0", "loop_mode=loop_continuous"] if "ring" in one else [])
     for strength, (lowest, highest) in enumerate(pack.velocities(instrument)):
@@ -180,17 +183,17 @@ def said(**words):
 def kit_sfz(pack, instrument, facts):
     """A drum kit's SFZ file, from what make() said of each hit: at each velocity a drum plays the hit that was as loud,
     beside its hardest one, as the sampler plays it there."""
-    kit = pack.instruments[instrument]
-    lines = [*head(pack, kit), "<control>", f"default_path=Samples/{kit['folder']}/", "", "<global>", f"amp_veltrack={number(kit['velocity'])}", "loop_mode=one_shot"]
-    for which in pack.of(instrument):
-        drum, turns = pack.drums[which], pack.turns(instrument, which)
+    tracking = pack.instruments[instrument]["velocity"]
+    lines = [*head(pack, instrument), "<control>", "default_path=Samples/", "", "<global>", f"amp_veltrack={number(tracking)}", "loop_mode=one_shot"]
+    for kit, which, keys in pack.on_keys(instrument):
+        drum, turns = pack.instruments[kit]["drums"][which], pack.turns(kit, which)
         natural = collections.defaultdict(list)
         for hit in (hit for turn in turns for hit in turn):
             natural[hit.strength].append(facts[hit]["natural"])
         natural = {strength: np.mean(takes) for strength, takes in natural.items()}
-        velocities = {strength: hits.velocity(max(natural.values()) - loud, kit["velocity"]) for strength, loud in natural.items()}
+        velocities = {strength: hits.velocity(max(natural.values()) - loud, tracking) for strength, loud in natural.items()}
         roll, repeats = drum.get("roll"), len(turns) > 1
-        for key, how in drum["keys"].items():
+        for key, how in keys.items():
             semitones, cents = divmod(round(100 * how.get("tune", 0)), 100)
             lines += ["", f"// {drum['name']}", "<group> " + said(
                 key=key, pitch_keycenter=int(key) - semitones if semitones else None, tune=cents or None, pan=number(how["pan"]) if "pan" in how else None,
@@ -203,7 +206,7 @@ def kit_sfz(pack, instrument, facts):
                     first, last = facts[hit].get("loop", (None, None))
                     lines.append("<region> " + said(
                         seq_position=position if repeats else None, lovel=span[0] if len(turn) > 1 else None, hivel=span[1] if len(turn) > 1 else None,
-                        volume=number(facts[hit]["volume"] + how.get("volume", 0)), loop_start=first, loop_end=last, sample=pack.file(hit).rpartition("/")[2]))
+                        volume=number(facts[hit]["volume"] + how.get("volume", 0)), loop_start=first, loop_end=last, sample=pack.file(hit).removeprefix("Samples/")))
     return "\n".join(lines) + "\n"
 
 
@@ -224,7 +227,7 @@ def sources(pack, facts):
         "pack": words["name"], "version": words["version"], "date": words["date"],
         "instrumentFolders": ["Samples"],
         "instruments": [{"file": one["file"], "licence": "CC0-1.0", "made": "written by tools/instruments/make.py, a mapping of its own",
-                         "sources": [{word: one["source"][word] for word in ("title", "author", "url")}]} for one in pack.instruments],
+                         "sources": [{word: source[word] for word in ("title", "author", "url")} for source in pack.used(number_)]} for number_, one in enumerate(pack.instruments)],
         "sounds": [{"file": pack.file(recording), "licence": "CC0-1.0", "made": pack.made(recording),
                     "sources": [{**source, "sha256": digest} for source, digest in zip(pack.sources(recording), facts[recording]["sha256"])],
                     "processing": pack.instrument(recording)["processing"]} for recording in pack.recordings()],
@@ -262,7 +265,7 @@ def missing(pack, folder, chosen):
     """Downloads the recordings that aren't there; says what is wrong with any."""
     known, files, zips = known_hashes(pack.folder), {}, collections.defaultdict(dict)
     for recording in chosen:
-        source = pack.instrument(recording)["source"]
+        source = pack.source(recording)
         for path, taken, listed in zip(places(pack, folder, recording), pack.taken(recording), pack.sources(recording)):
             files[path] = pack.address(recording, taken), known.get((listed["title"], listed["url"]))
             if "zip" in source and not path.is_file():

@@ -1,0 +1,825 @@
+// Rock Kit, an instrument of Phazite Drum Kits 1.
+//
+// A big kit with a deep kick, played hard with sticks. From Virtuosity Drums, by Versilian Studios and Karoryfer
+// Samples: https://github.com/sfzinstruments/virtuosity_drums/blob/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/
+// And from Big Rusty Drums, by Karoryfer Samples:
+// https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/f07ce00df34a46b6b08375be56fe116cf15782bc/Samples/
+// And from Frankensnare, by Karoryfer Samples:
+// https://github.com/sfzinstruments/karoryfer.frankensnare/blob/9151c2d79fcbb73c65d63f78918d4ba7abc91a81/Samples/
+// Written by tools/instruments/make.py in https://github.com/august-byrne/phazite-sounds from recipe.json.
+// Public domain: CC0 1.0 (LICENSE.txt).
+
+<control>
+default_path=Samples/
+
+<global>
+amp_veltrack=95
+loop_mode=one_shot
+
+// Kick
+<group> key=36 seq_length=4
+<region> seq_position=1 lovel=1 hivel=44 volume=3.52 sample=Rock Kit/Kick 1 1.flac
+<region> seq_position=1 lovel=45 hivel=67 volume=3.75 sample=Rock Kit/Kick 2 1.flac
+<region> seq_position=1 lovel=68 hivel=90 volume=3.63 sample=Rock Kit/Kick 3 1.flac
+<region> seq_position=1 lovel=91 hivel=113 volume=3.23 sample=Rock Kit/Kick 4 1.flac
+<region> seq_position=1 lovel=114 hivel=127 volume=2.27 sample=Rock Kit/Kick 5 1.flac
+<region> seq_position=2 lovel=1 hivel=44 volume=3.61 sample=Rock Kit/Kick 1 2.flac
+<region> seq_position=2 lovel=45 hivel=67 volume=3.94 sample=Rock Kit/Kick 2 2.flac
+<region> seq_position=2 lovel=68 hivel=90 volume=3.63 sample=Rock Kit/Kick 3 2.flac
+<region> seq_position=2 lovel=91 hivel=113 volume=3.21 sample=Rock Kit/Kick 4 2.flac
+<region> seq_position=2 lovel=114 hivel=127 volume=2.19 sample=Rock Kit/Kick 5 2.flac
+<region> seq_position=3 lovel=1 hivel=44 volume=3.66 sample=Rock Kit/Kick 1 3.flac
+<region> seq_position=3 lovel=45 hivel=67 volume=3.74 sample=Rock Kit/Kick 2 3.flac
+<region> seq_position=3 lovel=68 hivel=90 volume=3.68 sample=Rock Kit/Kick 3 3.flac
+<region> seq_position=3 lovel=91 hivel=113 volume=3.14 sample=Rock Kit/Kick 4 3.flac
+<region> seq_position=3 lovel=114 hivel=127 volume=2.32 sample=Rock Kit/Kick 5 3.flac
+<region> seq_position=4 lovel=1 hivel=44 volume=3.74 sample=Rock Kit/Kick 1 4.flac
+<region> seq_position=4 lovel=45 hivel=67 volume=3.91 sample=Rock Kit/Kick 2 4.flac
+<region> seq_position=4 lovel=68 hivel=90 volume=3.62 sample=Rock Kit/Kick 3 4.flac
+<region> seq_position=4 lovel=91 hivel=113 volume=3.03 sample=Rock Kit/Kick 4 4.flac
+<region> seq_position=4 lovel=114 hivel=127 volume=2.3 sample=Rock Kit/Kick 5 4.flac
+
+// Open Kick
+<group> key=35 seq_length=3
+<region> seq_position=1 lovel=1 hivel=56 volume=3.61 sample=Rock Kit/Open Kick 1 1.flac
+<region> seq_position=1 lovel=57 hivel=78 volume=3.69 sample=Rock Kit/Open Kick 2 1.flac
+<region> seq_position=1 lovel=79 hivel=111 volume=3.48 sample=Rock Kit/Open Kick 3 1.flac
+<region> seq_position=1 lovel=112 hivel=127 volume=2.52 sample=Rock Kit/Open Kick 4 1.flac
+<region> seq_position=2 lovel=1 hivel=56 volume=3.09 sample=Rock Kit/Open Kick 1 2.flac
+<region> seq_position=2 lovel=57 hivel=78 volume=3.74 sample=Rock Kit/Open Kick 2 2.flac
+<region> seq_position=2 lovel=79 hivel=111 volume=3.16 sample=Rock Kit/Open Kick 3 2.flac
+<region> seq_position=2 lovel=112 hivel=127 volume=2.8 sample=Rock Kit/Open Kick 4 2.flac
+<region> seq_position=3 lovel=1 hivel=56 volume=3.22 sample=Rock Kit/Open Kick 1 3.flac
+<region> seq_position=3 lovel=57 hivel=78 volume=3.75 sample=Rock Kit/Open Kick 2 3.flac
+<region> seq_position=3 lovel=79 hivel=111 volume=3.35 sample=Rock Kit/Open Kick 3 3.flac
+<region> seq_position=3 lovel=112 hivel=127 volume=2.69 sample=Rock Kit/Open Kick 4 3.flac
+
+// Snare
+<group> key=38 seq_length=4
+<region> seq_position=1 lovel=1 hivel=32 volume=0.56 sample=Rock Kit/Snare 1 1.flac
+<region> seq_position=1 lovel=33 hivel=49 volume=1.2 sample=Rock Kit/Snare 2 1.flac
+<region> seq_position=1 lovel=50 hivel=64 volume=0.71 sample=Rock Kit/Snare 3 1.flac
+<region> seq_position=1 lovel=65 hivel=88 volume=1.87 sample=Rock Kit/Snare 4 1.flac
+<region> seq_position=1 lovel=89 hivel=115 volume=1.98 sample=Rock Kit/Snare 5 1.flac
+<region> seq_position=1 lovel=116 hivel=127 volume=2.08 sample=Rock Kit/Snare 6 1.flac
+<region> seq_position=2 lovel=1 hivel=32 volume=0.76 sample=Rock Kit/Snare 1 2.flac
+<region> seq_position=2 lovel=33 hivel=49 volume=0.67 sample=Rock Kit/Snare 2 2.flac
+<region> seq_position=2 lovel=50 hivel=64 volume=1.36 sample=Rock Kit/Snare 3 2.flac
+<region> seq_position=2 lovel=65 hivel=88 volume=1.84 sample=Rock Kit/Snare 4 2.flac
+<region> seq_position=2 lovel=89 hivel=115 volume=1.9 sample=Rock Kit/Snare 5 2.flac
+<region> seq_position=2 lovel=116 hivel=127 volume=2.07 sample=Rock Kit/Snare 6 2.flac
+<region> seq_position=3 lovel=1 hivel=32 volume=1.1 sample=Rock Kit/Snare 1 3.flac
+<region> seq_position=3 lovel=33 hivel=49 volume=0.67 sample=Rock Kit/Snare 2 3.flac
+<region> seq_position=3 lovel=50 hivel=64 volume=1.77 sample=Rock Kit/Snare 3 3.flac
+<region> seq_position=3 lovel=65 hivel=88 volume=1.82 sample=Rock Kit/Snare 4 3.flac
+<region> seq_position=3 lovel=89 hivel=115 volume=1.94 sample=Rock Kit/Snare 5 3.flac
+<region> seq_position=3 lovel=116 hivel=127 volume=2.07 sample=Rock Kit/Snare 6 3.flac
+<region> seq_position=4 lovel=1 hivel=32 volume=0.83 sample=Rock Kit/Snare 1 4.flac
+<region> seq_position=4 lovel=33 hivel=49 volume=1.11 sample=Rock Kit/Snare 2 4.flac
+<region> seq_position=4 lovel=50 hivel=64 volume=1.82 sample=Rock Kit/Snare 3 4.flac
+<region> seq_position=4 lovel=65 hivel=88 volume=1.87 sample=Rock Kit/Snare 4 4.flac
+<region> seq_position=4 lovel=89 hivel=115 volume=1.92 sample=Rock Kit/Snare 5 4.flac
+<region> seq_position=4 lovel=116 hivel=127 volume=2.11 sample=Rock Kit/Snare 6 4.flac
+
+// Snare Edge
+<group> key=26 seq_length=3
+<region> seq_position=1 lovel=1 hivel=33 volume=0.3 sample=Rock Kit/Snare Edge 1 1.flac
+<region> seq_position=1 lovel=34 hivel=59 volume=0.48 sample=Rock Kit/Snare Edge 2 1.flac
+<region> seq_position=1 lovel=60 hivel=87 volume=0.73 sample=Rock Kit/Snare Edge 3 1.flac
+<region> seq_position=1 lovel=88 hivel=114 volume=-1.01 sample=Rock Kit/Snare Edge 4 1.flac
+<region> seq_position=1 lovel=115 hivel=127 volume=0.49 sample=Rock Kit/Snare Edge 5 1.flac
+<region> seq_position=2 lovel=1 hivel=33 volume=-0.92 sample=Rock Kit/Snare Edge 1 2.flac
+<region> seq_position=2 lovel=34 hivel=59 volume=0.11 sample=Rock Kit/Snare Edge 2 2.flac
+<region> seq_position=2 lovel=60 hivel=87 volume=-1.05 sample=Rock Kit/Snare Edge 3 2.flac
+<region> seq_position=2 lovel=88 hivel=114 volume=-0.59 sample=Rock Kit/Snare Edge 4 2.flac
+<region> seq_position=2 lovel=115 hivel=127 volume=0.15 sample=Rock Kit/Snare Edge 5 2.flac
+<region> seq_position=3 lovel=1 hivel=33 volume=-0.74 sample=Rock Kit/Snare Edge 1 3.flac
+<region> seq_position=3 lovel=34 hivel=59 volume=0.98 sample=Rock Kit/Snare Edge 2 3.flac
+<region> seq_position=3 lovel=60 hivel=87 volume=0.06 sample=Rock Kit/Snare Edge 3 3.flac
+<region> seq_position=3 lovel=88 hivel=114 volume=0.1 sample=Rock Kit/Snare Edge 4 3.flac
+<region> seq_position=3 lovel=115 hivel=127 volume=0.61 sample=Rock Kit/Snare Edge 5 3.flac
+
+// Snare and Tambourine
+<group> key=27 seq_length=3
+<region> seq_position=1 lovel=1 hivel=50 volume=-1.43 sample=Rock Kit/Snare and Tambourine 1 1.flac
+<region> seq_position=1 lovel=51 hivel=66 volume=-0.31 sample=Rock Kit/Snare and Tambourine 2 1.flac
+<region> seq_position=1 lovel=67 hivel=83 volume=-0.93 sample=Rock Kit/Snare and Tambourine 3 1.flac
+<region> seq_position=1 lovel=84 hivel=111 volume=-0.18 sample=Rock Kit/Snare and Tambourine 4 1.flac
+<region> seq_position=1 lovel=112 hivel=127 volume=1.29 sample=Rock Kit/Snare and Tambourine 5 1.flac
+<region> seq_position=2 lovel=1 hivel=50 volume=-1.65 sample=Rock Kit/Snare and Tambourine 1 2.flac
+<region> seq_position=2 lovel=51 hivel=66 volume=-0.39 sample=Rock Kit/Snare and Tambourine 2 2.flac
+<region> seq_position=2 lovel=67 hivel=83 volume=-0.26 sample=Rock Kit/Snare and Tambourine 3 2.flac
+<region> seq_position=2 lovel=84 hivel=111 volume=-0.01 sample=Rock Kit/Snare and Tambourine 4 2.flac
+<region> seq_position=2 lovel=112 hivel=127 volume=1.3 sample=Rock Kit/Snare and Tambourine 5 2.flac
+<region> seq_position=3 lovel=1 hivel=50 volume=-1.31 sample=Rock Kit/Snare and Tambourine 1 3.flac
+<region> seq_position=3 lovel=51 hivel=66 volume=0.04 sample=Rock Kit/Snare and Tambourine 2 3.flac
+<region> seq_position=3 lovel=67 hivel=83 volume=-1.12 sample=Rock Kit/Snare and Tambourine 3 3.flac
+<region> seq_position=3 lovel=84 hivel=111 volume=-0.77 sample=Rock Kit/Snare and Tambourine 4 3.flac
+<region> seq_position=3 lovel=112 hivel=127 volume=1.15 sample=Rock Kit/Snare and Tambourine 5 3.flac
+
+// Fat Snare
+<group> key=28 seq_length=3
+<region> seq_position=1 lovel=1 hivel=49 volume=-0.02 sample=Rock Kit/Fat Snare 1 1.flac
+<region> seq_position=1 lovel=50 hivel=70 volume=0.11 sample=Rock Kit/Fat Snare 2 1.flac
+<region> seq_position=1 lovel=71 hivel=90 volume=-0.29 sample=Rock Kit/Fat Snare 3 1.flac
+<region> seq_position=1 lovel=91 hivel=111 volume=0.38 sample=Rock Kit/Fat Snare 4 1.flac
+<region> seq_position=1 lovel=112 hivel=127 volume=1.09 sample=Rock Kit/Fat Snare 5 1.flac
+<region> seq_position=2 lovel=1 hivel=49 volume=-0.82 sample=Rock Kit/Fat Snare 1 2.flac
+<region> seq_position=2 lovel=50 hivel=70 volume=-0.45 sample=Rock Kit/Fat Snare 2 2.flac
+<region> seq_position=2 lovel=71 hivel=90 volume=-0.36 sample=Rock Kit/Fat Snare 3 2.flac
+<region> seq_position=2 lovel=91 hivel=111 volume=0.37 sample=Rock Kit/Fat Snare 4 2.flac
+<region> seq_position=2 lovel=112 hivel=127 volume=1.31 sample=Rock Kit/Fat Snare 5 2.flac
+<region> seq_position=3 lovel=1 hivel=49 volume=0.35 sample=Rock Kit/Fat Snare 1 3.flac
+<region> seq_position=3 lovel=50 hivel=70 volume=-0.81 sample=Rock Kit/Fat Snare 2 3.flac
+<region> seq_position=3 lovel=71 hivel=90 volume=-0.12 sample=Rock Kit/Fat Snare 3 3.flac
+<region> seq_position=3 lovel=91 hivel=111 volume=0.24 sample=Rock Kit/Fat Snare 4 3.flac
+<region> seq_position=3 lovel=112 hivel=127 volume=1.28 sample=Rock Kit/Fat Snare 5 3.flac
+
+// Side Stick
+<group> key=37 seq_length=4
+<region> seq_position=1 lovel=1 hivel=57 volume=-0.23 sample=Rock Kit/Side Stick 1 1.flac
+<region> seq_position=1 lovel=58 hivel=106 volume=-0.25 sample=Rock Kit/Side Stick 2 1.flac
+<region> seq_position=1 lovel=107 hivel=127 volume=-1.53 sample=Rock Kit/Side Stick 3 1.flac
+<region> seq_position=2 lovel=1 hivel=57 volume=-0.51 sample=Rock Kit/Side Stick 1 2.flac
+<region> seq_position=2 lovel=58 hivel=106 volume=-0.17 sample=Rock Kit/Side Stick 2 2.flac
+<region> seq_position=2 lovel=107 hivel=127 volume=-0.75 sample=Rock Kit/Side Stick 3 2.flac
+<region> seq_position=3 lovel=1 hivel=57 volume=-1.44 sample=Rock Kit/Side Stick 1 3.flac
+<region> seq_position=3 lovel=58 hivel=106 volume=-0.2 sample=Rock Kit/Side Stick 2 3.flac
+<region> seq_position=3 lovel=107 hivel=127 volume=-0.21 sample=Rock Kit/Side Stick 3 3.flac
+<region> seq_position=4 lovel=1 hivel=57 volume=-1.41 sample=Rock Kit/Side Stick 1 4.flac
+<region> seq_position=4 lovel=58 hivel=106 volume=-0.17 sample=Rock Kit/Side Stick 2 4.flac
+<region> seq_position=4 lovel=107 hivel=127 volume=-0.99 sample=Rock Kit/Side Stick 3 4.flac
+
+// Rimshot
+<group> key=40 seq_length=4
+<region> seq_position=1 lovel=1 hivel=61 volume=2.69 sample=Rock Kit/Rimshot 1 1.flac
+<region> seq_position=1 lovel=62 hivel=86 volume=1.84 sample=Rock Kit/Rimshot 2 1.flac
+<region> seq_position=1 lovel=87 hivel=113 volume=2.79 sample=Rock Kit/Rimshot 3 1.flac
+<region> seq_position=1 lovel=114 hivel=127 volume=2.77 sample=Rock Kit/Rimshot 4 1.flac
+<region> seq_position=2 lovel=1 hivel=61 volume=2.14 sample=Rock Kit/Rimshot 1 2.flac
+<region> seq_position=2 lovel=62 hivel=86 volume=2.79 sample=Rock Kit/Rimshot 2 2.flac
+<region> seq_position=2 lovel=87 hivel=113 volume=2.77 sample=Rock Kit/Rimshot 3 2.flac
+<region> seq_position=2 lovel=114 hivel=127 volume=2.84 sample=Rock Kit/Rimshot 4 2.flac
+<region> seq_position=3 lovel=1 hivel=61 volume=1.25 sample=Rock Kit/Rimshot 1 3.flac
+<region> seq_position=3 lovel=62 hivel=86 volume=2.82 sample=Rock Kit/Rimshot 2 3.flac
+<region> seq_position=3 lovel=87 hivel=113 volume=1.9 sample=Rock Kit/Rimshot 3 3.flac
+<region> seq_position=3 lovel=114 hivel=127 volume=2.77 sample=Rock Kit/Rimshot 4 3.flac
+<region> seq_position=4 lovel=1 hivel=61 volume=2.77 sample=Rock Kit/Rimshot 1 4.flac
+<region> seq_position=4 lovel=62 hivel=86 volume=2.66 sample=Rock Kit/Rimshot 2 4.flac
+<region> seq_position=4 lovel=87 hivel=113 volume=2.78 sample=Rock Kit/Rimshot 3 4.flac
+<region> seq_position=4 lovel=114 hivel=127 volume=2.8 sample=Rock Kit/Rimshot 4 4.flac
+
+// High Tom
+<group> key=50 pitch_keycenter=46 pan=30 seq_length=4
+<region> seq_position=1 lovel=1 hivel=51 volume=-4.52 sample=Rock Kit/High Tom 1 1.flac
+<region> seq_position=1 lovel=52 hivel=75 volume=-1.9 sample=Rock Kit/High Tom 2 1.flac
+<region> seq_position=1 lovel=76 hivel=106 volume=-1.11 sample=Rock Kit/High Tom 3 1.flac
+<region> seq_position=1 lovel=107 hivel=127 volume=-0.37 sample=Rock Kit/High Tom 4 1.flac
+<region> seq_position=2 lovel=1 hivel=51 volume=-5.21 sample=Rock Kit/High Tom 1 2.flac
+<region> seq_position=2 lovel=52 hivel=75 volume=-1.54 sample=Rock Kit/High Tom 2 2.flac
+<region> seq_position=2 lovel=76 hivel=106 volume=-1.03 sample=Rock Kit/High Tom 3 2.flac
+<region> seq_position=2 lovel=107 hivel=127 volume=-0.65 sample=Rock Kit/High Tom 4 2.flac
+<region> seq_position=3 lovel=1 hivel=51 volume=-5.02 sample=Rock Kit/High Tom 1 3.flac
+<region> seq_position=3 lovel=52 hivel=75 volume=-1.21 sample=Rock Kit/High Tom 2 3.flac
+<region> seq_position=3 lovel=76 hivel=106 volume=-0.96 sample=Rock Kit/High Tom 3 3.flac
+<region> seq_position=3 lovel=107 hivel=127 volume=-0.64 sample=Rock Kit/High Tom 4 3.flac
+<region> seq_position=4 lovel=1 hivel=51 volume=-4.98 sample=Rock Kit/High Tom 1 4.flac
+<region> seq_position=4 lovel=52 hivel=75 volume=-1.19 sample=Rock Kit/High Tom 2 4.flac
+<region> seq_position=4 lovel=76 hivel=106 volume=-0.97 sample=Rock Kit/High Tom 3 4.flac
+<region> seq_position=4 lovel=107 hivel=127 volume=-0.58 sample=Rock Kit/High Tom 4 4.flac
+
+// High Tom
+<group> key=48 pitch_keycenter=47 pan=20 seq_length=4
+<region> seq_position=1 lovel=1 hivel=51 volume=-4.52 sample=Rock Kit/High Tom 1 1.flac
+<region> seq_position=1 lovel=52 hivel=75 volume=-1.9 sample=Rock Kit/High Tom 2 1.flac
+<region> seq_position=1 lovel=76 hivel=106 volume=-1.11 sample=Rock Kit/High Tom 3 1.flac
+<region> seq_position=1 lovel=107 hivel=127 volume=-0.37 sample=Rock Kit/High Tom 4 1.flac
+<region> seq_position=2 lovel=1 hivel=51 volume=-5.21 sample=Rock Kit/High Tom 1 2.flac
+<region> seq_position=2 lovel=52 hivel=75 volume=-1.54 sample=Rock Kit/High Tom 2 2.flac
+<region> seq_position=2 lovel=76 hivel=106 volume=-1.03 sample=Rock Kit/High Tom 3 2.flac
+<region> seq_position=2 lovel=107 hivel=127 volume=-0.65 sample=Rock Kit/High Tom 4 2.flac
+<region> seq_position=3 lovel=1 hivel=51 volume=-5.02 sample=Rock Kit/High Tom 1 3.flac
+<region> seq_position=3 lovel=52 hivel=75 volume=-1.21 sample=Rock Kit/High Tom 2 3.flac
+<region> seq_position=3 lovel=76 hivel=106 volume=-0.96 sample=Rock Kit/High Tom 3 3.flac
+<region> seq_position=3 lovel=107 hivel=127 volume=-0.64 sample=Rock Kit/High Tom 4 3.flac
+<region> seq_position=4 lovel=1 hivel=51 volume=-4.98 sample=Rock Kit/High Tom 1 4.flac
+<region> seq_position=4 lovel=52 hivel=75 volume=-1.19 sample=Rock Kit/High Tom 2 4.flac
+<region> seq_position=4 lovel=76 hivel=106 volume=-0.97 sample=Rock Kit/High Tom 3 4.flac
+<region> seq_position=4 lovel=107 hivel=127 volume=-0.58 sample=Rock Kit/High Tom 4 4.flac
+
+// Middle Tom
+<group> key=47 seq_length=4
+<region> seq_position=1 lovel=1 hivel=56 volume=-2.02 sample=Rock Kit/Middle Tom 1 1.flac
+<region> seq_position=1 lovel=57 hivel=84 volume=-1.39 sample=Rock Kit/Middle Tom 2 1.flac
+<region> seq_position=1 lovel=85 hivel=112 volume=-0.88 sample=Rock Kit/Middle Tom 3 1.flac
+<region> seq_position=1 lovel=113 hivel=127 volume=-0.75 sample=Rock Kit/Middle Tom 4 1.flac
+<region> seq_position=2 lovel=1 hivel=56 volume=-2.11 sample=Rock Kit/Middle Tom 1 2.flac
+<region> seq_position=2 lovel=57 hivel=84 volume=-1.24 sample=Rock Kit/Middle Tom 2 2.flac
+<region> seq_position=2 lovel=85 hivel=112 volume=-1.08 sample=Rock Kit/Middle Tom 3 2.flac
+<region> seq_position=2 lovel=113 hivel=127 volume=-1.02 sample=Rock Kit/Middle Tom 4 2.flac
+<region> seq_position=3 lovel=1 hivel=56 volume=-1.96 sample=Rock Kit/Middle Tom 1 3.flac
+<region> seq_position=3 lovel=57 hivel=84 volume=-1.24 sample=Rock Kit/Middle Tom 2 3.flac
+<region> seq_position=3 lovel=85 hivel=112 volume=-0.65 sample=Rock Kit/Middle Tom 3 3.flac
+<region> seq_position=3 lovel=113 hivel=127 volume=-0.6 sample=Rock Kit/Middle Tom 4 3.flac
+<region> seq_position=4 lovel=1 hivel=56 volume=-2.31 sample=Rock Kit/Middle Tom 1 4.flac
+<region> seq_position=4 lovel=57 hivel=84 volume=-1.47 sample=Rock Kit/Middle Tom 2 4.flac
+<region> seq_position=4 lovel=85 hivel=112 volume=-1.07 sample=Rock Kit/Middle Tom 3 4.flac
+<region> seq_position=4 lovel=113 hivel=127 volume=-0.76 sample=Rock Kit/Middle Tom 4 4.flac
+
+// Middle Tom
+<group> key=45 pitch_keycenter=47 pan=-15 seq_length=4
+<region> seq_position=1 lovel=1 hivel=56 volume=-2.02 sample=Rock Kit/Middle Tom 1 1.flac
+<region> seq_position=1 lovel=57 hivel=84 volume=-1.39 sample=Rock Kit/Middle Tom 2 1.flac
+<region> seq_position=1 lovel=85 hivel=112 volume=-0.88 sample=Rock Kit/Middle Tom 3 1.flac
+<region> seq_position=1 lovel=113 hivel=127 volume=-0.75 sample=Rock Kit/Middle Tom 4 1.flac
+<region> seq_position=2 lovel=1 hivel=56 volume=-2.11 sample=Rock Kit/Middle Tom 1 2.flac
+<region> seq_position=2 lovel=57 hivel=84 volume=-1.24 sample=Rock Kit/Middle Tom 2 2.flac
+<region> seq_position=2 lovel=85 hivel=112 volume=-1.08 sample=Rock Kit/Middle Tom 3 2.flac
+<region> seq_position=2 lovel=113 hivel=127 volume=-1.02 sample=Rock Kit/Middle Tom 4 2.flac
+<region> seq_position=3 lovel=1 hivel=56 volume=-1.96 sample=Rock Kit/Middle Tom 1 3.flac
+<region> seq_position=3 lovel=57 hivel=84 volume=-1.24 sample=Rock Kit/Middle Tom 2 3.flac
+<region> seq_position=3 lovel=85 hivel=112 volume=-0.65 sample=Rock Kit/Middle Tom 3 3.flac
+<region> seq_position=3 lovel=113 hivel=127 volume=-0.6 sample=Rock Kit/Middle Tom 4 3.flac
+<region> seq_position=4 lovel=1 hivel=56 volume=-2.31 sample=Rock Kit/Middle Tom 1 4.flac
+<region> seq_position=4 lovel=57 hivel=84 volume=-1.47 sample=Rock Kit/Middle Tom 2 4.flac
+<region> seq_position=4 lovel=85 hivel=112 volume=-1.07 sample=Rock Kit/Middle Tom 3 4.flac
+<region> seq_position=4 lovel=113 hivel=127 volume=-0.76 sample=Rock Kit/Middle Tom 4 4.flac
+
+// Floor Tom
+<group> key=43 pan=-25 seq_length=4
+<region> seq_position=1 lovel=1 hivel=55 volume=-1.13 sample=Rock Kit/Floor Tom 1 1.flac
+<region> seq_position=1 lovel=56 hivel=83 volume=-1.1 sample=Rock Kit/Floor Tom 2 1.flac
+<region> seq_position=1 lovel=84 hivel=112 volume=-0.87 sample=Rock Kit/Floor Tom 3 1.flac
+<region> seq_position=1 lovel=113 hivel=127 volume=-0.68 sample=Rock Kit/Floor Tom 4 1.flac
+<region> seq_position=2 lovel=1 hivel=55 volume=-1.09 sample=Rock Kit/Floor Tom 1 2.flac
+<region> seq_position=2 lovel=56 hivel=83 volume=-1.14 sample=Rock Kit/Floor Tom 2 2.flac
+<region> seq_position=2 lovel=84 hivel=112 volume=-0.81 sample=Rock Kit/Floor Tom 3 2.flac
+<region> seq_position=2 lovel=113 hivel=127 volume=-0.48 sample=Rock Kit/Floor Tom 4 2.flac
+<region> seq_position=3 lovel=1 hivel=55 volume=-1.06 sample=Rock Kit/Floor Tom 1 3.flac
+<region> seq_position=3 lovel=56 hivel=83 volume=-1.16 sample=Rock Kit/Floor Tom 2 3.flac
+<region> seq_position=3 lovel=84 hivel=112 volume=-0.88 sample=Rock Kit/Floor Tom 3 3.flac
+<region> seq_position=3 lovel=113 hivel=127 volume=-0.77 sample=Rock Kit/Floor Tom 4 3.flac
+<region> seq_position=4 lovel=1 hivel=55 volume=-1.06 sample=Rock Kit/Floor Tom 1 4.flac
+<region> seq_position=4 lovel=56 hivel=83 volume=-1.01 sample=Rock Kit/Floor Tom 2 4.flac
+<region> seq_position=4 lovel=84 hivel=112 volume=-0.95 sample=Rock Kit/Floor Tom 3 4.flac
+<region> seq_position=4 lovel=113 hivel=127 volume=-0.69 sample=Rock Kit/Floor Tom 4 4.flac
+
+// Deep Tom
+<group> key=41 pitch_keycenter=40 tune=50 pan=-40 seq_length=4
+<region> seq_position=1 lovel=1 hivel=53 volume=-1.19 sample=Rock Kit/Deep Tom 1 1.flac
+<region> seq_position=1 lovel=54 hivel=80 volume=-0.97 sample=Rock Kit/Deep Tom 2 1.flac
+<region> seq_position=1 lovel=81 hivel=110 volume=-0.79 sample=Rock Kit/Deep Tom 3 1.flac
+<region> seq_position=1 lovel=111 hivel=127 volume=-0.48 sample=Rock Kit/Deep Tom 4 1.flac
+<region> seq_position=2 lovel=1 hivel=53 volume=-1.15 sample=Rock Kit/Deep Tom 1 2.flac
+<region> seq_position=2 lovel=54 hivel=80 volume=-0.94 sample=Rock Kit/Deep Tom 2 2.flac
+<region> seq_position=2 lovel=81 hivel=110 volume=-0.75 sample=Rock Kit/Deep Tom 3 2.flac
+<region> seq_position=2 lovel=111 hivel=127 volume=-0.46 sample=Rock Kit/Deep Tom 4 2.flac
+<region> seq_position=3 lovel=1 hivel=53 volume=-1.13 sample=Rock Kit/Deep Tom 1 3.flac
+<region> seq_position=3 lovel=54 hivel=80 volume=-0.92 sample=Rock Kit/Deep Tom 2 3.flac
+<region> seq_position=3 lovel=81 hivel=110 volume=-0.82 sample=Rock Kit/Deep Tom 3 3.flac
+<region> seq_position=3 lovel=111 hivel=127 volume=-0.55 sample=Rock Kit/Deep Tom 4 3.flac
+<region> seq_position=4 lovel=1 hivel=53 volume=-1.18 sample=Rock Kit/Deep Tom 1 4.flac
+<region> seq_position=4 lovel=54 hivel=80 volume=-0.88 sample=Rock Kit/Deep Tom 2 4.flac
+<region> seq_position=4 lovel=81 hivel=110 volume=-0.73 sample=Rock Kit/Deep Tom 3 4.flac
+<region> seq_position=4 lovel=111 hivel=127 volume=-0.48 sample=Rock Kit/Deep Tom 4 4.flac
+
+// Closed Hat
+<group> key=42 pan=25 group=1 off_by=1 seq_length=4
+<region> seq_position=1 lovel=1 hivel=41 volume=-7.02 sample=Rock Kit/Closed Hat 1 1.flac
+<region> seq_position=1 lovel=42 hivel=57 volume=-8.89 sample=Rock Kit/Closed Hat 2 1.flac
+<region> seq_position=1 lovel=58 hivel=72 volume=-7.04 sample=Rock Kit/Closed Hat 3 1.flac
+<region> seq_position=1 lovel=73 hivel=90 volume=-7.06 sample=Rock Kit/Closed Hat 4 1.flac
+<region> seq_position=1 lovel=91 hivel=113 volume=-8.25 sample=Rock Kit/Closed Hat 5 1.flac
+<region> seq_position=1 lovel=114 hivel=127 volume=-7.99 sample=Rock Kit/Closed Hat 6 1.flac
+<region> seq_position=2 lovel=1 hivel=41 volume=-7.17 sample=Rock Kit/Closed Hat 1 2.flac
+<region> seq_position=2 lovel=42 hivel=57 volume=-7.82 sample=Rock Kit/Closed Hat 2 2.flac
+<region> seq_position=2 lovel=58 hivel=72 volume=-8.42 sample=Rock Kit/Closed Hat 3 2.flac
+<region> seq_position=2 lovel=73 hivel=90 volume=-7.03 sample=Rock Kit/Closed Hat 4 2.flac
+<region> seq_position=2 lovel=91 hivel=113 volume=-8.7 sample=Rock Kit/Closed Hat 5 2.flac
+<region> seq_position=2 lovel=114 hivel=127 volume=-9.71 sample=Rock Kit/Closed Hat 6 2.flac
+<region> seq_position=3 lovel=1 hivel=41 volume=-7.06 sample=Rock Kit/Closed Hat 1 3.flac
+<region> seq_position=3 lovel=42 hivel=57 volume=-6.98 sample=Rock Kit/Closed Hat 2 3.flac
+<region> seq_position=3 lovel=58 hivel=72 volume=-7.57 sample=Rock Kit/Closed Hat 3 3.flac
+<region> seq_position=3 lovel=73 hivel=90 volume=-7.01 sample=Rock Kit/Closed Hat 4 3.flac
+<region> seq_position=3 lovel=91 hivel=113 volume=-7.61 sample=Rock Kit/Closed Hat 5 3.flac
+<region> seq_position=3 lovel=114 hivel=127 volume=-8.99 sample=Rock Kit/Closed Hat 6 3.flac
+<region> seq_position=4 lovel=1 hivel=41 volume=-7.33 sample=Rock Kit/Closed Hat 1 4.flac
+<region> seq_position=4 lovel=42 hivel=57 volume=-7.02 sample=Rock Kit/Closed Hat 2 4.flac
+<region> seq_position=4 lovel=58 hivel=72 volume=-7.03 sample=Rock Kit/Closed Hat 3 4.flac
+<region> seq_position=4 lovel=73 hivel=90 volume=-7.28 sample=Rock Kit/Closed Hat 4 4.flac
+<region> seq_position=4 lovel=91 hivel=113 volume=-9.26 sample=Rock Kit/Closed Hat 5 4.flac
+<region> seq_position=4 lovel=114 hivel=127 volume=-8.66 sample=Rock Kit/Closed Hat 6 4.flac
+
+// Loose Hat
+<group> key=30 pan=25 group=1 off_by=1 seq_length=4
+<region> seq_position=1 lovel=1 hivel=74 volume=-11.66 sample=Rock Kit/Loose Hat 1 1.flac
+<region> seq_position=1 lovel=75 hivel=86 volume=-9.92 sample=Rock Kit/Loose Hat 2 1.flac
+<region> seq_position=1 lovel=87 hivel=110 volume=-10.75 sample=Rock Kit/Loose Hat 3 1.flac
+<region> seq_position=1 lovel=111 hivel=127 volume=-11.1 sample=Rock Kit/Loose Hat 4 1.flac
+<region> seq_position=2 lovel=1 hivel=74 volume=-11.8 sample=Rock Kit/Loose Hat 1 2.flac
+<region> seq_position=2 lovel=75 hivel=86 volume=-10.75 sample=Rock Kit/Loose Hat 2 2.flac
+<region> seq_position=2 lovel=87 hivel=110 volume=-10.67 sample=Rock Kit/Loose Hat 3 2.flac
+<region> seq_position=2 lovel=111 hivel=127 volume=-11.23 sample=Rock Kit/Loose Hat 4 2.flac
+<region> seq_position=3 lovel=1 hivel=74 volume=-11.76 sample=Rock Kit/Loose Hat 1 3.flac
+<region> seq_position=3 lovel=75 hivel=86 volume=-12.33 sample=Rock Kit/Loose Hat 2 3.flac
+<region> seq_position=3 lovel=87 hivel=110 volume=-10.94 sample=Rock Kit/Loose Hat 3 3.flac
+<region> seq_position=3 lovel=111 hivel=127 volume=-9.59 sample=Rock Kit/Loose Hat 4 3.flac
+<region> seq_position=4 lovel=1 hivel=74 volume=-12.12 sample=Rock Kit/Loose Hat 1 4.flac
+<region> seq_position=4 lovel=75 hivel=86 volume=-10.3 sample=Rock Kit/Loose Hat 2 4.flac
+<region> seq_position=4 lovel=87 hivel=110 volume=-11.2 sample=Rock Kit/Loose Hat 3 4.flac
+<region> seq_position=4 lovel=111 hivel=127 volume=-9.94 sample=Rock Kit/Loose Hat 4 4.flac
+
+// Half-Open Hat
+<group> key=34 pan=25 group=1 off_by=1 seq_length=4
+<region> seq_position=1 lovel=1 hivel=73 volume=-10.78 sample=Rock Kit/Half-Open Hat 1 1.flac
+<region> seq_position=1 lovel=74 hivel=94 volume=-8.81 sample=Rock Kit/Half-Open Hat 2 1.flac
+<region> seq_position=1 lovel=95 hivel=113 volume=-10.61 sample=Rock Kit/Half-Open Hat 3 1.flac
+<region> seq_position=1 lovel=114 hivel=127 volume=-9.98 sample=Rock Kit/Half-Open Hat 4 1.flac
+<region> seq_position=2 lovel=1 hivel=73 volume=-10.04 sample=Rock Kit/Half-Open Hat 1 2.flac
+<region> seq_position=2 lovel=74 hivel=94 volume=-10.09 sample=Rock Kit/Half-Open Hat 2 2.flac
+<region> seq_position=2 lovel=95 hivel=113 volume=-10.79 sample=Rock Kit/Half-Open Hat 3 2.flac
+<region> seq_position=2 lovel=114 hivel=127 volume=-11.64 sample=Rock Kit/Half-Open Hat 4 2.flac
+<region> seq_position=3 lovel=1 hivel=73 volume=-10.6 sample=Rock Kit/Half-Open Hat 1 3.flac
+<region> seq_position=3 lovel=74 hivel=94 volume=-10.99 sample=Rock Kit/Half-Open Hat 2 3.flac
+<region> seq_position=3 lovel=95 hivel=113 volume=-10.62 sample=Rock Kit/Half-Open Hat 3 3.flac
+<region> seq_position=3 lovel=114 hivel=127 volume=-10.32 sample=Rock Kit/Half-Open Hat 4 3.flac
+<region> seq_position=4 lovel=1 hivel=73 volume=-10.04 sample=Rock Kit/Half-Open Hat 1 4.flac
+<region> seq_position=4 lovel=74 hivel=94 volume=-10.39 sample=Rock Kit/Half-Open Hat 2 4.flac
+<region> seq_position=4 lovel=95 hivel=113 volume=-9.71 sample=Rock Kit/Half-Open Hat 3 4.flac
+<region> seq_position=4 lovel=114 hivel=127 volume=-9.89 sample=Rock Kit/Half-Open Hat 4 4.flac
+
+// Open Hat
+<group> key=46 pan=25 group=1 off_by=1 seq_length=4
+<region> seq_position=1 lovel=1 hivel=59 volume=-3.93 sample=Rock Kit/Open Hat 1 1.flac
+<region> seq_position=1 lovel=60 hivel=81 volume=-3.93 sample=Rock Kit/Open Hat 2 1.flac
+<region> seq_position=1 lovel=82 hivel=111 volume=-3.94 sample=Rock Kit/Open Hat 3 1.flac
+<region> seq_position=1 lovel=112 hivel=127 volume=-3.98 sample=Rock Kit/Open Hat 4 1.flac
+<region> seq_position=2 lovel=1 hivel=59 volume=-3.9 sample=Rock Kit/Open Hat 1 2.flac
+<region> seq_position=2 lovel=60 hivel=81 volume=-3.84 sample=Rock Kit/Open Hat 2 2.flac
+<region> seq_position=2 lovel=82 hivel=111 volume=-3.94 sample=Rock Kit/Open Hat 3 2.flac
+<region> seq_position=2 lovel=112 hivel=127 volume=-3.92 sample=Rock Kit/Open Hat 4 2.flac
+<region> seq_position=3 lovel=1 hivel=59 volume=-6.41 sample=Rock Kit/Open Hat 1 3.flac
+<region> seq_position=3 lovel=60 hivel=81 volume=-3.87 sample=Rock Kit/Open Hat 2 3.flac
+<region> seq_position=3 lovel=82 hivel=111 volume=-3.73 sample=Rock Kit/Open Hat 3 3.flac
+<region> seq_position=3 lovel=112 hivel=127 volume=-4.02 sample=Rock Kit/Open Hat 4 3.flac
+<region> seq_position=4 lovel=1 hivel=59 volume=-4.39 sample=Rock Kit/Open Hat 1 4.flac
+<region> seq_position=4 lovel=60 hivel=81 volume=-4.03 sample=Rock Kit/Open Hat 2 4.flac
+<region> seq_position=4 lovel=82 hivel=111 volume=-3.97 sample=Rock Kit/Open Hat 3 4.flac
+<region> seq_position=4 lovel=112 hivel=127 volume=-3.98 sample=Rock Kit/Open Hat 4 4.flac
+
+// Pedal Hat
+<group> key=44 pan=25 group=1 off_by=1 seq_length=4
+<region> seq_position=1 lovel=1 hivel=82 volume=-8.49 sample=Rock Kit/Pedal Hat 1 1.flac
+<region> seq_position=1 lovel=83 hivel=113 volume=-8.54 sample=Rock Kit/Pedal Hat 2 1.flac
+<region> seq_position=1 lovel=114 hivel=127 volume=-8.43 sample=Rock Kit/Pedal Hat 3 1.flac
+<region> seq_position=2 lovel=1 hivel=82 volume=-8.53 sample=Rock Kit/Pedal Hat 1 2.flac
+<region> seq_position=2 lovel=83 hivel=113 volume=-8.5 sample=Rock Kit/Pedal Hat 2 2.flac
+<region> seq_position=2 lovel=114 hivel=127 volume=-8.46 sample=Rock Kit/Pedal Hat 3 2.flac
+<region> seq_position=3 lovel=1 hivel=82 volume=-8.68 sample=Rock Kit/Pedal Hat 1 3.flac
+<region> seq_position=3 lovel=83 hivel=113 volume=-8.48 sample=Rock Kit/Pedal Hat 2 3.flac
+<region> seq_position=3 lovel=114 hivel=127 volume=-8.44 sample=Rock Kit/Pedal Hat 3 3.flac
+<region> seq_position=4 lovel=1 hivel=82 volume=-8.5 sample=Rock Kit/Pedal Hat 1 4.flac
+<region> seq_position=4 lovel=83 hivel=113 volume=-8.52 sample=Rock Kit/Pedal Hat 2 4.flac
+<region> seq_position=4 lovel=114 hivel=127 volume=-8.51 sample=Rock Kit/Pedal Hat 3 4.flac
+
+// Foot Splash
+<group> key=32 pan=25 group=1 off_by=1 seq_length=2
+<region> seq_position=1 lovel=1 hivel=73 volume=-8.51 sample=Rock Kit/Foot Splash 1 1.flac
+<region> seq_position=1 lovel=74 hivel=109 volume=-11.72 sample=Rock Kit/Foot Splash 2 1.flac
+<region> seq_position=1 lovel=110 hivel=127 volume=-10.93 sample=Rock Kit/Foot Splash 3 1.flac
+<region> seq_position=2 lovel=1 hivel=73 volume=-9.97 sample=Rock Kit/Foot Splash 1 2.flac
+<region> seq_position=2 lovel=74 hivel=109 volume=-10.67 sample=Rock Kit/Foot Splash 2 2.flac
+<region> seq_position=2 lovel=110 hivel=127 volume=-10.01 sample=Rock Kit/Foot Splash 3 2.flac
+
+// Crash
+<group> key=49 pan=35 seq_length=3
+<region> seq_position=1 lovel=1 hivel=72 volume=-6.18 sample=Rock Kit/Crash 1 1.flac
+<region> seq_position=1 lovel=73 hivel=107 volume=-6.17 sample=Rock Kit/Crash 2 1.flac
+<region> seq_position=1 lovel=108 hivel=127 volume=-6.11 sample=Rock Kit/Crash 3 1.flac
+<region> seq_position=2 lovel=1 hivel=72 volume=-6.23 sample=Rock Kit/Crash 1 2.flac
+<region> seq_position=2 lovel=73 hivel=107 volume=-6.09 sample=Rock Kit/Crash 2 2.flac
+<region> seq_position=2 lovel=108 hivel=127 volume=-6.06 sample=Rock Kit/Crash 3 2.flac
+<region> seq_position=3 lovel=1 hivel=72 volume=-6.19 sample=Rock Kit/Crash 1 3.flac
+<region> seq_position=3 lovel=73 hivel=107 volume=-6.09 sample=Rock Kit/Crash 2 3.flac
+<region> seq_position=3 lovel=108 hivel=127 volume=-6.05 sample=Rock Kit/Crash 3 3.flac
+
+// Sizzle Crash
+<group> key=57 pan=-30 seq_length=3
+<region> seq_position=1 lovel=1 hivel=73 volume=-10.2 sample=Rock Kit/Sizzle Crash 1 1.flac
+<region> seq_position=1 lovel=74 hivel=108 volume=-10.53 sample=Rock Kit/Sizzle Crash 2 1.flac
+<region> seq_position=1 lovel=109 hivel=127 volume=-10.82 sample=Rock Kit/Sizzle Crash 3 1.flac
+<region> seq_position=2 lovel=1 hivel=73 volume=-10.1 sample=Rock Kit/Sizzle Crash 1 2.flac
+<region> seq_position=2 lovel=74 hivel=108 volume=-10.35 sample=Rock Kit/Sizzle Crash 2 2.flac
+<region> seq_position=2 lovel=109 hivel=127 volume=-8.22 sample=Rock Kit/Sizzle Crash 3 2.flac
+<region> seq_position=3 lovel=1 hivel=73 volume=-9.62 sample=Rock Kit/Sizzle Crash 1 3.flac
+<region> seq_position=3 lovel=74 hivel=108 volume=-8.99 sample=Rock Kit/Sizzle Crash 2 3.flac
+<region> seq_position=3 lovel=109 hivel=127 volume=-8.37 sample=Rock Kit/Sizzle Crash 3 3.flac
+
+// China
+<group> key=52 pan=-40 seq_length=3
+<region> seq_position=1 lovel=1 hivel=70 volume=-7.12 sample=Rock Kit/China 1 1.flac
+<region> seq_position=1 lovel=71 hivel=108 volume=-7 sample=Rock Kit/China 2 1.flac
+<region> seq_position=1 lovel=109 hivel=127 volume=-8.96 sample=Rock Kit/China 3 1.flac
+<region> seq_position=2 lovel=1 hivel=70 volume=-6.24 sample=Rock Kit/China 1 2.flac
+<region> seq_position=2 lovel=71 hivel=108 volume=-8.32 sample=Rock Kit/China 2 2.flac
+<region> seq_position=2 lovel=109 hivel=127 volume=-8.04 sample=Rock Kit/China 3 2.flac
+<region> seq_position=3 lovel=1 hivel=70 volume=-8.08 sample=Rock Kit/China 1 3.flac
+<region> seq_position=3 lovel=71 hivel=108 volume=-7.77 sample=Rock Kit/China 2 3.flac
+<region> seq_position=3 lovel=109 hivel=127 volume=-8.78 sample=Rock Kit/China 3 3.flac
+
+// Stack
+<group> key=55 pan=15 seq_length=4
+<region> seq_position=1 lovel=1 hivel=72 volume=-8.8 sample=Rock Kit/Stack 1 1.flac
+<region> seq_position=1 lovel=73 hivel=110 volume=-9.03 sample=Rock Kit/Stack 2 1.flac
+<region> seq_position=1 lovel=111 hivel=127 volume=-9.46 sample=Rock Kit/Stack 3 1.flac
+<region> seq_position=2 lovel=1 hivel=72 volume=-7 sample=Rock Kit/Stack 1 2.flac
+<region> seq_position=2 lovel=73 hivel=110 volume=-8.5 sample=Rock Kit/Stack 2 2.flac
+<region> seq_position=2 lovel=111 hivel=127 volume=-9.5 sample=Rock Kit/Stack 3 2.flac
+<region> seq_position=3 lovel=1 hivel=72 volume=-9.58 sample=Rock Kit/Stack 1 3.flac
+<region> seq_position=3 lovel=73 hivel=110 volume=-9.85 sample=Rock Kit/Stack 2 3.flac
+<region> seq_position=3 lovel=111 hivel=127 volume=-8.36 sample=Rock Kit/Stack 3 3.flac
+<region> seq_position=4 lovel=1 hivel=72 volume=-6.92 sample=Rock Kit/Stack 1 4.flac
+<region> seq_position=4 lovel=73 hivel=110 volume=-7.07 sample=Rock Kit/Stack 2 4.flac
+<region> seq_position=4 lovel=111 hivel=127 volume=-8.62 sample=Rock Kit/Stack 3 4.flac
+
+// Ride
+<group> key=51 pan=-35 seq_length=3
+<region> seq_position=1 lovel=1 hivel=67 volume=-2.97 sample=Rock Kit/Ride 1 1.flac
+<region> seq_position=1 lovel=68 hivel=91 volume=-3.06 sample=Rock Kit/Ride 2 1.flac
+<region> seq_position=1 lovel=92 hivel=115 volume=-2.9 sample=Rock Kit/Ride 3 1.flac
+<region> seq_position=1 lovel=116 hivel=127 volume=-3.26 sample=Rock Kit/Ride 4 1.flac
+<region> seq_position=2 lovel=1 hivel=67 volume=-3.23 sample=Rock Kit/Ride 1 2.flac
+<region> seq_position=2 lovel=68 hivel=91 volume=-3.17 sample=Rock Kit/Ride 2 2.flac
+<region> seq_position=2 lovel=92 hivel=115 volume=-3.24 sample=Rock Kit/Ride 3 2.flac
+<region> seq_position=2 lovel=116 hivel=127 volume=-3.25 sample=Rock Kit/Ride 4 2.flac
+<region> seq_position=3 lovel=1 hivel=67 volume=-3.52 sample=Rock Kit/Ride 1 3.flac
+<region> seq_position=3 lovel=68 hivel=91 volume=-3.35 sample=Rock Kit/Ride 2 3.flac
+<region> seq_position=3 lovel=92 hivel=115 volume=-3.24 sample=Rock Kit/Ride 3 3.flac
+<region> seq_position=3 lovel=116 hivel=127 volume=-3.26 sample=Rock Kit/Ride 4 3.flac
+
+// Ride Bell
+<group> key=53 pan=-35 seq_length=3
+<region> seq_position=1 lovel=1 hivel=72 volume=-3.21 sample=Rock Kit/Ride Bell 1 1.flac
+<region> seq_position=1 lovel=73 hivel=107 volume=-3.45 sample=Rock Kit/Ride Bell 2 1.flac
+<region> seq_position=1 lovel=108 hivel=127 volume=-3.37 sample=Rock Kit/Ride Bell 3 1.flac
+<region> seq_position=2 lovel=1 hivel=72 volume=-3.53 sample=Rock Kit/Ride Bell 1 2.flac
+<region> seq_position=2 lovel=73 hivel=107 volume=-2.97 sample=Rock Kit/Ride Bell 2 2.flac
+<region> seq_position=2 lovel=108 hivel=127 volume=-3.46 sample=Rock Kit/Ride Bell 3 2.flac
+<region> seq_position=3 lovel=1 hivel=72 volume=-3.4 sample=Rock Kit/Ride Bell 1 3.flac
+<region> seq_position=3 lovel=73 hivel=107 volume=-3.41 sample=Rock Kit/Ride Bell 2 3.flac
+<region> seq_position=3 lovel=108 hivel=127 volume=-3.54 sample=Rock Kit/Ride Bell 3 3.flac
+
+// Ride Edge
+<group> key=59 pan=-35 seq_length=2
+<region> seq_position=1 lovel=1 hivel=69 volume=-10.12 sample=Rock Kit/Ride Edge 1 1.flac
+<region> seq_position=1 lovel=70 hivel=109 volume=-9.2 sample=Rock Kit/Ride Edge 2 1.flac
+<region> seq_position=1 lovel=110 hivel=127 volume=-8 sample=Rock Kit/Ride Edge 3 1.flac
+<region> seq_position=2 lovel=1 hivel=69 volume=-9.59 sample=Rock Kit/Ride Edge 1 2.flac
+<region> seq_position=2 lovel=70 hivel=109 volume=-9.13 sample=Rock Kit/Ride Edge 2 2.flac
+<region> seq_position=2 lovel=110 hivel=127 volume=-8.37 sample=Rock Kit/Ride Edge 3 2.flac
+
+// Hand Claps
+<group> key=39 seq_length=3
+<region> seq_position=1 volume=0.29 sample=Percussion/Hand Claps 1.flac
+<region> seq_position=2 volume=0.68 sample=Percussion/Hand Claps 2.flac
+<region> seq_position=3 volume=0.09 sample=Percussion/Hand Claps 3.flac
+
+// Tambourine
+<group> key=54 pan=20 seq_length=6
+<region> seq_position=1 volume=-7.03 sample=Percussion/Tambourine 1.flac
+<region> seq_position=2 volume=-6.9 sample=Percussion/Tambourine 2.flac
+<region> seq_position=3 volume=-6.37 sample=Percussion/Tambourine 3.flac
+<region> seq_position=4 volume=-6.5 sample=Percussion/Tambourine 4.flac
+<region> seq_position=5 volume=-6.66 sample=Percussion/Tambourine 5.flac
+<region> seq_position=6 volume=-6.61 sample=Percussion/Tambourine 6.flac
+
+// Cowbell
+<group> key=56 pan=15 seq_length=4
+<region> seq_position=1 lovel=1 hivel=30 volume=-2.75 sample=Percussion/Cowbell 1 1.flac
+<region> seq_position=1 lovel=31 hivel=93 volume=-1.54 sample=Percussion/Cowbell 2 1.flac
+<region> seq_position=1 lovel=94 hivel=127 volume=-2.04 sample=Percussion/Cowbell 3 1.flac
+<region> seq_position=2 lovel=1 hivel=30 volume=-1.52 sample=Percussion/Cowbell 1 2.flac
+<region> seq_position=2 lovel=31 hivel=93 volume=-1.54 sample=Percussion/Cowbell 2 2.flac
+<region> seq_position=2 lovel=94 hivel=127 volume=-2.38 sample=Percussion/Cowbell 3 2.flac
+<region> seq_position=3 lovel=1 hivel=30 volume=-2.11 sample=Percussion/Cowbell 1 3.flac
+<region> seq_position=3 lovel=31 hivel=93 volume=-1.53 sample=Percussion/Cowbell 2 3.flac
+<region> seq_position=3 lovel=94 hivel=127 volume=-1.52 sample=Percussion/Cowbell 3 3.flac
+<region> seq_position=4 lovel=1 hivel=30 volume=-2.13 sample=Percussion/Cowbell 1 4.flac
+<region> seq_position=4 lovel=31 hivel=93 volume=-1.99 sample=Percussion/Cowbell 2 4.flac
+<region> seq_position=4 lovel=94 hivel=127 volume=-2.83 sample=Percussion/Cowbell 3 4.flac
+
+// Vibraslap
+<group> key=58 pan=-20 seq_length=3
+<region> seq_position=1 lovel=1 hivel=99 volume=-4.38 sample=Percussion/Vibraslap 1 1.flac
+<region> seq_position=1 lovel=100 hivel=127 volume=-5.11 sample=Percussion/Vibraslap 2 1.flac
+<region> seq_position=2 lovel=1 hivel=99 volume=-3.57 sample=Percussion/Vibraslap 1 2.flac
+<region> seq_position=2 lovel=100 hivel=127 volume=-5.67 sample=Percussion/Vibraslap 2 2.flac
+<region> seq_position=3 lovel=1 hivel=99 volume=-6.43 sample=Percussion/Vibraslap 1 3.flac
+<region> seq_position=3 lovel=100 hivel=127 volume=-7.3 sample=Percussion/Vibraslap 2 3.flac
+
+// High Bongo
+<group> key=60 pan=28 seq_length=4
+<region> seq_position=1 lovel=1 hivel=46 volume=-0.07 sample=Percussion/High Bongo 1 1.flac
+<region> seq_position=1 lovel=47 hivel=98 volume=0.97 sample=Percussion/High Bongo 2 1.flac
+<region> seq_position=1 lovel=99 hivel=127 volume=0.24 sample=Percussion/High Bongo 3 1.flac
+<region> seq_position=2 lovel=1 hivel=46 volume=0.96 sample=Percussion/High Bongo 1 2.flac
+<region> seq_position=2 lovel=47 hivel=98 volume=1.03 sample=Percussion/High Bongo 2 2.flac
+<region> seq_position=2 lovel=99 hivel=127 volume=0.96 sample=Percussion/High Bongo 3 2.flac
+<region> seq_position=3 lovel=1 hivel=46 volume=0.11 sample=Percussion/High Bongo 1 3.flac
+<region> seq_position=3 lovel=47 hivel=98 volume=0.96 sample=Percussion/High Bongo 2 3.flac
+<region> seq_position=3 lovel=99 hivel=127 volume=1.08 sample=Percussion/High Bongo 3 3.flac
+<region> seq_position=4 lovel=1 hivel=46 volume=-0.26 sample=Percussion/High Bongo 1 4.flac
+<region> seq_position=4 lovel=47 hivel=98 volume=-0.39 sample=Percussion/High Bongo 2 4.flac
+<region> seq_position=4 lovel=99 hivel=127 volume=-0.12 sample=Percussion/High Bongo 3 4.flac
+
+// Low Bongo
+<group> key=61 pan=10 seq_length=4
+<region> seq_position=1 lovel=1 hivel=43 volume=1 sample=Percussion/Low Bongo 1 1.flac
+<region> seq_position=1 lovel=44 hivel=97 volume=1.01 sample=Percussion/Low Bongo 2 1.flac
+<region> seq_position=1 lovel=98 hivel=127 volume=1.46 sample=Percussion/Low Bongo 3 1.flac
+<region> seq_position=2 lovel=1 hivel=43 volume=1 sample=Percussion/Low Bongo 1 2.flac
+<region> seq_position=2 lovel=44 hivel=97 volume=0.98 sample=Percussion/Low Bongo 2 2.flac
+<region> seq_position=2 lovel=98 hivel=127 volume=1.15 sample=Percussion/Low Bongo 3 2.flac
+<region> seq_position=3 lovel=1 hivel=43 volume=1.01 sample=Percussion/Low Bongo 1 3.flac
+<region> seq_position=3 lovel=44 hivel=97 volume=1.03 sample=Percussion/Low Bongo 2 3.flac
+<region> seq_position=3 lovel=98 hivel=127 volume=1.5 sample=Percussion/Low Bongo 3 3.flac
+<region> seq_position=4 lovel=1 hivel=43 volume=1.03 sample=Percussion/Low Bongo 1 4.flac
+<region> seq_position=4 lovel=44 hivel=97 volume=0.97 sample=Percussion/Low Bongo 2 4.flac
+<region> seq_position=4 lovel=98 hivel=127 volume=1.42 sample=Percussion/Low Bongo 3 4.flac
+
+// Muted Conga
+<group> key=62 pan=-25 group=2 seq_length=4
+<region> seq_position=1 lovel=1 hivel=105 volume=-1.57 sample=Percussion/Muted Conga 1 1.flac
+<region> seq_position=1 lovel=106 hivel=127 volume=-0.8 sample=Percussion/Muted Conga 2 1.flac
+<region> seq_position=2 lovel=1 hivel=105 volume=0.24 sample=Percussion/Muted Conga 1 2.flac
+<region> seq_position=2 lovel=106 hivel=127 volume=-0.67 sample=Percussion/Muted Conga 2 2.flac
+<region> seq_position=3 lovel=1 hivel=105 volume=-2.12 sample=Percussion/Muted Conga 1 3.flac
+<region> seq_position=3 lovel=106 hivel=127 volume=-0.73 sample=Percussion/Muted Conga 2 3.flac
+<region> seq_position=4 lovel=1 hivel=105 volume=0.39 sample=Percussion/Muted Conga 1 4.flac
+<region> seq_position=4 lovel=106 hivel=127 volume=0.81 sample=Percussion/Muted Conga 2 4.flac
+
+// Open Conga
+<group> key=63 pan=-20 off_by=2 seq_length=4
+<region> seq_position=1 lovel=1 hivel=80 volume=-5.67 sample=Percussion/Open Conga 1 1.flac
+<region> seq_position=1 lovel=81 hivel=115 volume=-4.84 sample=Percussion/Open Conga 2 1.flac
+<region> seq_position=1 lovel=116 hivel=127 volume=-4.45 sample=Percussion/Open Conga 3 1.flac
+<region> seq_position=2 lovel=1 hivel=80 volume=-4.63 sample=Percussion/Open Conga 1 2.flac
+<region> seq_position=2 lovel=81 hivel=115 volume=-3.83 sample=Percussion/Open Conga 2 2.flac
+<region> seq_position=2 lovel=116 hivel=127 volume=-3.68 sample=Percussion/Open Conga 3 2.flac
+<region> seq_position=3 lovel=1 hivel=80 volume=-5.65 sample=Percussion/Open Conga 1 3.flac
+<region> seq_position=3 lovel=81 hivel=115 volume=-4.53 sample=Percussion/Open Conga 2 3.flac
+<region> seq_position=3 lovel=116 hivel=127 volume=-4.39 sample=Percussion/Open Conga 3 3.flac
+<region> seq_position=4 lovel=1 hivel=80 volume=-5.95 sample=Percussion/Open Conga 1 4.flac
+<region> seq_position=4 lovel=81 hivel=115 volume=-4.96 sample=Percussion/Open Conga 2 4.flac
+<region> seq_position=4 lovel=116 hivel=127 volume=-5.77 sample=Percussion/Open Conga 3 4.flac
+
+// Low Conga
+<group> key=64 pan=-8 seq_length=4
+<region> seq_position=1 lovel=1 hivel=27 volume=-3.67 sample=Percussion/Low Conga 1 1.flac
+<region> seq_position=1 lovel=28 hivel=66 volume=-2.06 sample=Percussion/Low Conga 2 1.flac
+<region> seq_position=1 lovel=67 hivel=102 volume=-2.72 sample=Percussion/Low Conga 3 1.flac
+<region> seq_position=1 lovel=103 hivel=127 volume=-2.21 sample=Percussion/Low Conga 4 1.flac
+<region> seq_position=2 lovel=1 hivel=27 volume=-2.17 sample=Percussion/Low Conga 1 2.flac
+<region> seq_position=2 lovel=28 hivel=66 volume=-2.75 sample=Percussion/Low Conga 2 2.flac
+<region> seq_position=2 lovel=67 hivel=102 volume=-1.88 sample=Percussion/Low Conga 3 2.flac
+<region> seq_position=2 lovel=103 hivel=127 volume=-1.51 sample=Percussion/Low Conga 4 2.flac
+<region> seq_position=3 lovel=1 hivel=27 volume=-3.57 sample=Percussion/Low Conga 1 3.flac
+<region> seq_position=3 lovel=28 hivel=66 volume=-2.51 sample=Percussion/Low Conga 2 3.flac
+<region> seq_position=3 lovel=67 hivel=102 volume=-1.69 sample=Percussion/Low Conga 3 3.flac
+<region> seq_position=3 lovel=103 hivel=127 volume=-1.6 sample=Percussion/Low Conga 4 3.flac
+<region> seq_position=4 lovel=1 hivel=27 volume=-2.76 sample=Percussion/Low Conga 1 4.flac
+<region> seq_position=4 lovel=28 hivel=66 volume=-2.09 sample=Percussion/Low Conga 2 4.flac
+<region> seq_position=4 lovel=67 hivel=102 volume=-1.76 sample=Percussion/Low Conga 3 4.flac
+<region> seq_position=4 lovel=103 hivel=127 volume=-1.68 sample=Percussion/Low Conga 4 4.flac
+
+// High Timbale
+<group> key=65 pan=19 seq_length=4
+<region> seq_position=1 lovel=1 hivel=55 volume=-2.33 sample=Percussion/High Timbale 1 1.flac
+<region> seq_position=1 lovel=56 hivel=72 volume=-2.16 sample=Percussion/High Timbale 2 1.flac
+<region> seq_position=1 lovel=73 hivel=95 volume=-1.24 sample=Percussion/High Timbale 3 1.flac
+<region> seq_position=1 lovel=96 hivel=116 volume=-1.04 sample=Percussion/High Timbale 4 1.flac
+<region> seq_position=1 lovel=117 hivel=127 volume=-1.04 sample=Percussion/High Timbale 5 1.flac
+<region> seq_position=2 lovel=1 hivel=55 volume=-2.16 sample=Percussion/High Timbale 1 2.flac
+<region> seq_position=2 lovel=56 hivel=72 volume=-2.08 sample=Percussion/High Timbale 2 2.flac
+<region> seq_position=2 lovel=73 hivel=95 volume=-1.04 sample=Percussion/High Timbale 3 2.flac
+<region> seq_position=2 lovel=96 hivel=116 volume=-1.03 sample=Percussion/High Timbale 4 2.flac
+<region> seq_position=2 lovel=117 hivel=127 volume=-1.28 sample=Percussion/High Timbale 5 2.flac
+<region> seq_position=3 lovel=1 hivel=55 volume=-2.2 sample=Percussion/High Timbale 1 3.flac
+<region> seq_position=3 lovel=56 hivel=72 volume=-1.92 sample=Percussion/High Timbale 2 3.flac
+<region> seq_position=3 lovel=73 hivel=95 volume=-0.99 sample=Percussion/High Timbale 3 3.flac
+<region> seq_position=3 lovel=96 hivel=116 volume=-1.59 sample=Percussion/High Timbale 4 3.flac
+<region> seq_position=3 lovel=117 hivel=127 volume=-1.55 sample=Percussion/High Timbale 5 3.flac
+<region> seq_position=4 lovel=1 hivel=55 volume=-1.75 sample=Percussion/High Timbale 1 4.flac
+<region> seq_position=4 lovel=56 hivel=72 volume=-1.44 sample=Percussion/High Timbale 2 4.flac
+<region> seq_position=4 lovel=73 hivel=95 volume=-1.04 sample=Percussion/High Timbale 3 4.flac
+<region> seq_position=4 lovel=96 hivel=116 volume=-1.04 sample=Percussion/High Timbale 4 4.flac
+<region> seq_position=4 lovel=117 hivel=127 volume=-2.13 sample=Percussion/High Timbale 5 4.flac
+
+// Low Timbale
+<group> key=66 pan=-20 seq_length=4
+<region> seq_position=1 lovel=1 hivel=67 volume=-4.02 sample=Percussion/Low Timbale 1 1.flac
+<region> seq_position=1 lovel=68 hivel=93 volume=-4.22 sample=Percussion/Low Timbale 2 1.flac
+<region> seq_position=1 lovel=94 hivel=115 volume=-3.85 sample=Percussion/Low Timbale 3 1.flac
+<region> seq_position=1 lovel=116 hivel=127 volume=-4.31 sample=Percussion/Low Timbale 4 1.flac
+<region> seq_position=2 lovel=1 hivel=67 volume=-4.08 sample=Percussion/Low Timbale 1 2.flac
+<region> seq_position=2 lovel=68 hivel=93 volume=-3.83 sample=Percussion/Low Timbale 2 2.flac
+<region> seq_position=2 lovel=94 hivel=115 volume=-3.88 sample=Percussion/Low Timbale 3 2.flac
+<region> seq_position=2 lovel=116 hivel=127 volume=-4.01 sample=Percussion/Low Timbale 4 2.flac
+<region> seq_position=3 lovel=1 hivel=67 volume=-3.89 sample=Percussion/Low Timbale 1 3.flac
+<region> seq_position=3 lovel=68 hivel=93 volume=-4.6 sample=Percussion/Low Timbale 2 3.flac
+<region> seq_position=3 lovel=94 hivel=115 volume=-3.53 sample=Percussion/Low Timbale 3 3.flac
+<region> seq_position=3 lovel=116 hivel=127 volume=-4.07 sample=Percussion/Low Timbale 4 3.flac
+<region> seq_position=4 lovel=1 hivel=67 volume=-4.08 sample=Percussion/Low Timbale 1 4.flac
+<region> seq_position=4 lovel=68 hivel=93 volume=-3.2 sample=Percussion/Low Timbale 2 4.flac
+<region> seq_position=4 lovel=94 hivel=115 volume=-3.22 sample=Percussion/Low Timbale 3 4.flac
+<region> seq_position=4 lovel=116 hivel=127 volume=-3.87 sample=Percussion/Low Timbale 4 4.flac
+
+// High Agogo
+<group> key=67 seq_length=4
+<region> seq_position=1 lovel=1 hivel=60 volume=-0.98 sample=Percussion/High Agogo 1 1.flac
+<region> seq_position=1 lovel=61 hivel=104 volume=-1.02 sample=Percussion/High Agogo 2 1.flac
+<region> seq_position=1 lovel=105 hivel=127 volume=-0.49 sample=Percussion/High Agogo 3 1.flac
+<region> seq_position=2 lovel=1 hivel=60 volume=-5.56 sample=Percussion/High Agogo 1 2.flac
+<region> seq_position=2 lovel=61 hivel=104 volume=-2.72 sample=Percussion/High Agogo 2 2.flac
+<region> seq_position=2 lovel=105 hivel=127 volume=-1 sample=Percussion/High Agogo 3 2.flac
+<region> seq_position=3 lovel=1 hivel=60 volume=-3.23 sample=Percussion/High Agogo 1 3.flac
+<region> seq_position=3 lovel=61 hivel=104 volume=-4.09 sample=Percussion/High Agogo 2 3.flac
+<region> seq_position=3 lovel=105 hivel=127 volume=-0.57 sample=Percussion/High Agogo 3 3.flac
+<region> seq_position=4 lovel=1 hivel=60 volume=-4.05 sample=Percussion/High Agogo 1 4.flac
+<region> seq_position=4 lovel=61 hivel=104 volume=-3.77 sample=Percussion/High Agogo 2 4.flac
+<region> seq_position=4 lovel=105 hivel=127 volume=-1.42 sample=Percussion/High Agogo 3 4.flac
+
+// Low Agogo
+<group> key=68 pan=-15 seq_length=4
+<region> seq_position=1 lovel=1 hivel=91 volume=-4.25 sample=Percussion/Low Agogo 1 1.flac
+<region> seq_position=1 lovel=92 hivel=127 volume=-2.35 sample=Percussion/Low Agogo 2 1.flac
+<region> seq_position=2 lovel=1 hivel=91 volume=-4.22 sample=Percussion/Low Agogo 1 2.flac
+<region> seq_position=2 lovel=92 hivel=127 volume=-2.36 sample=Percussion/Low Agogo 2 2.flac
+<region> seq_position=3 lovel=1 hivel=91 volume=-4.05 sample=Percussion/Low Agogo 1 3.flac
+<region> seq_position=3 lovel=92 hivel=127 volume=-2.04 sample=Percussion/Low Agogo 2 3.flac
+<region> seq_position=4 lovel=1 hivel=91 volume=-4.25 sample=Percussion/Low Agogo 1 4.flac
+<region> seq_position=4 lovel=92 hivel=127 volume=-2.03 sample=Percussion/Low Agogo 2 4.flac
+
+// Cabasa
+<group> key=69 pan=-33 seq_length=4
+<region> seq_position=1 lovel=1 hivel=93 volume=-6.03 sample=Percussion/Cabasa 1 1.flac
+<region> seq_position=1 lovel=94 hivel=127 volume=-6.7 sample=Percussion/Cabasa 2 1.flac
+<region> seq_position=2 lovel=1 hivel=93 volume=-5.97 sample=Percussion/Cabasa 1 2.flac
+<region> seq_position=2 lovel=94 hivel=127 volume=-8.47 sample=Percussion/Cabasa 2 2.flac
+<region> seq_position=3 lovel=1 hivel=93 volume=-6.59 sample=Percussion/Cabasa 1 3.flac
+<region> seq_position=3 lovel=94 hivel=127 volume=-9.79 sample=Percussion/Cabasa 2 3.flac
+<region> seq_position=4 lovel=1 hivel=93 volume=-7.5 sample=Percussion/Cabasa 1 4.flac
+<region> seq_position=4 lovel=94 hivel=127 volume=-8.37 sample=Percussion/Cabasa 2 4.flac
+
+// Maracas
+<group> key=70 pan=8 seq_length=6
+<region> seq_position=1 volume=-8.5 sample=Percussion/Maracas 1.flac
+<region> seq_position=2 volume=-8.52 sample=Percussion/Maracas 2.flac
+<region> seq_position=3 volume=-8.51 sample=Percussion/Maracas 3.flac
+<region> seq_position=4 volume=-8.53 sample=Percussion/Maracas 4.flac
+<region> seq_position=5 volume=-8.55 sample=Percussion/Maracas 5.flac
+<region> seq_position=6 volume=-8.42 sample=Percussion/Maracas 6.flac
+
+// Short Whistle
+<group> key=71 group=3 off_by=3 seq_length=5
+<region> seq_position=1 volume=-12.21 sample=Percussion/Short Whistle 1.flac
+<region> seq_position=2 volume=-12 sample=Percussion/Short Whistle 2.flac
+<region> seq_position=3 volume=-12.38 sample=Percussion/Short Whistle 3.flac
+<region> seq_position=4 volume=-12.69 sample=Percussion/Short Whistle 4.flac
+<region> seq_position=5 volume=-12.58 sample=Percussion/Short Whistle 5.flac
+
+// Long Whistle
+<group> key=72 group=3 off_by=3 seq_length=2
+<region> seq_position=1 volume=-18.29 sample=Percussion/Long Whistle 1.flac
+<region> seq_position=2 volume=-18.61 sample=Percussion/Long Whistle 2.flac
+
+// Short Guiro
+<group> key=73 pan=-20 group=4 off_by=4 seq_length=4
+<region> seq_position=1 volume=-1.9 sample=Percussion/Short Guiro 1.flac
+<region> seq_position=2 volume=-2.03 sample=Percussion/Short Guiro 2.flac
+<region> seq_position=3 volume=-2.01 sample=Percussion/Short Guiro 3.flac
+<region> seq_position=4 volume=-0.91 sample=Percussion/Short Guiro 4.flac
+
+// Long Guiro
+<group> key=74 pan=-20 group=4 off_by=4 seq_length=4
+<region> seq_position=1 volume=-5.97 sample=Percussion/Long Guiro 1.flac
+<region> seq_position=2 volume=-4.26 sample=Percussion/Long Guiro 2.flac
+<region> seq_position=3 volume=-4.49 sample=Percussion/Long Guiro 3.flac
+<region> seq_position=4 volume=-4.01 sample=Percussion/Long Guiro 4.flac
+
+// Claves
+<group> key=75 seq_length=4
+<region> seq_position=1 lovel=1 hivel=50 volume=-2.62 sample=Percussion/Claves 1 1.flac
+<region> seq_position=1 lovel=51 hivel=100 volume=-0.01 sample=Percussion/Claves 2 1.flac
+<region> seq_position=1 lovel=101 hivel=127 volume=1.92 sample=Percussion/Claves 3 1.flac
+<region> seq_position=2 lovel=1 hivel=50 volume=-3.83 sample=Percussion/Claves 1 2.flac
+<region> seq_position=2 lovel=51 hivel=100 volume=-0.44 sample=Percussion/Claves 2 2.flac
+<region> seq_position=2 lovel=101 hivel=127 volume=-0.25 sample=Percussion/Claves 3 2.flac
+<region> seq_position=3 lovel=1 hivel=50 volume=-3.22 sample=Percussion/Claves 1 3.flac
+<region> seq_position=3 lovel=51 hivel=100 volume=-0.58 sample=Percussion/Claves 2 3.flac
+<region> seq_position=3 lovel=101 hivel=127 volume=-0.89 sample=Percussion/Claves 3 3.flac
+<region> seq_position=4 lovel=1 hivel=50 volume=-1.48 sample=Percussion/Claves 1 4.flac
+<region> seq_position=4 lovel=51 hivel=100 volume=0.04 sample=Percussion/Claves 2 4.flac
+<region> seq_position=4 lovel=101 hivel=127 volume=0.27 sample=Percussion/Claves 3 4.flac
+
+// High Woodblock
+<group> key=76 seq_length=4
+<region> seq_position=1 lovel=1 hivel=43 volume=-0.01 sample=Percussion/High Woodblock 1 1.flac
+<region> seq_position=1 lovel=44 hivel=62 volume=-0.03 sample=Percussion/High Woodblock 2 1.flac
+<region> seq_position=1 lovel=63 hivel=81 volume=-0.65 sample=Percussion/High Woodblock 3 1.flac
+<region> seq_position=1 lovel=82 hivel=109 volume=0.09 sample=Percussion/High Woodblock 4 1.flac
+<region> seq_position=1 lovel=110 hivel=127 volume=0.07 sample=Percussion/High Woodblock 5 1.flac
+<region> seq_position=2 lovel=1 hivel=43 volume=-0 sample=Percussion/High Woodblock 1 2.flac
+<region> seq_position=2 lovel=44 hivel=62 volume=0.04 sample=Percussion/High Woodblock 2 2.flac
+<region> seq_position=2 lovel=63 hivel=81 volume=0.1 sample=Percussion/High Woodblock 3 2.flac
+<region> seq_position=2 lovel=82 hivel=109 volume=0.52 sample=Percussion/High Woodblock 4 2.flac
+<region> seq_position=2 lovel=110 hivel=127 volume=0.08 sample=Percussion/High Woodblock 5 2.flac
+<region> seq_position=3 lovel=1 hivel=43 volume=-0.04 sample=Percussion/High Woodblock 1 3.flac
+<region> seq_position=3 lovel=44 hivel=62 volume=0.16 sample=Percussion/High Woodblock 2 3.flac
+<region> seq_position=3 lovel=63 hivel=81 volume=0.2 sample=Percussion/High Woodblock 3 3.flac
+<region> seq_position=3 lovel=82 hivel=109 volume=0.33 sample=Percussion/High Woodblock 4 3.flac
+<region> seq_position=3 lovel=110 hivel=127 volume=0.25 sample=Percussion/High Woodblock 5 3.flac
+<region> seq_position=4 lovel=1 hivel=43 volume=-0.01 sample=Percussion/High Woodblock 1 4.flac
+<region> seq_position=4 lovel=44 hivel=62 volume=0.23 sample=Percussion/High Woodblock 2 4.flac
+<region> seq_position=4 lovel=63 hivel=81 volume=0.08 sample=Percussion/High Woodblock 3 4.flac
+<region> seq_position=4 lovel=82 hivel=109 volume=0.07 sample=Percussion/High Woodblock 4 4.flac
+<region> seq_position=4 lovel=110 hivel=127 volume=0.15 sample=Percussion/High Woodblock 5 4.flac
+
+// Low Woodblock
+<group> key=77 seq_length=4
+<region> seq_position=1 lovel=1 hivel=64 volume=-3.04 sample=Percussion/Low Woodblock 1 1.flac
+<region> seq_position=1 lovel=65 hivel=86 volume=-0.56 sample=Percussion/Low Woodblock 2 1.flac
+<region> seq_position=1 lovel=87 hivel=103 volume=-0.53 sample=Percussion/Low Woodblock 3 1.flac
+<region> seq_position=1 lovel=104 hivel=118 volume=-0.04 sample=Percussion/Low Woodblock 4 1.flac
+<region> seq_position=1 lovel=119 hivel=127 volume=0.02 sample=Percussion/Low Woodblock 5 1.flac
+<region> seq_position=2 lovel=1 hivel=64 volume=-4.29 sample=Percussion/Low Woodblock 1 2.flac
+<region> seq_position=2 lovel=65 hivel=86 volume=-2.26 sample=Percussion/Low Woodblock 2 2.flac
+<region> seq_position=2 lovel=87 hivel=103 volume=-0.46 sample=Percussion/Low Woodblock 3 2.flac
+<region> seq_position=2 lovel=104 hivel=118 volume=0.01 sample=Percussion/Low Woodblock 4 2.flac
+<region> seq_position=2 lovel=119 hivel=127 volume=0.04 sample=Percussion/Low Woodblock 5 2.flac
+<region> seq_position=3 lovel=1 hivel=64 volume=-3.55 sample=Percussion/Low Woodblock 1 3.flac
+<region> seq_position=3 lovel=65 hivel=86 volume=-2.02 sample=Percussion/Low Woodblock 2 3.flac
+<region> seq_position=3 lovel=87 hivel=103 volume=-2.34 sample=Percussion/Low Woodblock 3 3.flac
+<region> seq_position=3 lovel=104 hivel=118 volume=-0.04 sample=Percussion/Low Woodblock 4 3.flac
+<region> seq_position=3 lovel=119 hivel=127 volume=-0.62 sample=Percussion/Low Woodblock 5 3.flac
+<region> seq_position=4 lovel=1 hivel=64 volume=-2.3 sample=Percussion/Low Woodblock 1 4.flac
+<region> seq_position=4 lovel=65 hivel=86 volume=-2.28 sample=Percussion/Low Woodblock 2 4.flac
+<region> seq_position=4 lovel=87 hivel=103 volume=-0.03 sample=Percussion/Low Woodblock 3 4.flac
+<region> seq_position=4 lovel=104 hivel=118 volume=-1.35 sample=Percussion/Low Woodblock 4 4.flac
+<region> seq_position=4 lovel=119 hivel=127 volume=0.06 sample=Percussion/Low Woodblock 5 4.flac
+
+// Muted Cuica
+<group> key=78 pan=13 group=5 off_by=5 seq_length=4
+<region> seq_position=1 volume=-13.08 sample=Percussion/Muted Cuica 1.flac
+<region> seq_position=2 volume=-11.43 sample=Percussion/Muted Cuica 2.flac
+<region> seq_position=3 volume=-10.22 sample=Percussion/Muted Cuica 3.flac
+<region> seq_position=4 volume=-10.6 sample=Percussion/Muted Cuica 4.flac
+
+// Open Cuica
+<group> key=79 pan=-15 group=5 off_by=5 seq_length=4
+<region> seq_position=1 volume=-8.88 sample=Percussion/Open Cuica 1.flac
+<region> seq_position=2 volume=-7.27 sample=Percussion/Open Cuica 2.flac
+<region> seq_position=3 volume=-8.9 sample=Percussion/Open Cuica 3.flac
+<region> seq_position=4 volume=-8.17 sample=Percussion/Open Cuica 4.flac
+
+// Muted Triangle
+<group> key=80 group=6 off_by=6 seq_length=4
+<region> seq_position=1 volume=-13.58 sample=Percussion/Muted Triangle 1.flac
+<region> seq_position=2 volume=-8.92 sample=Percussion/Muted Triangle 2.flac
+<region> seq_position=3 volume=-6.93 sample=Percussion/Muted Triangle 3.flac
+<region> seq_position=4 volume=-6.83 sample=Percussion/Muted Triangle 4.flac
+
+// Open Triangle
+<group> key=81 group=6 off_by=6 seq_length=4
+<region> seq_position=1 lovel=1 hivel=84 volume=-8.68 sample=Percussion/Open Triangle 1 1.flac
+<region> seq_position=1 lovel=85 hivel=127 volume=-10.3 sample=Percussion/Open Triangle 2 1.flac
+<region> seq_position=2 lovel=1 hivel=84 volume=-10.05 sample=Percussion/Open Triangle 1 2.flac
+<region> seq_position=2 lovel=85 hivel=127 volume=-7.52 sample=Percussion/Open Triangle 2 2.flac
+<region> seq_position=3 lovel=1 hivel=84 volume=-7.3 sample=Percussion/Open Triangle 1 3.flac
+<region> seq_position=3 lovel=85 hivel=127 volume=-7.45 sample=Percussion/Open Triangle 2 3.flac
+<region> seq_position=4 lovel=1 hivel=84 volume=-10.12 sample=Percussion/Open Triangle 1 4.flac
+<region> seq_position=4 lovel=85 hivel=127 volume=-10.19 sample=Percussion/Open Triangle 2 4.flac
+
+// Shaker
+<group> key=82 pan=20 seq_length=5
+<region> seq_position=1 volume=-10.33 sample=Percussion/Shaker 1.flac
+<region> seq_position=2 volume=-9.26 sample=Percussion/Shaker 2.flac
+<region> seq_position=3 volume=-9.98 sample=Percussion/Shaker 3.flac
+<region> seq_position=4 volume=-9.57 sample=Percussion/Shaker 4.flac
+<region> seq_position=5 volume=-10.82 sample=Percussion/Shaker 5.flac
+
+// Sleigh Bells
+<group> key=83 pan=-20 seq_length=6
+<region> seq_position=1 volume=-9.3 sample=Percussion/Sleigh Bells 1.flac
+<region> seq_position=2 volume=-9.01 sample=Percussion/Sleigh Bells 2.flac
+<region> seq_position=3 volume=-9.1 sample=Percussion/Sleigh Bells 3.flac
+<region> seq_position=4 volume=-11.23 sample=Percussion/Sleigh Bells 4.flac
+<region> seq_position=5 volume=-10.96 sample=Percussion/Sleigh Bells 5.flac
+<region> seq_position=6 volume=-9.61 sample=Percussion/Sleigh Bells 6.flac
+
+// Bell Tree
+<group> key=84 pan=-20 seq_length=4
+<region> seq_position=1 volume=-16.56 sample=Percussion/Bell Tree 1.flac
+<region> seq_position=2 volume=-13.62 sample=Percussion/Bell Tree 2.flac
+<region> seq_position=3 volume=-15.26 sample=Percussion/Bell Tree 3.flac
+<region> seq_position=4 volume=-15.03 sample=Percussion/Bell Tree 4.flac

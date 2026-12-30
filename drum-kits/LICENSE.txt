@@ -1,19 +1,53 @@
-Phazite Drum Kit's licences
+Phazite Drum Kits' licences
 ===========================
 
 The recordings in Samples/
 --------------------------
 
-They are from Virtuosity Drums, by Versilian Studios and Karoryfer Samples,
-https://github.com/sfzinstruments/virtuosity_drums at commit 9f04cf9a734527edfbb0a4eee1f674e45bbf71bc. Its file
-"LICENSE" is the CC0 1.0 Universal legal code, by which its authors dedicated it to the public domain. That goes for
-its percussion, too, which each of them added from a library of their own.
+All of them were dedicated to the public domain by those who made them, under CC0 1.0 Universal. sources.json says for
+each file which recordings it is made of.
+
+Samples/Jazz Kit/, and all of Samples/Percussion/ but for its hand claps, are from Virtuosity Drums, by Versilian
+Studios and Karoryfer Samples, https://github.com/sfzinstruments/virtuosity_drums at commit
+9f04cf9a734527edfbb0a4eee1f674e45bbf71bc. Its file "LICENSE" is the CC0 1.0 Universal legal code. That goes for its
+percussion, too, which each of them added from a library of their own.
+
+Samples/Rock Kit/, most of Samples/Metal Kit/ and of Samples/Mallet Kit/, and some of the drums and cymbals in
+Samples/Brush Kit/ and Samples/Studio Kit/, are from Big Rusty Drums, by Karoryfer Samples,
+https://github.com/sfzinstruments/karoryfer.big-rusty-drums at commit f07ce00df34a46b6b08375be56fe116cf15782bc. Its
+file "LICENSE" is the CC0 1.0 Universal legal code.
+
+The snares in Samples/Studio Kit/ and Samples/Metal Kit/, and the hand claps in Samples/Percussion/, are from
+Frankensnare, by Karoryfer Samples, https://github.com/sfzinstruments/karoryfer.frankensnare at commit
+9151c2d79fcbb73c65d63f78918d4ba7abc91a81. Its file "license" is the CC0 1.0 Universal legal code.
+
+Most of Samples/Dusty Kit/, the kicks, the smaller toms and most of the cymbals in Samples/Studio Kit/, and three
+sounds in Samples/Brush Kit/ and Samples/Metal Kit/, are from Unruly Drums, by Karoryfer Samples,
+https://github.com/sfzinstruments/karoryfer.unruly-drums at commit 9bf75c2a1392f190cd1c264645653629f0b3a097. Its file
+"LICENSE" is the CC0 1.0 Universal legal code.
+
+Most of Samples/Brush Kit/, the broken cymbals in Samples/Dusty Kit/, and the splash in Samples/Studio Kit/, are from
+Swirly Drums, by Karoryfer Samples, https://github.com/sfzinstruments/karoryfer.swirly-drums at commit
+c40dafe0011cb2e54c0c220ff0fa308a11fc60f5. Its file "license" is the CC0 1.0 Universal legal code.
+
+The concert bass drum, the rolls and the swells in Samples/Mallet Kit/ are from the Versilian Community Sample
+Library, by Versilian Studios, https://github.com/sgossner/VCSL at commit 7f9e4b50cf48d03092cbcb8091c77bc67cd81409.
+Its file "LICENSE" is the CC0 1.0 Universal legal code.
+
+The page of Karoryfer Samples' free instruments, https://shop.karoryfer.com/pages/free-samples, says (December 2026):
+
+    All our free sample libraries are under a Creative Commons Zero license.
+
+The README.md of the Versilian Community Sample Library says:
+
+    This collection is under a Creative Commons 0 license. Essentially it's Public Domain- you can do whatever you
+    want with these sounds (even make commercial software), no royalties, no credit, no special terms.
 
 
 What Phazite made of them, and the other files
 ----------------------------------------------
 
-Drum Kit.sfz, README.txt, LICENSE.txt, sources.json and all that was done to the recordings are Phazite's own,
+The eight SFZ files, README.txt, LICENSE.txt, sources.json and all that was done to the recordings are Phazite's own,
 dedicated to the public domain under CC0 1.0 Universal, whose legal code follows.
 
 

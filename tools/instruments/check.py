@@ -10,7 +10,7 @@ Python alone and without any recording:
    key its drum, which cuts off what the recipe says; and every recording of the recipe plays somewhere;
  - sources.json is the one that this recipe makes: every recording, each as CC0 1.0 with a title, an author, an https
    link, the evidence of its licence and the downloaded file's SHA-256;
- - README.txt names each source and lists a drum kit's keys, the CC0 legal code goes with the pack, and no recording is
+ - README.txt names each source and lists each drum kit's keys, the CC0 legal code goes with the pack, and no recording is
    committed.
 
 With --made, it looks at a pack that was made too: that every file of the pack is in it and nothing else, each a FLAC
@@ -27,7 +27,7 @@ from pathlib import Path
 import instruments
 
 REPOSITORY = Path(__file__).resolve().parents[2]
-PACKS = ("basses", "drum-kit", "guitars")  # Phazite Grand Piano, in piano/, is made in a way of its own
+PACKS = ("basses", "drum-kits", "guitars")  # Phazite Grand Piano, in piano/, is made in a way of its own
 SOUNDS = (".flac", ".wav", ".ogg", ".mp3", ".aif", ".aiff", ".m4a", ".opus")
 LARGEST = 5 * 1024 * 1024  # As tools/check-pack.ps1 has it
 RATE, BITS = 44100, 16
@@ -40,8 +40,8 @@ RANGES = {
     "loop_start": (0, 1 << 31), "loop_end": (1, 1 << 31), "pan": (-100, 100), "group": (1, 100), "off_by": (1, 100),
 }
 WORDS = {"default_path", "sample", "loop_mode"}
-# Where a source's recordings are: a folder of a repository at one of its commits, or a zip in one of its releases
-AT_A_COMMIT = r"https://[\w.]+/([\w.-]+/[\w.-]+)/(?:blob/)?([0-9a-f]{40})/\S+/"
+# Where a source's recordings are: a repository at one of its commits, or a folder of it, or a zip in one of its releases
+AT_A_COMMIT = r"https://[\w.]+/([\w.-]+/[\w.-]+)/(?:blob/)?([0-9a-f]{40})/(?:\S+/)?"
 IN_A_RELEASE = r"https://[\w.]+/([\w.-]+/[\w.-]+)/releases/(?:tag|download)/([\w.-]+)(?:/[\w.-]+\.zip)?"
 FURTHEST = 7  # How many semitones from its own pitch a recording may play, before it sounds like another instrument
 
@@ -82,7 +82,7 @@ def look_at_sfz(pack, number, text):
     except ValueError as error:
         yield f"{one['file']}: Phazite's Sampler wouldn't read {error} as make.py means it"
         return
-    recordings = {pack.file(recording): recording for recording in pack.recordings() if recording.instrument == number}
+    recordings = {pack.file(recording): recording for recording in pack.plays(number)}
     yield from (look_at_drums if isinstance(pack, instruments.Kits) else look_at_notes)(pack, number, one, found, recordings)
 
 
@@ -128,16 +128,16 @@ def look_at_notes(pack, number, one, found, recordings):
 
 def look_at_drums(pack, number, one, found, recordings):
     """What is wrong in a drum kit's SFZ file."""
-    keys = {int(key): (which, how) for which in pack.of(number) for key, how in pack.drums[which]["keys"].items()}
-    turns = {which: pack.turns(number, which) for which in pack.of(number)}
+    keys = {int(key): ((kit, drum), how) for kit, drum, played in pack.on_keys(number) for key, how in played.items()}
+    turns = {which: pack.turns(*which) for which, _ in keys.values()}
     plays, played = collections.Counter(), collections.Counter()
     for region in found:
         file, key = region.get("default_path", "") + region.get("sample", ""), int(region.get("key", -1))
-        if key not in keys or file not in recordings or recordings[file].drum != keys[key][0]:
+        if key not in keys or file not in recordings or (recordings[file].instrument, recordings[file].drum) != keys[key][0]:
             yield f"{one['file']}: key {key} plays {file}, which recipe.json doesn't say"
             continue
         which, how = keys[key]
-        drum, turn = pack.drums[which], int(region.get("seq_position", 1))
+        drum, turn = pack.drum(recordings[file]), int(region.get("seq_position", 1))
         if region.get("seq_length", 1) != len(turns[which]) or turn > len(turns[which]) or recordings[file] not in turns[which][turn - 1]:
             yield f"{one['file']}: {file} plays on another turn than its own"
         if round(100 * (key - region.get("pitch_keycenter", key)) + region.get("tune", 0)) != round(100 * how.get("tune", 0)):
@@ -166,7 +166,7 @@ def look_at_sources(pack):
         if listed.get(word) != value:
             yield f"sources.json has another {word} than recipe.json: make the pack again"
     named = lambda one, sources: (one["file"], [{word: source[word] for word in ("title", "author", "url")} for source in sources])
-    if [named(one, one["sources"]) for one in listed["instruments"]] != [named(one, [one["source"]]) for one in pack.instruments]:
+    if [named(one, one["sources"]) for one in listed["instruments"]] != [named(one, pack.used(number)) for number, one in enumerate(pack.instruments)]:
         yield "sources.json lists other instruments than recipe.json: make the pack again"
     recordings = pack.recordings()
     if [sound.get("file") for sound in listed["sounds"]] != [pack.file(recording) for recording in recordings]:
@@ -190,25 +190,32 @@ def look_at_texts(pack):
         yield "README.txt begins with the pack's name"
     if not licence.endswith((REPOSITORY / "LICENSE.txt").read_text(encoding="utf-8")):
         yield "LICENSE.txt ends with the CC0 1.0 Universal legal code, as the repository's own has it"
-    for one in pack.instruments:
-        source = one["source"]
+    for number, one in enumerate(pack.instruments):
         if one["file"] not in readme:
             yield f"README.txt doesn't say what {one['file']} is"
-        if "CC0" not in source["licenceEvidence"]:
-            yield f"{one['file']}: \"licenceEvidence\" must say what shows that its recordings are CC0"
-        for word in ("url", "download"):
-            found = re.fullmatch(IN_A_RELEASE if "zip" in source else AT_A_COMMIT, source[word])
-            if not found:
-                yield f"{one['file']}: \"{word}\" must be {'a release, or its zip,' if 'zip' in source else 'a folder'} at an https address, in a repository{'' if 'zip' in source else ' at one of its commits'}"
-            elif any(text.count(part) < 1 for text in (readme, licence) for part in found.groups()):
-                yield f"{one['file']}: README.txt and LICENSE.txt must name {found[1]} and its {'release' if 'zip' in source else 'commit'} {found[2]}"
-        if not re.fullmatch(r"[0-9a-f]{64}", source.get("zip", "0" * 64)):
-            yield f"{one['file']}: \"zip\" must be the SHA-256 of the zip that has its recordings"
+        for source in pack.used(number):
+            yield from (f"{one['file']}: {problem}" for problem in look_at_source(source, readme, licence))
     if isinstance(pack, instruments.Kits):
-        told = dict(re.findall(r"(?:^| )(\d+)  (\S+(?: \S+)*)", readme, re.MULTILINE))
-        plays = {key: drum["name"] for drum in pack.drums for key in drum["keys"]}
-        if wrong := sorted((key for key in told.keys() | plays.keys() if told.get(key) != plays.get(key)), key=int):
-            yield f"README.txt lists key {wrong[0]} as \"{told.get(wrong[0], 'nothing')}\", which plays {plays.get(wrong[0], 'nothing')}"
+        parts = dict(zip(*[iter(re.split(r"^(.+)\n-{3,}$", readme, flags=re.MULTILINE)[1:])] * 2))  # What each headline is over
+        for one in pack.instruments:
+            told = dict(re.findall(r"(?:^| )(\d+)  (\S+(?: \S+)*)", parts.get(one["file"], ""), re.MULTILINE))
+            plays = {key: drum["name"] for drum in one["drums"] for key in drum["keys"]}
+            if wrong := sorted((key for key in told.keys() | plays.keys() if told.get(key) != plays.get(key)), key=int):
+                yield f"README.txt, under \"{one['file']}\", lists key {wrong[0]} as \"{told.get(wrong[0], 'nothing')}\", which plays {plays.get(wrong[0], 'nothing')}"
+
+
+def look_at_source(source, *texts):
+    """What is wrong with what the recipe says of a source, and whether each of the texts names it."""
+    if "CC0" not in source["licenceEvidence"]:
+        yield "\"licenceEvidence\" must say what shows that its recordings are CC0"
+    for word in ("url", "download"):
+        found = re.fullmatch(IN_A_RELEASE if "zip" in source else AT_A_COMMIT, source[word])
+        if not found:
+            yield f"\"{word}\" must be {'a release, or its zip,' if 'zip' in source else 'a folder'} at an https address, in a repository{'' if 'zip' in source else ' at one of its commits'}"
+        elif any(part not in text for text in texts for part in found.groups()):
+            yield f"README.txt and LICENSE.txt must name {found[1]} and its {'release' if 'zip' in source else 'commit'} {found[2]}"
+    if not re.fullmatch(r"[0-9a-f]{64}", source.get("zip", "0" * 64)):
+        yield "\"zip\" must be the SHA-256 of the zip that has its recordings"
 
 
 def look_at_committed(pack):

@@ -1,19 +1,21 @@
 # SPDX-License-Identifier: CC0-1.0
 """What make.py does to the recordings of a drum that is hit, one from each microphone, so that a sampler can play it: it
-mixes them in time, starts at the hit, turns down peaks that stand too high, and ends where the drum has died away; and
-it lets a roll go round for as long as its key is held. And at which velocity a hit sounds as hard as it was played.
+mixes them in time, colours them as an engineer does for a style, starts at the hit, turns down peaks that stand too
+high, and ends where the drum has died away; and it lets a roll go round for as long as its key is held. And at which
+velocity a hit sounds as hard as it was played.
 
 A hit here is as in tools/packs/audio.py: a numpy array of 64-bit floats at RATE, one row a sample and one column a side.
 Times are in seconds, levels in decibels.
 """
+import functools
 import sys
 from pathlib import Path
 
 import numpy as np
-from scipy import ndimage
+from scipy import ndimage, signal
 
 sys.path.append(str(Path(__file__).resolve().parents[1] / "packs"))
-from audio import RATE, cut, decibels, faded, gain, limited, loudest, peaks, samples  # noqa: E402 (tools/packs/audio.py)
+from audio import RATE, crushed, cut, decibels, faded, gain, hall, in_hall, limited, loudest, peaks, placed, samples, squashed  # noqa: E402 (tools/packs/audio.py)
 
 AFTER = 64  # How many samples of a roll's start follow its loop's end, for a sampler that reads a little past it
 
@@ -21,21 +23,54 @@ AFTER = 64  # How many samples of a roll's start follow its loop's end, for a sa
 def mixed(sounds):
     """One hit, from what each microphone heard of it and what the mix says of that microphone: its `level`; how many
     thousandths of a second `early` it comes in, as much later as it heard the drum than the nearest one, so that they
-    add to each other and don't cancel; the hertz `above` which it is heard alone; and whether it is `turned` over, for
-    one that a drum's skin moves away from as it moves towards the others."""
+    add to each other and don't cancel; the hertz `above` which it is heard alone; whether it is `turned` over, for one
+    that a drum's skin moves away from as it moves towards the others; and where it stands (`pan`)."""
     whole = np.zeros((max(len(sound) for sound, _ in sounds), 2))
     for sound, how in sounds:
         early = samples(how.get("early", 0) / 1000)
         sound = np.pad(cut(sound, how.get("above")), ((max(0, -early), 0), (0, 0)))[max(0, early) :][: len(whole)]
-        whole[: len(sound)] += sound * gain(how["level"]) * (-1 if how.get("turned") else 1)
+        whole[: len(sound)] += placed(sound, how.get("pan", 0) / 100) * gain(how["level"]) * (-1 if how.get("turned") else 1)
     return whole
 
 
-def started(sound, part, lead, rise):
-    """The hit from `lead` before the moment when it first reaches `part` of its highest early peak, faded in over
-    `rise`: what a hand, a foot or a stick does before that isn't the hit."""
+def struck(sound, part):
+    """The sample at which a recording first reaches `part` of its highest early peak: what a hand, a foot or a stick does
+    before that isn't the hit."""
     early = np.abs(sound[: samples(0.25)]).max(axis=1)
-    return faded(sound[max(0, int(np.argmax(early >= part * early.max())) - samples(lead)) :], rise)
+    return int(np.argmax(early >= part * early.max()))
+
+
+def damped(sound, hit, after, seconds):
+    """The drum as if a cloth lay on it: `after` its hit it dies away sooner, by another 20 decibels every so many `seconds`."""
+    return sound * gain(-20.0 / seconds * np.maximum(0.0, (np.arange(len(sound)) - hit) / RATE - after))[:, None]
+
+
+def overdriven(sound, amount):
+    """The hit `amount` decibels too loud for what records it, a tape or an old desk, which rounds off what comes near its
+    limit: the harder the hit, the rougher it gets. Worked out at four times the rate, so that nothing folds back."""
+    push = gain(amount)
+    return signal.resample_poly(np.tanh(signal.resample_poly(sound * push, 4, 1, axis=0)) / push, 1, 4, axis=0)
+
+
+def coloured(sound, hit, mix, room):
+    """What a mix does to a drum besides, in this order: a cloth on it (`damped`), a tape (`driven`), a compressor that brings
+    up what is between the hits (`pressed`), an old sampler (`crushed`), and the kit's `room` around it (`in_room`)."""
+    if "damped" in mix:
+        sound = damped(sound, hit, *mix["damped"])
+    if "driven" in mix:
+        sound = overdriven(sound, mix["driven"])
+    sound = squashed(sound, mix.get("pressed", 0))
+    if "crushed" in mix:
+        sound = crushed(sound, *mix["crushed"])
+    return in_hall(sound, _hall(**room), mix["in_room"]) if "in_room" in mix else sound
+
+
+_hall = functools.lru_cache(hall)
+
+
+def started(sound, hit, lead, rise):
+    """The sound from `lead` before its hit, faded in over `rise`."""
+    return faded(sound[max(0, hit - samples(lead)) :], rise)
 
 
 def ended(sound, longest, below=60.0):
