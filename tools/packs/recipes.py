@@ -31,7 +31,7 @@ PLACE = {"ensemble": FLAG, "chorus": TWO, "echo": THREE, "width": NUMBER, "pan":
 LAYERS = {
     "take": {"take": TEXT, "times": PAIRS, **READ},
     "takes": {"takes": TEXTS, "loose": NUMBER, "wide": NUMBER, "times": PAIRS, **READ},
-    "play": {"play": TEXT, "notes": TEXT, "seconds": NUMBER, "players": WHOLE, "strum": NUMBER, "softly": FLAG, "release": NUMBER, "times": PAIRS},
+    "play": {"play": TEXT, "notes": TEXT, "seconds": NUMBER, "players": WHOLE, "strum": NUMBER, "softly": FLAG, "release": NUMBER, "lead": NUMBER, "times": PAIRS},
     "thump": {"thump": TWO, "bend": NUMBER, "seconds": NUMBER, "times": PAIRS},
     "noise": {"noise": NUMBER, "seconds": NUMBER, "times": PAIRS},
     "metal": {"metal": NUMBERS, "seconds": NUMBER, "times": PAIRS},
@@ -55,7 +55,7 @@ PLAYER = {"play": TEXT, "up": WHOLE, "players": WHOLE, "strum": NUMBER, "hold": 
 KIT = {"hard": TEXTS, "medium": TEXTS, "soft": TEXTS, "level": NUMBER, **READ, **TONE}
 BREAK = {"take": TEXT, "bpm": NUMBER, "level": NUMBER, **READ, **{word: kind for word, kind in TONE.items() if word not in ("stretch", "grains", "reverse", "scratch", "glide", "wow")}}
 INSTRUMENT = {"take": TEXT, "notes": TEXT, "octave": WHOLE, "loud": WHOLE, "soft": WHOLE, "turns": NUMBERS, "short": FLAG,
-              "early": NUMBER, "untuned": FLAG, "level": NUMBER, **READ, **TONE}
+              "early": NUMBER, "lead": NUMBER, "untuned": FLAG, "level": NUMBER, **READ, **TONE}
 SYNTH = {"waves": WAVES, "string": TABLE, "voices": WHOLE, "spread": NUMBER, "wide": NUMBER, "drift": NUMBER, "in_step": FLAG, "duty": THREE,
          "fm": FOURS, "adsr": FOUR, "filter": THREE, "sweep": FIVE, "touch": NUMBER, "sway": TWO, "vibrato": THREE, "bend": TWO,
          "slide": NUMBER, "mono": FLAG, "level": NUMBER, **TONE}
@@ -253,6 +253,10 @@ class Pack:
                 _look(table, allowed, f"{part}: {name}", needed)
         for name in self.instruments.keys() & self.synths.keys():
             raise Mistake(f"synths: {name}: an instrument has this name too")
+        for name, table in self.instruments.items():
+            for word in ("early", "short"):
+                if "lead" in table and word in table:
+                    raise Mistake(f"instruments: {name}: \"lead\" is for a slow start that is kept, not with \"{word}\"")
         for name, table in self.synths.items():
             if ("waves" in table) == ("string" in table):
                 raise Mistake(f"synths: {name}: needs its \"waves\", or a \"string\"")
@@ -338,9 +342,11 @@ class Pack:
         """Whether an instrument or a synth has the name that a table says to "play"."""
         if table["play"] not in self.instruments and table["play"] not in self.synths:
             raise Mistake(f"{where}: no instrument or synth is called \"{table['play']}\"")
-        for word in ("players", "release"):
+        for word in ("players", "release", "lead"):
             if word in table and table["play"] in self.synths:
                 raise Mistake(f"{where}: \"{word}\" is for an instrument: a synth has \"voices\" and \"adsr\"")
+        if "lead" in table and "lead" not in self.instruments[table["play"]]:
+            raise Mistake(f"{where}: \"lead\" is for an instrument with a \"lead\"")
         if "turn" in table and "filter" not in self.synths.get(table["play"], {}):
             raise Mistake(f"{where}: \"turn\" is for a synth with a \"filter\"")
 

@@ -129,7 +129,7 @@ class Renderer:
                     sound = self.tone(layer["play"], note, layer["seconds"], strength, random)
                 else:
                     take = self.pack.chosen(layer["play"], note, strength, number + who, who)
-                    sound = self.note(layer["play"], note, take, layer["seconds"], who, random, layer.get("release"))
+                    sound, _ = self.note(layer["play"], note, take, layer["seconds"], who, random, layer.get("release"), layer.get("lead", 0.0))
                 played.append(late_by(sound, number * layer.get("strum", 0.0)))
         return mixed(played)
 
@@ -152,30 +152,35 @@ class Renderer:
         sound = synth.line(patch, notes, samples(start + held + patch.get("adsr", [0.1])[-1]), random, turn)
         return audio.leveled(self.toned(sound, patch, random), LAYER + patch.get("level", 0.0), 0.4)
 
-    def note(self, name, note, chosen, seconds, who, random, release=None):
+    def note(self, name, note, chosen, seconds, who, random, release=None, room=0.0):
         """An instrument's MIDI note, in tune and leveled, from the recording `chosen` for it: held for `seconds`, or as
         long as it rings if it is a short one, unless a `release` says that it is stopped. `who` is which player of a
-        section plays it: each has a recording, a place, a moment and a tuning of its own."""
+        section plays it: each has a recording, a place, a moment and a tuning of its own. An instrument with a "lead"
+        begins that much sooner, if there is `room` for it: how many seconds of the sound come before its note is also
+        returned."""
         instrument, (take, own) = self.pack.instruments[name], chosen
-        if (name, take) not in self.samples:
+        lead = samples(min(instrument.get("lead", 0.0), room))
+        if (name, take, lead) not in self.samples:
             sound = self.recording(take, {"start": 0, **instrument})
-            sound = sound[audio.first_sound(sound) :]
+            sound = sound[audio.first_sound(sound, -46.0 if lead else -36.0) :]
             short = instrument.get("short", False)
             start = max(0, audio.attack(sound) - samples(0.006 if short else 0.015) + samples(instrument.get("early", 0.0)))
-            sound = audio.faded(sound[start:], 0.003 if short else 0.012)
+            lead_in = min(start, lead)
+            sound = audio.faded(sound[start - lead_in :], max(0.003 if short else 0.012, min(0.03, lead_in / RATE / 2)))
             off = 0.0 if instrument.get("untuned") else np.clip(audio.cents_off(sound, own), -35.0, 35.0) / 100.0
-            self.samples[name, take] = audio.leveled(self.toned(sound, instrument, random), LAYER + instrument.get("level", 0.0), 0.4), off
-        sound, off = self.samples[name, take]
+            self.samples[name, take, lead] = audio.leveled(self.toned(sound, instrument, random), LAYER + instrument.get("level", 0.0), 0.4), off, lead_in
+        sound, off, lead_in = self.samples[name, take, lead]
         mistuned = random.uniform(-0.05, 0.05) if who else 0.0
-        sound = audio.repitch(sound, note - own - off + mistuned)
+        up = note - own - off + mistuned
+        sound, before = audio.repitch(sound, up), lead_in / RATE / 2.0 ** (up / 12.0)
         short, last = instrument.get("short", False), 0.35 if release is None else release
         if not short:
-            sound = audio.held(sound, samples(seconds + last))
+            sound = audio.held(sound, samples(before + seconds + last))
         if not short or release is not None:
-            sound = audio.faded(sound[: samples(seconds + last)], 0.0, last)
+            sound = audio.faded(sound[: samples(before + seconds + last)], 0.0, last)
         if who:
             sound = late_by(audio.placed(sound, 0.25 * ((who + 1) // 2) * (-1) ** who), random.uniform(0.0, 0.014))
-        return sound
+        return sound, before
 
     def beat(self, beat, random):
         """The lines of a beat, each hit a recording of its kit's."""
@@ -237,11 +242,11 @@ class Renderer:
                 continue
             for who, take in enumerate(takes or [None]):
                 if take:
-                    sound = self.note(player["play"], note, take, held, who, random, player.get("release"))
+                    sound, lead = self.note(player["play"], note, take, held, who, random, player.get("release"), at)
                 else:
-                    sound = self.tone(player["play"], note, held, strength, random, before if abs(ended - at) < 1e-6 else None, turned(player, part, at))
+                    sound, lead = self.tone(player["play"], note, held, strength, random, before if abs(ended - at) < 1e-6 else None, turned(player, part, at)), 0.0
                 late = at + random.uniform(0.0, part.get("loose", 0.0)) * (at > 0)
-                lines.setdefault(id(player), (player, []))[1].append(late_by(sound * strength, late))
+                lines.setdefault(id(player), (player, []))[1].append(late_by(sound * strength, max(0.0, late - lead)))
         for player, notes in alone.values():
             lines[id(player)] = player, [self.line(player["play"], notes, random, turned(player, part))]
         return mixed([self.put(self.toned(mixed(notes), player, random), player) for player, notes in lines.values()])

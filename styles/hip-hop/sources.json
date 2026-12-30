@@ -2,7 +2,7 @@
  "about": "Where each of these sounds came from. All of them are CC0 1.0: in the public domain, free to use in any way, in any song, without credit. Made by tools/packs/render.py in https://github.com/august-byrne/phazite-sounds from recipes.json; see README.txt.",
  "pack": "Phazite Hip-Hop",
  "version": 1,
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "sounds": [
   {
    "file": "Drums/Kicks/Kick Hip-Hop Boom.flac",

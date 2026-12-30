@@ -1,7 +1,7 @@
 {
  "about": "How each sound of Phazite Latin and Afro is made. tools/packs/README.md explains the format; tools/packs/render.py makes the sounds from it. Pitched one-shots are in A minor, so that they fit together; a beat and a set of music loops with the same name go together, and the Mambo beat goes with the Salsa set.",
  "pack": {
-  "name": "Phazite Latin and Afro", "version": 1, "date": "2026-12-29",
+  "name": "Phazite Latin and Afro", "version": 1, "date": "2026-12-30",
   "folders": {
    "Drums/Kicks": -12, "Drums/Snares": -14, "Drums/Claps": -17, "Drums/Hats": -21, "Drums/Cymbals": -16, "Drums/Percussion": -15,
    "Bass": -15, "Chords": -16, "FX": -15, "Textures": -24,
@@ -136,7 +136,7 @@
   "double bass": {"take": "strings:Solo Contrabass/Pizz/BKCtbss_Pizz_{note}_v{layer}_rr{turn}.wav", "notes": "E0 F#0 G0 A#0 C1 E1 G#1:1 A1:1 C#2:1 E2:1", "octave": 1, "loud": 3, "soft": 1, "turns": [1, 2], "short": true, "cut": [32, null]},
   "trumpets": {"take": "brass:Trumpet/sus/Sum_SHTrumpet_sus_{note}_v{layer}_rr1.wav", "notes": "F2 A2 C3 D#3 G3 A#3 D4 F4 A4 C5", "octave": 1, "loud": 3, "soft": 1, "cut": [140, null]},
   "trumpets short": {"take": "brass:Trumpet/stac/Sum_SHTrumpet_stac_{note}_v{layer}_rr{turn}.wav", "notes": "F2 A2 C3 D#3 F3 G3 A#3 D4 F4 A4 C5", "octave": 1, "loud": 3, "turns": [1, 2], "short": true, "cut": [140, null]},
-  "trombones": {"take": "brass:Tenor Trombone/sus/tenortbn_sus_{note}_v{layer}_1.wav", "notes": "A#0:2 C#1:2 D#1 F1 A#1 D2 F2 C3 C#3 D#3 F3", "octave": 1, "loud": 3, "soft": 1, "early": 0.02, "cut": [60, null]},
+  "trombones": {"take": "brass:Tenor Trombone/sus/tenortbn_sus_{note}_v{layer}_1.wav", "notes": "A#0:2 C#1:2 D#1 F1 A#1 D2 F2 C3 C#3 D#3 F3", "octave": 1, "loud": 3, "soft": 1, "lead": 0.1, "cut": [60, null]},
   "trombones short": {"take": "brass:Tenor Trombone/stac/tenortbn_stac_{note}_v{layer}_rr{turn}.wav", "notes": "A#0 F1 A#1 F2 A#2:3 D3 F3", "octave": 1, "loud": 4, "turns": [1, 2], "short": true, "cut": [60, null]},
   "flute": {"take": "winds:Flute/susvib/LDFlute_susvib_{note}_v1_1.wav", "notes": "C3 E3 A3 C4 E4 A4 C5 E5 A5 C6", "octave": 1, "loud": 1, "early": 0.014, "cut": [180, null]},
   "flute short": {"take": "winds:Flute/stac/LDFlute_stac_{note}_v{layer}_rr{turn}.wav", "notes": "A3 C4 E4 A4 C5 E5 A5 C6:2", "octave": 1, "loud": 3, "soft": 1, "turns": [1, 2], "short": true, "cut": [200, null]},

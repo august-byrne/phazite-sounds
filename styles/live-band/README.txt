@@ -60,13 +60,13 @@ The rest is made from recordings that people have dedicated to the public domain
   - a grand piano, an upright piano, a vibraphone, a strumstick, claps, congas, shakers, a triangle, cowbells, a cabasa,
     a vibraslap, a woodblock and many of the drums and cymbals from the Versilian Community Sample Library, by Versilian
     Studios: https://github.com/sgossner/VCSL
-  - strings, a violin, a double bass played with a bow, trumpets, trombones, a tuba, a clarinet, a flute and a piece of
-    metal from VSCO 2 Community Edition, by Versilian Studios (Sam Gossner) and Ivy Audio (Simon Dalzell):
+  - strings, a violin, a double bass, trumpets, trombones, a tuba, a clarinet, a flute and a piece of metal from VSCO 2
+    Community Edition, by Versilian Studios (Sam Gossner) and Ivy Audio (Simon Dalzell):
     https://github.com/sgossner/VSCO-2-CE
   - a cajon from Gogodze Phu Vol I, by Karoryfer Lecolds:
     https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-i
-  - the bass guitar of kubriel, the double bass of pjcohen, the guitars of stomachache, SpeedY and guitarmaster, the
-    slides and guitar noises of FullMetalJedi, jlevenfeld and davidkyoku, the ukulele of heiskr, the harmonica of
+  - the bass guitar of kubriel, a slap on a double bass by pjcohen, the guitars of stomachache, SpeedY and guitarmaster,
+    the slides and guitar noises of FullMetalJedi, jlevenfeld and davidkyoku, the ukulele of heiskr, the harmonica of
     StevenT2112, the tonewheel organ and the accordion of hammondman, the voices of davidkyoku, maurolupo, druki,
     dr_skitz and jukkis111 and friends, the claps and snaps of meisterleise, lafashion and jimmygu3, the tambourines
     of beskhu and cabled_mess, the audiences of Adam_N, bcginn, felix.blume and KentVideoProduction, the end of a song

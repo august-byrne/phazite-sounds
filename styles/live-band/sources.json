@@ -2,7 +2,7 @@
  "about": "Where each of these sounds came from. All of them are CC0 1.0: in the public domain, free to use in any way, in any song, without credit. Made by tools/packs/render.py in https://github.com/august-byrne/phazite-sounds from recipes.json; see README.txt.",
  "pack": "Phazite Live Band",
  "version": 1,
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "sounds": [
   {
    "file": "Drums/Kicks/Kick Live Ballad.flac",
@@ -2253,12 +2253,12 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "Standup_Bass_Normal_A1.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383551.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_A#0_v3_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A%230_v3_rr1.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383551 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "fce0b3327a3dc3abd07e225fa13def93c12692601b3e1a92fd7c8a8bd947c17e"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ffdcf783332627d78bb09c348ce5bbf64e833d529a1cfd48e05362f27a857c0a"
     }
    ]
   },
@@ -2287,12 +2287,12 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "Standup_Bass_Normal_A1.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383551.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_A#0_v3_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A%230_v3_rr1.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383551 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "fce0b3327a3dc3abd07e225fa13def93c12692601b3e1a92fd7c8a8bd947c17e"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ffdcf783332627d78bb09c348ce5bbf64e833d529a1cfd48e05362f27a857c0a"
     },
     {
      "title": "Standup_Bass_Effects_Slap4.wav, from FSD50K, a collection of Freesound's sounds",
@@ -11401,116 +11401,92 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "Standup_Bass_Normal_F2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383690.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_E1_v3_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E1_v3_rr1.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383690 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "f1e0200f499a3285096f38b1cc8cd0b1ed778ae52cf876e741743f4bb42207e4"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7628daebe4a9f8524d46e6d58eee811f437e73c77eb6c21396152af58a062506"
     },
     {
-     "title": "Standup_Bass_Normal_A2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383548.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_A1_v1_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr2.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383548 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "1058b858de111ff70dc8f1a4d9e73de6f19f3aa15f7d24e83ad1e3d17172b2a5"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e7aaefac5eb3986fcec86040e1f7310e84ea38be5d13abe2b3de101c41f43b2b"
     },
     {
-     "title": "Standup_Bass_Normal_C3.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383568.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_C#2_v1_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C%232_v1_rr1.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383568 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "68edb5ceeafc7d1620e2934dd5c540a3efca3a84e72498f7fe1464542221383b"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "41804fc70cf82bd1c475611e315b14b1adf5effbd3369028302a681b54064b3f"
     },
     {
-     "title": "Standup_Bass_Normal_D3.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383574.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_C#2_v1_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C%232_v1_rr2.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383574 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "146ac8eec5cf6219f5619a4a5dc3a2236cea2d5eebfd9857d691b18f050ba0a7"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "326fa0536c5487af2a500423e6b6d1c2acfe005cb40268c7c2f152b6ca71517c"
     },
     {
-     "title": "Standup_Bass_Normal_F#2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383686.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_A1_v1_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr1.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383686 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "fe472bab48463e68d4690c1782b7e318c3f32e912e053747a871853f1a3fdc57"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c88e632ac4f716d4e85112d6ea5bbe2d27d67019296787c25d27178a9e5f18ac"
     },
     {
-     "title": "Standup_Bass_Normal_G2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383706.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_E1_v3_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E1_v3_rr2.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383706 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "27c66f363d1aa76cf8ea473176654949ba65b893da9e5668ece66938f90b8252"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "496f50ac55ae948b2a155fd06a9bc430118b9725eb638c1673ae3c389203ae91"
     },
     {
-     "title": "Standup_Bass_Normal_A#2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383614.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_G#1_v1_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G%231_v1_rr1.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383614 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "26b51e7f767da19323909fac45a5ed117230d460720ad574d7392a8546b9d51b"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "bf377a41759c17794901957edc89ff48fb405f98879549916d9b228492f7f8d1"
     },
     {
-     "title": "Standup_Bass_Normal_C#3.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383546.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_E2_v1_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E2_v1_rr1.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383546 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "f641af737c6a20f9f941c38bdc06b196b56e3db8d6dc8f619a2b120586f494ef"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b5c3dd4943ea9a3f1aa23ed07c827ec8851e28a7254bab7811b706c09fceb231"
     },
     {
-     "title": "Standup_Bass_Normal_E2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383682.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_E2_v1_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E2_v1_rr2.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383682 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "5a3872feb7d1c9e4ac82df44ee369ff11bf3861aa09efc2d5b568af9f503ef89"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "24278fedd0c37885bc109bfa4620b32f447cd031d328f393cdc58898ff42cc37"
     },
     {
-     "title": "Standup_Bass_Normal_E3.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383683.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_C1_v3_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr2.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383683 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "052d9bc4ce8df98ed234b4a5b6b3ed37eedc11338b003e9f24da69d4140f7c32"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "242a0638d0571084b3a40da3a21a3f2dd67585e31601babf85f4251b4f67a3d3"
     },
     {
-     "title": "Standup_Bass_Normal_D#3.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383573.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_G#1_v1_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G%231_v1_rr2.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383573 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "f444c3dbd7d8633269d37738fef012974678e0bdeb9e18db6a75c040fe5816c6"
-    },
-    {
-     "title": "Standup_Bass_Normal_D2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383575.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383575 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "792648eb2e7382dc86e5ca6745b5f4116238da5091885ee922667c1dc58238af"
-    },
-    {
-     "title": "Standup_Bass_Normal_B2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383555.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383555 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "d04d4362443442fa01cb3a6bc0735dfd317528b37ea6311663fcf3bcb3921c40"
-    },
-    {
-     "title": "Standup_Bass_Normal_C2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383569.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383569 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "39dc46cdad972d86fec3c2001fb06e4693c50c4a357c29acf7f56bb988388544"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "25ff38b5300151dd040fd4934e67dc668d3d63a66c4733d9971428116d1b08bc"
     }
    ]
   },
@@ -11895,36 +11871,44 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "Standup_Bass_Normal_C2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383569.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_C1_v3_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr1.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383569 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "39dc46cdad972d86fec3c2001fb06e4693c50c4a357c29acf7f56bb988388544"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "706d82ca773408bb6cd6f22466d5d017c1d36a9055f3a6b6af864407b26c5a0d"
     },
     {
-     "title": "Standup_Bass_Normal_G1.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383707.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_G0_v3_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr2.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383707 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "f0c3759f76d4228db0d79cc05476007755b714c65b3b351bded628bc264b4240"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7f64d7d6f6309ab622cc0e070c6d50274f73d3f483e4067a05647fb89a6f51c8"
     },
     {
-     "title": "Standup_Bass_Normal_F1.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383689.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_E0_v3_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E0_v3_rr1.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383689 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "60d2988f82e74b22bba9191278bf4b2e4aca1a4caf91ac73c8084e2c835f6b7b"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "790d1a480a0f38216d30ad6e9152bd26a744d9d651a7e822e1fe58883a9c673f"
     },
     {
-     "title": "Standup_Bass_Normal_D2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383575.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_C1_v3_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr2.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383575 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "792648eb2e7382dc86e5ca6745b5f4116238da5091885ee922667c1dc58238af"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "242a0638d0571084b3a40da3a21a3f2dd67585e31601babf85f4251b4f67a3d3"
+    },
+    {
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_G0_v3_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9dc3c010e20999e524a7694abf27c12fb55296f2d9946d70917fa82b1d076136"
     }
    ]
   },
@@ -12058,76 +12042,92 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "Standup_Bass_Normal_B1.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383554.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_A#0_v3_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A%230_v3_rr1.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383554 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "b7aa1064ffde0889278526773c6876360b7125f25f538ed200e139234d3bac8e"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ffdcf783332627d78bb09c348ce5bbf64e833d529a1cfd48e05362f27a857c0a"
     },
     {
-     "title": "Standup_Bass_Normal_F#2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383686.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_A#0_v3_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A%230_v3_rr2.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383686 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "fe472bab48463e68d4690c1782b7e318c3f32e912e053747a871853f1a3fdc57"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "47ca23f0950ab1ad7c07fd3d4743d826985cc3b79f997c372ead51ebd538a60b"
     },
     {
-     "title": "Standup_Bass_Normal_G1.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383707.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_E1_v3_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E1_v3_rr1.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383707 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "f0c3759f76d4228db0d79cc05476007755b714c65b3b351bded628bc264b4240"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7628daebe4a9f8524d46e6d58eee811f437e73c77eb6c21396152af58a062506"
     },
     {
-     "title": "Standup_Bass_Normal_D2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383575.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_G0_v3_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr1.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383575 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "792648eb2e7382dc86e5ca6745b5f4116238da5091885ee922667c1dc58238af"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9dc3c010e20999e524a7694abf27c12fb55296f2d9946d70917fa82b1d076136"
     },
     {
-     "title": "Standup_Bass_Normal_A1.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383551.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_G0_v3_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr2.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383551 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "fce0b3327a3dc3abd07e225fa13def93c12692601b3e1a92fd7c8a8bd947c17e"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7f64d7d6f6309ab622cc0e070c6d50274f73d3f483e4067a05647fb89a6f51c8"
     },
     {
-     "title": "Standup_Bass_Normal_E2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383682.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_C1_v3_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr1.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383682 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "5a3872feb7d1c9e4ac82df44ee369ff11bf3861aa09efc2d5b568af9f503ef89"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "706d82ca773408bb6cd6f22466d5d017c1d36a9055f3a6b6af864407b26c5a0d"
     },
     {
-     "title": "Standup_Bass_Normal_E1.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383566.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_C1_v3_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr2.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383566 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "83f9d4d1beb8a70efd4fe7543e08122a252cc91a857983a12885bf604e7cc0e4"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "242a0638d0571084b3a40da3a21a3f2dd67585e31601babf85f4251b4f67a3d3"
     },
     {
-     "title": "Standup_Bass_Normal_F#1.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383685.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_E0_v3_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E0_v3_rr1.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383685 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "8242a398a28a50bb6254b7778ed60d65b4c7677c42e19609b18f9a67448e3deb"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "790d1a480a0f38216d30ad6e9152bd26a744d9d651a7e822e1fe58883a9c673f"
     },
     {
-     "title": "Standup_Bass_Normal_C#2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383553.wav",
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_E0_v3_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E0_v3_rr2.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383553 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "e58499e54f88f598b1003d6cb919e3353dfd62b03398b4df9c1b9fbd35723102"
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f533b634b7f87d75234737b4acbf7bf6f9587f71ee93c12b0bda65bea3e40333"
+    },
+    {
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_F#0_v3_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_F%230_v3_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4bfdab1976e121136ab5d0bfb1e4b79523d5b0c7adf0d35704c98f5cb26713d1"
+    },
+    {
+     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_F#0_v3_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_F%230_v3_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e50e59367b9b6707dbb28f97834e1d9bceabc233c5c86d3a61e8af2f5dedaaf4"
     }
    ]
   },

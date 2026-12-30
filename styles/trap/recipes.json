@@ -1,7 +1,7 @@
 {
  "about": "How each sound of Phazite Trap is made. tools/packs/README.md explains the format; tools/packs/render.py makes the sounds from it. Pitched one-shots are on C or in C minor, so that they fit together; a beat and a set of music loops with the same name go together.",
  "pack": {
-  "name": "Phazite Trap", "word": "Trap", "version": 1, "date": "2026-12-29",
+  "name": "Phazite Trap", "word": "Trap", "version": 1, "date": "2026-12-30",
   "folders": {
    "Drums/Kicks": -12, "Drums/Snares": -14, "Drums/Claps": -16, "Drums/Hats": -21, "Drums/Cymbals": -17, "Drums/Percussion": -15,
    "Bass": -15, "Chords": -16, "Vocals": -17, "FX": -16, "Textures": -24,
@@ -121,14 +121,14 @@
  "instruments": {
   "grand piano": {"take": "pianos:Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_{note}_vl{layer}_rr1.wav", "notes": "C2 D2 E2 F#2 G#2 A#2 C3 D3 E3 F#3 G#3 A#3 C4 D4 E4 F#4 G#4 A#4 C5 D5 E5 F#5 G#5 A#5 C6", "loud": 4, "soft": 2, "early": 0.006, "cut": [70, null], "bands": [[2500, 3, "high"]]},
   "flute": {"take": "winds:Flute/susvib/LDFlute_susvib_{note}_v1_1.wav", "notes": "C3 E3 A3 C4 E4 A4 C5 E5 A5 C6", "octave": 1, "loud": 1, "early": 0.022, "cut": [180, null]},
-  "violins": {"take": "strings:Violin Section/susVib/VlnEns_susVib_{note}_v{layer}.wav", "notes": "G2 A2 B2 D3 F#3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "cut": [140, null]},
-  "violas": {"take": "strings:Viola Section/susvib/ViolaEns_susvib_{note}_v{layer}_1.wav", "notes": "C2 D2 E2 G2 B2 D3 F3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "cut": [90, null]},
-  "cellos": {"take": "strings:Cello Section/susvib/susvib_{note}_v{layer}_1.wav", "notes": "C1 E1 G1 B1 D2 F2 A2 C3 E3 G3 B3 D4 F4", "octave": 1, "loud": 3, "soft": 1, "cut": [60, null]},
+  "violins": {"take": "strings:Violin Section/susVib/VlnEns_susVib_{note}_v{layer}.wav", "notes": "G2 A2 B2 D3 F#3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "lead": 0.13, "cut": [140, null]},
+  "violas": {"take": "strings:Viola Section/susvib/ViolaEns_susvib_{note}_v{layer}_1.wav", "notes": "C2 D2 E2 G2 B2 D3 F3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "lead": 0.13, "cut": [90, null]},
+  "cellos": {"take": "strings:Cello Section/susvib/susvib_{note}_v{layer}_1.wav", "notes": "C1 E1 G1 B1 D2 F2 A2 C3 E3 G3 B3 D4 F4", "octave": 1, "loud": 3, "soft": 1, "lead": 0.12, "cut": [60, null]},
   "violins short": {"take": "strings:Violin Section/Spic/VlnEns_Spic_{note}_v{layer}_rr{turn}.wav", "notes": "G2 A2 B2 D3 F#3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "turns": [1, 2], "short": true, "cut": [140, null]},
   "cellos short": {"take": "strings:Cello Section/spic/spic_{note}_v{layer}_RR{turn}.wav", "notes": "C1 E1 G1 B1 D2 F2 A2 C3 E3 G3 B3 D4 F4", "octave": 1, "loud": 2, "soft": 1, "turns": [1, 2], "short": true, "cut": [60, null]},
   "trombones short": {"take": "brass:Tenor Trombone/stac/tenortbn_stac_{note}_v{layer}_rr{turn}.wav", "notes": "A#0 F1 A#1 F2 A#2:3 D3 F3", "octave": 1, "loud": 4, "turns": [1, 2], "short": true, "cut": [60, null]},
   "trumpets": {"take": "brass:Trumpet/sus/Sum_SHTrumpet_sus_{note}_v{layer}_rr1.wav", "notes": "F2 A2 C3 D#3 G3 A#3 D4 F4 A4 C5", "octave": 1, "loud": 3, "soft": 1, "cut": [140, null]},
-  "trombones": {"take": "brass:Tenor Trombone/sus/tenortbn_sus_{note}_v{layer}_1.wav", "notes": "A#0:2 C#1:2 D#1 F1 A#1 D2 F2 C3 C#3 D#3 F3", "octave": 1, "loud": 3, "soft": 1, "early": 0.02, "cut": [60, null]},
+  "trombones": {"take": "brass:Tenor Trombone/sus/tenortbn_sus_{note}_v{layer}_1.wav", "notes": "A#0:2 C#1:2 D#1 F1 A#1 D2 F2 C3 C#3 D#3 F3", "octave": 1, "loud": 3, "soft": 1, "lead": 0.1, "cut": [60, null]},
   "organ": {"take": "organs:Pipe Organ/Loud/Rode_Man3Open_{note}.wav", "notes": "C1 D#1 F#1 A1 C2 D#2 F#2 A2 C3 D#3 F#3 A3 C4 D#4 F#4 A4 C5", "loud": 1},
   "chimes": {"take": "metals:Hand Chimes/sus_{note}_r01_main.wav", "notes": "C3 D3 E3 F#3 G#3 A#3 C4 D4 E4 F#4 G#4 A4 C5 D5 E5 F#5", "octave": 1, "loud": 1, "short": true, "cut": [120, null]},
   "horns short": {"take": "brass:F Horn/stac/MOHorn_stac_{note}_v{layer}_rr{turn}.wav", "notes": "C1:2 D#1:2 G1:2 A#1:3 D2:3 F2:3 A2:3 C3:3 D4:3", "octave": 1, "loud": 3, "turns": [1, 2], "short": true, "cut": [70, null]},
@@ -562,9 +562,9 @@
   {"file": "Chords/Chord Trap Piano Cm", "about": "three fingers at the dark end of a grand", "seconds": 3.4, "fade": 1.3, "squash": 3, "drive": 3, "hall": "hall", "wet": -9, "layers": [
    {"play": "grand piano", "notes": "C3 G3 C4 Eb4", "seconds": 2.4, "release": 0.5, "cut": [80, 3800], "wow": [9, 0.5], "level": 0}]},
   {"file": "Chords/Chord Trap Strings Cm", "about": "a film that you shouldn't watch alone", "seconds": 3.2, "fade": 1.0, "drive": 4, "squash": 3, "hall": "hall", "wet": -10, "cut": [90, 8000], "layers": [
-   {"play": "violins", "notes": "G4 C5 Eb5", "seconds": 2.4, "release": 0.5, "level": 0},
-   {"play": "violas", "notes": "C4 G4", "seconds": 2.4, "release": 0.5, "level": -3},
-   {"play": "cellos", "notes": "C3 G3", "seconds": 2.4, "release": 0.5, "level": -1}]},
+   {"play": "violins", "notes": "G4 C5 Eb5", "seconds": 2.4, "lead": 0.08, "release": 0.5, "level": 0},
+   {"play": "violas", "notes": "C4 G4", "seconds": 2.4, "lead": 0.08, "release": 0.5, "level": -3},
+   {"play": "cellos", "notes": "C3 G3", "seconds": 2.4, "lead": 0.08, "release": 0.5, "level": -1}]},
   {"file": "Chords/Lead Trap Festival C4", "about": "brass made of electricity, for the last row", "seconds": 0.95, "fade": 0.25, "drive": 4, "cut": [50, null], "hall": "studio", "wet": -13, "layers": [
    {"play": "festival brass", "notes": "C3 C4", "seconds": 0.7, "level": 0}]},
   {"file": "Chords/Lead Trap Flute C5", "about": "a flute with a cold", "seconds": 1.8, "fade": 0.7, "hall": "plate", "wet": -10, "layers": [

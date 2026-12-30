@@ -1,7 +1,7 @@
 {
  "about": "How each sound of Phazite House is made. tools/packs/README.md explains the format; tools/packs/render.py makes the sounds from it. Pitched one-shots are on A or in A minor, so that they fit together; a beat and a set of music loops with the same name go together.",
  "pack": {
-  "name": "Phazite House", "word": "House", "version": 1, "date": "2026-12-29",
+  "name": "Phazite House", "word": "House", "version": 1, "date": "2026-12-30",
   "folders": {
    "Drums/Kicks": -12, "Drums/Snares": -14, "Drums/Claps": -16, "Drums/Hats": -21, "Drums/Cymbals": -16, "Drums/Percussion": -15,
    "Bass": -15, "Chords": -16, "Vocals": -17, "FX": -15, "Textures": -24,
@@ -103,7 +103,7 @@
   "vibraphone": {"take": "metals:Vibraphone/Soft Mallets/Vibes_soft_{note}_v{layer}_rr1_Main.wav", "notes": "C3 E3 G3 B3 D4 F4 A4 C5 E5", "octave": 1, "loud": 2, "early": 0.006, "cut": [120, null]},
   "muted trumpet": {"take": "brass:Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_{note}_v{layer}_rr1.wav", "notes": "A#2 C3 D#3 G#3 A#3 D4 F4 A4", "octave": 1, "loud": 3, "soft": 1, "early": 0.015, "cut": [220, 6000], "bands": [[600, 6, 0.6], [3000, -12, 0.6]]},
   "flute": {"take": "winds:Flute/susvib/LDFlute_susvib_{note}_v1_1.wav", "notes": "C3 E3 A3 C4 E4 A4 C5 E5 A5 C6", "octave": 1, "loud": 1, "early": 0.022, "cut": [180, null]},
-  "violins": {"take": "strings:Violin Section/susVib/VlnEns_susVib_{note}_v{layer}.wav", "notes": "G2 A2 B2 D3 F#3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "cut": [140, null]},
+  "violins": {"take": "strings:Violin Section/susVib/VlnEns_susVib_{note}_v{layer}.wav", "notes": "G2 A2 B2 D3 F#3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "lead": 0.13, "cut": [140, null]},
   "violins short": {"take": "strings:Violin Section/Spic/VlnEns_Spic_{note}_v{layer}_rr{turn}.wav", "notes": "G2 A2 B2 D3 F#3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "turns": [1, 2], "short": true, "cut": [140, null]},
   "cellos short": {"take": "strings:Cello Section/spic/spic_{note}_v{layer}_RR{turn}.wav", "notes": "C1 E1 G1 B1 D2 F2 A2 C3 E3 G3 B3 D4 F4", "octave": 1, "loud": 2, "soft": 1, "turns": [1, 2], "short": true, "cut": [60, null]},
   "trumpets short": {"take": "brass:Trumpet/stac/Sum_SHTrumpet_stac_{note}_v{layer}_rr{turn}.wav", "notes": "F2 A2 C3 D#3 F3 G3 A#3 D4 F4 A4 C5", "octave": 1, "loud": 3, "turns": [1, 2], "short": true, "cut": [140, null]},
@@ -485,7 +485,7 @@
    {"play": "progressive pluck", "notes": "A2 E3 A3 C4 E4 A4", "seconds": 0.18, "echo": [0.36, -9, 1.6], "level": 0}]},
   {"file": "Chords/Chord House Strings Am", "about": "strings that sail over the chorus", "seconds": 3.2, "fade": 0.8, "hall": "hall", "wet": -10, "layers": [
    {"play": "disco strings", "notes": "A3 E4 A4 C5 E5", "seconds": 2.4, "level": 0},
-   {"play": "violins", "notes": "A4 C5 E5", "seconds": 2.4, "release": 0.4, "level": -2}]},
+   {"play": "violins", "notes": "A4 C5 E5", "seconds": 2.4, "lead": 0.08, "release": 0.4, "level": -2}]},
   {"file": "Chords/Chord House Super Saw Am", "about": "seven saws a note and the lights come on", "seconds": 2.4, "fade": 0.8, "drive": 4, "hall": "hall", "wet": -10, "layers": [
    {"play": "super saw", "notes": "A2 E3 A3 C4 E4 A4", "seconds": 1.6, "level": 0}]},
   {"file": "Chords/Chord House Vibraphone Am9", "about": "metal bars, a motor and a late drink", "seconds": 2.8, "fade": 0.9, "hall": "plate", "wet": -12, "layers": [

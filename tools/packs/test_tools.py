@@ -396,7 +396,8 @@ class Packs(unittest.TestCase):
         "kits": {"click": {"hard": ["here:click.wav"]}, "own": {"hard": ["Drums/Thump"]}},
         "breaks": {"late": {"take": "here:late.wav", "bpm": 90, "pitch": 5}},
         "instruments": {"tone": {"take": "here:tone {note}.wav", "notes": "A3", "loud": 1}, "string": {"take": "here:tone {note}.wav", "notes": "A3", "loud": 1, "short": True},
-                        "bow": {"take": "here:slow {note}.wav", "notes": "A3", "loud": 1}, "ready bow": {"take": "here:slow {note}.wav", "notes": "A3", "loud": 1, "early": 0.05}},
+                        "bow": {"take": "here:slow {note}.wav", "notes": "A3", "loud": 1}, "ready bow": {"take": "here:slow {note}.wav", "notes": "A3", "loud": 1, "early": 0.05},
+                        "whole bow": {"take": "here:slow {note}.wav", "notes": "A3", "loud": 1, "lead": 0.05}},
         "synths": {"acid": {"mono": True, "waves": [["saw", 0, 0, 0]], "slide": 0.05, "filter": [1500, 0.1, 0.5]}, "beep": {"waves": [["pulse", 0, 0, 0], ["saw", 0, 5, -6]], "voices": 2, "adsr": [0.002, 0.1, 0.5, 0.05], "filter": [1500, 1.0, 0.5], "sweep": [1.0, 0.002, 0.1, 0.3, 0.05]},
                    "guitar": {"string": {"pickup": 0.2}, "adsr": [0.001, 0.1, 1.0, 0.05]}},
         "sounds": [
@@ -424,7 +425,9 @@ class Packs(unittest.TestCase):
                  {"word": "Other", "name": "Sliding", "bpm": 120, "key": "D", "bars": 1, "about": "a line that slides", "parts": {
             "Bass": {"voices": [{"notes": "D3:4 D4:4~ A3:4!~ A3:4 |", "with": [{"play": "acid", "hold": 0.5, "turn": [[0, -1], [4, 1]]}]}]}}},
                  {"word": "Other", "name": "Strummed", "bpm": 120, "key": "D", "bars": 1, "about": "a strummed chord", "parts": {
-            "Bass": {"voices": [{"notes": "D3+A3+D4:8! D4+A3+D3:8 |", "with": [{"play": "guitar", "strum": 0.02}]}]}}}],
+            "Bass": {"voices": [{"notes": "D3+A3+D4:8! D4+A3+D3:8 |", "with": [{"play": "guitar", "strum": 0.02}]}]}}},
+                 {"word": "Other", "name": "Bowed", "bpm": 120, "key": "A", "bars": 1, "about": "a slow bow", "parts": {
+            "Bass": {"voices": [{"notes": "A3:2 -:6 A3:4 -:4 |", "with": [{"play": "whole bow"}]}]}}}],
     }
 
     @classmethod
@@ -541,16 +544,38 @@ class Packs(unittest.TestCase):
         self.assertAlmostEqual(strongest(self.made["Loops/Bass/Test Even Bass 120 BPM D"]), 440 * 2 ** (-7 / 12), delta=0.6)
 
     def test_a_short_note_rings_on_unless_its_player_stops_it(self):
-        note = lambda **how: len(self.renderer.note("string", 57, ("here:tone A3.wav", 57), 0.5, 0, audio.seeded("a string"), **how)) / RATE
+        note = lambda **how: len(self.renderer.note("string", 57, ("here:tone A3.wav", 57), 0.5, 0, audio.seeded("a string"), **how)[0]) / RATE
         self.assertGreater(note(), 2.9)
         self.assertAlmostEqual(note(release=0.1), 0.6, delta=0.01)
 
+    def bowed(self, name, **how):
+        """A slow note, how many seconds of it come before its beat, and when it is as good as at its loudest."""
+        note, before = self.renderer.note(name, 57, ("here:slow A3.wav", 57), 1.0, 0, audio.seeded("a bow"), **how)
+        level = np.sqrt(np.convolve((note[:RATE // 2] ** 2).mean(axis=1), np.ones(200) / 200, "same"))
+        return note, before, np.argmax(level > 0.7 * level.max()) / RATE
+
     def test_a_slow_instrument_can_come_in_early(self):
-        def comes(name):
-            note = self.renderer.note(name, 57, ("here:slow A3.wav", 57), 1.0, 0, audio.seeded("a bow"))
-            level = np.sqrt(np.convolve((note[:RATE // 2] ** 2).mean(axis=1), np.ones(200) / 200, "same"))
-            return np.argmax(level > 0.7 * level.max()) / RATE
-        self.assertAlmostEqual(comes("bow") - comes("ready bow"), 0.05, delta=0.004)
+        self.assertAlmostEqual(self.bowed("bow")[2] - self.bowed("ready bow")[2], 0.05, delta=0.004)
+
+    def test_a_slow_start_can_be_kept_before_the_beat(self):
+        plain, none, comes = self.bowed("bow")
+        self.assertEqual(none, 0)
+        self.assertTrue(np.array_equal(self.bowed("whole bow")[0], plain))  # At the start of a sound there is no room for it
+        whole, before, later = self.bowed("whole bow", room=1.0)
+        self.assertAlmostEqual(before, 0.05, delta=0.001)
+        self.assertAlmostEqual(later - before, comes, delta=0.004)  # The note itself still comes on its beat
+        self.assertAlmostEqual((len(whole) - len(plain)) / RATE, before, delta=0.001)  # And is held as long
+        self.assertAlmostEqual(self.bowed("whole bow", room=0.02)[1], 0.02, delta=0.001)
+
+    def test_a_loops_notes_start_before_their_beats_except_the_first(self):
+        loop = np.abs(self.made["Loops/Bass/Other Bowed Bass 120 BPM A"]).max(axis=1)
+        loud = lambda start, end: loop[audio.samples(start) : audio.samples(end)].max() / loop.max()
+        self.assertLess(loud(0.7, 0.94), 0.001)  # The first note is over, and the second, on the third beat, hasn't begun
+        self.assertGreater(loud(0.96, 0.995), 0.1)
+
+    def test_a_one_shot_keeps_a_slow_start_if_its_layer_says_so(self):
+        lengths = [len(self.renderer.chord({"play": "whole bow", "notes": "A3", "seconds": 1.0, **how}, audio.seeded("a chord"))) for how in ({}, {"lead": 0.05})]
+        self.assertAlmostEqual((lengths[1] - lengths[0]) / RATE, 0.05, delta=0.001)
 
     def test_a_synth_plays_its_notes(self):
         arp = self.made["Loops/Melody/Test Even Arp 120 BPM D"]
@@ -604,6 +629,8 @@ class Packs(unittest.TestCase):
         self.refused(lambda pack: pack["pack"].pop("word"), "word")
         self.refused(lambda pack: pack["kits"]["own"].update(hard=["Drums/Thumb"]), "Drums/Thumb")
         self.refused(lambda pack: pack["synths"].update(tone=pack["synths"]["beep"]), "an instrument has this name too")
+        self.refused(lambda pack: pack["instruments"]["ready bow"].update(lead=0.05), "a slow start that is kept")
+        self.refused(lambda pack: pack["sounds"][0]["layers"].append({"play": "bow", "notes": "A3", "seconds": 1, "lead": 0.05}), "an instrument with a \"lead\"")
         self.refused(lambda pack: pack["synths"]["beep"].update(waves=[["square", 0, 0, 0]]), "waves")
         self.refused(lambda pack: pack["sets"][0]["parts"]["Arp"]["voices"][0]["with"][0].update(players=2), "players")
         self.refused(lambda pack: pack["sets"][0]["parts"]["Arp"]["voices"][0]["with"][0].update(play="boop"), "boop")
