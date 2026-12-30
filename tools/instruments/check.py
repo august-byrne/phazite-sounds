@@ -26,52 +26,19 @@ from pathlib import Path
 
 import instruments
 
+sys.path.append(str(Path(__file__).resolve().parents[1] / "packs"))
+from sfz import regions  # noqa: E402 (tools/packs/sfz.py)
+
 REPOSITORY = Path(__file__).resolve().parents[2]
 PACKS = ("basses", "drum-kits", "guitars")  # Phazite Grand Piano, in piano/, is made in a way of its own
 SOUNDS = (".flac", ".wav", ".ogg", ".mp3", ".aif", ".aiff", ".m4a", ".opus")
 LARGEST = 5 * 1024 * 1024  # As tools/check-pack.ps1 has it
 RATE, BITS = 44100, 16
 
-# What make.py writes, and the range in which Phazite's Sampler takes it (in Phazite, src/model/devices/Sfz.cpp).
-RANGES = {
-    "key": (0, 127), "lokey": (0, 127), "hikey": (0, 127), "pitch_keycenter": (0, 127), "lovel": (1, 127), "hivel": (1, 127),
-    "seq_length": (1, 100), "seq_position": (1, 100), "tune": (-100, 100), "volume": (-144, 24), "amp_veltrack": (0, 100),
-    "ampeg_hold": (0, 100), "ampeg_decay": (0, 100), "ampeg_sustain": (0, 100), "ampeg_release": (0, 100),
-    "loop_start": (0, 1 << 31), "loop_end": (1, 1 << 31), "pan": (-100, 100), "group": (1, 100), "off_by": (1, 100),
-}
-WORDS = {"default_path", "sample", "loop_mode"}
 # Where a source's recordings are: a repository at one of its commits, or a folder of it, or a zip in one of its releases
 AT_A_COMMIT = r"https://[\w.]+/([\w.-]+/[\w.-]+)/(?:blob/)?([0-9a-f]{40})/(?:\S+/)?"
 IN_A_RELEASE = r"https://[\w.]+/([\w.-]+/[\w.-]+)/releases/(?:tag|download)/([\w.-]+)(?:/[\w.-]+\.zip)?"
 FURTHEST = 7  # How many semitones from its own pitch a recording may play, before it sounds like another instrument
-
-
-def regions(text):
-    """An SFZ file's regions, each with what its group and the whole file say too; raises ValueError at what it doesn't know."""
-    whole, group, one, found = {}, {}, None, []
-    for line in text.split("\n"):
-        line = line.split("//", 1)[0].strip()
-        for part in re.split(r"(?=<\w+>)", line):
-            if header := re.match(r"<(\w+)>", part):
-                part = part[header.end():]
-                if header[1] == "region":
-                    one = {**whole, **group}
-                    found.append(one)
-                elif header[1] == "group":
-                    group = one = {}
-                elif header[1] in ("control", "global"):
-                    one = whole
-                else:
-                    raise ValueError(f"<{header[1]}>")
-            for word, value in re.findall(r"(\w+)=(.*?)(?=\s+\w+=|$)", part.strip()):
-                if word in RANGES:
-                    value = float(value)
-                    if not RANGES[word][0] <= value <= RANGES[word][1]:
-                        raise ValueError(f"{word}={value:g}")
-                elif word not in WORDS:
-                    raise ValueError(word)
-                one[word] = value
-    return found
 
 
 def look_at_sfz(pack, number, text):

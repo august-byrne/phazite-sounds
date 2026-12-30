@@ -85,11 +85,13 @@ def main():
         except OSError as error:
             return str(error)
 
-    takes = list({pack.address(take): take for take in pack.all_takes()}.values())  # Two recordings may be parts of one file
+    downloads = [take for take in pack.all_takes() if pack.place(take)[0] not in pack.packs]
+    takes = list({pack.address(take): take for take in downloads}.values())  # Two recordings may be parts of one file
     with concurrent.futures.ThreadPoolExecutor(wanted.jobs) as workers:
         results = list(workers.map(fetch, takes))
     problems = [result for result in results if isinstance(result, str)]
     print(f"{len(takes)} files: {results.count(True)} downloaded, {results.count(False)} there already, {len(problems)} missing or wrong.")
+    problems += [problem for made in pack.packs.values() if (problem := made.missing(wanted.sources))]
     if problems:
         sys.exit("\n".join(problems))
 

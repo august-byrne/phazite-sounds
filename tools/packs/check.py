@@ -79,10 +79,10 @@ def look_at_sources(pack):
         yield "sources.json lists other sounds than recipes.json: make the pack again"
         return
     for entry, sound in zip(listed["sounds"], pack.sounds):
-        name, sources = sound["file"], [pack.source(take) for take in pack.takes(sound)]
+        name, sources = sound["file"], [source for _, source in pack.sources(sound)]  # An instrument pack's with their SHA-256
         if entry.get("licence") != "CC0-1.0":
             yield f"{name}: isn't listed as CC0-1.0"
-        if [{key: value for key, value in source.items() if key != "sha256"} for source in entry["sources"]] != sources:
+        if [{"sha256": source.get("sha256"), **right} for source, right in zip(entry["sources"], sources)] != entry["sources"] or len(sources) != len(entry["sources"]):
             yield f"{name}: sources.json names other recordings than recipes.json: make the pack again"
         for source in entry["sources"]:
             if not re.fullmatch(r"[0-9a-f]{64}", source.get("sha256", "")):

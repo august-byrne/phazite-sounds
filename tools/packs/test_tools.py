@@ -1,9 +1,11 @@
 # SPDX-License-Identifier: CC0-1.0
 """Tests of the tools that make packs, which need no download: python tools/packs/test_tools.py"""
+import hashlib
 import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 import numpy as np
 import soundfile
@@ -13,6 +15,7 @@ import audio
 import check
 import recipes
 import render
+import sfz
 import synth
 from audio import RATE
 
@@ -544,13 +547,13 @@ class Packs(unittest.TestCase):
         self.assertAlmostEqual(strongest(self.made["Loops/Bass/Test Even Bass 120 BPM D"]), 440 * 2 ** (-7 / 12), delta=0.6)
 
     def test_a_short_note_rings_on_unless_its_player_stops_it(self):
-        note = lambda **how: len(self.renderer.note("string", 57, ("here:tone A3.wav", 57), 0.5, 0, audio.seeded("a string"), **how)[0]) / RATE
+        note = lambda **how: len(self.renderer.note("string", 57, ("here:tone A3.wav", 57, 0), 0.5, audio.seeded("a string"), **how)[0]) / RATE
         self.assertGreater(note(), 2.9)
         self.assertAlmostEqual(note(release=0.1), 0.6, delta=0.01)
 
     def bowed(self, name, **how):
         """A slow note, how many seconds of it come before its beat, and when it is as good as at its loudest."""
-        note, before = self.renderer.note(name, 57, ("here:slow A3.wav", 57), 1.0, 0, audio.seeded("a bow"), **how)
+        note, before = self.renderer.note(name, 57, ("here:slow A3.wav", 57, 0), 1.0, audio.seeded("a bow"), **how)
         level = np.sqrt(np.convolve((note[:RATE // 2] ** 2).mean(axis=1), np.ones(200) / 200, "same"))
         return note, before, np.argmax(level > 0.7 * level.max()) / RATE
 
@@ -671,6 +674,212 @@ class Packs(unittest.TestCase):
             pack["kits"]["click"]["hard"] = ["a click"]
             (Path(folder) / "recipes.json").write_text(json.dumps(pack), encoding="utf-8")
             self.assertEqual(recipes.Pack(folder).source("a click")["licenceEvidence"], "https://example.com/click says CC0")
+
+
+class InstrumentPacks(unittest.TestCase):
+    """Recipes that play an instrument of one of this repository's instrument packs, with a small one of its own: three
+    tones, a soft one and two strong ones, stand in for a guitar's recordings."""
+
+    SFZ = """// Pluck, an instrument for the tests
+<control>
+default_path=Samples/
+
+<global>
+amp_veltrack=0
+ampeg_release=0.1
+
+<group>
+lovel=1
+hivel=80
+<region> lokey=50 hikey=62 pitch_keycenter=57 tune=30 volume=-6 sample=Soft A3.wav
+
+<group>
+lovel=81
+hivel=127
+seq_length=2
+<region> lokey=50 hikey=62 pitch_keycenter=57 seq_position=1 sample=Hard A3 1.wav
+<region> lokey=50 hikey=62 pitch_keycenter=57 seq_position=2 pan=-50 sample=Hard A3 2.wav
+"""
+    ONE, TWO = ({"title": f"A string {name}", "author": "Someone", "url": "https://example.com/strings/", "licence": "CC0-1.0", "licenceEvidence": "LICENSE", "sha256": name * 64}
+                for name in "ab")
+    LISTED = {"pack": "Test Plucks", "sounds": [{"file": "Samples/Soft A3.wav", "sources": [ONE]}, {"file": "Samples/Hard A3 1.wav", "sources": [ONE, TWO]},
+                                                {"file": "Samples/Hard A3 2.wav", "sources": [TWO]}]}
+    RECIPES = {
+        "about": "A pack for the tests that plays an instrument pack's instrument.",
+        "pack": {"name": "Test", "word": "Test", "version": 1, "date": "2026-12-30", "folders": {"Chords": -18, "Loops/Bass": -20, "Loops/Chords": -20, "Loops/Melody": -20}},
+        "collections": {"here": {"title": "Made here", "author": "The tests", "url": "https://example.com/a/", "download": "https://example.com/b/", "licenceEvidence": "CC0"}},
+        "instruments": {"pluck": {"pack": "plucks", "file": "Pluck.sfz"}, "soft pluck": {"pack": "plucks", "file": "Pluck.sfz", "velocities": [40, 60, 80]},
+                        "whole stroke": {"take": "here:stroke {turn}.wav", "notes": "E4", "loud": 1, "turns": [1, 2], "short": True, "stroke": True}},
+        "synths": {"beep": {"waves": [["saw", 0, 0, 0]]}},
+        "sounds": [{"file": "Chords/Two Notes", "about": "a chord of a soft one", "fade": 0.05, "layers": [{"play": "pluck", "notes": "A3 C#4", "softly": True, "seconds": 0.5}]},
+                   {"file": "Chords/One Stroke", "about": "a stroke over the strings", "layers": [{"play": "whole stroke", "notes": "A3 C#4 E4", "seconds": 0.5, "strum": 0.1}]}],
+        "beats": [],
+        "sets": [{"name": "Picked", "bpm": 120, "key": "A", "bars": 1, "about": "strings that ring on, and one that a finger slides on", "parts": {
+            "Bass": {"voices": [{"notes": "A3:4! A3:4! A3:4 C4:4! |", "with": [{"play": "pluck", "hold": 0.5}]}]},
+            "Arp": {"voices": [{"notes": "D3:2 A3:2 D3:2 A3:2 E3:2 A3:2 -:4 |", "with": [{"play": "pluck", "hand": 8}]}]},
+            "Chords": {"voices": [{"notes": "A3+C4:4! D4+A3:4! -:8 |", "with": [{"play": "whole stroke", "strum": 0.1}]}]},
+            "Lead": {"voices": [{"notes": "A3:4!~ C4:4~ B3:4 A3:4! |", "with": [{"play": "pluck"}]}]}}}],
+    }
+
+    @classmethod
+    def setUpClass(cls):
+        cls.place = tempfile.TemporaryDirectory()
+        folder = Path(cls.place.name)
+        cls.sources, made = folder / "sources", folder / "sources" / "Test Plucks"
+        for one in (folder / "plucks", made / "Samples", cls.sources / "here", folder / "pack"):
+            one.mkdir(parents=True)
+        for one in (folder / "plucks", made):
+            (one / "sources.json").write_text(json.dumps(cls.LISTED), encoding="utf-8")
+        (folder / "plucks" / "Pluck.sfz").write_text(cls.SFZ, encoding="utf-8")
+        for name, hertz in (("Soft A3", 220 * 2 ** (-30 / 1200)), ("Hard A3 1", 220), ("Hard A3 2", 220)):
+            soundfile.write(made / "Samples" / f"{name}.wav", 0.3 * sine(hertz), RATE)
+        for turn in (1, 2):
+            soundfile.write(cls.sources / "here" / f"stroke {turn}.wav", 0.3 * sine(400 + turn, 1.0) * np.exp(-TIME[:RATE] * 6)[:, None], RATE)
+        (folder / "pack" / "recipes.json").write_text(json.dumps(cls.RECIPES), encoding="utf-8")
+        cls.repository = mock.patch.object(recipes, "REPOSITORY", folder)
+        cls.repository.start()
+        cls.renderer = render.Renderer(folder / "pack", cls.sources)
+        cls.pack, cls.made = cls.renderer.pack, {sound["file"]: cls.renderer.render(sound)[0] for sound in cls.renderer.pack.sounds}
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.repository.stop()
+        cls.place.cleanup()
+
+    def part(self, name):
+        return next(sound for sound in self.pack.sounds if name in sound["file"])
+
+    def test_a_key_plays_what_the_sampler_plays(self):
+        pluck = sfz.Instrument(Path(self.place.name) / "plucks" / "Pluck.sfz")
+        self.assertEqual(pluck.plays(57, 80, 0), [("Samples/Soft A3.wav", 0.3, -6.0, 0.0)])
+        self.assertEqual([pluck.plays(59, 81, turn) for turn in (0, 1, 2)], [[("Samples/Hard A3 1.wav", 2.0, 0.0, 0.0)], [("Samples/Hard A3 2.wav", 2.0, 0.0, -0.5)], [("Samples/Hard A3 1.wav", 2.0, 0.0, 0.0)]])
+        self.assertEqual((pluck.plays(49, 80, 0), pluck.release), ([], 0.1))
+
+    def test_a_softer_note_is_as_much_quieter_as_the_sampler_has_it(self):
+        with tempfile.TemporaryDirectory() as folder:
+            file = Path(folder) / "one.sfz"
+            for follows, quieter in ((100, 20 * np.log10((64 / 127) ** 2)), (50, 20 * np.log10(0.5 + 0.5 * (64 / 127) ** 2)), (0, 0.0)):
+                file.write_text(f"<region> key=60 amp_veltrack={follows} sample=a.wav", encoding="utf-8")
+                self.assertAlmostEqual(sfz.Instrument(file).plays(60, 64, 0)[0][2], quieter)
+
+    def test_an_instrument_that_only_the_sampler_plays_is_refused(self):
+        with tempfile.TemporaryDirectory() as folder:
+            file = Path(folder) / "one.sfz"
+            for words, why in (("loop_mode=loop_continuous loop_start=5 loop_end=9", "loop_end, which only the sampler plays"), ("group=1 off_by=1", "group"), ("cutoff=500", "cutoff"), ("tune=300", "tune=300")):
+                file.write_text(f"<region> key=60 sample=a.wav {words}", encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, why):
+                    sfz.Instrument(file)
+
+    def test_a_string_rings_until_it_is_plucked_again_or_its_hand_moves(self):
+        notes = recipes.score("C4:1 E4:1 G4:1 C4:1 E4:4 -:4 G4:4 |", 1, "a line")
+        lasts = lambda hand: [recipes.rings(notes, number, note, hand) for number, (_, _, (note,), *_) in enumerate(notes)]
+        self.assertEqual(lasts(16), [3, 3, 6, 5, 4, 4])  # Up to the rest at the most
+        self.assertEqual(lasts(2), [2, 1, 2, 1, 2, 2])
+
+    def test_a_finger_slides_from_note_to_note_and_comes_to_rest(self):
+        notes = recipes.score("A3+C4:4~ B3+D4:2~ A3+E4:2 -:8 |", 1, "a line")
+        self.assertEqual([recipes.slid(notes, 0, place) for place in (0, 1)], [([(4, 2), (6, 0)], 8), ([(4, 2), (6, 4)], 8)])
+        up = render.fingered(None, [(0.5, 2), (1.0, -1)], 2 * RATE, audio.seeded("a finger"))
+        self.assertEqual([round(float(up[audio.samples(at)]), 3) for at in (0.4, 0.5, 0.6, 0.9, 1.1, 1.9)], [0, 1, 2, 2, -1, -1])
+
+    def test_a_finger_shakes_a_note_that_lasts_and_begins_anew_on_the_next(self):
+        up = render.fingered([20, 5, 0.3], [(1.0, 2)], 2 * RATE, audio.seeded("a finger"))
+        shaken = lambda start, end: np.ptp(up[audio.samples(start) : audio.samples(end)])
+        self.assertLess(max(shaken(0, 0.3), shaken(1.05, 1.3)), 1e-9)
+        self.assertTrue(all(0.3 < shaken(at, at + 0.25) < 0.5 for at in (0.72, 1.72)))
+
+    def test_a_hard_note_plays_another_recording_than_a_soft_one_and_they_take_turns(self):
+        played = [[take for take, *_ in event[5]] for event in self.pack.events(self.part("Picked Bass"))]
+        self.assertEqual(played, [["Test Plucks:Samples/Hard A3 1.wav"], ["Test Plucks:Samples/Hard A3 2.wav"], ["Test Plucks:Samples/Hard A3 1.wav"], ["Test Plucks:Samples/Hard A3 1.wav"]])
+        self.assertEqual(self.pack.takes(self.part("Two Notes")), ["Test Plucks:Samples/Soft A3.wav"])
+        self.assertEqual([self.pack.played_at_once({"play": "pluck"}, number, note)[0][0] for number, note in enumerate((57, 61))], ["Test Plucks:Samples/Hard A3 1.wav"] * 2)
+        self.assertEqual({self.pack.played("soft pluck", 57, strength, 0)[0][0] for strength in (0.3, 0.7, 1.0)}, {"Test Plucks:Samples/Soft A3.wav"})
+
+    def test_it_plays_in_tune_and_stops_as_its_file_says(self):
+        loop = self.made["Loops/Bass/Test Picked Bass 120 BPM A"]
+        self.assertAlmostEqual(strongest(loop[: audio.samples(0.25)]), 220, delta=1.5)
+        self.assertAlmostEqual(strongest(loop[audio.samples(1.5) : audio.samples(1.75)]), 220 * 2 ** (3 / 12), delta=1.5)
+        level = lambda at: np.abs(loop[audio.samples(at) :][:500]).max() / np.abs(loop).max()
+        self.assertGreater(level(0.23), 0.5)
+        self.assertLess(level(0.36), 0.001)  # Held for half a beat, and gone a tenth of a second later
+        one = self.renderer.struck("pluck", self.pack.played("pluck", 57, 0.3, 0)[0], 1.0, audio.seeded("a note"))
+        self.assertAlmostEqual(strongest(one), 220, delta=0.3)  # Its file tunes a recording that is 30 cents flat
+
+    def test_a_note_that_slides_is_plucked_once_and_all_its_notes_are_in_the_midi_file(self):
+        part = self.part("Picked Lead")
+        events = list(self.pack.events(part))
+        self.assertEqual([(at, note, len(slides)) for at, _, note, *_, slides in events], [(0, 57, 2), (1.5, 57, 0)])
+        self.assertAlmostEqual(events[0][1], 1.5)
+        loop = self.made[part["file"]]
+        for at, semitones in ((0.1, 0), (0.6, 3), (1.1, 2), (1.6, 0)):
+            self.assertAlmostEqual(strongest(loop[audio.samples(at) : audio.samples(at + 0.35)]), 220 * 2 ** (semitones / 12), delta=1.5)
+        level = lambda at: np.sqrt((loop[audio.samples(at) :][: RATE // 50] ** 2).mean())
+        self.assertAlmostEqual(level(0.51) / level(0.4), 1, delta=0.1)  # It rings on where the finger moves
+        file = Path(self.place.name) / "lead.mid"
+        render.write_midi(file, self.pack, part)
+        self.assertEqual([file.read_bytes().count(bytes([0x90, note])) for note in (57, 60, 59)], [2, 1, 1])
+
+    def test_the_strings_of_a_held_chord_ring_into_each_other(self):
+        lasts = [(round(at * 8), note, round(length * 8, 6)) for at, length, note, *_ in self.pack.events(self.part("Picked Arp"))]
+        self.assertEqual(lasts, [(0, 50, 4), (2, 57, 4), (4, 50, 4), (6, 57, 2), (8, 52, 4), (10, 57, 2)])
+
+    def test_a_stroke_over_the_strings_is_one_recording_that_keeps_its_pitch(self):
+        events = [(at, [take for take, *_ in takes]) for at, _, _, _, _, takes, _ in self.pack.events(self.part("Picked Chords"))]
+        self.assertEqual(events, [(0, ["here:stroke 1.wav"]), (0.5, ["here:stroke 2.wav"])])
+        self.assertEqual(self.pack.takes(self.part("One Stroke")), ["here:stroke 1.wav"])
+        self.assertAlmostEqual(strongest(self.made["Chords/One Stroke"]), 401, delta=1)
+
+    def test_a_second_player_stands_beside_the_first_and_plays_another_take(self):
+        first, second = self.pack.played("pluck", 57, 1.0, 0, players=2)
+        self.assertNotEqual(first[0], second[0])
+        sides = [np.sqrt((self.renderer.struck("pluck", ("Test Plucks:Samples/Hard A3 1.wav", (0.0, 0.0, 0.0), who), 0.5, audio.seeded("a player")) ** 2).mean(axis=0)) for who in (0, 1, 2)]
+        self.assertAlmostEqual(sides[0][0], sides[0][1])
+        self.assertGreater(sides[1][0], 1.1 * sides[1][1])
+        self.assertGreater(sides[2][1], 1.1 * sides[2][0])
+
+    def test_sources_name_the_recordings_that_the_instrument_was_made_from(self):
+        self.assertEqual([source for _, source in self.pack.sources(self.part("Two Notes"))], [self.ONE])
+        self.assertEqual([source for _, source in self.pack.sources(self.part("Picked Bass"))], [self.ONE, self.TWO])  # Each once
+        (stroke,) = self.pack.sources(self.part("One Stroke"))
+        self.assertNotIn("sha256", stroke[1])
+        folder = Path(self.place.name) / "pack"
+        render.write_sources(self.pack, self.sources, [folder])
+        listed = {sound["file"]: sound for sound in json.loads((folder / "sources.json").read_text(encoding="utf-8"))["sounds"]}
+        self.assertEqual(listed["Chords/Two Notes.flac"]["sources"], [self.ONE])
+        self.assertEqual(listed["Chords/One Stroke.flac"]["sources"][0]["sha256"], hashlib.sha256((self.sources / "here" / "stroke 1.wav").read_bytes()).hexdigest())
+
+    def test_the_instrument_pack_must_have_been_made_as_it_is_now(self):
+        plucks = self.pack.packs["Test Plucks"]
+        self.assertIsNone(plucks.missing(self.sources))
+        self.assertIn("tools/instruments/make.py plucks", plucks.missing(Path(self.place.name)))
+        with tempfile.TemporaryDirectory() as folder:
+            (Path(folder) / "Test Plucks").mkdir()
+            (Path(folder) / "Test Plucks" / "sources.json").write_text(json.dumps({**self.LISTED, "version": 0}), encoding="utf-8")
+            self.assertIn("isn't the one in plucks/", plucks.missing(folder))
+
+    def refused(self, change, why):
+        """Checks that the small pack isn't read once `change` has been made to it, and that the message says why."""
+        wrong = json.loads(json.dumps(self.RECIPES))
+        change(wrong)
+        with tempfile.TemporaryDirectory() as folder:
+            (Path(folder) / "recipes.json").write_text(json.dumps(wrong), encoding="utf-8")
+            with self.assertRaisesRegex(recipes.Mistake, why):
+                recipes.Pack(folder)
+
+    def test_a_recipe_with_a_mistake_is_refused(self):
+        voice = lambda pack, part: pack["sets"][0]["parts"][part]["voices"][0]
+        self.refused(lambda pack: pack["instruments"]["pluck"].update(pack="picks"), "instruments: pluck: .*picks")
+        self.refused(lambda pack: pack["instruments"]["pluck"].update(pack="../plucks"), "a folder of this repository")
+        self.refused(lambda pack: pack["instruments"]["pluck"].update(file="Strum.sfz"), "Strum.sfz")
+        self.refused(lambda pack: pack["instruments"]["pluck"].pop("file"), "needs \"file\"")
+        self.refused(lambda pack: pack["instruments"]["pluck"].update(short=True), "doesn't know \"short\"")
+        self.refused(lambda pack: pack["instruments"]["pluck"].update(velocities=[60, 90, 128]), "from 1 to 127")
+        self.refused(lambda pack: pack["instruments"]["whole stroke"].update(vibrato=[9, 5, 0.3]), "doesn't know \"vibrato\"")
+        self.refused(lambda pack: pack["sounds"][0]["layers"][0].update(notes="A3 E4"), "pluck has no E4")
+        self.refused(lambda pack: voice(pack, "Bass")["with"][0].update(up=-12), "pluck has no A2")
+        self.refused(lambda pack: voice(pack, "Arp")["with"][0].update(hand=0), "how many steps a hand holds a chord")
+        self.refused(lambda pack: voice(pack, "Chords").update(notes="A3+C4:4~ D4+A3:4 -:8 |"), "only a synth that is \"mono\" and an instrument from an instrument pack do")
+        self.refused(lambda pack: voice(pack, "Lead").update(notes="A3:4~ A3+C4:4 -:8 |"), "a chord slides into one with more or fewer notes, in bar 1")
 
 
 if __name__ == "__main__":

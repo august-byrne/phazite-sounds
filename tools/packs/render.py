@@ -122,15 +122,15 @@ class Renderer:
     def chord(self, layer, random):
         """The notes of a "play" layer, together or strummed."""
         played = []
-        for number, name in enumerate(layer["notes"].split()):
-            for who in range(layer.get("players", 1)):
-                note, strength = recipes.midi(name), 0.3 if layer.get("softly") else 1.0
-                if layer["play"] in self.pack.synths:
-                    sound = self.tone(layer["play"], note, layer["seconds"], strength, random)
-                else:
-                    take = self.pack.chosen(layer["play"], note, strength, number + who, who)
-                    sound, _ = self.note(layer["play"], note, take, layer["seconds"], who, random, layer.get("release"), layer.get("lead", 0.0))
-                played.append(late_by(sound, number * layer.get("strum", 0.0)))
+        for number, name in enumerate(self.pack.strings(layer["play"], layer["notes"].split())):
+            note, how = recipes.midi(name), (layer["seconds"], random, layer.get("release"))
+            if layer["play"] in self.pack.synths:
+                sounds = [self.tone(layer["play"], note, layer["seconds"], 0.3 if layer.get("softly") else 1.0, random)]
+            elif layer["play"] in self.pack.packed:
+                sounds = [self.struck(layer["play"], voice, *how) for voice in self.pack.played_at_once(layer, number, note)]
+            else:
+                sounds = [self.note(layer["play"], note, voice, *how, layer.get("lead", 0.0))[0] for voice in self.pack.played_at_once(layer, number, note)]
+            played += [late_by(sound, number * layer.get("strum", 0.0)) for sound in sounds]
         return mixed(played)
 
     def tone(self, name, note, seconds, strength, random, before=None, turn=None):
@@ -152,13 +152,31 @@ class Renderer:
         sound = synth.line(patch, notes, samples(start + held + patch.get("adsr", [0.1])[-1]), random, turn)
         return audio.leveled(self.toned(sound, patch, random), LAYER + patch.get("level", 0.0), 0.4)
 
-    def note(self, name, note, chosen, seconds, who, random, release=None, room=0.0):
-        """An instrument's MIDI note, in tune and leveled, from the recording `chosen` for it: held for `seconds`, or as
-        long as it rings if it is a short one, unless a `release` says that it is stopped. `who` is which player of a
-        section plays it: each has a recording, a place, a moment and a tuning of its own. An instrument with a "lead"
-        begins that much sooner, if there is `room` for it: how many seconds of the sound come before its note is also
-        returned."""
-        instrument, (take, own) = self.pack.instruments[name], chosen
+    def struck(self, name, voice, seconds, random, release=None, slides=()):
+        """One recording of a MIDI note of an instrument from an instrument pack, played as Phazite's Sampler plays it
+        (sfz.py), but by a hand: a little louder or softer each time, with the instrument's "vibrato", and on to the notes it
+        `slides` to. It is held for `seconds`, and then stops as the instrument's file says, or within `release`."""
+        instrument, (take, (up, loud, side), who) = self.pack.instruments[name], voice
+        last = self.pack.packed[name][1].release if release is None else release
+        up += 0.04 * (-1) ** who if who else 0.0  # Each further player's guitar is a little out of tune with the first
+        whole = int(np.ceil((seconds + last) * 2.0 ** (max([0, *(semitones for _, semitones in slides)]) / 12.0))) + 1
+        if (name, take, up, whole) not in self.samples:
+            collection, path, _ = self.pack.place(take)
+            sound = audio.repitch(audio.read(self.sources / collection / path, 0.0, (whole + 0.1) * 2.0 ** (up / 12.0)), up)
+            self.samples[name, take, up, whole] = self.toned(sound, instrument, random)
+        sound, length = self.samples[name, take, up, whole], samples(seconds + last)
+        if "vibrato" in instrument or slides:
+            sound = audio.glide(sound, fingered(instrument.get("vibrato"), slides, length, random))
+        sound = audio.placed(audio.faded(sound[:length], 0.0, last), side) * gain(loud + instrument.get("level", 0.0) + random.uniform(-0.7, 0.7))
+        return late_by(audio.placed(sound, beside(who)), random.uniform(0.0, 0.014)) if who else sound
+
+    def note(self, name, note, voice, seconds, random, release=None, room=0.0):
+        """An instrument's MIDI note, in tune and leveled, from the recording that recipes.py chose for it: held for
+        `seconds`, or as long as it rings if it is a short one, unless a `release` says that it is stopped. A `voice` also
+        says which player of a section plays it: each has a recording, a place, a moment and a tuning of its own. An
+        instrument with a "lead" begins that much sooner, if there is `room` for it: how many seconds of the sound come
+        before its note is also returned."""
+        instrument, (take, own, who) = self.pack.instruments[name], voice
         lead = samples(min(instrument.get("lead", 0.0), room))
         if (name, take, lead) not in self.samples:
             sound = self.recording(take, {"start": 0, **instrument})
@@ -167,7 +185,7 @@ class Renderer:
             start = max(0, audio.attack(sound) - samples(0.006 if short else 0.015) + samples(instrument.get("early", 0.0)))
             lead_in = min(start, lead)
             sound = audio.faded(sound[start - lead_in :], max(0.003 if short else 0.012, min(0.03, lead_in / RATE / 2)))
-            off = 0.0 if instrument.get("untuned") else np.clip(audio.cents_off(sound, own), -35.0, 35.0) / 100.0
+            off = 0.0 if instrument.get("untuned") or instrument.get("stroke") else np.clip(audio.cents_off(sound, own), -35.0, 35.0) / 100.0
             self.samples[name, take, lead] = audio.leveled(self.toned(sound, instrument, random), LAYER + instrument.get("level", 0.0), 0.4), off, lead_in
         sound, off, lead_in = self.samples[name, take, lead]
         mistuned = random.uniform(-0.05, 0.05) if who else 0.0
@@ -179,7 +197,7 @@ class Renderer:
         if not short or release is not None:
             sound = audio.faded(sound[: samples(before + seconds + last)], 0.0, last)
         if who:
-            sound = late_by(audio.placed(sound, 0.25 * ((who + 1) // 2) * (-1) ** who), random.uniform(0.0, 0.014))
+            sound = late_by(audio.placed(sound, beside(who)), random.uniform(0.0, 0.014))
         return sound, before
 
     def beat(self, beat, random):
@@ -240,9 +258,11 @@ class Renderer:
                 late = at + random.uniform(0.0, part.get("loose", 0.0)) * (at > 0)
                 alone.setdefault(id(player), (player, []))[1].append((late, held, note, strength, slides))
                 continue
-            for who, take in enumerate(takes or [None]):
-                if take:
-                    sound, lead = self.note(player["play"], note, take, held, who, random, player.get("release"), at)
+            for voice in takes or [None]:
+                if voice and player["play"] in self.pack.packed:
+                    sound, lead, strength = self.struck(player["play"], voice, held, random, player.get("release"), slides), 0.0, 1.0  # Its velocity made it as loud
+                elif voice:
+                    sound, lead = self.note(player["play"], note, voice, held, random, player.get("release"), at)
                 else:
                     sound, lead = self.tone(player["play"], note, held, strength, random, before if abs(ended - at) < 1e-6 else None, turned(player, part, at)), 0.0
                 late = at + random.uniform(0.0, part.get("loose", 0.0)) * (at > 0)
@@ -339,6 +359,28 @@ def turned(player, part, start=0.0):
     return lambda time: np.interp((start + time) * part["bpm"] / 60.0, beats, octaves)
 
 
+def fingered(vibrato, slides, length, random):
+    """How many semitones a finger moves each of a note's samples: up or down the string to the notes it `slides` to, and
+    shaking it, never quite the same twice, on each of them that lasts."""
+    time, up, since = np.arange(length) / RATE, np.zeros(length), np.zeros(length)
+    before = 0.0
+    for at, semitones in slides:
+        takes = 0.012 + 0.008 * abs(semitones - before)  # Hammered on or pulled off when it is near, slid when it isn't
+        there = np.clip((time - at) / takes + 0.5, 0.0, 1.0)
+        up += (semitones - before) * there * there * (3.0 - 2.0 * there)
+        since, before = np.where(time >= at, at, since), semitones
+    if vibrato:
+        (cents, speed, after), held = vibrato, time - since
+        cents, speed = cents * random.uniform(0.8, 1.2), speed * random.uniform(0.94, 1.06)
+        up += cents / 100 * np.clip((held - after) / 0.4, 0, 1) * np.sin(2 * np.pi * speed * (held - after))
+    return up
+
+
+def beside(who):
+    """Where a section's player sits, from -1 (left) to 1: the first in the middle, the others further and further out."""
+    return 0.25 * ((who + 1) // 2) * (-1) ** who
+
+
 def mixed(sounds):
     result = np.zeros((max(map(len, sounds)), 2))
     for sound in sounds:
@@ -403,17 +445,18 @@ def write_sources(pack, sources, folders):
     hashes = {}
     for take in pack.all_takes():
         collection, path, _ = pack.place(take)
-        with open(sources / collection / path, "rb") as file:
-            hashes[take] = hashlib.file_digest(file, "sha256").hexdigest()
+        if collection not in pack.packs:  # Whose own sources.json has them
+            with open(sources / collection / path, "rb") as file:
+                hashes[take] = hashlib.file_digest(file, "sha256").hexdigest()
     sounds = []
     for sound in pack.sounds:
-        takes = pack.takes(sound)
-        made = {"sound": "mixed", "beat": "played", "part": "played"}[sound["kind"]] if takes else "synthesized"
+        taken = pack.sources(sound)
+        made = {"sound": "mixed", "beat": "played", "part": "played"}[sound["kind"]] if taken else "synthesized"
         sounds.append({
             "file": sound["file"] + ".flac", "licence": "CC0-1.0", "about": sound["about"],
-            "made": f"{made} by tools/packs/render.py" + (" from the CC0 recordings below" if takes else ""),
+            "made": f"{made} by tools/packs/render.py" + (" from the CC0 recordings below" if taken else ""),
             "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-            "sources": [{**pack.source(take), "sha256": hashes[take]} for take in takes],
+            "sources": [source if "sha256" in source else {**source, "sha256": hashes[take]} for take, source in taken],
         })
     about = "Where each of these sounds came from. All of them are CC0 1.0: in the public domain, free to use in any way, in any song, without credit. Made by tools/packs/render.py in https://github.com/august-byrne/phazite-sounds from recipes.json; see README.txt."
     text = json.dumps({"about": about, "pack": pack.pack["name"], "version": pack.pack["version"], "date": pack.pack["date"], "sounds": sounds},
@@ -459,6 +502,8 @@ def main():
     chosen = [n for n, sound in enumerate(pack.sounds) if wanted.only.lower() in sound["file"].lower()]
     if not chosen:
         sys.exit(f"No sound has \"{wanted.only}\" in its name")
+    if missing := [problem for made in pack.packs.values() if (problem := made.missing(wanted.sources))]:
+        sys.exit("\n".join(missing))
     with concurrent.futures.ProcessPoolExecutor(wanted.jobs, initializer=start_work, initargs=(wanted.pack, wanted.sources, out)) as workers:
         for name, seconds, loud, turned_down in workers.map(make, chosen):
             print(f"{name:62} {seconds:6.2f} s {loud:6.1f} LUFS" + (f", its peaks turned down by {turned_down:.1f} dB" if turned_down > 0.05 else ""), flush=True)
