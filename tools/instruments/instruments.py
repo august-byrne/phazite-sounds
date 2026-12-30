@@ -1,8 +1,9 @@
 # SPDX-License-Identifier: CC0-1.0
 """Reads an instrument pack's recipe.json, stops at what it doesn't know, and says which recording plays on which keys.
 
-It needs Python alone, so that the check on GitHub (check.py) reads the recipe just as make.py does. README.md explains
-the recipe; the tables below are all that it may hold.
+A recipe is of one of two kinds: instruments whose notes were recorded (Notes), or drum kits (Kits). It needs Python
+alone, so that the check on GitHub (check.py) reads the recipe just as make.py does. README.md explains the recipes; the
+tables below are all that they may hold.
 """
 import json
 import re
@@ -13,9 +14,13 @@ from urllib.parse import quote
 NUMBER, WHOLE, TEXT, NOTE, TABLE, TABLES = "a number", "a whole number", "a text", "a note such as C#2", "a table", "a list of tables"
 PAIR, NOTES, STRENGTHS = "a list of 2 numbers", "a list of 2 notes", "a table of lists, each the source's name and the lowest velocity"
 LEFT, BANDS = "a list of notes", "a list of [hertz, decibels, a width, \"low\" or \"high\"]"
+TEXTS, NAMED, YES = "a list of texts", "a table of tables", "true"
 
-TOP = {"about": TEXT, "pack": TABLE, "instruments": TABLES}
 PACK = {"name": TEXT, "version": WHOLE, "date": TEXT}
+SOURCE = {"title": TEXT, "author": TEXT, "url": TEXT, "download": TEXT, "licenceEvidence": TEXT}
+
+# A pack of instruments whose notes were recorded
+NOTES_PACK = {"about": TEXT, "pack": TABLE, "instruments": TABLES}
 INSTRUMENT = {
     "file": TEXT, "about": TEXT, "folder": TEXT, "source": TABLE,  # What it is, and where its recordings are
     "take": TEXT, "spelled": TEXT, "octaves_up": WHOLE, "strengths": STRENGTHS, "takes": WHOLE,  # How the source names them
@@ -24,11 +29,24 @@ INSTRUMENT = {
     "start": PAIR, "rumble": NUMBER, "equalise": TABLES, "hum": TABLE, "faded": PAIR, "ring": TABLE,  # What is done to each
     "processing": TEXT,  # And what sources.json says of that
 }
-SOURCE = {"title": TEXT, "author": TEXT, "url": TEXT, "download": TEXT, "licenceEvidence": TEXT}
 EQUALISE = {"notes": NOTES, "strengths": TEXT, "bands": BANDS}
 HUM = {"from": NOTE, "under": NUMBER, "seconds": NUMBER}
 RING = {"from": NUMBER, "end": NUMBER, "shortest": NUMBER, "longest": NUMBER, "cross": NUMBER}
 MAY_LACK = {"every", "equalise", "faded", "hum", "left_out", "octaves_up", "ring", "strengths"}
+
+# A pack of drum kits
+KITS_PACK = {"about": TEXT, "pack": TABLE, "source": TABLE, "microphones": TABLE, "kits": TABLES, "drums": TABLES}
+KIT = {"file": TEXT, "about": TEXT, "folder": TEXT, "channels": WHOLE, "velocity": NUMBER, "start": PAIR, "mixes": NAMED, "processing": TEXT}
+MIX = {"microphones": NAMED, "under": NUMBER, "equalise": BANDS}
+MICROPHONE = {"level": NUMBER, "early": NUMBER, "above": NUMBER, "turned": YES}  # What a mix says of one
+DRUM = {
+    "name": TEXT, "mix": TEXT, "take": TEXT, "strengths": TEXTS, "takes": WHOLE, "turns": WHOLE,  # Its recordings
+    "loudness": NUMBER, "peak": NUMBER, "longest": NUMBER, "hit": NUMBER, "roll": TABLE,  # What is done to each
+    "keys": NAMED, "group": WHOLE, "cut_by": WHOLE,  # And the MIDI keys that play them, by number
+}
+ROLL = {"start": NUMBER, "end": NUMBER, "cross": NUMBER, "release": NUMBER}
+KEY = {"tune": NUMBER, "pan": NUMBER, "volume": NUMBER}
+MAY_LACK_IN_A_KIT = {"above", "cut_by", "early", "equalise", "group", "hit", "pan", "roll", "strengths", "takes", "tune", "turned", "turns", "volume"}
 
 NAMES = ("C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B")
 
@@ -57,7 +75,9 @@ def _right(value, kind):
     is_note = lambda v: isinstance(v, str) and re.fullmatch(r"[A-G]#?-?\d", v) is not None
     return {
         NUMBER: lambda: is_number(value), WHOLE: lambda: is_whole(value), TEXT: lambda: is_text(value), NOTE: lambda: is_note(value),
-        TABLE: lambda: isinstance(value, dict),
+        TABLE: lambda: isinstance(value, dict), YES: lambda: value is True,
+        TEXTS: lambda: isinstance(value, list) and value != [] and all(map(is_text, value)) and len(set(value)) == len(value),
+        NAMED: lambda: isinstance(value, dict) and value != {} and all(isinstance(v, dict) for v in value.values()),
         TABLES: lambda: isinstance(value, list) and value != [] and all(isinstance(v, dict) for v in value),
         PAIR: lambda: isinstance(value, list) and len(value) == 2 and all(map(is_number, value)),
         NOTES: lambda: isinstance(value, list) and len(value) == 2 and all(map(is_note, value)),
@@ -79,6 +99,42 @@ def _look(table, allowed, where, may_lack=()):
             raise Mistake(f"{where}: needs \"{word}\"")
 
 
+class Pack:
+    """What the recipes of both kinds hold: the pack's name, the instruments it makes, each an SFZ file, and where every
+    recording that they play comes from."""
+    holds = {}  # What its recipe.json may hold
+
+    def __init__(self, folder, recipe):
+        self.folder, self.recipe, self.pack = Path(folder), recipe, recipe.get("pack", {})
+        _look(recipe, self.holds, "recipe.json")
+        _look(self.pack, PACK, "pack")
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", self.pack["date"]) or self.pack["version"] < 1:
+            raise Mistake("pack: needs a version from 1 up and a date such as 2026-10-13")
+
+    def instrument(self, recording):
+        """The instrument that plays it: its `file`, what it says `about` itself, its `source` and its `processing`."""
+        return self.instruments[recording.instrument]
+
+    def channels(self, recording):
+        """How many channels its file has."""
+        return self.instrument(recording).get("channels", 1)
+
+    def address(self, recording, path, word="download"):
+        """Where to download one of its source's files, or, with "url", that file's page for people."""
+        return self.instrument(recording)["source"][word] + quote(path)
+
+    def sources(self, recording):
+        """What sources.json says of where it comes from, but for the SHA-256 of each file."""
+        source = self.instrument(recording)["source"]
+        return [{"title": f"{source['title']}: {path}", "author": source["author"], "url": self.address(recording, path, "url"),
+                 "licence": "CC0-1.0", "licenceEvidence": source["licenceEvidence"]} for path in self.taken(recording)]
+
+    def made(self, recording):
+        """And of how it was made."""
+        together = "mixed from the CC0 recordings below, a microphone each," if len(self.taken(recording)) > 1 else "taken from the CC0 recording below"
+        return f"{together} by tools/instruments/make.py"
+
+
 @dataclass(frozen=True)
 class Recording:
     """One recorded note: `strength` counts from the softest, `take` from 1, and `note` is the MIDI key it sounds at."""
@@ -88,17 +144,13 @@ class Recording:
     take: int
 
 
-class Pack:
-    """A pack's recipe, looked through: its instruments, and every recording they play."""
+class Notes(Pack):
+    """A pack of instruments whose notes were recorded."""
+    holds = NOTES_PACK
 
-    def __init__(self, folder):
-        self.folder = Path(folder)
-        self.recipe = json.loads((self.folder / "recipe.json").read_text(encoding="utf-8"))
-        _look(self.recipe, TOP, "recipe.json")
-        self.pack, self.instruments = self.recipe["pack"], self.recipe["instruments"]
-        _look(self.pack, PACK, "pack")
-        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", self.pack["date"]) or self.pack["version"] < 1:
-            raise Mistake("pack: needs a version from 1 up and a date such as 2026-10-13")
+    def __init__(self, folder, recipe):
+        super().__init__(folder, recipe)
+        self.instruments = self.recipe["instruments"]
         for one in self.instruments:
             where = one.get("file", "an instrument")
             _look(one, INSTRUMENT, where, MAY_LACK - {"strengths"})
@@ -145,17 +197,11 @@ class Pack:
         """What its source calls it."""
         one = self.instruments[recording.instrument]
         note = f"{one['spelled'].split()[recording.note % 12]}{recording.note // 12 - 1 + one.get('octaves_up', 0)}"
-        return one["take"].format(note=note, strength=list(one["strengths"].values())[recording.strength][0], take=recording.take)
+        return [one["take"].format(note=note, strength=list(one["strengths"].values())[recording.strength][0], take=recording.take)]
 
-    def address(self, recording, word="download"):
-        """Where to download it, or, with "url", its page for people."""
-        return self.instruments[recording.instrument]["source"][word] + quote(self.taken(recording))
-
-    def source(self, recording):
-        """What sources.json says of it, but for its SHA-256."""
-        source = self.instruments[recording.instrument]["source"]
-        return {"title": f"{source['title']}: {self.taken(recording)}", "author": source["author"], "url": self.address(recording, "url"),
-                "licence": "CC0-1.0", "licenceEvidence": source["licenceEvidence"]}
+    def place(self, recording):
+        """The folder, in the one for sources, that its source's files go to."""
+        return self.instruments[recording.instrument]["folder"]
 
     def bands(self, recording):
         """The equaliser bands that its note and its strength ask for, as tools/packs/audio.py takes them."""
@@ -176,3 +222,112 @@ class Pack:
         first, last = map(key, self.instruments[instrument]["keys"])
         nearest = {number: min(notes, key=lambda note: (abs(note - number), -note)) for number in range(first, last + 1)}
         return {note: [number for number, near in nearest.items() if near == note] for note in notes}
+
+
+# Drum kits ----------------------------------------------------------------------------------------------------------------
+
+
+@dataclass(frozen=True)
+class Hit:
+    """One hit on a drum, as one of the kits has it: `strength` counts from the softest, `take` from 1. A drum has either
+    one take of each of its strengths, or as many of each as of the others."""
+    instrument: int
+    drum: int
+    strength: int
+    take: int
+
+
+class Kits(Pack):
+    """Drum kits, all of the same drums, whose every hit was recorded with several microphones at once: each kit is another
+    mix of them. A kit has the drums that it has a mix for."""
+    holds = KITS_PACK
+
+    def __init__(self, folder, recipe):
+        super().__init__(folder, recipe)
+        _look(recipe["source"], SOURCE, "source")
+        for microphone, names in recipe["microphones"].items():
+            if not isinstance(names, list) or len(names) != 2 or not all(isinstance(name, str) for name in names):
+                raise Mistake(f"microphones: \"{microphone}\" must be the source's two names for it, of its folder and at the end of its files' names")
+        self.instruments, self.drums = [{**kit, "source": recipe["source"]} for kit in recipe["kits"]], recipe["drums"]
+        for kit in recipe["kits"]:
+            self._look_at_kit(kit, kit.get("file", "a kit"))
+        for word in ("file", "folder"):
+            self._once(word, [kit[word] for kit in recipe["kits"]])
+        for drum in self.drums:
+            self._look_at_drum(drum, drum.get("name", "a drum"))
+        self._once("name", [drum["name"] for drum in self.drums])
+        self._once("key", [number for drum in self.drums for number in drum["keys"]])
+
+    @staticmethod
+    def _once(what, used):
+        if twice := {word for word in used if used.count(word) > 1}:
+            raise Mistake(f"recipe.json: \"{min(twice)}\" is the {what} of two of them")
+
+    def _look_at_kit(self, kit, where):
+        _look(kit, KIT, where)
+        if kit["channels"] not in (1, 2):
+            raise Mistake(f"{where}: its recordings have 1 or 2 channels")
+        for name, mix in kit["mixes"].items():
+            _look(mix, MIX, f"{where}, {name}", MAY_LACK_IN_A_KIT)
+            for microphone, how in mix["microphones"].items():
+                _look(how, MICROPHONE, f"{where}, {name}, {microphone}", MAY_LACK_IN_A_KIT)
+                if microphone not in self.recipe["microphones"]:
+                    raise Mistake(f"{where}, {name}: \"{microphone}\" isn't one of the microphones")
+
+    def _look_at_drum(self, drum, where):
+        _look(drum, DRUM, where, MAY_LACK_IN_A_KIT)
+        for number, how in drum["keys"].items():
+            _look(how, KEY, f"{where}, key {number}", MAY_LACK_IN_A_KIT)
+            if not re.fullmatch(r"\d+", number) or not 0 <= int(number) <= 127:
+                raise Mistake(f"{where}: \"{number}\" isn't a MIDI key's number")
+        if not any(drum["mix"] in kit["mixes"] for kit in self.instruments):
+            raise Mistake(f"{where}: no kit has a mix called \"{drum['mix']}\"")
+        if "roll" in drum:
+            _look(drum["roll"], ROLL, f"{where}, roll")
+        if ("{strength}" in drum["take"]) != ("strengths" in drum) or ("{take}" in drum["take"]) != ("takes" in drum):
+            raise Mistake(f"{where}: \"take\" has {{strength}} in it if there are \"strengths\", and {{take}} if there are \"takes\"")
+        if "turns" in drum and ("takes" in drum or drum["turns"] > len(drum.get("strengths", []))):
+            raise Mistake(f"{where}: only strengths that were recorded once each are dealt out to \"turns\", and each turn needs one")
+
+    def of(self, instrument):
+        """The drums that a kit has, by their numbers."""
+        return [number for number, drum in enumerate(self.drums) if drum["mix"] in self.instruments[instrument]["mixes"]]
+
+    def mix(self, recording):
+        return self.instrument(recording)["mixes"][self.drums[recording.drum]["mix"]]
+
+    def turns(self, instrument, number):
+        """For each turn of a drum, the hits that it plays, from the softest. A drum that was recorded several times at
+        each strength plays another take at each turn. One that was recorded once at each of many deals them out, so that
+        a drum that repeats at one velocity isn't the same hit again and again there either."""
+        drum = self.drums[number]
+        strengths = range(len(drum.get("strengths", [""])))
+        if "turns" in drum:
+            return [[Hit(instrument, number, strength, 1) for strength in strengths[turn :: drum["turns"]]] for turn in range(drum["turns"])]
+        return [[Hit(instrument, number, strength, take) for strength in strengths] for take in range(1, drum.get("takes", 1) + 1)]
+
+    def recordings(self):
+        """Every hit, in the order in which the kits and the drums list them."""
+        return [Hit(kit, number, strength, take) for kit in range(len(self.instruments)) for number in self.of(kit)
+                for strength in range(len(self.drums[number].get("strengths", [""]))) for take in range(1, self.drums[number].get("takes", 1) + 1)]
+
+    def file(self, recording):
+        """Its place in the pack: its kit, its drum, its strength and its take, as in Samples/Drum Kit/Kick 4 2.flac."""
+        drum = self.drums[recording.drum]
+        numbers = ([recording.strength + 1] if "strengths" in drum else []) + ([recording.take] if "takes" in drum else [])
+        return f"Samples/{self.instrument(recording)['folder']}/{' '.join(map(str, [drum['name'], *numbers]))}.flac"
+
+    def taken(self, recording):
+        """What its source calls it, for each microphone of its mix."""
+        drum = self.drums[recording.drum]
+        words = {"strength": drum.get("strengths", [""])[recording.strength], "take": recording.take}
+        return [drum["take"].format(place=place, named=named, **words) for place, named in map(self.recipe["microphones"].get, self.mix(recording)["microphones"])]
+
+    def place(self, recording):
+        return ""  # Its source's files have the microphone and the drum in their names
+
+
+def read(folder):
+    """The pack whose recipe.json is in a folder."""
+    recipe = json.loads((Path(folder) / "recipe.json").read_text(encoding="utf-8"))
+    return (Kits if "kits" in recipe else Notes)(folder, recipe)

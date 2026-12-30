@@ -13,6 +13,7 @@ import numpy as np
 import soundfile
 
 import check
+import hits
 import instruments
 import make
 import plucked
@@ -119,6 +120,81 @@ class Strings(unittest.TestCase):
         self.assertEqual(plucked.envelope(0.01, 2.9)[1], 40.5 / 0.41)
 
 
+def drum(pitch, seconds=1.0, falls=60.0, tick=0.0, before=0.0):
+    """A drum as it is hit: a tone that falls `falls` decibels a second from its first sample, with a `tick` of noise on
+    top for its first three thousandths of a second. `before` is the silence ahead of it."""
+    time = np.arange(samples(seconds)) / RATE
+    sound = 0.4 * gain(-falls * time) * np.cos(2 * np.pi * pitch * time)
+    sound[: samples(0.003)] += tick * np.random.default_rng(5).uniform(-1, 1, samples(0.003))
+    return np.concatenate([np.zeros(samples(before)), sound])
+
+
+def both(sound):
+    return np.repeat(sound[:, None], 2, axis=1)
+
+
+class Hits(unittest.TestCase):
+    """hits.py"""
+
+    def test_a_microphone_that_heard_the_hit_later_and_from_the_other_side_adds_to_the_first(self):
+        near, far = both(drum(100, before=0.01)), -both(drum(100, before=0.02))
+        whole = hits.mixed([(near, {"level": 0}), (far, {"level": 0, "early": 10, "turned": True})])
+        np.testing.assert_allclose(whole[: len(near)], 2 * near, atol=1e-9)
+        later = hits.mixed([(near, {"level": 0}), (near, {"level": 0, "early": -10})])
+        np.testing.assert_array_equal(later[: samples(0.02)], near[: samples(0.02)])
+        np.testing.assert_allclose(later[samples(0.02) :], near[samples(0.02) :] + near[samples(0.01) : -samples(0.01)], atol=1e-9)
+
+    def test_a_microphone_may_be_heard_above_some_hertz_alone(self):
+        low, high = both(string(80, 1.0, partials=1)), both(string(3000, 1.0, partials=1))
+        self.assertLess(loudest(hits.mixed([(low, {"level": 0, "above": 1000})])), loudest(low) - 30)
+        self.assertAlmostEqual(loudest(hits.mixed([(high, {"level": 0, "above": 1000})])), loudest(high), delta=0.5)
+
+    def test_a_hit_starts_just_before_the_stick_lands_and_ends_when_it_has_died_away(self):
+        sound = both(drum(200, 3.0, before=0.1) + 0.001 * np.random.default_rng(3).standard_normal(samples(3.1)))
+        started = hits.started(sound, 0.1, 0.001, 0.0005)
+        self.assertAlmostEqual(np.argmax(np.abs(started[:, 0]) > 0.1) / RATE, 0.001, delta=0.0002)
+        self.assertAlmostEqual(started[0, 0], 0.0, delta=1e-4)
+        ended = hits.ended(started, 2.0)
+        self.assertAlmostEqual(len(ended) / RATE, 0.8, delta=0.15)  # Where its tone has fallen into the noise
+        self.assertAlmostEqual(np.abs(ended[-1]).max(), 0.0, delta=1e-5)
+        self.assertEqual(len(hits.ended(started, 0.5)), samples(0.5))
+        ringing = hits.ended(both(string(200, 12.0, falls=4.0, partials=1)), 9.0)  # As a cymbal does, of whose ring 9 seconds are kept
+        level = [loudest(ringing[samples(at) : samples(at + 0.4)]) for at in np.arange(5.0, 8.5, 0.5)]
+        self.assertAlmostEqual(level[0] - level[3], 6.9, delta=0.1)  # It falls by itself until its last two seconds, and faster in those
+        self.assertGreater(level[3] - level[6], 15)
+
+    def test_a_tick_that_stands_too_high_comes_down_and_what_follows_it_stays(self):
+        sound = both(drum(400, falls=30, tick=0.6))
+        natural = float(decibels(peaks(sound).max())) - loudest(sound)
+        evened, loud, high = hits.evened(sound, 9, 280)
+        self.assertGreater(natural, 13)
+        self.assertLess(high - loud, 9.5)
+        self.assertAlmostEqual(loud, loudest(evened), delta=1e-6)
+        np.testing.assert_allclose(evened[samples(0.012) :], sound[samples(0.012) :], atol=0.01)
+        self.assertIs(hits.evened(sound, 40, 280)[0], sound)
+
+    def test_a_roll_goes_round_without_a_seam(self):
+        noise = np.random.default_rng(8).standard_normal((samples(6.0), 2)) * 0.05
+        roll, first, last = hits.rolled(noise, 2.0, 5.0, 0.4)
+        self.assertEqual((first, last, len(roll)), (samples(2.0), samples(5.0) - 1, samples(5.0) + hits.AFTER))
+        np.testing.assert_array_equal(roll[last + 1 :], roll[first : first + hits.AFTER])
+        np.testing.assert_allclose(roll[last], noise[first - 1], atol=0.001)  # What comes before the loop's start comes at its end, too
+        np.testing.assert_array_equal(roll[: samples(4.5)], noise[: samples(4.5)])
+        level = [loudest(roll[samples(at) : samples(at + 0.5)]) for at in np.arange(2.0, 4.6, 0.25)]
+        self.assertLess(np.ptp(level), 1.0)
+
+    def test_velocities_choose_the_hit_that_was_as_loud(self):
+        self.assertEqual(hits.velocity(0, 95), 127)
+        self.assertEqual(hits.velocity(60, 95), 1)  # Softer than any velocity plays it
+        for velocity in (30, 64, 100):
+            under = -float(decibels(1 - 0.95 + 0.95 * (velocity / 127) ** 2))  # As Phazite's Sampler has it
+            self.assertAlmostEqual(hits.velocity(under, 95), velocity, delta=1e-6)
+        self.assertEqual(hits.spans([20, 60, 127]), [(1, 40), (41, 93), (94, 127)])
+        self.assertEqual(hits.spans([1, 1, 127]), [(1, 1), (2, 64), (65, 127)])
+        self.assertEqual(hits.spans([1, 1, 1, 127])[1], None)
+        self.assertEqual(hits.spans([127]), [(1, 127)])
+
+
 RECIPE = {
     "about": "Two small instruments, for the tests.",
     "pack": {"name": "Small Strings", "version": 3, "date": "2026-12-30"},
@@ -126,8 +202,8 @@ RECIPE = {
         {
             "file": "Ringing.sfz", "about": "A string that rings on.", "folder": "Ringing",
             "source": {
-                "title": "Strings", "author": "Someone", "url": f"https://example.com/someone/strings/blob/{COMMIT}/ringing/",
-                "download": f"https://example.com/someone/strings/{COMMIT}/ringing/", "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+                "title": "Strings", "author": "Someone", "url": f"https://example.com/someone/sounds/blob/{COMMIT}/ringing/",
+                "download": f"https://example.com/someone/sounds/{COMMIT}/ringing/", "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
             },
             "take": "ring_{note}_{strength}_{take}.wav", "spelled": "c db d eb e f gb g ab a bb b", "octaves_up": 1,
             "strengths": {"P": ["soft", 1], "F": ["hard", 90]}, "takes": 2,
@@ -140,8 +216,8 @@ RECIPE = {
         {
             "file": "Short.sfz", "about": "A string that doesn't.", "folder": "Short",
             "source": {
-                "title": "More Strings", "author": "Someone else", "url": f"https://example.com/someone/strings/blob/{COMMIT}/short/",
-                "download": f"https://example.com/someone/strings/{COMMIT}/short/", "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+                "title": "More Strings", "author": "Someone else", "url": f"https://example.com/someone/sounds/blob/{COMMIT}/short/",
+                "download": f"https://example.com/someone/sounds/{COMMIT}/short/", "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
             },
             "take": "{note}_{strength}_{take}.wav", "spelled": "C C# D D# E F F# G G# A A# B",
             "strengths": {"M": ["any", 1]}, "takes": 1, "notes": ["C3", "F#3"], "every": 3, "keys": ["A#2", "G3"],
@@ -152,37 +228,75 @@ RECIPE = {
 }
 
 
-class Packs(unittest.TestCase):
-    """instruments.py, make.py and check.py, with a small pack of strings that are made here."""
+KITS = {
+    "about": "Two small kits, for the tests.",
+    "pack": {"name": "Small Kits", "version": 1, "date": "2026-12-30"},
+    "source": {
+        "title": "Drums", "author": "Someone", "url": f"https://example.com/someone/sounds/blob/{COMMIT}/drums/",
+        "download": f"https://example.com/someone/sounds/{COMMIT}/drums/", "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+    },
+    "microphones": {"near": ["near", ""], "far": ["distant", "_Far"]},
+    "kits": [
+        {
+            "file": "Both.sfz", "about": "Two microphones.", "folder": "Both", "channels": 2, "velocity": 95, "start": [0.001, 0.0005],
+            "mixes": {
+                "drum": {"microphones": {"near": {"level": 0}, "far": {"level": -6, "early": 4, "turned": True}}, "under": 40, "equalise": [[3000, 3, "high"]]},
+                "hat": {"microphones": {"far": {"level": 0}}, "under": 200},
+            },
+            "processing": "its microphones mixed",
+        },
+        {
+            "file": "Far.sfz", "about": "One of them.", "folder": "Far", "channels": 1, "velocity": 80, "start": [0.001, 0.0005],
+            "mixes": {"drum": {"microphones": {"far": {"level": 0}}, "under": 40}}, "processing": "cut to its hit",
+        },
+    ],
+    "drums": [
+        {"name": "Tom", "mix": "drum", "take": "{place}/tom_{strength}_{take}{named}.wav", "strengths": ["soft", "hard"], "takes": 2,
+         "loudness": -20, "peak": 14, "longest": 0.9, "keys": {"41": {"tune": -3, "pan": -30}, "43": {"tune": 0.5, "volume": -1}}},
+        {"name": "Snare", "mix": "drum", "take": "{place}/snare{strength}{named}.wav", "strengths": ["1", "2", "3", "4"], "turns": 2,
+         "loudness": -18, "peak": 16, "longest": 0.5, "keys": {"38": {}}},
+        {"name": "Open Hat", "mix": "hat", "take": "{place}/open{take}{named}.wav", "takes": 2, "loudness": -26, "peak": 16, "longest": 0.9, "cut_by": 1, "keys": {"46": {}}},
+        {"name": "Closed Hat", "mix": "hat", "take": "{place}/closed{named}.wav", "loudness": -26, "peak": 20, "longest": 0.5, "hit": 0.3, "group": 1, "cut_by": 1, "keys": {"42": {}}},
+        {"name": "Roll", "mix": "drum", "take": "{place}/roll{strength}{named}.wav", "strengths": ["1"], "loudness": -22, "peak": 14, "longest": 1.0,
+         "roll": {"start": 0.4, "end": 0.9, "cross": 0.2, "release": 0.15}, "keys": {"24": {}}},
+    ],
+}
+
+
+class SmallPack(unittest.TestCase):
+    """A small pack that is made from recordings made here, for the tests of instruments.py, make.py and check.py."""
+    recipe, files, keys = {}, "", ""  # The recipe; its SFZ files, and its keys as README.txt lists them
 
     @classmethod
     def setUpClass(cls):
         cls.place = tempfile.TemporaryDirectory()
         cls.folder, cls.sources, cls.out = (Path(cls.place.name) / name for name in ("small", "sources", "out"))
-        cls.write(cls.folder, RECIPE)
-        cls.pack = instruments.Pack(cls.folder)
-        for recording in cls.pack.recordings():
-            one = cls.pack.instruments[recording.instrument]
-            pitch = plucked.hertz(recording.note) * 2 ** ((3 * recording.take - 5) / 1200)
-            note = string(pitch, 5.0 if "ring" in one else 1.5, before=0.02) * gain(6 * recording.strength - 12)
-            if "ring" in one:
-                note *= np.clip((5.0 - np.arange(len(note)) / RATE) / 1.5, 0, 1)
-            file = make.place(cls.pack, cls.sources, recording)
-            file.parent.mkdir(parents=True, exist_ok=True)
-            soundfile.write(file, note, RATE, subtype="PCM_24")
+        cls.write(cls.folder, cls.recipe)
+        cls.pack = instruments.read(cls.folder)
+        cls.record()
         cls.run_make()
-        cls.made = cls.out / "Small Strings"
+        cls.made = cls.out / cls.recipe["pack"]["name"]
 
     @classmethod
     def tearDownClass(cls):
         cls.place.cleanup()
 
+    @classmethod
+    def record(cls):
+        """Writes the recordings that the pack is made from, each where its source would have it."""
+        raise NotImplementedError
+
     @staticmethod
-    def write(folder, recipe):
+    def write_recording(file, sound):
+        file.parent.mkdir(parents=True, exist_ok=True)
+        soundfile.write(file, sound, RATE, subtype="PCM_24")
+
+    @classmethod
+    def write(cls, folder, recipe):
         folder.mkdir(parents=True, exist_ok=True)
         (folder / "recipe.json").write_text(json.dumps(recipe), encoding="utf-8")
-        (folder / "README.txt").write_text(f"Small Strings\nRinging.sfz and Short.sfz, from someone/strings at commit {COMMIT}.\n", encoding="utf-8")
-        (folder / "LICENSE.txt").write_text(f"The recordings are from someone/strings at commit {COMMIT}.\n\n{LEGAL_CODE}", encoding="utf-8")
+        (folder / "README.txt").write_text(f"{cls.recipe['pack']['name']}\n{cls.files}, from someone/sounds at commit {COMMIT}.\n\n{cls.keys}", encoding="utf-8")
+        (folder / "LICENSE.txt").write_text(f"The recordings are from someone/sounds at commit {COMMIT}.\n\n{LEGAL_CODE}", encoding="utf-8")
 
     @classmethod
     def run_make(cls, *more):
@@ -191,12 +305,12 @@ class Packs(unittest.TestCase):
 
     def refused(self, change, about):
         """That a recipe changed in this way is refused, and that the reason tells what is wrong."""
-        recipe = json.loads(json.dumps(RECIPE))
+        recipe = json.loads(json.dumps(self.recipe))
         change(recipe)
         with tempfile.TemporaryDirectory() as folder:
             self.write(Path(folder), recipe)
             with self.assertRaises(instruments.Mistake) as mistake:
-                instruments.Pack(folder)
+                instruments.read(folder)
         self.assertIn(about, str(mistake.exception))
 
     def found(self, change, about):
@@ -215,6 +329,22 @@ class Packs(unittest.TestCase):
             (folder / name).write_text(text.replace(old, new, count), encoding="utf-8")
         return change
 
+
+class NotePacks(SmallPack):
+    """A pack of instruments whose notes were recorded."""
+    recipe, files = RECIPE, "Ringing.sfz and Short.sfz"
+
+    @classmethod
+    def record(cls):
+        for recording in cls.pack.recordings():
+            one = cls.pack.instruments[recording.instrument]
+            pitch = plucked.hertz(recording.note) * 2 ** ((3 * recording.take - 5) / 1200)
+            note = string(pitch, 5.0 if "ring" in one else 1.5, before=0.02) * gain(6 * recording.strength - 12)
+            if "ring" in one:
+                note *= np.clip((5.0 - np.arange(len(note)) / RATE) / 1.5, 0, 1)
+            file, = make.places(cls.pack, cls.sources, recording)
+            cls.write_recording(file, note)
+
     def test_notes_are_named_as_phazite_names_them(self):
         self.assertEqual([instruments.key(name) for name in ("C4", "B0", "C#2", "C-1")], [60, 23, 37, 0])
         self.assertTrue(all(instruments.key(instruments.name(key)) == key for key in range(128)))
@@ -232,9 +362,9 @@ class Packs(unittest.TestCase):
     def test_a_recording_is_found_where_its_source_has_it(self):
         recording = instruments.Recording(0, 1, instruments.key("A1"), 2)
         self.assertEqual(self.pack.file(recording), "Samples/Ringing/F A1 2.flac")
-        self.assertEqual(self.pack.address(recording), f"https://example.com/someone/strings/{COMMIT}/ringing/ring_a2_hard_2.wav")
+        self.assertEqual(self.pack.address(recording, *self.pack.taken(recording)), f"https://example.com/someone/sounds/{COMMIT}/ringing/ring_a2_hard_2.wav")
         sharp = instruments.Recording(1, 0, instruments.key("F#3"), 1)
-        self.assertEqual(self.pack.address(sharp, "url"), f"https://example.com/someone/strings/blob/{COMMIT}/short/F%233_any_1.wav")
+        self.assertEqual(self.pack.address(sharp, *self.pack.taken(sharp), "url"), f"https://example.com/someone/sounds/blob/{COMMIT}/short/F%233_any_1.wav")
 
     def test_only_the_notes_and_the_strengths_that_ask_for_it_are_equalised(self):
         bands = [(recording.strength, recording.note) for recording in self.pack.recordings() if recording.instrument == 0 and self.pack.bands(recording)]
@@ -263,7 +393,7 @@ class Packs(unittest.TestCase):
         for region in check.regions((self.made / "Ringing.sfz").read_text(encoding="utf-8")) + check.regions((self.made / "Short.sfz").read_text(encoding="utf-8")):
             note, rate = soundfile.read(self.made / (region["default_path"] + region["sample"]), always_2d=True)
             self.assertEqual((rate, note.shape[1]), (RATE, 1))
-            heard = np.repeat(note, 2, axis=1) * gain(region["volume"] - make.MIDDLE)  # A sampler plays one channel on both sides at equal power
+            heard = np.repeat(note, 2, axis=1) * gain(region["volume"] - make.SONG)  # As a new song plays it
             self.assertAlmostEqual(loudest(heard), -13, delta=0.1)
             self.assertLess(float(decibels(peaks(heard).max())), -0.8)
 
@@ -277,7 +407,7 @@ class Packs(unittest.TestCase):
         self.assertEqual(before, {path: path.read_bytes() for path in self.made.rglob("*") if path.is_file()})
 
     def test_another_recording_than_the_one_listed_is_refused(self):
-        file = make.place(self.pack, self.sources, self.pack.recordings()[0])
+        file, = make.places(self.pack, self.sources, self.pack.recordings()[0])
         right = file.read_bytes()
         try:
             soundfile.write(file, string(55), RATE, subtype="PCM_24")
@@ -300,10 +430,10 @@ class Packs(unittest.TestCase):
 
     def test_the_check_finds_what_is_wrong_with_the_sources_and_the_texts(self):
         self.found(self.replaced("sources.json", "Someone else", "No one"), "lists other instruments")
-        self.found(self.replaced("sources.json", '"author": "Someone",\n     "url"', '"author": "No one",\n     "url"', 99), "names another recording")
+        self.found(self.replaced("sources.json", '"author": "Someone",\n     "url"', '"author": "No one",\n     "url"', 99), "names other recordings")
         self.found(self.replaced("sources.json", '"sha256": "', '"sha256": "x'), "SHA-256")
         self.found(self.replaced("sources.json", '"version": 3', '"version": 2'), "another version")
-        self.found(self.replaced("README.txt", COMMIT, "main", 9), "must name someone/strings")
+        self.found(self.replaced("README.txt", COMMIT, "main", 9), "must name someone/sounds")
         self.found(self.replaced("LICENSE.txt", "CC0 1.0 Universal", "Some rights reserved"), "legal code")
         self.found(lambda folder: (folder / "left.flac").write_bytes(b"fLaC"), "aren't committed")
 
@@ -325,6 +455,115 @@ class Packs(unittest.TestCase):
         (self.made / "notes.txt").write_text("")
         self.assertIn("doesn't belong to the pack", look())
         (self.made / "notes.txt").unlink()
+
+
+class KitPacks(SmallPack):
+    """A pack of drum kits."""
+    recipe, files = KITS, "Both.sfz and Far.sfz"
+    keys = "  C1   24  Roll       F#2  42  Closed Hat\n  D2   38  Snare      G2   43  Tom\n  F2   41  Tom        A#2  46  Open Hat\n"
+    pitches = {"Tom": 120, "Snare": 220, "Open Hat": 5000, "Closed Hat": 6000, "Roll": 200}
+
+    @classmethod
+    def record(cls):
+        for hit in cls.pack.recordings():
+            if hit.instrument == 0:  # The other kit is made from the same files
+                one = cls.pack.drums[hit.drum]
+                sound = drum(cls.pitches[one["name"]] * (1 + 0.01 * hit.take), 1.4, 5 if "roll" in one else 50, before=0.02)
+                sound *= gain(6 * (hit.strength + 1 - len(one.get("strengths", [""]))))
+                for file in make.places(cls.pack, cls.sources, hit):
+                    far = file.stem.endswith("_Far")
+                    cls.write_recording(file, -both(np.concatenate([np.zeros(samples(0.004)), sound])) if far else sound)
+
+    def played(self, name="Both.sfz"):
+        """A kit's regions, each with the drum that its recording is of and that recording."""
+        files = {self.pack.file(hit): self.pack.drums[hit.drum] for hit in self.pack.recordings()}
+        for region in check.regions((self.made / name).read_text(encoding="utf-8")):
+            file = region["default_path"] + region["sample"]
+            yield region, files[file], soundfile.read(self.made / file, always_2d=True)[0]
+
+    def test_a_drum_that_repeats_plays_another_hit_at_each_turn(self):
+        hit = instruments.Hit
+        self.assertEqual(self.pack.turns(0, 0), [[hit(0, 0, 0, 1), hit(0, 0, 1, 1)], [hit(0, 0, 0, 2), hit(0, 0, 1, 2)]])
+        self.assertEqual(self.pack.turns(1, 1), [[hit(1, 1, 0, 1), hit(1, 1, 2, 1)], [hit(1, 1, 1, 1), hit(1, 1, 3, 1)]])
+        self.assertEqual(self.pack.turns(0, 2), [[hit(0, 2, 0, 1)], [hit(0, 2, 0, 2)]])
+        self.assertEqual(self.pack.turns(0, 3), [[hit(0, 3, 0, 1)]])
+
+    def test_a_kit_has_the_drums_that_it_has_a_mix_for(self):
+        self.assertEqual((self.pack.of(0), self.pack.of(1)), ([0, 1, 2, 3, 4], [0, 1, 4]))
+
+    def test_a_hit_is_found_where_its_source_has_it_with_each_microphone(self):
+        hit = instruments.Hit(0, 0, 1, 2)
+        self.assertEqual(self.pack.file(hit), "Samples/Both/Tom 2 2.flac")
+        self.assertEqual(self.pack.taken(hit), ["near/tom_hard_2.wav", "distant/tom_hard_2_Far.wav"])
+        self.assertEqual(self.pack.address(hit, self.pack.taken(hit)[1]), f"https://example.com/someone/sounds/{COMMIT}/drums/distant/tom_hard_2_Far.wav")
+        self.assertEqual(self.pack.taken(instruments.Hit(1, 0, 1, 2)), ["distant/tom_hard_2_Far.wav"])
+        self.assertEqual([self.pack.file(instruments.Hit(0, *one)) for one in ((1, 2, 1), (2, 0, 2), (3, 0, 1))],
+                         ["Samples/Both/Snare 3.flac", "Samples/Both/Open Hat 2.flac", "Samples/Both/Closed Hat.flac"])
+
+    def test_a_recipe_that_says_something_wrong_is_refused(self):
+        kit = lambda **words: lambda recipe: recipe["kits"][0].update(words)
+        one = lambda number, **words: lambda recipe: recipe["drums"][number].update(words)
+        self.refused(kit(reverb=3), "reverb")
+        self.refused(kit(channels=3), "1 or 2 channels")
+        self.refused(kit(folder="Far"), "is the folder of two of them")
+        self.refused(kit(mixes={"drum": {"microphones": {"under": {"level": 0}}, "under": 40}}), "isn't one of the microphones")
+        self.refused(one(0, mix="bell"), "no kit has a mix called")
+        self.refused(one(0, take="{place}/tom_{strength}{named}.wav"), "{take} if there are")
+        self.refused(one(3, take="{place}/closed{strength}{named}.wav"), "{strength} in it if there are")
+        self.refused(one(1, turns=5), "each turn needs one")
+        self.refused(one(0, turns=2), "each turn needs one")
+        self.refused(one(0, keys={"C2": {}}), "isn't a MIDI key's number")
+        self.refused(one(0, keys={"38": {}}), "is the key of two of them")
+        self.refused(one(4, roll={"start": 1.0}), "roll")
+        self.refused(lambda recipe: recipe["drums"][0].pop("loudness"), "loudness")
+
+    def test_a_pack_that_was_made_passes_its_check(self):
+        self.assertEqual(check.problems(self.folder, self.made)[1], [])
+
+    def test_every_hit_is_as_loud_as_the_recipe_says_whichever_plays(self):
+        for name, channels in (("Both.sfz", 2), ("Far.sfz", 1)):
+            for region, one, sound in self.played(name):
+                self.assertEqual(sound.shape[1], channels)
+                if region["key"] != 43:  # Which is a decibel quieter
+                    heard = (both(sound[:, 0]) if channels == 1 else sound) * gain(region["volume"] - make.SONG)  # As a new song plays it
+                    self.assertAlmostEqual(loudest(heard), one["loudness"], delta=0.1)
+                    self.assertLess(float(decibels(peaks(sound).max())), -0.9)
+
+    def test_a_velocity_plays_the_hit_that_was_as_loud(self):
+        spans = {(region["key"], region["seq_position"], region["sample"]): (region["lovel"], region["hivel"]) for region, one, _ in self.played() if one["name"] in ("Tom", "Snare")}
+        between = lambda *under: int((hits.velocity(under[0], 95) + hits.velocity(under[1], 95)) / 2)
+        self.assertEqual({key: spans[key] for key in spans if key[0] == 41 and key[1] == 2}, {(41, 2, "Tom 1 2.flac"): (1, between(6, 0)), (41, 2, "Tom 2 2.flac"): (between(6, 0) + 1, 127)})
+        self.assertEqual({key: spans[key] for key in spans if key[0] == 38 and key[1] == 1}, {(38, 1, "Snare 1.flac"): (1, between(18, 6)), (38, 1, "Snare 3.flac"): (between(18, 6) + 1, 127)})
+
+    def test_a_kit_says_how_each_key_plays(self):
+        regions = {region["key"]: region for region, *_ in self.played()}
+        self.assertEqual((regions[41]["pitch_keycenter"], regions[41]["pan"]), (44, -30))
+        self.assertEqual((regions[43].get("pitch_keycenter", 43), regions[43]["tune"]), (43, 50))
+        self.assertEqual([(regions[key].get("group"), regions[key].get("off_by")) for key in (42, 46, 38)], [(1, 1), (None, 1), (None, None)])
+        self.assertEqual([regions[key]["loop_mode"] for key in (38, 24)], ["one_shot", "loop_continuous"])
+        self.assertEqual((regions[24]["loop_start"], regions[24]["loop_end"], regions[24]["ampeg_release"]), (samples(0.4), samples(0.9) - 1, 0.15))
+
+    def test_the_check_finds_what_is_wrong_with_an_sfz_file(self):
+        text = (self.folder / "Both.sfz").read_text(encoding="utf-8")
+        line = lambda what: next(line for line in text.split("\n") if line.startswith("<region>") and what in line)
+        self.found(self.replaced("Both.sfz", line("Tom 2 1") + "\n", ""), "nothing plays key 41 at velocity")
+        self.found(self.replaced("Both.sfz", line("Tom 2 1"), f"{line('Tom 2 1')}\n{line('Tom 2 1')}"), "more than one hit plays key 41")
+        self.found(self.replaced("Both.sfz", "sample=Tom 1 1.flac", "sample=Snare 1.flac"), "which recipe.json doesn't say")
+        self.found(self.replaced("Both.sfz", "sample=Tom 1 1.flac", "sample=Tom 1 2.flac"), "on another turn than its own")
+        self.found(self.replaced("Both.sfz", "pitch_keycenter=44", "pitch_keycenter=43"), "at another pitch")
+        self.found(self.replaced("Both.sfz", "off_by=1 ", ""), "cuts off others")
+        self.found(self.replaced("Both.sfz", "loop_mode=loop_continuous ", ""), "must go round")
+        self.found(self.replaced("Both.sfz", "loop_mode=one_shot", "loop_mode=no_loop"), "must ring to its end")
+        self.found(self.replaced("Far.sfz", "key=24", "key=25"), "key 25 plays")
+
+    def test_the_check_finds_a_list_of_keys_that_isnt_the_kits(self):
+        self.found(self.replaced("README.txt", "42  Closed Hat", "42  Open Hat"), 'lists key 42 as "Open Hat", which plays Closed Hat')
+        self.found(self.replaced("README.txt", "  D2   38  Snare ", "                 "), 'lists key 38 as "nothing", which plays Snare')
+
+    def test_the_same_recipe_makes_the_same_files(self):
+        before = {path: path.read_bytes() for path in self.made.rglob("*") if path.is_file()}
+        self.run_make()
+        self.assertEqual(before, {path: path.read_bytes() for path in self.made.rglob("*") if path.is_file()})
 
 
 if __name__ == "__main__":

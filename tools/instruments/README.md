@@ -1,6 +1,6 @@
 # The tools that make instrument packs
 
-They make a playable instrument from recordings of its notes, as `basses/` does: an SFZ file that Phazite's Sampler (or any other program that reads SFZ) plays, the recordings it needs, and proof of where each comes from. The recordings stay out of the repository: a pack's folder holds what makes it.
+They make a playable instrument from recordings of its notes, as in `basses/`, or of a drum kit's hits, as in `drum-kit/`: an SFZ file that Phazite's Sampler (or any other program that reads SFZ) plays, the recordings it needs, and proof of where each comes from. The recordings stay out of the repository: a pack's folder holds what makes it.
 
 | File | What it does |
 |---|---|
@@ -9,6 +9,7 @@ They make a playable instrument from recordings of its notes, as `basses/` does:
 | `test_tools.py` | Tests the tools, without any download. |
 | `instruments.py` | Reads recipes, and stops at a word it doesn't know. Its tables list all that a recipe may hold. |
 | `plucked.py` | What is done to a plucked string: its start, its tuning, the hum under it, and how it rings on after the recording ends. |
+| `hits.py` | What is done to a drum's hit: its microphones mixed in time, its start and its end, its highest peaks, and the loop of a roll. |
 
 (Phazite Grand Piano, in `piano/`, is made in a way of its own, as the [main README](../../README.md) says. The packs of sounds and loops are made by [tools/packs](../packs/README.md), whose Python packages these tools use too.)
 
@@ -23,7 +24,7 @@ They make a playable instrument from recordings of its notes, as `basses/` does:
 
 The same recipe always makes the same files. Once a recording has been used, `sources.json` holds its SHA-256, and `make.py` stops at a download that differs.
 
-To release a pack, zip its folder with `phazite_soundkit --zip`, tag and publish it as the main README says for the piano (as `basses-v1`), and never replace a released zip.
+To release a pack, zip its folder with `phazite_soundkit --zip`, tag and publish it as the main README says for the piano (as `basses-v1` or `drum-kit-v1`), and never replace a released zip.
 
 ## What a pack's instrument is like
 
@@ -33,6 +34,14 @@ To release a pack, zip its folder with `phazite_soundkit --zip`, tag and publish
 - **Ringing on:** a recording that its maker faded out gets its fade undone. From a moment on, each of its partials is held at the level it had there, a loop without a seam is made of that, and the sampler's envelope lets it fall as fast as the string did.
 - **One channel:** a string that was recorded with one microphone is one channel, half as large, and the sampler plays it in the middle.
 
+## What a drum kit is like
+
+- **Its microphones in time:** the overheads hear a drum a few thousandths of a second after the microphone beside it, and the skin that moves towards one may move away from another, so that mixed as they are they would thin each other out. The recipe says how much later each heard the hit, and which to turn over. The room stays as late as it was.
+- **Even, and as hard as it was played:** at one velocity a drum is as loud whichever of its hits plays. Of those, a velocity plays the one that was as much softer than the hardest as the velocity makes it, so that a soft hit sounds soft and no recording is turned up or down by much.
+- **Never the same hit twice in a row:** a drum that was hit several times at each strength plays another take at each turn. One that was hit once at each of many strengths deals them out to its turns.
+- **Tight:** a hit starts a thousandth of a second before the stick lands, and ends where it has fallen 60 dB, or into its recording's noise.
+- **Hats that close, and rolls that go on:** a drum in a `group` cuts off those that are `cut_by` it, and a roll goes round for as long as its key is held.
+
 ## Recipes
 
 Times are in seconds, levels in decibels, notes as Phazite names them (C4 is middle C).
@@ -41,7 +50,8 @@ Times are in seconds, levels in decibels, notes as Phazite names them (C4 is mid
 |---|---|
 | `about` | What the file is. |
 | `pack` | Its `name`, `version` and `date`. |
-| `instruments` | One table for each SFZ file. |
+| `instruments` | For instruments whose notes were recorded: one table for each SFZ file. |
+| `source`, `microphones`, `kits`, `drums` | For drum kits: where all the recordings come from; what the source calls each microphone; one table for each SFZ file, which is another mix of the microphones; and the drums they all play. |
 
 An instrument's words:
 
@@ -55,7 +65,7 @@ An instrument's words:
 | `takes` | How many times each note was recorded at each strength. |
 | `notes`, `every`, `left_out` | The lowest and the highest recorded note, how many semitones lie between two (1), and notes that aren't used. The keys around one that is left out play its neighbours. |
 | `keys` | The lowest and the highest key that plays. |
-| `loudness`, `peak` | How loud a note is at velocity 127, in LUFS, and how many decibels over that its peaks may go. Higher peaks are turned down. |
+| `loudness`, `peak` | How loud a note is at velocity 127 in a new song in Phazite, whose master starts at -3 dB, in LUFS; and how many decibels over that its peaks may go. Higher peaks are turned down. |
 | `velocity`, `release` | The SFZ file's `amp_veltrack`, and how long a note dies away when its key is let go. |
 | `start` | How long before the pluck a recording begins (0: where the source's does), and how long it is faded in. |
 | `rumble` | What lies under this many hertz is taken out. |
@@ -64,3 +74,37 @@ An instrument's words:
 | `faded` | From when to when the source's maker faded the recordings out, in a straight line. |
 | `ring` | How a note rings on: held at its level `from` this moment, with a loop that ends at `end` or a little before, lasts from `shortest` to `longest`, and fades into its start over `cross`. |
 | `processing` | What `sources.json` says was done to each recording. |
+
+A drum kit's `source` is as an instrument's. `microphones` gives each one a name for the recipe, and the source's two names for it, `[in the folder, at the end of a file's name]`. A kit's words:
+
+| Word | What it is |
+|---|---|
+| `file`, `about`, `folder` | The SFZ file, what it says of itself, and the folder in `Samples/` that holds its recordings. |
+| `channels` | 2, or 1 for a kit that one microphone heard. |
+| `velocity` | The SFZ file's `amp_veltrack`. |
+| `start` | How long before its hit a recording begins, and how long it is faded in. |
+| `mixes` | Each mix by its name. A kit plays the drums that it has a mix for. |
+| `processing` | What `sources.json` says was done to each recording. |
+
+A mix's words:
+
+| Word | What it is |
+|---|---|
+| `microphones` | For each microphone in it: its `level`; how many thousandths of a second `early` it comes in, as much later as it heard the hit (0; less than 0 for one that heard it first); the hertz `above` which it is heard alone (all of it); and whether it is `turned` over. |
+| `under` | What lies under this many hertz is taken out. |
+| `equalise` | Its bands, as an instrument's: each `[hertz, decibels, width]`, with `"low"` or `"high"` for a shelf. |
+
+A drum's words:
+
+| Word | What it is |
+|---|---|
+| `name`, `mix` | What its files are called, and the mix it is heard through. |
+| `take` | How the source names a file, with the microphone's `{place}` and `{named}`, and `{strength}` and `{take}` where there are more than one. |
+| `strengths`, `takes` | The source's names for its strengths, from the softest, and how many times it was hit at each. |
+| `turns` | For strengths that were hit once each: how many turns they are dealt out to. |
+| `loudness`, `peak` | As an instrument's. |
+| `longest` | How long a hit lasts at most. |
+| `hit` | How near a sound comes to its highest early peak when its hit begins (0.1, a tenth of it): nearer for what is shaken or closed with a foot, which makes some noise before that. |
+| `roll` | For a roll: from when to when it goes round (`start` and `end`), how long it takes to fade into its start (`cross`), and how long it dies away when its key is let go (`release`). |
+| `keys` | The MIDI keys that play it, by number, each with how many semitones it is tuned up (`tune`), where it stands from -100, left, to 100 (`pan`), and how much louder it is than the rest (`volume`), all 0 if they aren't there. |
+| `group`, `cut_by` | The group it is in, and the group that cuts it off. |
