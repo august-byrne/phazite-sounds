@@ -1,0 +1,205 @@
+// Muted Electric Guitar, an instrument of Phazite Guitars 1.
+//
+// The same electric guitar played short, for the ticking lines between the chords of funk, disco and pop: every note
+// but one, four times. From Black And Green Guitars, its short notes, by Drogomir Smolken (Karoryfer Samples),
+// recorded by Brian Wood:
+// https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/
+// Written by tools/instruments/make.py in https://github.com/august-byrne/phazite-sounds from recipe.json.
+// Public domain: CC0 1.0 (LICENSE.txt).
+
+<control>
+default_path=Samples/Muted/
+
+<global>
+amp_veltrack=75
+ampeg_release=0.08
+seq_length=4
+
+// Short, velocities 1 to 127
+<group>
+lovel=1
+hivel=127
+<region> lokey=36 hikey=40 pitch_keycenter=40 seq_position=1 tune=-16 volume=-6.69 sample=Short E2 1.flac
+<region> lokey=36 hikey=40 pitch_keycenter=40 seq_position=2 tune=-27 volume=-6.12 sample=Short E2 2.flac
+<region> lokey=36 hikey=40 pitch_keycenter=40 seq_position=3 tune=-22 volume=-6.67 sample=Short E2 3.flac
+<region> lokey=36 hikey=40 pitch_keycenter=40 seq_position=4 tune=-23 volume=-6.4 sample=Short E2 4.flac
+<region> key=41 seq_position=1 tune=-9 volume=-6.72 sample=Short F2 1.flac
+<region> key=41 seq_position=2 tune=-11 volume=-5.86 sample=Short F2 2.flac
+<region> key=41 seq_position=3 tune=-19 volume=-6.03 sample=Short F2 3.flac
+<region> key=41 seq_position=4 tune=-7 volume=-6.25 sample=Short F2 4.flac
+<region> key=42 seq_position=1 tune=-17 volume=-6.93 sample=Short F#2 1.flac
+<region> key=42 seq_position=2 tune=-13 volume=-7.54 sample=Short F#2 2.flac
+<region> key=42 seq_position=3 tune=-1 volume=-7.43 sample=Short F#2 3.flac
+<region> key=42 seq_position=4 tune=-5 volume=-7.18 sample=Short F#2 4.flac
+<region> key=43 seq_position=1 tune=-9 volume=-8.14 sample=Short G2 1.flac
+<region> key=43 seq_position=2 tune=-7 volume=-7.73 sample=Short G2 2.flac
+<region> key=43 seq_position=3 tune=-5 volume=-7.04 sample=Short G2 3.flac
+<region> key=43 seq_position=4 tune=14 volume=-6.34 sample=Short G2 4.flac
+<region> key=44 seq_position=1 tune=6 volume=-5.95 sample=Short G#2 1.flac
+<region> key=44 seq_position=2 tune=5 volume=-7.2 sample=Short G#2 2.flac
+<region> key=44 seq_position=3 tune=5 volume=-6.06 sample=Short G#2 3.flac
+<region> key=44 seq_position=4 tune=-1 volume=-7.18 sample=Short G#2 4.flac
+<region> key=45 seq_position=1 tune=-5 volume=-5.54 sample=Short A2 1.flac
+<region> key=45 seq_position=2 tune=-5 volume=-5.76 sample=Short A2 2.flac
+<region> key=45 seq_position=3 tune=-6 volume=-5.53 sample=Short A2 3.flac
+<region> key=45 seq_position=4 tune=-6 volume=-5.54 sample=Short A2 4.flac
+<region> key=46 seq_position=1 tune=0 volume=-5.49 sample=Short A#2 1.flac
+<region> key=46 seq_position=2 tune=7 volume=-5.51 sample=Short A#2 2.flac
+<region> key=46 seq_position=3 tune=8 volume=-5.49 sample=Short A#2 3.flac
+<region> key=46 seq_position=4 tune=15 volume=-5.52 sample=Short A#2 4.flac
+<region> key=47 seq_position=1 tune=12 volume=-5.88 sample=Short B2 1.flac
+<region> key=47 seq_position=2 tune=4 volume=-5.99 sample=Short B2 2.flac
+<region> key=47 seq_position=3 tune=8 volume=-5.52 sample=Short B2 3.flac
+<region> key=47 seq_position=4 tune=7 volume=-5.62 sample=Short B2 4.flac
+<region> key=48 seq_position=1 tune=7 volume=-6.1 sample=Short C3 1.flac
+<region> key=48 seq_position=2 tune=1 volume=-6.41 sample=Short C3 2.flac
+<region> key=48 seq_position=3 tune=3 volume=-6.29 sample=Short C3 3.flac
+<region> key=48 seq_position=4 tune=10 volume=-5.5 sample=Short C3 4.flac
+<region> key=49 seq_position=1 tune=7 volume=-6.26 sample=Short C#3 1.flac
+<region> key=49 seq_position=2 tune=-2 volume=-5.68 sample=Short C#3 2.flac
+<region> key=49 seq_position=3 tune=7 volume=-5.54 sample=Short C#3 3.flac
+<region> key=49 seq_position=4 tune=6 volume=-5.54 sample=Short C#3 4.flac
+<region> key=50 seq_position=1 tune=-12 volume=-5.49 sample=Short D3 1.flac
+<region> key=50 seq_position=2 tune=-19 volume=-5.49 sample=Short D3 2.flac
+<region> key=50 seq_position=3 tune=-14 volume=-5.49 sample=Short D3 3.flac
+<region> key=50 seq_position=4 tune=-13 volume=-5.49 sample=Short D3 4.flac
+<region> key=51 seq_position=1 tune=-8 volume=-5.5 sample=Short D#3 1.flac
+<region> key=51 seq_position=2 tune=-11 volume=-5.49 sample=Short D#3 2.flac
+<region> key=51 seq_position=3 tune=-11 volume=-5.52 sample=Short D#3 3.flac
+<region> key=51 seq_position=4 tune=-17 volume=-5.53 sample=Short D#3 4.flac
+<region> key=52 seq_position=1 tune=-13 volume=-5.49 sample=Short E3 1.flac
+<region> key=52 seq_position=2 tune=-13 volume=-5.5 sample=Short E3 2.flac
+<region> key=52 seq_position=3 tune=-11 volume=-5.54 sample=Short E3 3.flac
+<region> key=52 seq_position=4 tune=-15 volume=-5.91 sample=Short E3 4.flac
+<region> key=53 seq_position=1 tune=-13 volume=-5.53 sample=Short F3 1.flac
+<region> key=53 seq_position=2 tune=-2 volume=-5.49 sample=Short F3 2.flac
+<region> key=53 seq_position=3 tune=-6 volume=-5.71 sample=Short F3 3.flac
+<region> key=53 seq_position=4 tune=-3 volume=-5.49 sample=Short F3 4.flac
+<region> key=54 seq_position=1 tune=-9 volume=-6.24 sample=Short F#3 1.flac
+<region> key=54 seq_position=2 tune=-9 volume=-6.08 sample=Short F#3 2.flac
+<region> key=54 seq_position=3 tune=-2 volume=-5.53 sample=Short F#3 3.flac
+<region> key=54 seq_position=4 tune=-12 volume=-6.59 sample=Short F#3 4.flac
+<region> key=55 seq_position=1 tune=-12 volume=-5.49 sample=Short G3 1.flac
+<region> key=55 seq_position=2 tune=-11 volume=-5.49 sample=Short G3 2.flac
+<region> key=55 seq_position=3 tune=-11 volume=-5.49 sample=Short G3 3.flac
+<region> key=55 seq_position=4 tune=-13 volume=-5.49 sample=Short G3 4.flac
+<region> key=56 seq_position=1 tune=-5 volume=-5.49 sample=Short G#3 1.flac
+<region> key=56 seq_position=2 tune=-10 volume=-5.49 sample=Short G#3 2.flac
+<region> key=56 seq_position=3 tune=12 volume=-5.49 sample=Short G#3 3.flac
+<region> key=56 seq_position=4 tune=-7 volume=-5.49 sample=Short G#3 4.flac
+<region> key=57 seq_position=1 tune=-3 volume=-5.49 sample=Short A3 1.flac
+<region> key=57 seq_position=2 tune=-2 volume=-5.49 sample=Short A3 2.flac
+<region> key=57 seq_position=3 tune=-5 volume=-5.49 sample=Short A3 3.flac
+<region> key=57 seq_position=4 tune=-7 volume=-5.49 sample=Short A3 4.flac
+<region> key=58 seq_position=1 tune=-8 volume=-5.49 sample=Short A#3 1.flac
+<region> key=58 seq_position=2 tune=-8 volume=-5.49 sample=Short A#3 2.flac
+<region> key=58 seq_position=3 tune=-1 volume=-5.49 sample=Short A#3 3.flac
+<region> key=58 seq_position=4 tune=-6 volume=-5.49 sample=Short A#3 4.flac
+<region> lokey=59 hikey=60 pitch_keycenter=60 seq_position=1 tune=7 volume=-5.49 sample=Short C4 1.flac
+<region> lokey=59 hikey=60 pitch_keycenter=60 seq_position=2 tune=6 volume=-5.49 sample=Short C4 2.flac
+<region> lokey=59 hikey=60 pitch_keycenter=60 seq_position=3 tune=4 volume=-5.49 sample=Short C4 3.flac
+<region> lokey=59 hikey=60 pitch_keycenter=60 seq_position=4 tune=4 volume=-5.49 sample=Short C4 4.flac
+<region> key=61 seq_position=1 tune=4 volume=-5.49 sample=Short C#4 1.flac
+<region> key=61 seq_position=2 tune=-1 volume=-5.53 sample=Short C#4 2.flac
+<region> key=61 seq_position=3 tune=1 volume=-5.49 sample=Short C#4 3.flac
+<region> key=61 seq_position=4 tune=0 volume=-5.49 sample=Short C#4 4.flac
+<region> key=62 seq_position=1 tune=0 volume=-5.49 sample=Short D4 1.flac
+<region> key=62 seq_position=2 tune=2 volume=-5.49 sample=Short D4 2.flac
+<region> key=62 seq_position=3 tune=3 volume=-5.49 sample=Short D4 3.flac
+<region> key=62 seq_position=4 tune=11 volume=-5.49 sample=Short D4 4.flac
+<region> key=63 seq_position=1 tune=2 volume=-5.49 sample=Short D#4 1.flac
+<region> key=63 seq_position=2 tune=5 volume=-5.49 sample=Short D#4 2.flac
+<region> key=63 seq_position=3 tune=0 volume=-5.49 sample=Short D#4 3.flac
+<region> key=63 seq_position=4 tune=3 volume=-5.49 sample=Short D#4 4.flac
+<region> key=64 seq_position=1 tune=-3 volume=-5.49 sample=Short E4 1.flac
+<region> key=64 seq_position=2 tune=-3 volume=-5.49 sample=Short E4 2.flac
+<region> key=64 seq_position=3 tune=-3 volume=-5.49 sample=Short E4 3.flac
+<region> key=64 seq_position=4 tune=-2 volume=-5.49 sample=Short E4 4.flac
+<region> key=65 seq_position=1 tune=-4 volume=-5.49 sample=Short F4 1.flac
+<region> key=65 seq_position=2 tune=1 volume=-6.2 sample=Short F4 2.flac
+<region> key=65 seq_position=3 tune=3 volume=-5.49 sample=Short F4 3.flac
+<region> key=65 seq_position=4 tune=7 volume=-5.5 sample=Short F4 4.flac
+<region> key=66 seq_position=1 tune=1 volume=-5.51 sample=Short F#4 1.flac
+<region> key=66 seq_position=2 tune=4 volume=-5.49 sample=Short F#4 2.flac
+<region> key=66 seq_position=3 tune=8 volume=-5.49 sample=Short F#4 3.flac
+<region> key=66 seq_position=4 tune=2 volume=-5.52 sample=Short F#4 4.flac
+<region> key=67 seq_position=1 tune=10 volume=-5.49 sample=Short G4 1.flac
+<region> key=67 seq_position=2 tune=16 volume=-5.49 sample=Short G4 2.flac
+<region> key=67 seq_position=3 tune=7 volume=-5.49 sample=Short G4 3.flac
+<region> key=67 seq_position=4 tune=9 volume=-5.49 sample=Short G4 4.flac
+<region> key=68 seq_position=1 tune=4 volume=-5.49 sample=Short G#4 1.flac
+<region> key=68 seq_position=2 tune=2 volume=-5.49 sample=Short G#4 2.flac
+<region> key=68 seq_position=3 tune=4 volume=-5.49 sample=Short G#4 3.flac
+<region> key=68 seq_position=4 tune=3 volume=-5.49 sample=Short G#4 4.flac
+<region> key=69 seq_position=1 tune=5 volume=-5.49 sample=Short A4 1.flac
+<region> key=69 seq_position=2 tune=5 volume=-5.52 sample=Short A4 2.flac
+<region> key=69 seq_position=3 tune=6 volume=-5.49 sample=Short A4 3.flac
+<region> key=69 seq_position=4 tune=6 volume=-5.49 sample=Short A4 4.flac
+<region> key=70 seq_position=1 tune=10 volume=-5.49 sample=Short A#4 1.flac
+<region> key=70 seq_position=2 tune=0 volume=-5.49 sample=Short A#4 2.flac
+<region> key=70 seq_position=3 tune=6 volume=-5.64 sample=Short A#4 3.flac
+<region> key=70 seq_position=4 tune=9 volume=-5.49 sample=Short A#4 4.flac
+<region> key=71 seq_position=1 tune=3 volume=-5.49 sample=Short B4 1.flac
+<region> key=71 seq_position=2 tune=5 volume=-5.49 sample=Short B4 2.flac
+<region> key=71 seq_position=3 tune=1 volume=-5.49 sample=Short B4 3.flac
+<region> key=71 seq_position=4 tune=8 volume=-5.49 sample=Short B4 4.flac
+<region> key=72 seq_position=1 tune=4 volume=-5.49 sample=Short C5 1.flac
+<region> key=72 seq_position=2 tune=6 volume=-5.49 sample=Short C5 2.flac
+<region> key=72 seq_position=3 tune=2 volume=-5.49 sample=Short C5 3.flac
+<region> key=72 seq_position=4 tune=3 volume=-5.49 sample=Short C5 4.flac
+<region> key=73 seq_position=1 tune=9 volume=-5.49 sample=Short C#5 1.flac
+<region> key=73 seq_position=2 tune=4 volume=-5.49 sample=Short C#5 2.flac
+<region> key=73 seq_position=3 tune=4 volume=-5.49 sample=Short C#5 3.flac
+<region> key=73 seq_position=4 tune=5 volume=-5.49 sample=Short C#5 4.flac
+<region> key=74 seq_position=1 tune=16 volume=-5.49 sample=Short D5 1.flac
+<region> key=74 seq_position=2 tune=9 volume=-5.49 sample=Short D5 2.flac
+<region> key=74 seq_position=3 tune=12 volume=-5.49 sample=Short D5 3.flac
+<region> key=74 seq_position=4 tune=8 volume=-5.49 sample=Short D5 4.flac
+<region> key=75 seq_position=1 tune=9 volume=-5.49 sample=Short D#5 1.flac
+<region> key=75 seq_position=2 tune=9 volume=-5.49 sample=Short D#5 2.flac
+<region> key=75 seq_position=3 tune=2 volume=-5.49 sample=Short D#5 3.flac
+<region> key=75 seq_position=4 tune=5 volume=-5.49 sample=Short D#5 4.flac
+<region> key=76 seq_position=1 tune=12 volume=-5.49 sample=Short E5 1.flac
+<region> key=76 seq_position=2 tune=4 volume=-5.49 sample=Short E5 2.flac
+<region> key=76 seq_position=3 tune=4 volume=-5.49 sample=Short E5 3.flac
+<region> key=76 seq_position=4 tune=5 volume=-5.49 sample=Short E5 4.flac
+<region> key=77 seq_position=1 tune=6 volume=-5.49 sample=Short F5 1.flac
+<region> key=77 seq_position=2 tune=7 volume=-5.49 sample=Short F5 2.flac
+<region> key=77 seq_position=3 tune=6 volume=-5.49 sample=Short F5 3.flac
+<region> key=77 seq_position=4 tune=7 volume=-5.49 sample=Short F5 4.flac
+<region> key=78 seq_position=1 tune=9 volume=-5.49 sample=Short F#5 1.flac
+<region> key=78 seq_position=2 tune=10 volume=-6.63 sample=Short F#5 2.flac
+<region> key=78 seq_position=3 tune=8 volume=-5.49 sample=Short F#5 3.flac
+<region> key=78 seq_position=4 tune=11 volume=-5.49 sample=Short F#5 4.flac
+<region> key=79 seq_position=1 tune=17 volume=-7.05 sample=Short G5 1.flac
+<region> key=79 seq_position=2 tune=18 volume=-5.49 sample=Short G5 2.flac
+<region> key=79 seq_position=3 tune=9 volume=-5.49 sample=Short G5 3.flac
+<region> key=79 seq_position=4 tune=14 volume=-5.53 sample=Short G5 4.flac
+<region> key=80 seq_position=1 tune=11 volume=-5.5 sample=Short G#5 1.flac
+<region> key=80 seq_position=2 tune=9 volume=-5.49 sample=Short G#5 2.flac
+<region> key=80 seq_position=3 tune=6 volume=-5.49 sample=Short G#5 3.flac
+<region> key=80 seq_position=4 tune=10 volume=-5.49 sample=Short G#5 4.flac
+<region> key=81 seq_position=1 tune=5 volume=-5.49 sample=Short A5 1.flac
+<region> key=81 seq_position=2 tune=8 volume=-5.88 sample=Short A5 2.flac
+<region> key=81 seq_position=3 tune=4 volume=-5.53 sample=Short A5 3.flac
+<region> key=81 seq_position=4 tune=8 volume=-5.49 sample=Short A5 4.flac
+<region> key=82 seq_position=1 tune=9 volume=-5.49 sample=Short A#5 1.flac
+<region> key=82 seq_position=2 tune=11 volume=-5.49 sample=Short A#5 2.flac
+<region> key=82 seq_position=3 tune=7 volume=-5.49 sample=Short A#5 3.flac
+<region> key=82 seq_position=4 tune=9 volume=-5.49 sample=Short A#5 4.flac
+<region> key=83 seq_position=1 tune=9 volume=-5.49 sample=Short B5 1.flac
+<region> key=83 seq_position=2 tune=10 volume=-5.49 sample=Short B5 2.flac
+<region> key=83 seq_position=3 tune=7 volume=-5.49 sample=Short B5 3.flac
+<region> key=83 seq_position=4 tune=9 volume=-5.49 sample=Short B5 4.flac
+<region> key=84 seq_position=1 tune=9 volume=-5.49 sample=Short C6 1.flac
+<region> key=84 seq_position=2 tune=9 volume=-5.52 sample=Short C6 2.flac
+<region> key=84 seq_position=3 tune=10 volume=-5.49 sample=Short C6 3.flac
+<region> key=84 seq_position=4 tune=9 volume=-5.49 sample=Short C6 4.flac
+<region> key=85 seq_position=1 tune=9 volume=-5.49 sample=Short C#6 1.flac
+<region> key=85 seq_position=2 tune=9 volume=-5.49 sample=Short C#6 2.flac
+<region> key=85 seq_position=3 tune=11 volume=-5.49 sample=Short C#6 3.flac
+<region> key=85 seq_position=4 tune=10 volume=-5.49 sample=Short C#6 4.flac
+<region> lokey=86 hikey=89 pitch_keycenter=86 seq_position=1 tune=7 volume=-5.79 sample=Short D6 1.flac
+<region> lokey=86 hikey=89 pitch_keycenter=86 seq_position=2 tune=8 volume=-5.53 sample=Short D6 2.flac
+<region> lokey=86 hikey=89 pitch_keycenter=86 seq_position=3 tune=9 volume=-5.96 sample=Short D6 3.flac
+<region> lokey=86 hikey=89 pitch_keycenter=86 seq_position=4 tune=7 volume=-6.2 sample=Short D6 4.flac

@@ -6,8 +6,8 @@ Python alone and without any recording:
 
  - recipe.json can be read, and says nothing that make.py doesn't know;
  - each SFZ file is written in the words that Phazite's Sampler reads, within their ranges, and gives every key at every
-   velocity one recording for each turn, near its own pitch, or on a drum's key its drum, which cuts off what the recipe
-   says; and every recording of the recipe plays somewhere;
+   velocity one recording for each turn, near its own pitch, or two where the recipe has two play at once; or on a drum's
+   key its drum, which cuts off what the recipe says; and every recording of the recipe plays somewhere;
  - sources.json is the one that this recipe makes: every recording, each as CC0 1.0 with a title, an author, an https
    link, the evidence of its licence and the downloaded file's SHA-256;
  - README.txt names each source and lists a drum kit's keys, the CC0 legal code goes with the pack, and no recording is
@@ -27,7 +27,7 @@ from pathlib import Path
 import instruments
 
 REPOSITORY = Path(__file__).resolve().parents[2]
-PACKS = ("basses", "drum-kit")  # Phazite Grand Piano, in piano/, is made in a way of its own
+PACKS = ("basses", "drum-kit", "guitars")  # Phazite Grand Piano, in piano/, is made in a way of its own
 SOUNDS = (".flac", ".wav", ".ogg", ".mp3", ".aif", ".aiff", ".m4a", ".opus")
 LARGEST = 5 * 1024 * 1024  # As tools/check-pack.ps1 has it
 RATE, BITS = 44100, 16
@@ -40,6 +40,9 @@ RANGES = {
     "loop_start": (0, 1 << 31), "loop_end": (1, 1 << 31), "pan": (-100, 100), "group": (1, 100), "off_by": (1, 100),
 }
 WORDS = {"default_path", "sample", "loop_mode"}
+# Where a source's recordings are: a folder of a repository at one of its commits, or a zip in one of its releases
+AT_A_COMMIT = r"https://[\w.]+/([\w.-]+/[\w.-]+)/(?:blob/)?([0-9a-f]{40})/\S+/"
+IN_A_RELEASE = r"https://[\w.]+/([\w.-]+/[\w.-]+)/releases/(?:tag|download)/([\w.-]+)(?:/[\w.-]+\.zip)?"
 FURTHEST = 7  # How many semitones from its own pitch a recording may play, before it sounds like another instrument
 
 
@@ -85,7 +88,7 @@ def look_at_sfz(pack, number, text):
 
 def look_at_notes(pack, number, one, found, recordings):
     """What is wrong in the SFZ file of an instrument whose notes were recorded."""
-    plays, times = collections.Counter(), collections.Counter()
+    plays, times, sides = collections.defaultdict(list), collections.Counter(), one.get("sides", False)
     for region in found:
         file = region.get("default_path", "") + region.get("sample", "")
         if file not in recordings:
@@ -96,21 +99,29 @@ def look_at_notes(pack, number, one, found, recordings):
         low, high = region.get("key", region.get("lokey", 0)), region.get("key", region.get("hikey", 127))
         if region.get("pitch_keycenter", region.get("key")) != note:
             yield f"{one['file']}: {file} plays at another pitch than it has"
+        if region.get("pan", 0) not in ((-100, 100) if sides else (0,)):
+            yield f"{one['file']}: {file} plays on another side than recipe.json says"
         if max(abs(low - note), abs(high - note)) > FURTHEST:
             yield f"{one['file']}: {file} plays more than {FURTHEST} semitones from its own pitch"
         if region.get("loop_mode") == "loop_continuous" and not 0 < region.get("loop_start", 0) < region.get("loop_end", 0):
             yield f"{one['file']}: {file} rings on without a loop"
         for key in range(int(low), int(high) + 1):
             for velocity in range(int(region["lovel"]), int(region["hivel"]) + 1):
-                plays[(key, velocity, int(region["seq_position"]))] += 1
+                plays[(key, velocity, int(region["seq_position"]))].append((region.get("pan", 0), file))
     first, last = map(instruments.key, one["keys"])
-    wanted = {(key, velocity, turn) for key in range(first, last + 1) for velocity in range(1, 128) for turn in range(1, one["takes"] + 1)}
+    turns = one["takes"] * (3 if one.get("neighbours") else 1)
+    wanted = {(key, velocity, turn) for key in range(first, last + 1) for velocity in range(1, 128) for turn in range(1, turns + 1)}
     if silent := wanted - set(plays):
         key, velocity, turn = min(silent)
         yield f"{one['file']}: nothing plays {instruments.name(key)} at velocity {velocity} on turn {turn}, nor {len(silent) - 1} others"
-    if twice := [place for place, count in plays.items() if count > 1 or place not in wanted]:
+    if twice := [place for place, voices in plays.items() if len(voices) > (2 if sides else 1) or place not in wanted]:
         key, velocity, turn = min(twice)
         yield f"{one['file']}: more than one recording, or one it shouldn't have, plays {instruments.name(key)} at velocity {velocity} on turn {turn}"
+    if sides and (alone := [place for place, voices in plays.items() if any(len(set(what)) != 2 for what in zip(*voices))]):
+        key, velocity, turn = min(alone)
+        yield f"{one['file']}: {instruments.name(key)} at velocity {velocity} on turn {turn} needs two recordings, one on each side"
+    if any(region.get("seq_length") != turns for region in found):
+        yield f"{one['file']}: each key takes {turns} turns"
     if unheard := [file for file in recordings if not times[file]]:
         yield f"{one['file']}: never plays {unheard[0]}, nor {len(unheard) - 1} others"
 
@@ -186,11 +197,13 @@ def look_at_texts(pack):
         if "CC0" not in source["licenceEvidence"]:
             yield f"{one['file']}: \"licenceEvidence\" must say what shows that its recordings are CC0"
         for word in ("url", "download"):
-            found = re.fullmatch(r"https://[\w.]+/([\w.-]+/[\w.-]+)/(?:blob/)?([0-9a-f]{40})/\S+/", source[word])
+            found = re.fullmatch(IN_A_RELEASE if "zip" in source else AT_A_COMMIT, source[word])
             if not found:
-                yield f"{one['file']}: \"{word}\" must be a folder at an https address, in a repository at one of its commits"
+                yield f"{one['file']}: \"{word}\" must be {'a release, or its zip,' if 'zip' in source else 'a folder'} at an https address, in a repository{'' if 'zip' in source else ' at one of its commits'}"
             elif any(text.count(part) < 1 for text in (readme, licence) for part in found.groups()):
-                yield f"{one['file']}: README.txt and LICENSE.txt must name {found[1]} and its commit {found[2]}"
+                yield f"{one['file']}: README.txt and LICENSE.txt must name {found[1]} and its {'release' if 'zip' in source else 'commit'} {found[2]}"
+        if not re.fullmatch(r"[0-9a-f]{64}", source.get("zip", "0" * 64)):
+            yield f"{one['file']}: \"zip\" must be the SHA-256 of the zip that has its recordings"
     if isinstance(pack, instruments.Kits):
         told = dict(re.findall(r"(?:^| )(\d+)  (\S+(?: \S+)*)", readme, re.MULTILINE))
         plays = {key: drum["name"] for drum in pack.drums for key in drum["keys"]}

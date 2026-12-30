@@ -1,0 +1,435 @@
+// Twelve-String Guitar, an instrument of Phazite Guitars 1.
+//
+// The same guitar as if it had twelve strings, in pairs: beside each low string its octave, and beside each high one
+// the same note again, a moment later and a little out of tune. From Meta Steel Guitar, by Meta (Meta Open Sound):
+// https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-steel-guitar-v1.0.1
+// Written by tools/instruments/make.py in https://github.com/august-byrne/phazite-sounds from recipe.json.
+// Public domain: CC0 1.0 (LICENSE.txt).
+
+<control>
+default_path=Samples/Twelve/
+
+<global>
+amp_veltrack=75
+ampeg_release=0.15
+seq_length=3
+
+// P, velocities 1 to 69
+<group>
+lovel=1
+hivel=69
+<region> lokey=36 hikey=40 pitch_keycenter=40 seq_position=1 tune=0 volume=-7.41 sample=P E2 1.flac
+<region> lokey=36 hikey=40 pitch_keycenter=41 seq_position=2 tune=0 volume=-7.97 sample=P F2 1.flac
+<region> lokey=36 hikey=40 pitch_keycenter=42 seq_position=3 tune=0 volume=-6.87 sample=P F#2 1.flac
+<region> key=41 seq_position=1 tune=0 volume=-7.97 sample=P F2 1.flac
+<region> lokey=41 hikey=41 pitch_keycenter=40 seq_position=2 tune=0 volume=-7.41 sample=P E2 1.flac
+<region> lokey=41 hikey=41 pitch_keycenter=42 seq_position=3 tune=0 volume=-6.87 sample=P F#2 1.flac
+<region> key=42 seq_position=1 tune=0 volume=-6.87 sample=P F#2 1.flac
+<region> lokey=42 hikey=42 pitch_keycenter=41 seq_position=2 tune=0 volume=-7.97 sample=P F2 1.flac
+<region> lokey=42 hikey=42 pitch_keycenter=43 seq_position=3 tune=0 volume=-6.55 sample=P G2 1.flac
+<region> key=43 seq_position=1 tune=0 volume=-6.55 sample=P G2 1.flac
+<region> lokey=43 hikey=43 pitch_keycenter=42 seq_position=2 tune=0 volume=-6.87 sample=P F#2 1.flac
+<region> lokey=43 hikey=43 pitch_keycenter=44 seq_position=3 tune=0 volume=-8.99 sample=P G#2 1.flac
+<region> key=44 seq_position=1 tune=0 volume=-8.99 sample=P G#2 1.flac
+<region> lokey=44 hikey=44 pitch_keycenter=43 seq_position=2 tune=0 volume=-6.55 sample=P G2 1.flac
+<region> lokey=44 hikey=44 pitch_keycenter=42 seq_position=3 tune=0 volume=-6.87 sample=P F#2 1.flac
+<region> key=45 seq_position=1 tune=0 volume=-7.93 sample=P A2 1.flac
+<region> lokey=45 hikey=45 pitch_keycenter=46 seq_position=2 tune=0 volume=-6.21 sample=P A#2 1.flac
+<region> lokey=45 hikey=45 pitch_keycenter=47 seq_position=3 tune=0 volume=-5.79 sample=P B2 1.flac
+<region> key=46 seq_position=1 tune=0 volume=-6.21 sample=P A#2 1.flac
+<region> lokey=46 hikey=46 pitch_keycenter=45 seq_position=2 tune=0 volume=-7.93 sample=P A2 1.flac
+<region> lokey=46 hikey=46 pitch_keycenter=47 seq_position=3 tune=0 volume=-5.79 sample=P B2 1.flac
+<region> key=47 seq_position=1 tune=0 volume=-5.79 sample=P B2 1.flac
+<region> lokey=47 hikey=47 pitch_keycenter=46 seq_position=2 tune=0 volume=-6.21 sample=P A#2 1.flac
+<region> lokey=47 hikey=47 pitch_keycenter=48 seq_position=3 tune=0 volume=-6.97 sample=P C3 1.flac
+<region> key=48 seq_position=1 tune=0 volume=-6.97 sample=P C3 1.flac
+<region> lokey=48 hikey=48 pitch_keycenter=47 seq_position=2 tune=0 volume=-5.79 sample=P B2 1.flac
+<region> lokey=48 hikey=48 pitch_keycenter=49 seq_position=3 tune=0 volume=-7.81 sample=P C#3 1.flac
+<region> key=49 seq_position=1 tune=0 volume=-7.81 sample=P C#3 1.flac
+<region> lokey=49 hikey=49 pitch_keycenter=48 seq_position=2 tune=0 volume=-6.97 sample=P C3 1.flac
+<region> lokey=49 hikey=49 pitch_keycenter=47 seq_position=3 tune=0 volume=-5.79 sample=P B2 1.flac
+<region> key=50 seq_position=1 tune=0 volume=-7.69 sample=P D3 1.flac
+<region> lokey=50 hikey=50 pitch_keycenter=51 seq_position=2 tune=0 volume=-6.22 sample=P D#3 1.flac
+<region> lokey=50 hikey=50 pitch_keycenter=52 seq_position=3 tune=0 volume=-8 sample=P E3 1.flac
+<region> key=51 seq_position=1 tune=0 volume=-6.22 sample=P D#3 1.flac
+<region> lokey=51 hikey=51 pitch_keycenter=50 seq_position=2 tune=0 volume=-7.69 sample=P D3 1.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=3 tune=0 volume=-8 sample=P E3 1.flac
+<region> key=52 seq_position=1 tune=0 volume=-8 sample=P E3 1.flac
+<region> lokey=52 hikey=52 pitch_keycenter=51 seq_position=2 tune=0 volume=-6.22 sample=P D#3 1.flac
+<region> lokey=52 hikey=52 pitch_keycenter=53 seq_position=3 tune=0 volume=-6.22 sample=P F3 1.flac
+<region> key=53 seq_position=1 tune=0 volume=-6.22 sample=P F3 1.flac
+<region> lokey=53 hikey=53 pitch_keycenter=52 seq_position=2 tune=0 volume=-8 sample=P E3 1.flac
+<region> lokey=53 hikey=53 pitch_keycenter=54 seq_position=3 tune=0 volume=-7.26 sample=P F#3 1.flac
+<region> key=54 seq_position=1 tune=0 volume=-7.26 sample=P F#3 1.flac
+<region> lokey=54 hikey=54 pitch_keycenter=53 seq_position=2 tune=0 volume=-6.22 sample=P F3 1.flac
+<region> lokey=54 hikey=54 pitch_keycenter=52 seq_position=3 tune=0 volume=-8 sample=P E3 1.flac
+<region> key=55 seq_position=1 tune=0 volume=-5.51 sample=P G3 1.flac
+<region> lokey=55 hikey=55 pitch_keycenter=56 seq_position=2 tune=0 volume=-8.83 sample=P G#3 1.flac
+<region> lokey=55 hikey=55 pitch_keycenter=57 seq_position=3 tune=0 volume=-6.89 sample=P A3 1.flac
+<region> key=56 seq_position=1 tune=0 volume=-8.83 sample=P G#3 1.flac
+<region> lokey=56 hikey=56 pitch_keycenter=55 seq_position=2 tune=0 volume=-5.51 sample=P G3 1.flac
+<region> lokey=56 hikey=56 pitch_keycenter=57 seq_position=3 tune=0 volume=-6.89 sample=P A3 1.flac
+<region> key=57 seq_position=1 tune=0 volume=-6.89 sample=P A3 1.flac
+<region> lokey=57 hikey=57 pitch_keycenter=56 seq_position=2 tune=0 volume=-8.83 sample=P G#3 1.flac
+<region> lokey=57 hikey=57 pitch_keycenter=58 seq_position=3 tune=0 volume=-6.75 sample=P A#3 1.flac
+<region> key=58 seq_position=1 tune=0 volume=-6.75 sample=P A#3 1.flac
+<region> lokey=58 hikey=58 pitch_keycenter=57 seq_position=2 tune=0 volume=-6.89 sample=P A3 1.flac
+<region> lokey=58 hikey=58 pitch_keycenter=56 seq_position=3 tune=0 volume=-8.83 sample=P G#3 1.flac
+<region> key=59 seq_position=1 tune=0 volume=-6.04 sample=P B3 1.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=2 tune=0 volume=-3.63 sample=P C4 1.flac
+<region> lokey=59 hikey=59 pitch_keycenter=61 seq_position=3 tune=0 volume=-5.63 sample=P C#4 1.flac
+<region> key=60 seq_position=1 tune=0 volume=-3.63 sample=P C4 1.flac
+<region> lokey=60 hikey=60 pitch_keycenter=59 seq_position=2 tune=0 volume=-6.04 sample=P B3 1.flac
+<region> lokey=60 hikey=60 pitch_keycenter=61 seq_position=3 tune=0 volume=-5.63 sample=P C#4 1.flac
+<region> key=61 seq_position=1 tune=0 volume=-5.63 sample=P C#4 1.flac
+<region> lokey=61 hikey=61 pitch_keycenter=60 seq_position=2 tune=0 volume=-3.63 sample=P C4 1.flac
+<region> lokey=61 hikey=61 pitch_keycenter=62 seq_position=3 tune=0 volume=-3.86 sample=P D4 1.flac
+<region> key=62 seq_position=1 tune=0 volume=-3.86 sample=P D4 1.flac
+<region> lokey=62 hikey=62 pitch_keycenter=61 seq_position=2 tune=0 volume=-5.63 sample=P C#4 1.flac
+<region> lokey=62 hikey=62 pitch_keycenter=63 seq_position=3 tune=0 volume=-8.48 sample=P D#4 1.flac
+<region> key=63 seq_position=1 tune=0 volume=-8.48 sample=P D#4 1.flac
+<region> lokey=63 hikey=63 pitch_keycenter=62 seq_position=2 tune=0 volume=-3.86 sample=P D4 1.flac
+<region> lokey=63 hikey=63 pitch_keycenter=61 seq_position=3 tune=0 volume=-5.63 sample=P C#4 1.flac
+<region> key=64 seq_position=1 tune=0 volume=-7.76 sample=P E4 1.flac
+<region> lokey=64 hikey=64 pitch_keycenter=65 seq_position=2 tune=0 volume=-6.53 sample=P F4 1.flac
+<region> lokey=64 hikey=64 pitch_keycenter=66 seq_position=3 tune=0 volume=-3.09 sample=P F#4 1.flac
+<region> key=65 seq_position=1 tune=0 volume=-6.53 sample=P F4 1.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=2 tune=0 volume=-7.76 sample=P E4 1.flac
+<region> lokey=65 hikey=65 pitch_keycenter=66 seq_position=3 tune=0 volume=-3.09 sample=P F#4 1.flac
+<region> key=66 seq_position=1 tune=0 volume=-3.09 sample=P F#4 1.flac
+<region> lokey=66 hikey=66 pitch_keycenter=65 seq_position=2 tune=0 volume=-6.53 sample=P F4 1.flac
+<region> lokey=66 hikey=66 pitch_keycenter=67 seq_position=3 tune=0 volume=-6.35 sample=P G4 1.flac
+<region> key=67 seq_position=1 tune=0 volume=-6.35 sample=P G4 1.flac
+<region> lokey=67 hikey=67 pitch_keycenter=66 seq_position=2 tune=0 volume=-3.09 sample=P F#4 1.flac
+<region> lokey=67 hikey=67 pitch_keycenter=68 seq_position=3 tune=0 volume=-8.23 sample=P G#4 1.flac
+<region> key=68 seq_position=1 tune=0 volume=-8.23 sample=P G#4 1.flac
+<region> lokey=68 hikey=68 pitch_keycenter=67 seq_position=2 tune=0 volume=-6.35 sample=P G4 1.flac
+<region> lokey=68 hikey=68 pitch_keycenter=69 seq_position=3 tune=0 volume=-4.26 sample=P A4 1.flac
+<region> key=69 seq_position=1 tune=0 volume=-4.26 sample=P A4 1.flac
+<region> lokey=69 hikey=69 pitch_keycenter=68 seq_position=2 tune=0 volume=-8.23 sample=P G#4 1.flac
+<region> lokey=69 hikey=69 pitch_keycenter=70 seq_position=3 tune=0 volume=-4.99 sample=P A#4 1.flac
+<region> key=70 seq_position=1 tune=0 volume=-4.99 sample=P A#4 1.flac
+<region> lokey=70 hikey=70 pitch_keycenter=69 seq_position=2 tune=0 volume=-4.26 sample=P A4 1.flac
+<region> lokey=70 hikey=70 pitch_keycenter=71 seq_position=3 tune=0 volume=-7.66 sample=P B4 1.flac
+<region> key=71 seq_position=1 tune=0 volume=-7.66 sample=P B4 1.flac
+<region> lokey=71 hikey=71 pitch_keycenter=70 seq_position=2 tune=0 volume=-4.99 sample=P A#4 1.flac
+<region> lokey=71 hikey=71 pitch_keycenter=72 seq_position=3 tune=0 volume=-5.99 sample=P C5 1.flac
+<region> key=72 seq_position=1 tune=0 volume=-5.99 sample=P C5 1.flac
+<region> lokey=72 hikey=72 pitch_keycenter=71 seq_position=2 tune=0 volume=-7.66 sample=P B4 1.flac
+<region> lokey=72 hikey=72 pitch_keycenter=73 seq_position=3 tune=0 volume=-2.04 sample=P C#5 1.flac
+<region> key=73 seq_position=1 tune=0 volume=-2.04 sample=P C#5 1.flac
+<region> lokey=73 hikey=73 pitch_keycenter=72 seq_position=2 tune=0 volume=-5.99 sample=P C5 1.flac
+<region> lokey=73 hikey=73 pitch_keycenter=74 seq_position=3 tune=0 volume=-3.29 sample=P D5 1.flac
+<region> key=74 seq_position=1 tune=0 volume=-3.29 sample=P D5 1.flac
+<region> lokey=74 hikey=74 pitch_keycenter=73 seq_position=2 tune=0 volume=-2.04 sample=P C#5 1.flac
+<region> lokey=74 hikey=74 pitch_keycenter=75 seq_position=3 tune=0 volume=-1.99 sample=P D#5 1.flac
+<region> key=75 seq_position=1 tune=0 volume=-1.99 sample=P D#5 1.flac
+<region> lokey=75 hikey=75 pitch_keycenter=74 seq_position=2 tune=0 volume=-3.29 sample=P D5 1.flac
+<region> lokey=75 hikey=75 pitch_keycenter=76 seq_position=3 tune=0 volume=-1.99 sample=P E5 1.flac
+<region> key=76 seq_position=1 tune=0 volume=-1.99 sample=P E5 1.flac
+<region> lokey=76 hikey=76 pitch_keycenter=75 seq_position=2 tune=0 volume=-1.99 sample=P D#5 1.flac
+<region> lokey=76 hikey=76 pitch_keycenter=77 seq_position=3 tune=0 volume=-1.99 sample=P F5 1.flac
+<region> key=77 seq_position=1 tune=0 volume=-1.99 sample=P F5 1.flac
+<region> lokey=77 hikey=77 pitch_keycenter=76 seq_position=2 tune=0 volume=-1.99 sample=P E5 1.flac
+<region> lokey=77 hikey=77 pitch_keycenter=78 seq_position=3 tune=0 volume=-1.99 sample=P F#5 1.flac
+<region> key=78 seq_position=1 tune=0 volume=-1.99 sample=P F#5 1.flac
+<region> lokey=78 hikey=78 pitch_keycenter=77 seq_position=2 tune=0 volume=-1.99 sample=P F5 1.flac
+<region> lokey=78 hikey=78 pitch_keycenter=79 seq_position=3 tune=0 volume=-1.99 sample=P G5 1.flac
+<region> key=79 seq_position=1 tune=0 volume=-1.99 sample=P G5 1.flac
+<region> lokey=79 hikey=79 pitch_keycenter=78 seq_position=2 tune=0 volume=-1.99 sample=P F#5 1.flac
+<region> lokey=79 hikey=79 pitch_keycenter=80 seq_position=3 tune=0 volume=-1.99 sample=P G#5 1.flac
+<region> key=80 seq_position=1 tune=0 volume=-1.99 sample=P G#5 1.flac
+<region> lokey=80 hikey=80 pitch_keycenter=79 seq_position=2 tune=0 volume=-1.99 sample=P G5 1.flac
+<region> lokey=80 hikey=80 pitch_keycenter=81 seq_position=3 tune=0 volume=-1.99 sample=P A5 1.flac
+<region> key=81 seq_position=1 tune=0 volume=-1.99 sample=P A5 1.flac
+<region> lokey=81 hikey=81 pitch_keycenter=80 seq_position=2 tune=0 volume=-1.99 sample=P G#5 1.flac
+<region> lokey=81 hikey=81 pitch_keycenter=82 seq_position=3 tune=0 volume=-1.99 sample=P A#5 1.flac
+<region> key=82 seq_position=1 tune=0 volume=-1.99 sample=P A#5 1.flac
+<region> lokey=82 hikey=82 pitch_keycenter=81 seq_position=2 tune=0 volume=-1.99 sample=P A5 1.flac
+<region> lokey=82 hikey=82 pitch_keycenter=83 seq_position=3 tune=0 volume=-2.59 sample=P B5 1.flac
+<region> key=83 seq_position=1 tune=0 volume=-2.59 sample=P B5 1.flac
+<region> lokey=83 hikey=83 pitch_keycenter=82 seq_position=2 tune=0 volume=-1.99 sample=P A#5 1.flac
+<region> lokey=83 hikey=83 pitch_keycenter=84 seq_position=3 tune=0 volume=-1.99 sample=P C6 1.flac
+<region> lokey=84 hikey=88 pitch_keycenter=84 seq_position=1 tune=0 volume=-1.99 sample=P C6 1.flac
+<region> lokey=84 hikey=88 pitch_keycenter=83 seq_position=2 tune=0 volume=-2.59 sample=P B5 1.flac
+<region> lokey=84 hikey=88 pitch_keycenter=82 seq_position=3 tune=0 volume=-1.99 sample=P A#5 1.flac
+
+// MF, velocities 70 to 105
+<group>
+lovel=70
+hivel=105
+<region> lokey=36 hikey=40 pitch_keycenter=40 seq_position=1 tune=0 volume=-7.12 sample=MF E2 1.flac
+<region> lokey=36 hikey=40 pitch_keycenter=41 seq_position=2 tune=0 volume=-8.11 sample=MF F2 1.flac
+<region> lokey=36 hikey=40 pitch_keycenter=42 seq_position=3 tune=0 volume=-8.01 sample=MF F#2 1.flac
+<region> key=41 seq_position=1 tune=0 volume=-8.11 sample=MF F2 1.flac
+<region> lokey=41 hikey=41 pitch_keycenter=40 seq_position=2 tune=0 volume=-7.12 sample=MF E2 1.flac
+<region> lokey=41 hikey=41 pitch_keycenter=42 seq_position=3 tune=0 volume=-8.01 sample=MF F#2 1.flac
+<region> key=42 seq_position=1 tune=0 volume=-8.01 sample=MF F#2 1.flac
+<region> lokey=42 hikey=42 pitch_keycenter=41 seq_position=2 tune=0 volume=-8.11 sample=MF F2 1.flac
+<region> lokey=42 hikey=42 pitch_keycenter=43 seq_position=3 tune=0 volume=-6.92 sample=MF G2 1.flac
+<region> key=43 seq_position=1 tune=0 volume=-6.92 sample=MF G2 1.flac
+<region> lokey=43 hikey=43 pitch_keycenter=42 seq_position=2 tune=0 volume=-8.01 sample=MF F#2 1.flac
+<region> lokey=43 hikey=43 pitch_keycenter=44 seq_position=3 tune=0 volume=-7.45 sample=MF G#2 1.flac
+<region> key=44 seq_position=1 tune=0 volume=-7.45 sample=MF G#2 1.flac
+<region> lokey=44 hikey=44 pitch_keycenter=43 seq_position=2 tune=0 volume=-6.92 sample=MF G2 1.flac
+<region> lokey=44 hikey=44 pitch_keycenter=42 seq_position=3 tune=0 volume=-8.01 sample=MF F#2 1.flac
+<region> key=45 seq_position=1 tune=0 volume=-6.27 sample=MF A2 1.flac
+<region> lokey=45 hikey=45 pitch_keycenter=46 seq_position=2 tune=0 volume=-7.35 sample=MF A#2 1.flac
+<region> lokey=45 hikey=45 pitch_keycenter=47 seq_position=3 tune=0 volume=-6.66 sample=MF B2 1.flac
+<region> key=46 seq_position=1 tune=0 volume=-7.35 sample=MF A#2 1.flac
+<region> lokey=46 hikey=46 pitch_keycenter=45 seq_position=2 tune=0 volume=-6.27 sample=MF A2 1.flac
+<region> lokey=46 hikey=46 pitch_keycenter=47 seq_position=3 tune=0 volume=-6.66 sample=MF B2 1.flac
+<region> key=47 seq_position=1 tune=0 volume=-6.66 sample=MF B2 1.flac
+<region> lokey=47 hikey=47 pitch_keycenter=46 seq_position=2 tune=0 volume=-7.35 sample=MF A#2 1.flac
+<region> lokey=47 hikey=47 pitch_keycenter=48 seq_position=3 tune=0 volume=-7.21 sample=MF C3 1.flac
+<region> key=48 seq_position=1 tune=0 volume=-7.21 sample=MF C3 1.flac
+<region> lokey=48 hikey=48 pitch_keycenter=47 seq_position=2 tune=0 volume=-6.66 sample=MF B2 1.flac
+<region> lokey=48 hikey=48 pitch_keycenter=49 seq_position=3 tune=0 volume=-7.35 sample=MF C#3 1.flac
+<region> key=49 seq_position=1 tune=0 volume=-7.35 sample=MF C#3 1.flac
+<region> lokey=49 hikey=49 pitch_keycenter=48 seq_position=2 tune=0 volume=-7.21 sample=MF C3 1.flac
+<region> lokey=49 hikey=49 pitch_keycenter=47 seq_position=3 tune=0 volume=-6.66 sample=MF B2 1.flac
+<region> key=50 seq_position=1 tune=0 volume=-8.15 sample=MF D3 1.flac
+<region> lokey=50 hikey=50 pitch_keycenter=51 seq_position=2 tune=0 volume=-9.35 sample=MF D#3 1.flac
+<region> lokey=50 hikey=50 pitch_keycenter=52 seq_position=3 tune=0 volume=-6.61 sample=MF E3 1.flac
+<region> key=51 seq_position=1 tune=0 volume=-9.35 sample=MF D#3 1.flac
+<region> lokey=51 hikey=51 pitch_keycenter=50 seq_position=2 tune=0 volume=-8.15 sample=MF D3 1.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=3 tune=0 volume=-6.61 sample=MF E3 1.flac
+<region> key=52 seq_position=1 tune=0 volume=-6.61 sample=MF E3 1.flac
+<region> lokey=52 hikey=52 pitch_keycenter=51 seq_position=2 tune=0 volume=-9.35 sample=MF D#3 1.flac
+<region> lokey=52 hikey=52 pitch_keycenter=53 seq_position=3 tune=0 volume=-6.83 sample=MF F3 1.flac
+<region> key=53 seq_position=1 tune=0 volume=-6.83 sample=MF F3 1.flac
+<region> lokey=53 hikey=53 pitch_keycenter=52 seq_position=2 tune=0 volume=-6.61 sample=MF E3 1.flac
+<region> lokey=53 hikey=53 pitch_keycenter=54 seq_position=3 tune=0 volume=-5.62 sample=MF F#3 1.flac
+<region> key=54 seq_position=1 tune=0 volume=-5.62 sample=MF F#3 1.flac
+<region> lokey=54 hikey=54 pitch_keycenter=53 seq_position=2 tune=0 volume=-6.83 sample=MF F3 1.flac
+<region> lokey=54 hikey=54 pitch_keycenter=52 seq_position=3 tune=0 volume=-6.61 sample=MF E3 1.flac
+<region> key=55 seq_position=1 tune=0 volume=-5.73 sample=MF G3 1.flac
+<region> lokey=55 hikey=55 pitch_keycenter=56 seq_position=2 tune=0 volume=-6.69 sample=MF G#3 1.flac
+<region> lokey=55 hikey=55 pitch_keycenter=57 seq_position=3 tune=0 volume=-7.83 sample=MF A3 1.flac
+<region> key=56 seq_position=1 tune=0 volume=-6.69 sample=MF G#3 1.flac
+<region> lokey=56 hikey=56 pitch_keycenter=55 seq_position=2 tune=0 volume=-5.73 sample=MF G3 1.flac
+<region> lokey=56 hikey=56 pitch_keycenter=57 seq_position=3 tune=0 volume=-7.83 sample=MF A3 1.flac
+<region> key=57 seq_position=1 tune=0 volume=-7.83 sample=MF A3 1.flac
+<region> lokey=57 hikey=57 pitch_keycenter=56 seq_position=2 tune=0 volume=-6.69 sample=MF G#3 1.flac
+<region> lokey=57 hikey=57 pitch_keycenter=58 seq_position=3 tune=0 volume=-5.8 sample=MF A#3 1.flac
+<region> key=58 seq_position=1 tune=0 volume=-5.8 sample=MF A#3 1.flac
+<region> lokey=58 hikey=58 pitch_keycenter=57 seq_position=2 tune=0 volume=-7.83 sample=MF A3 1.flac
+<region> lokey=58 hikey=58 pitch_keycenter=56 seq_position=3 tune=0 volume=-6.69 sample=MF G#3 1.flac
+<region> key=59 seq_position=1 tune=0 volume=-4.99 sample=MF B3 1.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=2 tune=0 volume=-8.23 sample=MF C4 1.flac
+<region> lokey=59 hikey=59 pitch_keycenter=61 seq_position=3 tune=0 volume=-6.59 sample=MF C#4 1.flac
+<region> key=60 seq_position=1 tune=0 volume=-8.23 sample=MF C4 1.flac
+<region> lokey=60 hikey=60 pitch_keycenter=59 seq_position=2 tune=0 volume=-4.99 sample=MF B3 1.flac
+<region> lokey=60 hikey=60 pitch_keycenter=61 seq_position=3 tune=0 volume=-6.59 sample=MF C#4 1.flac
+<region> key=61 seq_position=1 tune=0 volume=-6.59 sample=MF C#4 1.flac
+<region> lokey=61 hikey=61 pitch_keycenter=60 seq_position=2 tune=0 volume=-8.23 sample=MF C4 1.flac
+<region> lokey=61 hikey=61 pitch_keycenter=62 seq_position=3 tune=0 volume=-8.45 sample=MF D4 1.flac
+<region> key=62 seq_position=1 tune=0 volume=-8.45 sample=MF D4 1.flac
+<region> lokey=62 hikey=62 pitch_keycenter=61 seq_position=2 tune=0 volume=-6.59 sample=MF C#4 1.flac
+<region> lokey=62 hikey=62 pitch_keycenter=63 seq_position=3 tune=0 volume=-4.11 sample=MF D#4 1.flac
+<region> key=63 seq_position=1 tune=0 volume=-4.11 sample=MF D#4 1.flac
+<region> lokey=63 hikey=63 pitch_keycenter=62 seq_position=2 tune=0 volume=-8.45 sample=MF D4 1.flac
+<region> lokey=63 hikey=63 pitch_keycenter=61 seq_position=3 tune=0 volume=-6.59 sample=MF C#4 1.flac
+<region> key=64 seq_position=1 tune=0 volume=-4.36 sample=MF E4 1.flac
+<region> lokey=64 hikey=64 pitch_keycenter=65 seq_position=2 tune=0 volume=-6.71 sample=MF F4 1.flac
+<region> lokey=64 hikey=64 pitch_keycenter=66 seq_position=3 tune=0 volume=-8.78 sample=MF F#4 1.flac
+<region> key=65 seq_position=1 tune=0 volume=-6.71 sample=MF F4 1.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=2 tune=0 volume=-4.36 sample=MF E4 1.flac
+<region> lokey=65 hikey=65 pitch_keycenter=66 seq_position=3 tune=0 volume=-8.78 sample=MF F#4 1.flac
+<region> key=66 seq_position=1 tune=0 volume=-8.78 sample=MF F#4 1.flac
+<region> lokey=66 hikey=66 pitch_keycenter=65 seq_position=2 tune=0 volume=-6.71 sample=MF F4 1.flac
+<region> lokey=66 hikey=66 pitch_keycenter=67 seq_position=3 tune=0 volume=-8.87 sample=MF G4 1.flac
+<region> key=67 seq_position=1 tune=0 volume=-8.87 sample=MF G4 1.flac
+<region> lokey=67 hikey=67 pitch_keycenter=66 seq_position=2 tune=0 volume=-8.78 sample=MF F#4 1.flac
+<region> lokey=67 hikey=67 pitch_keycenter=68 seq_position=3 tune=0 volume=-7.47 sample=MF G#4 1.flac
+<region> key=68 seq_position=1 tune=0 volume=-7.47 sample=MF G#4 1.flac
+<region> lokey=68 hikey=68 pitch_keycenter=67 seq_position=2 tune=0 volume=-8.87 sample=MF G4 1.flac
+<region> lokey=68 hikey=68 pitch_keycenter=69 seq_position=3 tune=0 volume=-7.87 sample=MF A4 1.flac
+<region> key=69 seq_position=1 tune=0 volume=-7.87 sample=MF A4 1.flac
+<region> lokey=69 hikey=69 pitch_keycenter=68 seq_position=2 tune=0 volume=-7.47 sample=MF G#4 1.flac
+<region> lokey=69 hikey=69 pitch_keycenter=70 seq_position=3 tune=0 volume=-7.04 sample=MF A#4 1.flac
+<region> key=70 seq_position=1 tune=0 volume=-7.04 sample=MF A#4 1.flac
+<region> lokey=70 hikey=70 pitch_keycenter=69 seq_position=2 tune=0 volume=-7.87 sample=MF A4 1.flac
+<region> lokey=70 hikey=70 pitch_keycenter=71 seq_position=3 tune=0 volume=-7.56 sample=MF B4 1.flac
+<region> key=71 seq_position=1 tune=0 volume=-7.56 sample=MF B4 1.flac
+<region> lokey=71 hikey=71 pitch_keycenter=70 seq_position=2 tune=0 volume=-7.04 sample=MF A#4 1.flac
+<region> lokey=71 hikey=71 pitch_keycenter=72 seq_position=3 tune=0 volume=-5.36 sample=MF C5 1.flac
+<region> key=72 seq_position=1 tune=0 volume=-5.36 sample=MF C5 1.flac
+<region> lokey=72 hikey=72 pitch_keycenter=71 seq_position=2 tune=0 volume=-7.56 sample=MF B4 1.flac
+<region> lokey=72 hikey=72 pitch_keycenter=73 seq_position=3 tune=0 volume=-7.19 sample=MF C#5 1.flac
+<region> key=73 seq_position=1 tune=0 volume=-7.19 sample=MF C#5 1.flac
+<region> lokey=73 hikey=73 pitch_keycenter=72 seq_position=2 tune=0 volume=-5.36 sample=MF C5 1.flac
+<region> lokey=73 hikey=73 pitch_keycenter=74 seq_position=3 tune=0 volume=-4.86 sample=MF D5 1.flac
+<region> key=74 seq_position=1 tune=0 volume=-4.86 sample=MF D5 1.flac
+<region> lokey=74 hikey=74 pitch_keycenter=73 seq_position=2 tune=0 volume=-7.19 sample=MF C#5 1.flac
+<region> lokey=74 hikey=74 pitch_keycenter=75 seq_position=3 tune=0 volume=-4.31 sample=MF D#5 1.flac
+<region> key=75 seq_position=1 tune=0 volume=-4.31 sample=MF D#5 1.flac
+<region> lokey=75 hikey=75 pitch_keycenter=74 seq_position=2 tune=0 volume=-4.86 sample=MF D5 1.flac
+<region> lokey=75 hikey=75 pitch_keycenter=76 seq_position=3 tune=0 volume=-4.54 sample=MF E5 1.flac
+<region> key=76 seq_position=1 tune=0 volume=-4.54 sample=MF E5 1.flac
+<region> lokey=76 hikey=76 pitch_keycenter=75 seq_position=2 tune=0 volume=-4.31 sample=MF D#5 1.flac
+<region> lokey=76 hikey=76 pitch_keycenter=77 seq_position=3 tune=0 volume=-7.81 sample=MF F5 1.flac
+<region> key=77 seq_position=1 tune=0 volume=-7.81 sample=MF F5 1.flac
+<region> lokey=77 hikey=77 pitch_keycenter=76 seq_position=2 tune=0 volume=-4.54 sample=MF E5 1.flac
+<region> lokey=77 hikey=77 pitch_keycenter=78 seq_position=3 tune=0 volume=-6.05 sample=MF F#5 1.flac
+<region> key=78 seq_position=1 tune=0 volume=-6.05 sample=MF F#5 1.flac
+<region> lokey=78 hikey=78 pitch_keycenter=77 seq_position=2 tune=0 volume=-7.81 sample=MF F5 1.flac
+<region> lokey=78 hikey=78 pitch_keycenter=79 seq_position=3 tune=0 volume=-7.37 sample=MF G5 1.flac
+<region> key=79 seq_position=1 tune=0 volume=-7.37 sample=MF G5 1.flac
+<region> lokey=79 hikey=79 pitch_keycenter=78 seq_position=2 tune=0 volume=-6.05 sample=MF F#5 1.flac
+<region> lokey=79 hikey=79 pitch_keycenter=80 seq_position=3 tune=0 volume=-8.68 sample=MF G#5 1.flac
+<region> key=80 seq_position=1 tune=0 volume=-8.68 sample=MF G#5 1.flac
+<region> lokey=80 hikey=80 pitch_keycenter=79 seq_position=2 tune=0 volume=-7.37 sample=MF G5 1.flac
+<region> lokey=80 hikey=80 pitch_keycenter=81 seq_position=3 tune=0 volume=-7.2 sample=MF A5 1.flac
+<region> key=81 seq_position=1 tune=0 volume=-7.2 sample=MF A5 1.flac
+<region> lokey=81 hikey=81 pitch_keycenter=80 seq_position=2 tune=0 volume=-8.68 sample=MF G#5 1.flac
+<region> lokey=81 hikey=81 pitch_keycenter=82 seq_position=3 tune=0 volume=-10.61 sample=MF A#5 1.flac
+<region> key=82 seq_position=1 tune=0 volume=-10.61 sample=MF A#5 1.flac
+<region> lokey=82 hikey=82 pitch_keycenter=81 seq_position=2 tune=0 volume=-7.2 sample=MF A5 1.flac
+<region> lokey=82 hikey=82 pitch_keycenter=83 seq_position=3 tune=0 volume=-5.41 sample=MF B5 1.flac
+<region> key=83 seq_position=1 tune=0 volume=-5.41 sample=MF B5 1.flac
+<region> lokey=83 hikey=83 pitch_keycenter=82 seq_position=2 tune=0 volume=-10.61 sample=MF A#5 1.flac
+<region> lokey=83 hikey=83 pitch_keycenter=84 seq_position=3 tune=0 volume=-4.35 sample=MF C6 1.flac
+<region> lokey=84 hikey=88 pitch_keycenter=84 seq_position=1 tune=0 volume=-4.35 sample=MF C6 1.flac
+<region> lokey=84 hikey=88 pitch_keycenter=83 seq_position=2 tune=0 volume=-5.41 sample=MF B5 1.flac
+<region> lokey=84 hikey=88 pitch_keycenter=82 seq_position=3 tune=0 volume=-10.61 sample=MF A#5 1.flac
+
+// F, velocities 106 to 127
+<group>
+lovel=106
+hivel=127
+<region> lokey=36 hikey=40 pitch_keycenter=40 seq_position=1 tune=0 volume=-4.41 sample=F E2 1.flac
+<region> lokey=36 hikey=40 pitch_keycenter=41 seq_position=2 tune=0 volume=-6.72 sample=F F2 1.flac
+<region> lokey=36 hikey=40 pitch_keycenter=42 seq_position=3 tune=0 volume=-7.34 sample=F F#2 1.flac
+<region> key=41 seq_position=1 tune=0 volume=-6.72 sample=F F2 1.flac
+<region> lokey=41 hikey=41 pitch_keycenter=40 seq_position=2 tune=0 volume=-4.41 sample=F E2 1.flac
+<region> lokey=41 hikey=41 pitch_keycenter=42 seq_position=3 tune=0 volume=-7.34 sample=F F#2 1.flac
+<region> key=42 seq_position=1 tune=0 volume=-7.34 sample=F F#2 1.flac
+<region> lokey=42 hikey=42 pitch_keycenter=41 seq_position=2 tune=0 volume=-6.72 sample=F F2 1.flac
+<region> lokey=42 hikey=42 pitch_keycenter=43 seq_position=3 tune=0 volume=-6.74 sample=F G2 1.flac
+<region> key=43 seq_position=1 tune=0 volume=-6.74 sample=F G2 1.flac
+<region> lokey=43 hikey=43 pitch_keycenter=42 seq_position=2 tune=0 volume=-7.34 sample=F F#2 1.flac
+<region> lokey=43 hikey=43 pitch_keycenter=44 seq_position=3 tune=0 volume=-7.1 sample=F G#2 1.flac
+<region> key=44 seq_position=1 tune=0 volume=-7.1 sample=F G#2 1.flac
+<region> lokey=44 hikey=44 pitch_keycenter=43 seq_position=2 tune=0 volume=-6.74 sample=F G2 1.flac
+<region> lokey=44 hikey=44 pitch_keycenter=42 seq_position=3 tune=0 volume=-7.34 sample=F F#2 1.flac
+<region> key=45 seq_position=1 tune=0 volume=-6.08 sample=F A2 1.flac
+<region> lokey=45 hikey=45 pitch_keycenter=46 seq_position=2 tune=0 volume=-7.13 sample=F A#2 1.flac
+<region> lokey=45 hikey=45 pitch_keycenter=47 seq_position=3 tune=0 volume=-7.67 sample=F B2 1.flac
+<region> key=46 seq_position=1 tune=0 volume=-7.13 sample=F A#2 1.flac
+<region> lokey=46 hikey=46 pitch_keycenter=45 seq_position=2 tune=0 volume=-6.08 sample=F A2 1.flac
+<region> lokey=46 hikey=46 pitch_keycenter=47 seq_position=3 tune=0 volume=-7.67 sample=F B2 1.flac
+<region> key=47 seq_position=1 tune=0 volume=-7.67 sample=F B2 1.flac
+<region> lokey=47 hikey=47 pitch_keycenter=46 seq_position=2 tune=0 volume=-7.13 sample=F A#2 1.flac
+<region> lokey=47 hikey=47 pitch_keycenter=48 seq_position=3 tune=0 volume=-5.93 sample=F C3 1.flac
+<region> key=48 seq_position=1 tune=0 volume=-5.93 sample=F C3 1.flac
+<region> lokey=48 hikey=48 pitch_keycenter=47 seq_position=2 tune=0 volume=-7.67 sample=F B2 1.flac
+<region> lokey=48 hikey=48 pitch_keycenter=49 seq_position=3 tune=0 volume=-7.66 sample=F C#3 1.flac
+<region> key=49 seq_position=1 tune=0 volume=-7.66 sample=F C#3 1.flac
+<region> lokey=49 hikey=49 pitch_keycenter=48 seq_position=2 tune=0 volume=-5.93 sample=F C3 1.flac
+<region> lokey=49 hikey=49 pitch_keycenter=47 seq_position=3 tune=0 volume=-7.67 sample=F B2 1.flac
+<region> key=50 seq_position=1 tune=0 volume=-7.28 sample=F D3 1.flac
+<region> lokey=50 hikey=50 pitch_keycenter=51 seq_position=2 tune=0 volume=-4.18 sample=F D#3 1.flac
+<region> lokey=50 hikey=50 pitch_keycenter=52 seq_position=3 tune=0 volume=-6.14 sample=F E3 1.flac
+<region> key=51 seq_position=1 tune=0 volume=-4.18 sample=F D#3 1.flac
+<region> lokey=51 hikey=51 pitch_keycenter=50 seq_position=2 tune=0 volume=-7.28 sample=F D3 1.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=3 tune=0 volume=-6.14 sample=F E3 1.flac
+<region> key=52 seq_position=1 tune=0 volume=-6.14 sample=F E3 1.flac
+<region> lokey=52 hikey=52 pitch_keycenter=51 seq_position=2 tune=0 volume=-4.18 sample=F D#3 1.flac
+<region> lokey=52 hikey=52 pitch_keycenter=53 seq_position=3 tune=0 volume=-7.33 sample=F F3 1.flac
+<region> key=53 seq_position=1 tune=0 volume=-7.33 sample=F F3 1.flac
+<region> lokey=53 hikey=53 pitch_keycenter=52 seq_position=2 tune=0 volume=-6.14 sample=F E3 1.flac
+<region> lokey=53 hikey=53 pitch_keycenter=54 seq_position=3 tune=0 volume=-5.93 sample=F F#3 1.flac
+<region> key=54 seq_position=1 tune=0 volume=-5.93 sample=F F#3 1.flac
+<region> lokey=54 hikey=54 pitch_keycenter=53 seq_position=2 tune=0 volume=-7.33 sample=F F3 1.flac
+<region> lokey=54 hikey=54 pitch_keycenter=52 seq_position=3 tune=0 volume=-6.14 sample=F E3 1.flac
+<region> key=55 seq_position=1 tune=0 volume=-4.68 sample=F G3 1.flac
+<region> lokey=55 hikey=55 pitch_keycenter=56 seq_position=2 tune=0 volume=-5.71 sample=F G#3 1.flac
+<region> lokey=55 hikey=55 pitch_keycenter=57 seq_position=3 tune=0 volume=-4.19 sample=F A3 1.flac
+<region> key=56 seq_position=1 tune=0 volume=-5.71 sample=F G#3 1.flac
+<region> lokey=56 hikey=56 pitch_keycenter=55 seq_position=2 tune=0 volume=-4.68 sample=F G3 1.flac
+<region> lokey=56 hikey=56 pitch_keycenter=57 seq_position=3 tune=0 volume=-4.19 sample=F A3 1.flac
+<region> key=57 seq_position=1 tune=0 volume=-4.19 sample=F A3 1.flac
+<region> lokey=57 hikey=57 pitch_keycenter=56 seq_position=2 tune=0 volume=-5.71 sample=F G#3 1.flac
+<region> lokey=57 hikey=57 pitch_keycenter=58 seq_position=3 tune=0 volume=-6.43 sample=F A#3 1.flac
+<region> key=58 seq_position=1 tune=0 volume=-6.43 sample=F A#3 1.flac
+<region> lokey=58 hikey=58 pitch_keycenter=57 seq_position=2 tune=0 volume=-4.19 sample=F A3 1.flac
+<region> lokey=58 hikey=58 pitch_keycenter=56 seq_position=3 tune=0 volume=-5.71 sample=F G#3 1.flac
+<region> key=59 seq_position=1 tune=0 volume=-5.02 sample=F B3 1.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=2 tune=0 volume=-3.52 sample=F C4 1.flac
+<region> lokey=59 hikey=59 pitch_keycenter=61 seq_position=3 tune=0 volume=-4.26 sample=F C#4 1.flac
+<region> key=60 seq_position=1 tune=0 volume=-3.52 sample=F C4 1.flac
+<region> lokey=60 hikey=60 pitch_keycenter=59 seq_position=2 tune=0 volume=-5.02 sample=F B3 1.flac
+<region> lokey=60 hikey=60 pitch_keycenter=61 seq_position=3 tune=0 volume=-4.26 sample=F C#4 1.flac
+<region> key=61 seq_position=1 tune=0 volume=-4.26 sample=F C#4 1.flac
+<region> lokey=61 hikey=61 pitch_keycenter=60 seq_position=2 tune=0 volume=-3.52 sample=F C4 1.flac
+<region> lokey=61 hikey=61 pitch_keycenter=62 seq_position=3 tune=0 volume=-4.91 sample=F D4 1.flac
+<region> key=62 seq_position=1 tune=0 volume=-4.91 sample=F D4 1.flac
+<region> lokey=62 hikey=62 pitch_keycenter=61 seq_position=2 tune=0 volume=-4.26 sample=F C#4 1.flac
+<region> lokey=62 hikey=62 pitch_keycenter=63 seq_position=3 tune=0 volume=-5.71 sample=F D#4 1.flac
+<region> key=63 seq_position=1 tune=0 volume=-5.71 sample=F D#4 1.flac
+<region> lokey=63 hikey=63 pitch_keycenter=62 seq_position=2 tune=0 volume=-4.91 sample=F D4 1.flac
+<region> lokey=63 hikey=63 pitch_keycenter=61 seq_position=3 tune=0 volume=-4.26 sample=F C#4 1.flac
+<region> key=64 seq_position=1 tune=0 volume=-6.29 sample=F E4 1.flac
+<region> lokey=64 hikey=64 pitch_keycenter=65 seq_position=2 tune=0 volume=-4.51 sample=F F4 1.flac
+<region> lokey=64 hikey=64 pitch_keycenter=66 seq_position=3 tune=0 volume=-3.9 sample=F F#4 1.flac
+<region> key=65 seq_position=1 tune=0 volume=-4.51 sample=F F4 1.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=2 tune=0 volume=-6.29 sample=F E4 1.flac
+<region> lokey=65 hikey=65 pitch_keycenter=66 seq_position=3 tune=0 volume=-3.9 sample=F F#4 1.flac
+<region> key=66 seq_position=1 tune=0 volume=-3.9 sample=F F#4 1.flac
+<region> lokey=66 hikey=66 pitch_keycenter=65 seq_position=2 tune=0 volume=-4.51 sample=F F4 1.flac
+<region> lokey=66 hikey=66 pitch_keycenter=67 seq_position=3 tune=0 volume=-6.72 sample=F G4 1.flac
+<region> key=67 seq_position=1 tune=0 volume=-6.72 sample=F G4 1.flac
+<region> lokey=67 hikey=67 pitch_keycenter=66 seq_position=2 tune=0 volume=-3.9 sample=F F#4 1.flac
+<region> lokey=67 hikey=67 pitch_keycenter=68 seq_position=3 tune=0 volume=-5.67 sample=F G#4 1.flac
+<region> key=68 seq_position=1 tune=0 volume=-5.67 sample=F G#4 1.flac
+<region> lokey=68 hikey=68 pitch_keycenter=67 seq_position=2 tune=0 volume=-6.72 sample=F G4 1.flac
+<region> lokey=68 hikey=68 pitch_keycenter=69 seq_position=3 tune=0 volume=-2.85 sample=F A4 1.flac
+<region> key=69 seq_position=1 tune=0 volume=-2.85 sample=F A4 1.flac
+<region> lokey=69 hikey=69 pitch_keycenter=68 seq_position=2 tune=0 volume=-5.67 sample=F G#4 1.flac
+<region> lokey=69 hikey=69 pitch_keycenter=70 seq_position=3 tune=0 volume=-5.56 sample=F A#4 1.flac
+<region> key=70 seq_position=1 tune=0 volume=-5.56 sample=F A#4 1.flac
+<region> lokey=70 hikey=70 pitch_keycenter=69 seq_position=2 tune=0 volume=-2.85 sample=F A4 1.flac
+<region> lokey=70 hikey=70 pitch_keycenter=71 seq_position=3 tune=0 volume=-5.67 sample=F B4 1.flac
+<region> key=71 seq_position=1 tune=0 volume=-5.67 sample=F B4 1.flac
+<region> lokey=71 hikey=71 pitch_keycenter=70 seq_position=2 tune=0 volume=-5.56 sample=F A#4 1.flac
+<region> lokey=71 hikey=71 pitch_keycenter=72 seq_position=3 tune=0 volume=-7.27 sample=F C5 1.flac
+<region> key=72 seq_position=1 tune=0 volume=-7.27 sample=F C5 1.flac
+<region> lokey=72 hikey=72 pitch_keycenter=71 seq_position=2 tune=0 volume=-5.67 sample=F B4 1.flac
+<region> lokey=72 hikey=72 pitch_keycenter=73 seq_position=3 tune=0 volume=-4.09 sample=F C#5 1.flac
+<region> key=73 seq_position=1 tune=0 volume=-4.09 sample=F C#5 1.flac
+<region> lokey=73 hikey=73 pitch_keycenter=72 seq_position=2 tune=0 volume=-7.27 sample=F C5 1.flac
+<region> lokey=73 hikey=73 pitch_keycenter=74 seq_position=3 tune=0 volume=-3.89 sample=F D5 1.flac
+<region> key=74 seq_position=1 tune=0 volume=-3.89 sample=F D5 1.flac
+<region> lokey=74 hikey=74 pitch_keycenter=73 seq_position=2 tune=0 volume=-4.09 sample=F C#5 1.flac
+<region> lokey=74 hikey=74 pitch_keycenter=75 seq_position=3 tune=0 volume=-3.15 sample=F D#5 1.flac
+<region> key=75 seq_position=1 tune=0 volume=-3.15 sample=F D#5 1.flac
+<region> lokey=75 hikey=75 pitch_keycenter=74 seq_position=2 tune=0 volume=-3.89 sample=F D5 1.flac
+<region> lokey=75 hikey=75 pitch_keycenter=76 seq_position=3 tune=0 volume=-2.08 sample=F E5 1.flac
+<region> key=76 seq_position=1 tune=0 volume=-2.08 sample=F E5 1.flac
+<region> lokey=76 hikey=76 pitch_keycenter=75 seq_position=2 tune=0 volume=-3.15 sample=F D#5 1.flac
+<region> lokey=76 hikey=76 pitch_keycenter=77 seq_position=3 tune=0 volume=-5.32 sample=F F5 1.flac
+<region> key=77 seq_position=1 tune=0 volume=-5.32 sample=F F5 1.flac
+<region> lokey=77 hikey=77 pitch_keycenter=76 seq_position=2 tune=0 volume=-2.08 sample=F E5 1.flac
+<region> lokey=77 hikey=77 pitch_keycenter=78 seq_position=3 tune=0 volume=-3.94 sample=F F#5 1.flac
+<region> key=78 seq_position=1 tune=0 volume=-3.94 sample=F F#5 1.flac
+<region> lokey=78 hikey=78 pitch_keycenter=77 seq_position=2 tune=0 volume=-5.32 sample=F F5 1.flac
+<region> lokey=78 hikey=78 pitch_keycenter=79 seq_position=3 tune=0 volume=-3.12 sample=F G5 1.flac
+<region> key=79 seq_position=1 tune=0 volume=-3.12 sample=F G5 1.flac
+<region> lokey=79 hikey=79 pitch_keycenter=78 seq_position=2 tune=0 volume=-3.94 sample=F F#5 1.flac
+<region> lokey=79 hikey=79 pitch_keycenter=80 seq_position=3 tune=0 volume=-8.7 sample=F G#5 1.flac
+<region> key=80 seq_position=1 tune=0 volume=-8.7 sample=F G#5 1.flac
+<region> lokey=80 hikey=80 pitch_keycenter=79 seq_position=2 tune=0 volume=-3.12 sample=F G5 1.flac
+<region> lokey=80 hikey=80 pitch_keycenter=81 seq_position=3 tune=0 volume=-6.3 sample=F A5 1.flac
+<region> key=81 seq_position=1 tune=0 volume=-6.3 sample=F A5 1.flac
+<region> lokey=81 hikey=81 pitch_keycenter=80 seq_position=2 tune=0 volume=-8.7 sample=F G#5 1.flac
+<region> lokey=81 hikey=81 pitch_keycenter=82 seq_position=3 tune=0 volume=-7.26 sample=F A#5 1.flac
+<region> key=82 seq_position=1 tune=0 volume=-7.26 sample=F A#5 1.flac
+<region> lokey=82 hikey=82 pitch_keycenter=81 seq_position=2 tune=0 volume=-6.3 sample=F A5 1.flac
+<region> lokey=82 hikey=82 pitch_keycenter=83 seq_position=3 tune=0 volume=-5.74 sample=F B5 1.flac
+<region> key=83 seq_position=1 tune=0 volume=-5.74 sample=F B5 1.flac
+<region> lokey=83 hikey=83 pitch_keycenter=82 seq_position=2 tune=0 volume=-7.26 sample=F A#5 1.flac
+<region> lokey=83 hikey=83 pitch_keycenter=84 seq_position=3 tune=0 volume=-4.9 sample=F C6 1.flac
+<region> lokey=84 hikey=88 pitch_keycenter=84 seq_position=1 tune=0 volume=-4.9 sample=F C6 1.flac
+<region> lokey=84 hikey=88 pitch_keycenter=83 seq_position=2 tune=0 volume=-5.74 sample=F B5 1.flac
+<region> lokey=84 hikey=88 pitch_keycenter=82 seq_position=3 tune=0 volume=-7.26 sample=F A#5 1.flac

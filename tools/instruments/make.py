@@ -3,10 +3,10 @@
 
     python tools/instruments/make.py <the pack's folder> <sources> <out> [--only <a text>] [--jobs <how many at once>]
 
-What is missing in <sources> is downloaded there, from the pinned address the recipe gives; a file that the pack's
-sources.json already lists must be the very one that was used before. The pack is made in <out>/<its name>/, and its SFZ
-files and sources.json are written to the pack's own folder here too. Use folders outside this repository. README.md
-explains the recipes.
+What is missing in <sources> is downloaded there, from the pinned address the recipe gives, or taken out of the zip that
+it pins; a file that the pack's sources.json already lists must be the very one that was used before. The pack is made
+in <out>/<its name>/, and its SFZ files and sources.json are written to the pack's own folder here too. Use folders
+outside this repository. README.md explains the recipes.
 """
 import argparse
 import collections
@@ -15,11 +15,13 @@ import json
 import os
 import shutil
 import sys
+import zipfile
 from pathlib import Path
 
 import numpy as np
 import soundfile
 
+import amplifier
 import hits
 import instruments
 import plucked
@@ -32,23 +34,60 @@ RATE, CEILING = audio.RATE, -1.0  # In decibels: how high each file peaks
 SONG = 3.01  # And how much quieter a new song in Phazite plays it, whose master starts at -3 dB: a recipe's loudness is the song's
 
 
-def note_of(note, one, key, bands):
-    """A recorded note as its instrument plays it, and what its region says of it."""
-    pitch = plucked.hertz(key)
+def string_of(note, one, key, bands):
+    """A recorded string as its instrument has it: from its pluck on, without what lies under it."""
     if "faded" in one:
         note = plucked.unfaded(note, *one["faded"])
     note = plucked.started(audio.cut(note, one["rumble"], order=4), *one["start"])
     note = audio.equalise(note[:, None], bands)[:, 0]
     if "hum" in one and key >= instruments.key(one["hum"]["from"]):
-        note = plucked.without_hum(note, pitch, one["hum"]["under"], one["hum"]["seconds"])
-    facts = {}
+        note = plucked.without_hum(note, plucked.hertz(key), one["hum"]["under"], one["hum"]["seconds"])
+    return note
+
+
+def strings_of(sounds, one, struck):
+    """A chord, or a pair of strings, from a recording of each string: in tune, as loud beside each other as the recipe
+    says, and struck one after the other."""
+    strings = []
+    for note, (key, up, level, _) in zip(sounds, struck):
+        note = string_of(note, one, key, [])
+        note = audio.repitch(note, up - plucked.cents_off(note, key, *one.get("tuned", ())) / 100.0)
+        strings.append(note * audio.gain(level - amplifier.loudness(note)))
+    return plucked.strummed(strings, one["chord"]["strum"] if "chord" in one else one["pairs"]["later"])
+
+
+def through(note, one, strength, other):
+    """What an instrument does to a string or a chord besides: a hand stops it, an amplifier plays it, and a microphone is
+    heard beside that, of which `other` is what it heard from the note's start on."""
+    if "stopped" in one and strength in one["stopped"]["strengths"].split():
+        note = plucked.stopped(note, one["stopped"]["after"], one["stopped"]["seconds"])
+    if "amplifier" in one:
+        note = amplifier.heard(plucked.evened(note, one["peak"])[0], one["amplifier"])
+    if "beside" in one:
+        other = audio.cut(other, one["beside"]["above"])[: len(note)]
+        note[: len(other)] += other * audio.gain(one["beside"]["level"] + amplifier.loudness(note) - amplifier.loudness(other))
+    return plucked.ended(note, one["longest"]) if "longest" in one else note
+
+
+def note_of(sounds, pack, recording):
+    """A note or a chord as its instrument plays it, from what its source has of it, and what its region says of it."""
+    one, key, facts = pack.instrument(recording), recording.note, {}
+    several = "chord" in one or "pairs" in one
+    if several:
+        note, other = strings_of(sounds, one, pack.struck(recording)), None
+    else:
+        note, other = string_of(sounds[0], one, key, pack.bands(recording)), None
+    if "beside" in one:
+        other = plucked.begun(sounds[1], *plucked.pluck(audio.cut(sounds[0], one["rumble"], order=4), *one["start"]))  # Both heard the same pluck
+    note = through(note, one, list(one["strengths"])[recording.strength], other)
     if "ring" in one:
         ring = one["ring"]
-        note, first, last, swing, rate = plucked.ringing(note, pitch, ring["from"], ring["end"], ring["shortest"], ring["longest"], ring["cross"])
+        note, first, last, swing, rate = plucked.ringing(note, plucked.hertz(key), ring["from"], ring["end"], ring["shortest"], ring["longest"], ring["cross"])
         facts = {"loop": [first, last], "swing": swing, "rate": rate}
     note, loud, high, turned = plucked.evened(note, one["peak"])
+    cents = 0.0 if several else plucked.cents_off(note, key, *one.get("tuned", ()))  # Its strings are in tune already
     volume = min(one["loudness"] - loud + high, one["loudness"] + one["peak"]) - CEILING + SONG  # The peak comes first
-    return note * audio.gain(CEILING - high), {**facts, "cents": plucked.cents_off(note, key), "turned": turned, "seconds": len(note) / RATE, "volume": volume}
+    return note * audio.gain(CEILING - high), {**facts, "cents": cents, "turned": turned, "seconds": len(note) / RATE, "volume": volume}
 
 
 def hit_of(sounds, drum, mix, kit):
@@ -80,14 +119,12 @@ def places(pack, sources, recording):
 def make(number):
     """Makes one recording's file, and says what its region needs to know."""
     recording = every[number]
-    paths = places(pack, wanted_sources, recording)
+    paths, longest = places(pack, wanted_sources, recording), pack.instrument(recording).get("longest")
+    sounds = [audio.read(path, seconds=longest + 1 if longest else None) for path in paths]  # No more than will be heard
     if isinstance(pack, instruments.Kits):
-        sound, facts = hit_of([audio.read(path) for path in paths], pack.drums[recording.drum], pack.mix(recording), pack.instrument(recording))
+        sound, facts = hit_of(sounds, pack.drums[recording.drum], pack.mix(recording), pack.instrument(recording))
     else:
-        note, rate = soundfile.read(paths[0], dtype="float64", always_2d=True)
-        if rate != RATE:
-            raise SystemExit(f"{paths[0]} is at {rate} Hz, not {RATE}")
-        sound, facts = note_of(note.mean(axis=1), pack.instruments[recording.instrument], recording.note, pack.bands(recording))
+        sound, facts = note_of([sound.mean(axis=1) for sound in sounds], pack, recording)
     name = pack.file(recording)
     (output / name).parent.mkdir(parents=True, exist_ok=True)
     soundfile.write(output / name, audio.dithered(sound, audio.seeded(f"dither {name}")), RATE, subtype="PCM_16", format="FLAC", compression_level=1.0)
@@ -114,21 +151,24 @@ def notes_sfz(pack, instrument, facts):
     one, keys = pack.instruments[instrument], pack.keys(instrument)
     lines = head(pack, one)
     lines += ["<control>", f"default_path=Samples/{one['folder']}/", "", "<global>", f"amp_veltrack={number(one['velocity'])}", f"ampeg_release={number(one['release'], 3)}"]
-    lines += [f"seq_length={one['takes']}"] + (["ampeg_sustain=0", "loop_mode=loop_continuous"] if "ring" in one else [])
+    lines += [f"seq_length={len(pack.turns(instrument, 0, pack.notes(instrument)[0]))}"] + (["ampeg_sustain=0", "loop_mode=loop_continuous"] if "ring" in one else [])
     for strength, (lowest, highest) in enumerate(pack.velocities(instrument)):
         lines += ["", f"// {list(one['strengths'])[strength]}, velocities {lowest} to {highest}", "<group>", f"lovel={lowest}", f"hivel={highest}"]
         for note in pack.notes(instrument):
             # A note that rings on has a region for each key: the slower it plays, the later its loop comes
             spans = [(key, key) for key in keys[note]] if "ring" in one else [(keys[note][0], keys[note][-1])]
             for low, high in spans:
-                for take in range(1, one["takes"] + 1):
-                    recording = instruments.Recording(instrument, strength, note, take)
-                    fact, words = facts[recording], [f"key={low}"] if low == high == note else [f"lokey={low} hikey={high} pitch_keycenter={note}"]
-                    words += [f"seq_position={take}", f"tune={round(-fact['cents'])}", f"volume={number(fact['volume'])}"]
-                    if "ring" in one:
-                        hold, decay = plucked.envelope(fact["rate"], one["ring"]["from"], 2.0 ** ((low - note) / 12.0))
-                        words += [f"loop_start={fact['loop'][0]} loop_end={fact['loop'][1]}", f"ampeg_hold={number(hold, 3)} ampeg_decay={number(decay)}"]
-                    lines.append(" ".join(["<region>", *words, f"sample={pack.file(recording).rpartition('/')[2]}"]))
+                for position, turn in enumerate(pack.turns(instrument, strength, note), 1):
+                    for recording, pan in turn:
+                        fact, centre = facts[recording], recording.note
+                        words = [f"key={low}"] if low == high == centre else [f"lokey={low} hikey={high} pitch_keycenter={centre}"]
+                        # Two that play at once, one on each side, are together as loud as one
+                        words += [f"seq_position={position}", f"tune={round(-fact['cents'])}", f"volume={number(fact['volume'] - 10 * np.log10(len(turn)))}"]
+                        words += [f"pan={pan}"] if pan else []
+                        if "ring" in one:
+                            hold, decay = plucked.envelope(fact["rate"], one["ring"]["from"], 2.0 ** ((low - centre) / 12.0))
+                            words += [f"loop_start={fact['loop'][0]} loop_end={fact['loop'][1]}", f"ampeg_hold={number(hold, 3)} ampeg_decay={number(decay)}"]
+                        lines.append(" ".join(["<region>", *words, f"sample={pack.file(recording).rpartition('/')[2]}"]))
     return "\n".join(lines) + "\n"
 
 
@@ -195,18 +235,43 @@ def sources(pack, facts):
 
 
 def known_hashes(folder):
-    """The SHA-256 of every recording that the pack's sources.json lists, by its page's address."""
+    """The SHA-256 of every recording that the pack's sources.json lists, by its title and its page's address."""
     file = Path(folder) / "sources.json"
     listed = json.loads(file.read_text(encoding="utf-8"))["sounds"] if file.is_file() else []
-    return {source["url"]: source["sha256"] for sound in listed for source in sound["sources"]}
+    return {(source["title"], source["url"]): source["sha256"] for sound in listed for source in sound["sources"]}
+
+
+def unpacked(address, right, folder, files):
+    """Takes the recordings that aren't there out of the zip that has them all, which must be the one that the recipe
+    pins; says what is wrong with it. `files` says where each goes, and what the zip calls it."""
+    file = folder / address.rpartition("/")[2]
+    try:
+        if not file.is_file():
+            fetch.download(address, file)
+        if fetch.digest(file) != right:
+            return f"{file} isn't the zip that the recipe pins: its SHA-256 is {fetch.digest(file)}, not {right}"
+        with zipfile.ZipFile(file) as archive:
+            for path, name in files.items():
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes(archive.read(name))
+    except (OSError, KeyError) as error:
+        return str(error)
 
 
 def missing(pack, folder, chosen):
     """Downloads the recordings that aren't there; says what is wrong with any."""
-    known = known_hashes(pack.folder)
+    known, files, zips = known_hashes(pack.folder), {}, collections.defaultdict(dict)
+    for recording in chosen:
+        source = pack.instrument(recording)["source"]
+        for path, taken, listed in zip(places(pack, folder, recording), pack.taken(recording), pack.sources(recording)):
+            files[path] = pack.address(recording, taken), known.get((listed["title"], listed["url"]))
+            if "zip" in source and not path.is_file():
+                zips[(source["download"], source["zip"])][path] = taken
+    if problems := [problem for (address, right), wanted in zips.items() if (problem := unpacked(address, right, folder, wanted))]:
+        return problems
 
-    def look(wanted):
-        path, address, right = wanted
+    def look(path):
+        address, right = files[path]
         try:
             if not path.is_file():
                 fetch.download(address, path)
@@ -215,8 +280,6 @@ def missing(pack, folder, chosen):
         except OSError as error:
             return str(error)
 
-    files = [(path, pack.address(recording, taken), known.get(pack.address(recording, taken, "url")))
-             for recording in chosen for path, taken in zip(places(pack, folder, recording), pack.taken(recording))]
     with concurrent.futures.ThreadPoolExecutor(6) as workers:
         return [problem for problem in workers.map(look, files) if problem]
 

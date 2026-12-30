@@ -1,0 +1,410 @@
+// Rock Rhythm Guitar, an instrument of Phazite Guitars 1.
+//
+// Power chords through a distorted amplifier, recorded string by string and played twice, once on each side: each key
+// is a whole chord, its note with the fifth and the octave. Softer keys, up to velocity 69, are strokes that a hand
+// stops at once. From Electric Guitar FSBS (direct), by FreePats:
+// https://github.com/freepats/electric-guitar-FSBS-direct/blob/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/
+// Written by tools/instruments/make.py in https://github.com/august-byrne/phazite-sounds from recipe.json.
+// Public domain: CC0 1.0 (LICENSE.txt).
+
+<control>
+default_path=Samples/Rhythm/
+
+<global>
+amp_veltrack=40
+ampeg_release=0.07
+seq_length=3
+
+// Stopped, velocities 1 to 69
+<group>
+lovel=1
+hivel=69
+<region> lokey=31 hikey=33 pitch_keycenter=33 seq_position=1 tune=0 volume=-4.28 pan=-100 sample=Stopped A1 1.flac
+<region> lokey=31 hikey=33 pitch_keycenter=33 seq_position=1 tune=0 volume=-4.06 pan=100 sample=Stopped A1 2.flac
+<region> lokey=31 hikey=33 pitch_keycenter=33 seq_position=2 tune=0 volume=-4.06 pan=-100 sample=Stopped A1 2.flac
+<region> lokey=31 hikey=33 pitch_keycenter=33 seq_position=2 tune=0 volume=-4.85 pan=100 sample=Stopped A1 3.flac
+<region> lokey=31 hikey=33 pitch_keycenter=33 seq_position=3 tune=0 volume=-4.85 pan=-100 sample=Stopped A1 3.flac
+<region> lokey=31 hikey=33 pitch_keycenter=33 seq_position=3 tune=0 volume=-4.28 pan=100 sample=Stopped A1 1.flac
+<region> key=34 seq_position=1 tune=0 volume=-4.47 pan=-100 sample=Stopped A#1 1.flac
+<region> key=34 seq_position=1 tune=0 volume=-4.3 pan=100 sample=Stopped A#1 2.flac
+<region> key=34 seq_position=2 tune=0 volume=-4.3 pan=-100 sample=Stopped A#1 2.flac
+<region> key=34 seq_position=2 tune=0 volume=-4.15 pan=100 sample=Stopped A#1 3.flac
+<region> key=34 seq_position=3 tune=0 volume=-4.15 pan=-100 sample=Stopped A#1 3.flac
+<region> key=34 seq_position=3 tune=0 volume=-4.47 pan=100 sample=Stopped A#1 1.flac
+<region> key=35 seq_position=1 tune=0 volume=-4.53 pan=-100 sample=Stopped B1 1.flac
+<region> key=35 seq_position=1 tune=0 volume=-4.61 pan=100 sample=Stopped B1 2.flac
+<region> key=35 seq_position=2 tune=0 volume=-4.61 pan=-100 sample=Stopped B1 2.flac
+<region> key=35 seq_position=2 tune=0 volume=-3.9 pan=100 sample=Stopped B1 3.flac
+<region> key=35 seq_position=3 tune=0 volume=-3.9 pan=-100 sample=Stopped B1 3.flac
+<region> key=35 seq_position=3 tune=0 volume=-4.53 pan=100 sample=Stopped B1 1.flac
+<region> key=36 seq_position=1 tune=0 volume=-5.1 pan=-100 sample=Stopped C2 1.flac
+<region> key=36 seq_position=1 tune=0 volume=-4.2 pan=100 sample=Stopped C2 2.flac
+<region> key=36 seq_position=2 tune=0 volume=-4.2 pan=-100 sample=Stopped C2 2.flac
+<region> key=36 seq_position=2 tune=0 volume=-4.49 pan=100 sample=Stopped C2 3.flac
+<region> key=36 seq_position=3 tune=0 volume=-4.49 pan=-100 sample=Stopped C2 3.flac
+<region> key=36 seq_position=3 tune=0 volume=-5.1 pan=100 sample=Stopped C2 1.flac
+<region> key=37 seq_position=1 tune=0 volume=-4.88 pan=-100 sample=Stopped C#2 1.flac
+<region> key=37 seq_position=1 tune=0 volume=-5.1 pan=100 sample=Stopped C#2 2.flac
+<region> key=37 seq_position=2 tune=0 volume=-5.1 pan=-100 sample=Stopped C#2 2.flac
+<region> key=37 seq_position=2 tune=0 volume=-4.88 pan=100 sample=Stopped C#2 3.flac
+<region> key=37 seq_position=3 tune=0 volume=-4.88 pan=-100 sample=Stopped C#2 3.flac
+<region> key=37 seq_position=3 tune=0 volume=-4.88 pan=100 sample=Stopped C#2 1.flac
+<region> key=38 seq_position=1 tune=0 volume=-5.28 pan=-100 sample=Stopped D2 1.flac
+<region> key=38 seq_position=1 tune=0 volume=-5.04 pan=100 sample=Stopped D2 2.flac
+<region> key=38 seq_position=2 tune=0 volume=-5.04 pan=-100 sample=Stopped D2 2.flac
+<region> key=38 seq_position=2 tune=0 volume=-4.84 pan=100 sample=Stopped D2 3.flac
+<region> key=38 seq_position=3 tune=0 volume=-4.84 pan=-100 sample=Stopped D2 3.flac
+<region> key=38 seq_position=3 tune=0 volume=-5.28 pan=100 sample=Stopped D2 1.flac
+<region> key=39 seq_position=1 tune=0 volume=-5.97 pan=-100 sample=Stopped D#2 1.flac
+<region> key=39 seq_position=1 tune=0 volume=-4.97 pan=100 sample=Stopped D#2 2.flac
+<region> key=39 seq_position=2 tune=0 volume=-4.97 pan=-100 sample=Stopped D#2 2.flac
+<region> key=39 seq_position=2 tune=0 volume=-5.24 pan=100 sample=Stopped D#2 3.flac
+<region> key=39 seq_position=3 tune=0 volume=-5.24 pan=-100 sample=Stopped D#2 3.flac
+<region> key=39 seq_position=3 tune=0 volume=-5.97 pan=100 sample=Stopped D#2 1.flac
+<region> key=40 seq_position=1 tune=0 volume=-4.56 pan=-100 sample=Stopped E2 1.flac
+<region> key=40 seq_position=1 tune=0 volume=-5.27 pan=100 sample=Stopped E2 2.flac
+<region> key=40 seq_position=2 tune=0 volume=-5.27 pan=-100 sample=Stopped E2 2.flac
+<region> key=40 seq_position=2 tune=0 volume=-3.84 pan=100 sample=Stopped E2 3.flac
+<region> key=40 seq_position=3 tune=0 volume=-3.84 pan=-100 sample=Stopped E2 3.flac
+<region> key=40 seq_position=3 tune=0 volume=-4.56 pan=100 sample=Stopped E2 1.flac
+<region> key=41 seq_position=1 tune=0 volume=-4.77 pan=-100 sample=Stopped F2 1.flac
+<region> key=41 seq_position=1 tune=0 volume=-5.35 pan=100 sample=Stopped F2 2.flac
+<region> key=41 seq_position=2 tune=0 volume=-5.35 pan=-100 sample=Stopped F2 2.flac
+<region> key=41 seq_position=2 tune=0 volume=-5.56 pan=100 sample=Stopped F2 3.flac
+<region> key=41 seq_position=3 tune=0 volume=-5.56 pan=-100 sample=Stopped F2 3.flac
+<region> key=41 seq_position=3 tune=0 volume=-4.77 pan=100 sample=Stopped F2 1.flac
+<region> key=42 seq_position=1 tune=0 volume=-5.28 pan=-100 sample=Stopped F#2 1.flac
+<region> key=42 seq_position=1 tune=0 volume=-5.35 pan=100 sample=Stopped F#2 2.flac
+<region> key=42 seq_position=2 tune=0 volume=-5.35 pan=-100 sample=Stopped F#2 2.flac
+<region> key=42 seq_position=2 tune=0 volume=-4.92 pan=100 sample=Stopped F#2 3.flac
+<region> key=42 seq_position=3 tune=0 volume=-4.92 pan=-100 sample=Stopped F#2 3.flac
+<region> key=42 seq_position=3 tune=0 volume=-5.28 pan=100 sample=Stopped F#2 1.flac
+<region> key=43 seq_position=1 tune=0 volume=-5.64 pan=-100 sample=Stopped G2 1.flac
+<region> key=43 seq_position=1 tune=0 volume=-6 pan=100 sample=Stopped G2 2.flac
+<region> key=43 seq_position=2 tune=0 volume=-6 pan=-100 sample=Stopped G2 2.flac
+<region> key=43 seq_position=2 tune=0 volume=-5.06 pan=100 sample=Stopped G2 3.flac
+<region> key=43 seq_position=3 tune=0 volume=-5.06 pan=-100 sample=Stopped G2 3.flac
+<region> key=43 seq_position=3 tune=0 volume=-5.64 pan=100 sample=Stopped G2 1.flac
+<region> key=44 seq_position=1 tune=0 volume=-5.87 pan=-100 sample=Stopped G#2 1.flac
+<region> key=44 seq_position=1 tune=0 volume=-6.48 pan=100 sample=Stopped G#2 2.flac
+<region> key=44 seq_position=2 tune=0 volume=-6.48 pan=-100 sample=Stopped G#2 2.flac
+<region> key=44 seq_position=2 tune=0 volume=-5.11 pan=100 sample=Stopped G#2 3.flac
+<region> key=44 seq_position=3 tune=0 volume=-5.11 pan=-100 sample=Stopped G#2 3.flac
+<region> key=44 seq_position=3 tune=0 volume=-5.87 pan=100 sample=Stopped G#2 1.flac
+<region> key=45 seq_position=1 tune=0 volume=-6 pan=-100 sample=Stopped A2 1.flac
+<region> key=45 seq_position=1 tune=0 volume=-7.05 pan=100 sample=Stopped A2 2.flac
+<region> key=45 seq_position=2 tune=0 volume=-7.05 pan=-100 sample=Stopped A2 2.flac
+<region> key=45 seq_position=2 tune=0 volume=-5.89 pan=100 sample=Stopped A2 3.flac
+<region> key=45 seq_position=3 tune=0 volume=-5.89 pan=-100 sample=Stopped A2 3.flac
+<region> key=45 seq_position=3 tune=0 volume=-6 pan=100 sample=Stopped A2 1.flac
+<region> key=46 seq_position=1 tune=0 volume=-6.24 pan=-100 sample=Stopped A#2 1.flac
+<region> key=46 seq_position=1 tune=0 volume=-7.11 pan=100 sample=Stopped A#2 2.flac
+<region> key=46 seq_position=2 tune=0 volume=-7.11 pan=-100 sample=Stopped A#2 2.flac
+<region> key=46 seq_position=2 tune=0 volume=-6.62 pan=100 sample=Stopped A#2 3.flac
+<region> key=46 seq_position=3 tune=0 volume=-6.62 pan=-100 sample=Stopped A#2 3.flac
+<region> key=46 seq_position=3 tune=0 volume=-6.24 pan=100 sample=Stopped A#2 1.flac
+<region> key=47 seq_position=1 tune=0 volume=-5.2 pan=-100 sample=Stopped B2 1.flac
+<region> key=47 seq_position=1 tune=0 volume=-6.07 pan=100 sample=Stopped B2 2.flac
+<region> key=47 seq_position=2 tune=0 volume=-6.07 pan=-100 sample=Stopped B2 2.flac
+<region> key=47 seq_position=2 tune=0 volume=-7.91 pan=100 sample=Stopped B2 3.flac
+<region> key=47 seq_position=3 tune=0 volume=-7.91 pan=-100 sample=Stopped B2 3.flac
+<region> key=47 seq_position=3 tune=0 volume=-5.2 pan=100 sample=Stopped B2 1.flac
+<region> key=48 seq_position=1 tune=0 volume=-6.06 pan=-100 sample=Stopped C3 1.flac
+<region> key=48 seq_position=1 tune=0 volume=-6.67 pan=100 sample=Stopped C3 2.flac
+<region> key=48 seq_position=2 tune=0 volume=-6.67 pan=-100 sample=Stopped C3 2.flac
+<region> key=48 seq_position=2 tune=0 volume=-6.64 pan=100 sample=Stopped C3 3.flac
+<region> key=48 seq_position=3 tune=0 volume=-6.64 pan=-100 sample=Stopped C3 3.flac
+<region> key=48 seq_position=3 tune=0 volume=-6.06 pan=100 sample=Stopped C3 1.flac
+<region> key=49 seq_position=1 tune=0 volume=-6.35 pan=-100 sample=Stopped C#3 1.flac
+<region> key=49 seq_position=1 tune=0 volume=-6.23 pan=100 sample=Stopped C#3 2.flac
+<region> key=49 seq_position=2 tune=0 volume=-6.23 pan=-100 sample=Stopped C#3 2.flac
+<region> key=49 seq_position=2 tune=0 volume=-7.31 pan=100 sample=Stopped C#3 3.flac
+<region> key=49 seq_position=3 tune=0 volume=-7.31 pan=-100 sample=Stopped C#3 3.flac
+<region> key=49 seq_position=3 tune=0 volume=-6.35 pan=100 sample=Stopped C#3 1.flac
+<region> key=50 seq_position=1 tune=0 volume=-7.03 pan=-100 sample=Stopped D3 1.flac
+<region> key=50 seq_position=1 tune=0 volume=-7.39 pan=100 sample=Stopped D3 2.flac
+<region> key=50 seq_position=2 tune=0 volume=-7.39 pan=-100 sample=Stopped D3 2.flac
+<region> key=50 seq_position=2 tune=0 volume=-8.02 pan=100 sample=Stopped D3 3.flac
+<region> key=50 seq_position=3 tune=0 volume=-8.02 pan=-100 sample=Stopped D3 3.flac
+<region> key=50 seq_position=3 tune=0 volume=-7.03 pan=100 sample=Stopped D3 1.flac
+<region> key=51 seq_position=1 tune=0 volume=-6.81 pan=-100 sample=Stopped D#3 1.flac
+<region> key=51 seq_position=1 tune=0 volume=-5.89 pan=100 sample=Stopped D#3 2.flac
+<region> key=51 seq_position=2 tune=0 volume=-5.89 pan=-100 sample=Stopped D#3 2.flac
+<region> key=51 seq_position=2 tune=0 volume=-7.03 pan=100 sample=Stopped D#3 3.flac
+<region> key=51 seq_position=3 tune=0 volume=-7.03 pan=-100 sample=Stopped D#3 3.flac
+<region> key=51 seq_position=3 tune=0 volume=-6.81 pan=100 sample=Stopped D#3 1.flac
+<region> key=52 seq_position=1 tune=0 volume=-6.65 pan=-100 sample=Stopped E3 1.flac
+<region> key=52 seq_position=1 tune=0 volume=-6.39 pan=100 sample=Stopped E3 2.flac
+<region> key=52 seq_position=2 tune=0 volume=-6.39 pan=-100 sample=Stopped E3 2.flac
+<region> key=52 seq_position=2 tune=0 volume=-8.22 pan=100 sample=Stopped E3 3.flac
+<region> key=52 seq_position=3 tune=0 volume=-8.22 pan=-100 sample=Stopped E3 3.flac
+<region> key=52 seq_position=3 tune=0 volume=-6.65 pan=100 sample=Stopped E3 1.flac
+<region> key=53 seq_position=1 tune=0 volume=-5.59 pan=-100 sample=Stopped F3 1.flac
+<region> key=53 seq_position=1 tune=0 volume=-7.15 pan=100 sample=Stopped F3 2.flac
+<region> key=53 seq_position=2 tune=0 volume=-7.15 pan=-100 sample=Stopped F3 2.flac
+<region> key=53 seq_position=2 tune=0 volume=-8.71 pan=100 sample=Stopped F3 3.flac
+<region> key=53 seq_position=3 tune=0 volume=-8.71 pan=-100 sample=Stopped F3 3.flac
+<region> key=53 seq_position=3 tune=0 volume=-5.59 pan=100 sample=Stopped F3 1.flac
+<region> key=54 seq_position=1 tune=0 volume=-7.16 pan=-100 sample=Stopped F#3 1.flac
+<region> key=54 seq_position=1 tune=0 volume=-6.48 pan=100 sample=Stopped F#3 2.flac
+<region> key=54 seq_position=2 tune=0 volume=-6.48 pan=-100 sample=Stopped F#3 2.flac
+<region> key=54 seq_position=2 tune=0 volume=-7.88 pan=100 sample=Stopped F#3 3.flac
+<region> key=54 seq_position=3 tune=0 volume=-7.88 pan=-100 sample=Stopped F#3 3.flac
+<region> key=54 seq_position=3 tune=0 volume=-7.16 pan=100 sample=Stopped F#3 1.flac
+<region> key=55 seq_position=1 tune=0 volume=-7.85 pan=-100 sample=Stopped G3 1.flac
+<region> key=55 seq_position=1 tune=0 volume=-7.92 pan=100 sample=Stopped G3 2.flac
+<region> key=55 seq_position=2 tune=0 volume=-7.92 pan=-100 sample=Stopped G3 2.flac
+<region> key=55 seq_position=2 tune=0 volume=-8.32 pan=100 sample=Stopped G3 3.flac
+<region> key=55 seq_position=3 tune=0 volume=-8.32 pan=-100 sample=Stopped G3 3.flac
+<region> key=55 seq_position=3 tune=0 volume=-7.85 pan=100 sample=Stopped G3 1.flac
+<region> key=56 seq_position=1 tune=0 volume=-8.76 pan=-100 sample=Stopped G#3 1.flac
+<region> key=56 seq_position=1 tune=0 volume=-6.38 pan=100 sample=Stopped G#3 2.flac
+<region> key=56 seq_position=2 tune=0 volume=-6.38 pan=-100 sample=Stopped G#3 2.flac
+<region> key=56 seq_position=2 tune=0 volume=-7.07 pan=100 sample=Stopped G#3 3.flac
+<region> key=56 seq_position=3 tune=0 volume=-7.07 pan=-100 sample=Stopped G#3 3.flac
+<region> key=56 seq_position=3 tune=0 volume=-8.76 pan=100 sample=Stopped G#3 1.flac
+<region> key=57 seq_position=1 tune=0 volume=-6.75 pan=-100 sample=Stopped A3 1.flac
+<region> key=57 seq_position=1 tune=0 volume=-6.83 pan=100 sample=Stopped A3 2.flac
+<region> key=57 seq_position=2 tune=0 volume=-6.83 pan=-100 sample=Stopped A3 2.flac
+<region> key=57 seq_position=2 tune=0 volume=-7.59 pan=100 sample=Stopped A3 3.flac
+<region> key=57 seq_position=3 tune=0 volume=-7.59 pan=-100 sample=Stopped A3 3.flac
+<region> key=57 seq_position=3 tune=0 volume=-6.75 pan=100 sample=Stopped A3 1.flac
+<region> key=58 seq_position=1 tune=0 volume=-10.45 pan=-100 sample=Stopped A#3 1.flac
+<region> key=58 seq_position=1 tune=0 volume=-7.36 pan=100 sample=Stopped A#3 2.flac
+<region> key=58 seq_position=2 tune=0 volume=-7.36 pan=-100 sample=Stopped A#3 2.flac
+<region> key=58 seq_position=2 tune=0 volume=-8.28 pan=100 sample=Stopped A#3 3.flac
+<region> key=58 seq_position=3 tune=0 volume=-8.28 pan=-100 sample=Stopped A#3 3.flac
+<region> key=58 seq_position=3 tune=0 volume=-10.45 pan=100 sample=Stopped A#3 1.flac
+<region> key=59 seq_position=1 tune=0 volume=-8.75 pan=-100 sample=Stopped B3 1.flac
+<region> key=59 seq_position=1 tune=0 volume=-7.55 pan=100 sample=Stopped B3 2.flac
+<region> key=59 seq_position=2 tune=0 volume=-7.55 pan=-100 sample=Stopped B3 2.flac
+<region> key=59 seq_position=2 tune=0 volume=-7.88 pan=100 sample=Stopped B3 3.flac
+<region> key=59 seq_position=3 tune=0 volume=-7.88 pan=-100 sample=Stopped B3 3.flac
+<region> key=59 seq_position=3 tune=0 volume=-8.75 pan=100 sample=Stopped B3 1.flac
+<region> key=60 seq_position=1 tune=0 volume=-8.33 pan=-100 sample=Stopped C4 1.flac
+<region> key=60 seq_position=1 tune=0 volume=-8.19 pan=100 sample=Stopped C4 2.flac
+<region> key=60 seq_position=2 tune=0 volume=-8.19 pan=-100 sample=Stopped C4 2.flac
+<region> key=60 seq_position=2 tune=0 volume=-8.23 pan=100 sample=Stopped C4 3.flac
+<region> key=60 seq_position=3 tune=0 volume=-8.23 pan=-100 sample=Stopped C4 3.flac
+<region> key=60 seq_position=3 tune=0 volume=-8.33 pan=100 sample=Stopped C4 1.flac
+<region> key=61 seq_position=1 tune=0 volume=-7.22 pan=-100 sample=Stopped C#4 1.flac
+<region> key=61 seq_position=1 tune=0 volume=-9.65 pan=100 sample=Stopped C#4 2.flac
+<region> key=61 seq_position=2 tune=0 volume=-9.65 pan=-100 sample=Stopped C#4 2.flac
+<region> key=61 seq_position=2 tune=0 volume=-8.39 pan=100 sample=Stopped C#4 3.flac
+<region> key=61 seq_position=3 tune=0 volume=-8.39 pan=-100 sample=Stopped C#4 3.flac
+<region> key=61 seq_position=3 tune=0 volume=-7.22 pan=100 sample=Stopped C#4 1.flac
+<region> key=62 seq_position=1 tune=0 volume=-8.05 pan=-100 sample=Stopped D4 1.flac
+<region> key=62 seq_position=1 tune=0 volume=-9.57 pan=100 sample=Stopped D4 2.flac
+<region> key=62 seq_position=2 tune=0 volume=-9.57 pan=-100 sample=Stopped D4 2.flac
+<region> key=62 seq_position=2 tune=0 volume=-8.52 pan=100 sample=Stopped D4 3.flac
+<region> key=62 seq_position=3 tune=0 volume=-8.52 pan=-100 sample=Stopped D4 3.flac
+<region> key=62 seq_position=3 tune=0 volume=-8.05 pan=100 sample=Stopped D4 1.flac
+<region> key=63 seq_position=1 tune=0 volume=-7.67 pan=-100 sample=Stopped D#4 1.flac
+<region> key=63 seq_position=1 tune=0 volume=-9.25 pan=100 sample=Stopped D#4 2.flac
+<region> key=63 seq_position=2 tune=0 volume=-9.25 pan=-100 sample=Stopped D#4 2.flac
+<region> key=63 seq_position=2 tune=0 volume=-7.26 pan=100 sample=Stopped D#4 3.flac
+<region> key=63 seq_position=3 tune=0 volume=-7.26 pan=-100 sample=Stopped D#4 3.flac
+<region> key=63 seq_position=3 tune=0 volume=-7.67 pan=100 sample=Stopped D#4 1.flac
+<region> lokey=64 hikey=69 pitch_keycenter=64 seq_position=1 tune=0 volume=-9.69 pan=-100 sample=Stopped E4 1.flac
+<region> lokey=64 hikey=69 pitch_keycenter=64 seq_position=1 tune=0 volume=-9.88 pan=100 sample=Stopped E4 2.flac
+<region> lokey=64 hikey=69 pitch_keycenter=64 seq_position=2 tune=0 volume=-9.88 pan=-100 sample=Stopped E4 2.flac
+<region> lokey=64 hikey=69 pitch_keycenter=64 seq_position=2 tune=0 volume=-7.87 pan=100 sample=Stopped E4 3.flac
+<region> lokey=64 hikey=69 pitch_keycenter=64 seq_position=3 tune=0 volume=-7.87 pan=-100 sample=Stopped E4 3.flac
+<region> lokey=64 hikey=69 pitch_keycenter=64 seq_position=3 tune=0 volume=-9.69 pan=100 sample=Stopped E4 1.flac
+
+// Ringing, velocities 70 to 127
+<group>
+lovel=70
+hivel=127
+<region> lokey=31 hikey=33 pitch_keycenter=33 seq_position=1 tune=0 volume=-7.09 pan=-100 sample=Ringing A1 1.flac
+<region> lokey=31 hikey=33 pitch_keycenter=33 seq_position=1 tune=0 volume=-6.68 pan=100 sample=Ringing A1 2.flac
+<region> lokey=31 hikey=33 pitch_keycenter=33 seq_position=2 tune=0 volume=-6.68 pan=-100 sample=Ringing A1 2.flac
+<region> lokey=31 hikey=33 pitch_keycenter=33 seq_position=2 tune=0 volume=-6.82 pan=100 sample=Ringing A1 3.flac
+<region> lokey=31 hikey=33 pitch_keycenter=33 seq_position=3 tune=0 volume=-6.82 pan=-100 sample=Ringing A1 3.flac
+<region> lokey=31 hikey=33 pitch_keycenter=33 seq_position=3 tune=0 volume=-7.09 pan=100 sample=Ringing A1 1.flac
+<region> key=34 seq_position=1 tune=0 volume=-6.89 pan=-100 sample=Ringing A#1 1.flac
+<region> key=34 seq_position=1 tune=0 volume=-6.87 pan=100 sample=Ringing A#1 2.flac
+<region> key=34 seq_position=2 tune=0 volume=-6.87 pan=-100 sample=Ringing A#1 2.flac
+<region> key=34 seq_position=2 tune=0 volume=-6.85 pan=100 sample=Ringing A#1 3.flac
+<region> key=34 seq_position=3 tune=0 volume=-6.85 pan=-100 sample=Ringing A#1 3.flac
+<region> key=34 seq_position=3 tune=0 volume=-6.89 pan=100 sample=Ringing A#1 1.flac
+<region> key=35 seq_position=1 tune=0 volume=-6.09 pan=-100 sample=Ringing B1 1.flac
+<region> key=35 seq_position=1 tune=0 volume=-7.23 pan=100 sample=Ringing B1 2.flac
+<region> key=35 seq_position=2 tune=0 volume=-7.23 pan=-100 sample=Ringing B1 2.flac
+<region> key=35 seq_position=2 tune=0 volume=-6.9 pan=100 sample=Ringing B1 3.flac
+<region> key=35 seq_position=3 tune=0 volume=-6.9 pan=-100 sample=Ringing B1 3.flac
+<region> key=35 seq_position=3 tune=0 volume=-6.09 pan=100 sample=Ringing B1 1.flac
+<region> key=36 seq_position=1 tune=0 volume=-6.22 pan=-100 sample=Ringing C2 1.flac
+<region> key=36 seq_position=1 tune=0 volume=-6.5 pan=100 sample=Ringing C2 2.flac
+<region> key=36 seq_position=2 tune=0 volume=-6.5 pan=-100 sample=Ringing C2 2.flac
+<region> key=36 seq_position=2 tune=0 volume=-5.93 pan=100 sample=Ringing C2 3.flac
+<region> key=36 seq_position=3 tune=0 volume=-5.93 pan=-100 sample=Ringing C2 3.flac
+<region> key=36 seq_position=3 tune=0 volume=-6.22 pan=100 sample=Ringing C2 1.flac
+<region> key=37 seq_position=1 tune=0 volume=-6.23 pan=-100 sample=Ringing C#2 1.flac
+<region> key=37 seq_position=1 tune=0 volume=-7.03 pan=100 sample=Ringing C#2 2.flac
+<region> key=37 seq_position=2 tune=0 volume=-7.03 pan=-100 sample=Ringing C#2 2.flac
+<region> key=37 seq_position=2 tune=0 volume=-6.72 pan=100 sample=Ringing C#2 3.flac
+<region> key=37 seq_position=3 tune=0 volume=-6.72 pan=-100 sample=Ringing C#2 3.flac
+<region> key=37 seq_position=3 tune=0 volume=-6.23 pan=100 sample=Ringing C#2 1.flac
+<region> key=38 seq_position=1 tune=0 volume=-7.25 pan=-100 sample=Ringing D2 1.flac
+<region> key=38 seq_position=1 tune=0 volume=-6.82 pan=100 sample=Ringing D2 2.flac
+<region> key=38 seq_position=2 tune=0 volume=-6.82 pan=-100 sample=Ringing D2 2.flac
+<region> key=38 seq_position=2 tune=0 volume=-6.86 pan=100 sample=Ringing D2 3.flac
+<region> key=38 seq_position=3 tune=0 volume=-6.86 pan=-100 sample=Ringing D2 3.flac
+<region> key=38 seq_position=3 tune=0 volume=-7.25 pan=100 sample=Ringing D2 1.flac
+<region> key=39 seq_position=1 tune=0 volume=-7.91 pan=-100 sample=Ringing D#2 1.flac
+<region> key=39 seq_position=1 tune=0 volume=-6.86 pan=100 sample=Ringing D#2 2.flac
+<region> key=39 seq_position=2 tune=0 volume=-6.86 pan=-100 sample=Ringing D#2 2.flac
+<region> key=39 seq_position=2 tune=0 volume=-7.03 pan=100 sample=Ringing D#2 3.flac
+<region> key=39 seq_position=3 tune=0 volume=-7.03 pan=-100 sample=Ringing D#2 3.flac
+<region> key=39 seq_position=3 tune=0 volume=-7.91 pan=100 sample=Ringing D#2 1.flac
+<region> key=40 seq_position=1 tune=0 volume=-6.27 pan=-100 sample=Ringing E2 1.flac
+<region> key=40 seq_position=1 tune=0 volume=-7.13 pan=100 sample=Ringing E2 2.flac
+<region> key=40 seq_position=2 tune=0 volume=-7.13 pan=-100 sample=Ringing E2 2.flac
+<region> key=40 seq_position=2 tune=0 volume=-6.14 pan=100 sample=Ringing E2 3.flac
+<region> key=40 seq_position=3 tune=0 volume=-6.14 pan=-100 sample=Ringing E2 3.flac
+<region> key=40 seq_position=3 tune=0 volume=-6.27 pan=100 sample=Ringing E2 1.flac
+<region> key=41 seq_position=1 tune=0 volume=-7.4 pan=-100 sample=Ringing F2 1.flac
+<region> key=41 seq_position=1 tune=0 volume=-7.62 pan=100 sample=Ringing F2 2.flac
+<region> key=41 seq_position=2 tune=0 volume=-7.62 pan=-100 sample=Ringing F2 2.flac
+<region> key=41 seq_position=2 tune=0 volume=-7.44 pan=100 sample=Ringing F2 3.flac
+<region> key=41 seq_position=3 tune=0 volume=-7.44 pan=-100 sample=Ringing F2 3.flac
+<region> key=41 seq_position=3 tune=0 volume=-7.4 pan=100 sample=Ringing F2 1.flac
+<region> key=42 seq_position=1 tune=0 volume=-7.91 pan=-100 sample=Ringing F#2 1.flac
+<region> key=42 seq_position=1 tune=0 volume=-7.78 pan=100 sample=Ringing F#2 2.flac
+<region> key=42 seq_position=2 tune=0 volume=-7.78 pan=-100 sample=Ringing F#2 2.flac
+<region> key=42 seq_position=2 tune=0 volume=-7.12 pan=100 sample=Ringing F#2 3.flac
+<region> key=42 seq_position=3 tune=0 volume=-7.12 pan=-100 sample=Ringing F#2 3.flac
+<region> key=42 seq_position=3 tune=0 volume=-7.91 pan=100 sample=Ringing F#2 1.flac
+<region> key=43 seq_position=1 tune=0 volume=-8.06 pan=-100 sample=Ringing G2 1.flac
+<region> key=43 seq_position=1 tune=0 volume=-7.26 pan=100 sample=Ringing G2 2.flac
+<region> key=43 seq_position=2 tune=0 volume=-7.26 pan=-100 sample=Ringing G2 2.flac
+<region> key=43 seq_position=2 tune=0 volume=-7.51 pan=100 sample=Ringing G2 3.flac
+<region> key=43 seq_position=3 tune=0 volume=-7.51 pan=-100 sample=Ringing G2 3.flac
+<region> key=43 seq_position=3 tune=0 volume=-8.06 pan=100 sample=Ringing G2 1.flac
+<region> key=44 seq_position=1 tune=0 volume=-8.87 pan=-100 sample=Ringing G#2 1.flac
+<region> key=44 seq_position=1 tune=0 volume=-7.91 pan=100 sample=Ringing G#2 2.flac
+<region> key=44 seq_position=2 tune=0 volume=-7.91 pan=-100 sample=Ringing G#2 2.flac
+<region> key=44 seq_position=2 tune=0 volume=-7.85 pan=100 sample=Ringing G#2 3.flac
+<region> key=44 seq_position=3 tune=0 volume=-7.85 pan=-100 sample=Ringing G#2 3.flac
+<region> key=44 seq_position=3 tune=0 volume=-8.87 pan=100 sample=Ringing G#2 1.flac
+<region> key=45 seq_position=1 tune=0 volume=-8.65 pan=-100 sample=Ringing A2 1.flac
+<region> key=45 seq_position=1 tune=0 volume=-8.22 pan=100 sample=Ringing A2 2.flac
+<region> key=45 seq_position=2 tune=0 volume=-8.22 pan=-100 sample=Ringing A2 2.flac
+<region> key=45 seq_position=2 tune=0 volume=-8.03 pan=100 sample=Ringing A2 3.flac
+<region> key=45 seq_position=3 tune=0 volume=-8.03 pan=-100 sample=Ringing A2 3.flac
+<region> key=45 seq_position=3 tune=0 volume=-8.65 pan=100 sample=Ringing A2 1.flac
+<region> key=46 seq_position=1 tune=0 volume=-8.51 pan=-100 sample=Ringing A#2 1.flac
+<region> key=46 seq_position=1 tune=0 volume=-9.04 pan=100 sample=Ringing A#2 2.flac
+<region> key=46 seq_position=2 tune=0 volume=-9.04 pan=-100 sample=Ringing A#2 2.flac
+<region> key=46 seq_position=2 tune=0 volume=-8.58 pan=100 sample=Ringing A#2 3.flac
+<region> key=46 seq_position=3 tune=0 volume=-8.58 pan=-100 sample=Ringing A#2 3.flac
+<region> key=46 seq_position=3 tune=0 volume=-8.51 pan=100 sample=Ringing A#2 1.flac
+<region> key=47 seq_position=1 tune=0 volume=-8.1 pan=-100 sample=Ringing B2 1.flac
+<region> key=47 seq_position=1 tune=0 volume=-8.37 pan=100 sample=Ringing B2 2.flac
+<region> key=47 seq_position=2 tune=0 volume=-8.37 pan=-100 sample=Ringing B2 2.flac
+<region> key=47 seq_position=2 tune=0 volume=-9.27 pan=100 sample=Ringing B2 3.flac
+<region> key=47 seq_position=3 tune=0 volume=-9.27 pan=-100 sample=Ringing B2 3.flac
+<region> key=47 seq_position=3 tune=0 volume=-8.1 pan=100 sample=Ringing B2 1.flac
+<region> key=48 seq_position=1 tune=0 volume=-8.91 pan=-100 sample=Ringing C3 1.flac
+<region> key=48 seq_position=1 tune=0 volume=-9.54 pan=100 sample=Ringing C3 2.flac
+<region> key=48 seq_position=2 tune=0 volume=-9.54 pan=-100 sample=Ringing C3 2.flac
+<region> key=48 seq_position=2 tune=0 volume=-9.38 pan=100 sample=Ringing C3 3.flac
+<region> key=48 seq_position=3 tune=0 volume=-9.38 pan=-100 sample=Ringing C3 3.flac
+<region> key=48 seq_position=3 tune=0 volume=-8.91 pan=100 sample=Ringing C3 1.flac
+<region> key=49 seq_position=1 tune=0 volume=-8.16 pan=-100 sample=Ringing C#3 1.flac
+<region> key=49 seq_position=1 tune=0 volume=-8.24 pan=100 sample=Ringing C#3 2.flac
+<region> key=49 seq_position=2 tune=0 volume=-8.24 pan=-100 sample=Ringing C#3 2.flac
+<region> key=49 seq_position=2 tune=0 volume=-9.54 pan=100 sample=Ringing C#3 3.flac
+<region> key=49 seq_position=3 tune=0 volume=-9.54 pan=-100 sample=Ringing C#3 3.flac
+<region> key=49 seq_position=3 tune=0 volume=-8.16 pan=100 sample=Ringing C#3 1.flac
+<region> key=50 seq_position=1 tune=0 volume=-9.09 pan=-100 sample=Ringing D3 1.flac
+<region> key=50 seq_position=1 tune=0 volume=-9.87 pan=100 sample=Ringing D3 2.flac
+<region> key=50 seq_position=2 tune=0 volume=-9.87 pan=-100 sample=Ringing D3 2.flac
+<region> key=50 seq_position=2 tune=0 volume=-9.56 pan=100 sample=Ringing D3 3.flac
+<region> key=50 seq_position=3 tune=0 volume=-9.56 pan=-100 sample=Ringing D3 3.flac
+<region> key=50 seq_position=3 tune=0 volume=-9.09 pan=100 sample=Ringing D3 1.flac
+<region> key=51 seq_position=1 tune=0 volume=-9.42 pan=-100 sample=Ringing D#3 1.flac
+<region> key=51 seq_position=1 tune=0 volume=-9.07 pan=100 sample=Ringing D#3 2.flac
+<region> key=51 seq_position=2 tune=0 volume=-9.07 pan=-100 sample=Ringing D#3 2.flac
+<region> key=51 seq_position=2 tune=0 volume=-9.59 pan=100 sample=Ringing D#3 3.flac
+<region> key=51 seq_position=3 tune=0 volume=-9.59 pan=-100 sample=Ringing D#3 3.flac
+<region> key=51 seq_position=3 tune=0 volume=-9.42 pan=100 sample=Ringing D#3 1.flac
+<region> key=52 seq_position=1 tune=0 volume=-9.31 pan=-100 sample=Ringing E3 1.flac
+<region> key=52 seq_position=1 tune=0 volume=-8.9 pan=100 sample=Ringing E3 2.flac
+<region> key=52 seq_position=2 tune=0 volume=-8.9 pan=-100 sample=Ringing E3 2.flac
+<region> key=52 seq_position=2 tune=0 volume=-10.13 pan=100 sample=Ringing E3 3.flac
+<region> key=52 seq_position=3 tune=0 volume=-10.13 pan=-100 sample=Ringing E3 3.flac
+<region> key=52 seq_position=3 tune=0 volume=-9.31 pan=100 sample=Ringing E3 1.flac
+<region> key=53 seq_position=1 tune=0 volume=-8.93 pan=-100 sample=Ringing F3 1.flac
+<region> key=53 seq_position=1 tune=0 volume=-10.14 pan=100 sample=Ringing F3 2.flac
+<region> key=53 seq_position=2 tune=0 volume=-10.14 pan=-100 sample=Ringing F3 2.flac
+<region> key=53 seq_position=2 tune=0 volume=-11.02 pan=100 sample=Ringing F3 3.flac
+<region> key=53 seq_position=3 tune=0 volume=-11.02 pan=-100 sample=Ringing F3 3.flac
+<region> key=53 seq_position=3 tune=0 volume=-8.93 pan=100 sample=Ringing F3 1.flac
+<region> key=54 seq_position=1 tune=0 volume=-9.33 pan=-100 sample=Ringing F#3 1.flac
+<region> key=54 seq_position=1 tune=0 volume=-9.71 pan=100 sample=Ringing F#3 2.flac
+<region> key=54 seq_position=2 tune=0 volume=-9.71 pan=-100 sample=Ringing F#3 2.flac
+<region> key=54 seq_position=2 tune=0 volume=-10.47 pan=100 sample=Ringing F#3 3.flac
+<region> key=54 seq_position=3 tune=0 volume=-10.47 pan=-100 sample=Ringing F#3 3.flac
+<region> key=54 seq_position=3 tune=0 volume=-9.33 pan=100 sample=Ringing F#3 1.flac
+<region> key=55 seq_position=1 tune=0 volume=-10 pan=-100 sample=Ringing G3 1.flac
+<region> key=55 seq_position=1 tune=0 volume=-10.1 pan=100 sample=Ringing G3 2.flac
+<region> key=55 seq_position=2 tune=0 volume=-10.1 pan=-100 sample=Ringing G3 2.flac
+<region> key=55 seq_position=2 tune=0 volume=-10.09 pan=100 sample=Ringing G3 3.flac
+<region> key=55 seq_position=3 tune=0 volume=-10.09 pan=-100 sample=Ringing G3 3.flac
+<region> key=55 seq_position=3 tune=0 volume=-10 pan=100 sample=Ringing G3 1.flac
+<region> key=56 seq_position=1 tune=0 volume=-11.01 pan=-100 sample=Ringing G#3 1.flac
+<region> key=56 seq_position=1 tune=0 volume=-8.74 pan=100 sample=Ringing G#3 2.flac
+<region> key=56 seq_position=2 tune=0 volume=-8.74 pan=-100 sample=Ringing G#3 2.flac
+<region> key=56 seq_position=2 tune=0 volume=-10.25 pan=100 sample=Ringing G#3 3.flac
+<region> key=56 seq_position=3 tune=0 volume=-10.25 pan=-100 sample=Ringing G#3 3.flac
+<region> key=56 seq_position=3 tune=0 volume=-11.01 pan=100 sample=Ringing G#3 1.flac
+<region> key=57 seq_position=1 tune=0 volume=-9.3 pan=-100 sample=Ringing A3 1.flac
+<region> key=57 seq_position=1 tune=0 volume=-9.56 pan=100 sample=Ringing A3 2.flac
+<region> key=57 seq_position=2 tune=0 volume=-9.56 pan=-100 sample=Ringing A3 2.flac
+<region> key=57 seq_position=2 tune=0 volume=-10.62 pan=100 sample=Ringing A3 3.flac
+<region> key=57 seq_position=3 tune=0 volume=-10.62 pan=-100 sample=Ringing A3 3.flac
+<region> key=57 seq_position=3 tune=0 volume=-9.3 pan=100 sample=Ringing A3 1.flac
+<region> key=58 seq_position=1 tune=0 volume=-12.06 pan=-100 sample=Ringing A#3 1.flac
+<region> key=58 seq_position=1 tune=0 volume=-11.25 pan=100 sample=Ringing A#3 2.flac
+<region> key=58 seq_position=2 tune=0 volume=-11.25 pan=-100 sample=Ringing A#3 2.flac
+<region> key=58 seq_position=2 tune=0 volume=-10.57 pan=100 sample=Ringing A#3 3.flac
+<region> key=58 seq_position=3 tune=0 volume=-10.57 pan=-100 sample=Ringing A#3 3.flac
+<region> key=58 seq_position=3 tune=0 volume=-12.06 pan=100 sample=Ringing A#3 1.flac
+<region> key=59 seq_position=1 tune=0 volume=-11.4 pan=-100 sample=Ringing B3 1.flac
+<region> key=59 seq_position=1 tune=0 volume=-10.47 pan=100 sample=Ringing B3 2.flac
+<region> key=59 seq_position=2 tune=0 volume=-10.47 pan=-100 sample=Ringing B3 2.flac
+<region> key=59 seq_position=2 tune=0 volume=-10.58 pan=100 sample=Ringing B3 3.flac
+<region> key=59 seq_position=3 tune=0 volume=-10.58 pan=-100 sample=Ringing B3 3.flac
+<region> key=59 seq_position=3 tune=0 volume=-11.4 pan=100 sample=Ringing B3 1.flac
+<region> key=60 seq_position=1 tune=0 volume=-11.59 pan=-100 sample=Ringing C4 1.flac
+<region> key=60 seq_position=1 tune=0 volume=-10.72 pan=100 sample=Ringing C4 2.flac
+<region> key=60 seq_position=2 tune=0 volume=-10.72 pan=-100 sample=Ringing C4 2.flac
+<region> key=60 seq_position=2 tune=0 volume=-10.92 pan=100 sample=Ringing C4 3.flac
+<region> key=60 seq_position=3 tune=0 volume=-10.92 pan=-100 sample=Ringing C4 3.flac
+<region> key=60 seq_position=3 tune=0 volume=-11.59 pan=100 sample=Ringing C4 1.flac
+<region> key=61 seq_position=1 tune=0 volume=-10.53 pan=-100 sample=Ringing C#4 1.flac
+<region> key=61 seq_position=1 tune=0 volume=-11.99 pan=100 sample=Ringing C#4 2.flac
+<region> key=61 seq_position=2 tune=0 volume=-11.99 pan=-100 sample=Ringing C#4 2.flac
+<region> key=61 seq_position=2 tune=0 volume=-11.57 pan=100 sample=Ringing C#4 3.flac
+<region> key=61 seq_position=3 tune=0 volume=-11.57 pan=-100 sample=Ringing C#4 3.flac
+<region> key=61 seq_position=3 tune=0 volume=-10.53 pan=100 sample=Ringing C#4 1.flac
+<region> key=62 seq_position=1 tune=0 volume=-10.03 pan=-100 sample=Ringing D4 1.flac
+<region> key=62 seq_position=1 tune=0 volume=-11.29 pan=100 sample=Ringing D4 2.flac
+<region> key=62 seq_position=2 tune=0 volume=-11.29 pan=-100 sample=Ringing D4 2.flac
+<region> key=62 seq_position=2 tune=0 volume=-10.99 pan=100 sample=Ringing D4 3.flac
+<region> key=62 seq_position=3 tune=0 volume=-10.99 pan=-100 sample=Ringing D4 3.flac
+<region> key=62 seq_position=3 tune=0 volume=-10.03 pan=100 sample=Ringing D4 1.flac
+<region> key=63 seq_position=1 tune=0 volume=-10.23 pan=-100 sample=Ringing D#4 1.flac
+<region> key=63 seq_position=1 tune=0 volume=-11.65 pan=100 sample=Ringing D#4 2.flac
+<region> key=63 seq_position=2 tune=0 volume=-11.65 pan=-100 sample=Ringing D#4 2.flac
+<region> key=63 seq_position=2 tune=0 volume=-10.19 pan=100 sample=Ringing D#4 3.flac
+<region> key=63 seq_position=3 tune=0 volume=-10.19 pan=-100 sample=Ringing D#4 3.flac
+<region> key=63 seq_position=3 tune=0 volume=-10.23 pan=100 sample=Ringing D#4 1.flac
+<region> lokey=64 hikey=69 pitch_keycenter=64 seq_position=1 tune=0 volume=-12.11 pan=-100 sample=Ringing E4 1.flac
+<region> lokey=64 hikey=69 pitch_keycenter=64 seq_position=1 tune=0 volume=-11.93 pan=100 sample=Ringing E4 2.flac
+<region> lokey=64 hikey=69 pitch_keycenter=64 seq_position=2 tune=0 volume=-11.93 pan=-100 sample=Ringing E4 2.flac
+<region> lokey=64 hikey=69 pitch_keycenter=64 seq_position=2 tune=0 volume=-10.67 pan=100 sample=Ringing E4 3.flac
+<region> lokey=64 hikey=69 pitch_keycenter=64 seq_position=3 tune=0 volume=-10.67 pan=-100 sample=Ringing E4 3.flac
+<region> lokey=64 hikey=69 pitch_keycenter=64 seq_position=3 tune=0 volume=-12.11 pan=100 sample=Ringing E4 1.flac

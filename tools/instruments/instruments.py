@@ -15,24 +15,35 @@ NUMBER, WHOLE, TEXT, NOTE, TABLE, TABLES = "a number", "a whole number", "a text
 PAIR, NOTES, STRENGTHS = "a list of 2 numbers", "a list of 2 notes", "a table of lists, each the source's name and the lowest velocity"
 LEFT, BANDS = "a list of notes", "a list of [hertz, decibels, a width, \"low\" or \"high\"]"
 TEXTS, NAMED, YES = "a list of texts", "a table of tables", "true"
+SOME, STRINGS = "a list of 2 notes, or of all that were recorded, from the lowest", "a table of lists of 2 notes"
+TONES, VALVES = "a list of [semitones, decibels]", "a list of [decibels, lean, hertz, hertz]"
 
 PACK = {"name": TEXT, "version": WHOLE, "date": TEXT}
-SOURCE = {"title": TEXT, "author": TEXT, "url": TEXT, "download": TEXT, "licenceEvidence": TEXT}
+SOURCE = {"title": TEXT, "author": TEXT, "url": TEXT, "download": TEXT, "zip": TEXT, "licenceEvidence": TEXT}
 
 # A pack of instruments whose notes were recorded
 NOTES_PACK = {"about": TEXT, "pack": TABLE, "instruments": TABLES}
 INSTRUMENT = {
     "file": TEXT, "about": TEXT, "folder": TEXT, "source": TABLE,  # What it is, and where its recordings are
-    "take": TEXT, "spelled": TEXT, "octaves_up": WHOLE, "strengths": STRENGTHS, "takes": WHOLE,  # How the source names them
-    "notes": NOTES, "every": WHOLE, "left_out": LEFT, "keys": NOTES,  # The notes that were recorded, and the keys that play them
+    "take": TEXT, "spelled": TEXT, "octaves_up": WHOLE, "strings": STRINGS, "strengths": STRENGTHS, "takes": WHOLE,  # How the source names them
+    "notes": SOME, "every": WHOLE, "left_out": LEFT, "keys": NOTES,  # The notes that were recorded, and the keys that play them
+    "neighbours": YES, "sides": YES,  # What takes turns on a key besides its own takes, and whether two play at once
     "loudness": NUMBER, "peak": NUMBER, "velocity": NUMBER, "release": NUMBER,  # How the sampler plays them
-    "start": PAIR, "rumble": NUMBER, "equalise": TABLES, "hum": TABLE, "faded": PAIR, "ring": TABLE,  # What is done to each
+    "start": PAIR, "rumble": NUMBER, "tuned": PAIR, "equalise": TABLES, "hum": TABLE, "faded": PAIR, "ring": TABLE,  # What is done to each
+    "chord": TABLE, "pairs": TABLE, "stopped": TABLE, "amplifier": TABLE, "beside": TABLE, "longest": NUMBER,
     "processing": TEXT,  # And what sources.json says of that
 }
 EQUALISE = {"notes": NOTES, "strengths": TEXT, "bands": BANDS}
 HUM = {"from": NOTE, "under": NUMBER, "seconds": NUMBER}
 RING = {"from": NUMBER, "end": NUMBER, "shortest": NUMBER, "longest": NUMBER, "cross": NUMBER}
-MAY_LACK = {"every", "equalise", "faded", "hum", "left_out", "octaves_up", "ring", "strengths"}
+CHORD = {"lowest": NOTES, "every": WHOLE, "strings": TONES, "strum": NUMBER}
+PAIRS = {"octave_below": NOTE, "cents": NUMBER, "later": NUMBER, "level": NUMBER}
+STOPPED = {"strengths": TEXT, "after": NUMBER, "seconds": NUMBER}
+AMPLIFIER = {"before": BANDS, "valves": VALVES, "loudspeaker": BANDS, "range": PAIR}
+BESIDE = {"take": TEXT, "level": NUMBER, "above": NUMBER}
+PARTS = {"source": SOURCE, "hum": HUM, "ring": RING, "chord": CHORD, "pairs": PAIRS, "stopped": STOPPED, "amplifier": AMPLIFIER, "beside": BESIDE}
+MAY_LACK = {"amplifier", "before", "beside", "chord", "equalise", "every", "faded", "hum", "left_out", "longest", "neighbours", "octaves_up", "pairs", "ring",
+            "sides", "stopped", "strengths", "strings", "tuned", "valves", "zip"}
 
 # A pack of drum kits
 KITS_PACK = {"about": TEXT, "pack": TABLE, "source": TABLE, "microphones": TABLE, "kits": TABLES, "drums": TABLES}
@@ -46,7 +57,7 @@ DRUM = {
 }
 ROLL = {"start": NUMBER, "end": NUMBER, "cross": NUMBER, "release": NUMBER}
 KEY = {"tune": NUMBER, "pan": NUMBER, "volume": NUMBER}
-MAY_LACK_IN_A_KIT = {"above", "cut_by", "early", "equalise", "group", "hit", "pan", "roll", "strengths", "takes", "tune", "turned", "turns", "volume"}
+MAY_LACK_IN_A_KIT = {"above", "cut_by", "early", "equalise", "group", "hit", "pan", "roll", "strengths", "takes", "tune", "turned", "turns", "volume", "zip"}
 
 NAMES = ("C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B")
 
@@ -73,6 +84,8 @@ def _right(value, kind):
     is_whole = lambda v: isinstance(v, int) and not isinstance(v, bool)
     is_text = lambda v: isinstance(v, str) and v.strip() != ""
     is_note = lambda v: isinstance(v, str) and re.fullmatch(r"[A-G]#?-?\d", v) is not None
+    are_notes = lambda v: isinstance(v, list) and len(v) == 2 and all(map(is_note, v))
+    are_lists = lambda count: isinstance(value, list) and value != [] and all(isinstance(v, list) and len(v) == count and all(map(is_number, v)) for v in value)
     return {
         NUMBER: lambda: is_number(value), WHOLE: lambda: is_whole(value), TEXT: lambda: is_text(value), NOTE: lambda: is_note(value),
         TABLE: lambda: isinstance(value, dict), YES: lambda: value is True,
@@ -80,7 +93,9 @@ def _right(value, kind):
         NAMED: lambda: isinstance(value, dict) and value != {} and all(isinstance(v, dict) for v in value.values()),
         TABLES: lambda: isinstance(value, list) and value != [] and all(isinstance(v, dict) for v in value),
         PAIR: lambda: isinstance(value, list) and len(value) == 2 and all(map(is_number, value)),
-        NOTES: lambda: isinstance(value, list) and len(value) == 2 and all(map(is_note, value)),
+        NOTES: lambda: are_notes(value), STRINGS: lambda: isinstance(value, dict) and value != {} and all(map(are_notes, value.values())),
+        SOME: lambda: isinstance(value, list) and len(value) > 1 and all(map(is_note, value)) and sorted(set(value), key=key) == value,
+        TONES: lambda: are_lists(2), VALVES: lambda: are_lists(4),
         LEFT: lambda: isinstance(value, list) and value != [] and all(map(is_note, value)),
         BANDS: lambda: isinstance(value, list) and value != [] and all(
             isinstance(v, list) and len(v) == 3 and is_number(v[0]) and is_number(v[1]) and (is_number(v[2]) or v[2] in ("low", "high")) for v in value),
@@ -120,8 +135,10 @@ class Pack:
         return self.instrument(recording).get("channels", 1)
 
     def address(self, recording, path, word="download"):
-        """Where to download one of its source's files, or, with "url", that file's page for people."""
-        return self.instrument(recording)["source"][word] + quote(path)
+        """Where to download one of its source's files, or, with "url", that file's page for people. If the source has
+        them all in one `zip`, that is the zip, or its page."""
+        source = self.instrument(recording)["source"]
+        return source[word] if "zip" in source else source[word] + quote(path)
 
     def sources(self, recording):
         """What sources.json says of where it comes from, but for the SHA-256 of each file."""
@@ -129,15 +146,20 @@ class Pack:
         return [{"title": f"{source['title']}: {path}", "author": source["author"], "url": self.address(recording, path, "url"),
                  "licence": "CC0-1.0", "licenceEvidence": source["licenceEvidence"]} for path in self.taken(recording)]
 
+    def together(self, recording):
+        """What each of the recordings is that it is mixed from, if there are more than one."""
+        return "a microphone each"
+
     def made(self, recording):
         """And of how it was made."""
-        together = "mixed from the CC0 recordings below, a microphone each," if len(self.taken(recording)) > 1 else "taken from the CC0 recording below"
-        return f"{together} by tools/instruments/make.py"
+        several = f"mixed from the CC0 recordings below, {self.together(recording)}," if len(self.taken(recording)) > 1 else "taken from the CC0 recording below"
+        return f"{several} by tools/instruments/make.py"
 
 
 @dataclass(frozen=True)
 class Recording:
-    """One recorded note: `strength` counts from the softest, `take` from 1, and `note` is the MIDI key it sounds at."""
+    """One note, or the chord above it: `strength` counts from the softest, `take` from 1, and `note` is the MIDI key it
+    sounds at."""
     instrument: int
     strength: int
     note: int
@@ -150,37 +172,62 @@ class Notes(Pack):
 
     def __init__(self, folder, recipe):
         super().__init__(folder, recipe)
-        self.instruments = self.recipe["instruments"]
+        self.instruments = recipe["instruments"]
         for one in self.instruments:
-            where = one.get("file", "an instrument")
-            _look(one, INSTRUMENT, where, MAY_LACK - {"strengths"})
-            for word, words in (("source", SOURCE), ("hum", HUM), ("ring", RING)):
-                if word in one:
-                    _look(one[word], words, f"{where}, {word}")
-            lowest, highest = map(key, one["notes"])
-            steps = [velocity for _, velocity in one["strengths"].values()]
-            if steps[0] != 1 or steps != sorted(set(steps)) or steps[-1] > 127:
-                raise Mistake(f"{where}: its strengths begin at velocity 1 and go up, to 127 at most")
-            if lowest > highest or (highest - lowest) % one.get("every", 1) or not key(one["keys"][0]) <= lowest <= highest <= key(one["keys"][1]):
-                raise Mistake(f"{where}: its notes don't fit within its keys, or its last note isn't one of them")
-            if any(key(note) not in range(lowest + 1, highest, one.get("every", 1)) for note in one.get("left_out", [])):
-                raise Mistake(f"{where}: only a note between its first and its last can be left out")
-            if len(one["spelled"].split()) != 12:
-                raise Mistake(f"{where}: \"spelled\" is the source's twelve names for the notes from C to B")
-            for part in one.get("equalise", []):
-                _look(part, EQUALISE, f"{where}, equalise", MAY_LACK)
-                if set(part.get("strengths", "").split()) - set(one["strengths"]):
-                    raise Mistake(f"{where}, equalise: \"{part['strengths']}\" names a strength that it hasn't")
-            if "ring" in one and "faded" not in one:
-                raise Mistake(f"{where}: only a note whose fade is undone (\"faded\") can ring on")
-        if len({one["file"] for one in self.instruments}) != len(self.instruments) or len({one["folder"] for one in self.instruments}) != len(self.instruments):
-            raise Mistake("recipe.json: each instrument has a file and a folder of its own")
+            self._look_at(one, one.get("file", "an instrument"))
+        for word in ("file", "folder"):
+            if len({one[word] for one in self.instruments}) != len(self.instruments):
+                raise Mistake("recipe.json: each instrument has a file and a folder of its own")
+        for number, one in enumerate(self.instruments):
+            if not key(one["keys"][0]) <= self.notes(number)[0] <= self.notes(number)[-1] <= key(one["keys"][1]):
+                raise Mistake(f"{one['file']}: its notes don't fit within its keys")
+            if ("neighbours" in one or "pairs" in one) and min(len(self._beside(one, note, self.notes(number))) for note in self.notes(number)) < 3:
+                raise Mistake(f"{one['file']}: only a string with three notes or more can lend a note its neighbours")
+
+    def _look_at(self, one, where):
+        _look(one, INSTRUMENT, where, MAY_LACK - {"strengths"})
+        for word, words in PARTS.items():
+            if word in one:
+                _look(one[word], words, f"{where}, {word}", MAY_LACK)
+        lowest, highest, every = key(one["notes"][0]), key(one["notes"][-1]), one.get("every", 1)
+        steps = [velocity for _, velocity in one["strengths"].values()]
+        if steps[0] != 1 or steps != sorted(set(steps)) or steps[-1] > 127:
+            raise Mistake(f"{where}: its strengths begin at velocity 1 and go up, to 127 at most")
+        if (highest - lowest) % every or len(one["notes"]) > 2 and ("every" in one or "left_out" in one):
+            raise Mistake(f"{where}: its last note isn't one of its notes, or it says which they are twice")
+        if any(key(note) not in range(lowest + 1, highest, every) for note in one.get("left_out", [])):
+            raise Mistake(f"{where}: only a note between its first and its last can be left out")
+        if "strings" in one and any(sum(key(low) <= note <= key(high) for low, high in one["strings"].values()) != 1 for note in self._recorded(one)):
+            raise Mistake(f"{where}: each of its notes is played on one of its \"strings\"")
+        if len(one["spelled"].split()) != 12:
+            raise Mistake(f"{where}: \"spelled\" is the source's twelve names for the notes from C to B")
+        for part in one.get("equalise", []):
+            _look(part, EQUALISE, f"{where}, equalise", MAY_LACK)
+        for part in [*one.get("equalise", []), one.get("stopped", {})]:
+            if set(part.get("strengths", "").split()) - set(one["strengths"]):
+                raise Mistake(f"{where}: \"{part['strengths']}\" names a strength that it hasn't")
+        if "ring" in one and ("faded" not in one or "longest" in one):
+            raise Mistake(f"{where}: only a note whose fade is undone (\"faded\") can ring on, and it has no \"longest\"")
+        if len({"chord", "pairs", "beside"} & set(one)) > 1:
+            raise Mistake(f"{where}: is one of a \"chord\", strings in \"pairs\", and a microphone \"beside\" a pickup, not two of them")
+        if "chord" in one and key(one["chord"]["lowest"][0]) > key(one["chord"]["lowest"][1]):
+            raise Mistake(f"{where}: its chords' \"lowest\" notes go up")
+
+    @staticmethod
+    def _recorded(one):
+        """The MIDI keys of the notes that its source recorded."""
+        notes = [key(note) for note in one["notes"]]
+        if len(notes) > 2:
+            return notes
+        return [note for note in range(notes[0], notes[1] + 1, one.get("every", 1)) if name(note) not in one.get("left_out", [])]
 
     def notes(self, instrument):
-        """The MIDI keys of the recorded notes that it plays."""
+        """The MIDI keys of the recorded notes that it plays, or of the lowest notes of its chords."""
         one = self.instruments[instrument]
-        lowest, highest = map(key, one["notes"])
-        return [note for note in range(lowest, highest + 1, one.get("every", 1)) if name(note) not in one.get("left_out", [])]
+        if "chord" not in one:
+            return self._recorded(one)
+        lowest, highest = map(key, one["chord"]["lowest"])
+        return list(range(lowest, highest + 1, one["chord"].get("every", 1)))
 
     def recordings(self):
         """Every recording, in the order in which the instruments list them."""
@@ -193,15 +240,41 @@ class Notes(Pack):
         one = self.instruments[recording.instrument]
         return f"Samples/{one['folder']}/{list(one['strengths'])[recording.strength]} {name(recording.note)} {recording.take}.flac"
 
-    def taken(self, recording):
-        """What its source calls it."""
+    @staticmethod
+    def _string(one, note):
+        """What its source calls the string that a note is played on."""
+        return next((string for string, (low, high) in one.get("strings", {}).items() if key(low) <= note <= key(high)), None)
+
+    def struck(self, recording):
+        """The strings that sound at once: for each, the recorded note that it is made from, how many semitones higher than
+        that it plays, its level, and the take. A chord's strings each take the note that is nearest to theirs, and another
+        take than the last, so that no two chords share more than they must. Of a pair the second string is an octave higher
+        on the low notes, and on the others the same note again, made from the note beside it, as no two strings are alike."""
         one = self.instruments[recording.instrument]
-        note = f"{one['spelled'].split()[recording.note % 12]}{recording.note // 12 - 1 + one.get('octaves_up', 0)}"
-        return [one["take"].format(note=note, strength=list(one["strengths"].values())[recording.strength][0], take=recording.take)]
+        recorded, note, pairs = self._recorded(one), recording.note, one.get("pairs")
+        strings = one["chord"]["strings"] if "chord" in one else [(0, 0), (12 if note < key(pairs["octave_below"]) else 0, pairs["level"])]
+        for number, (up, level) in enumerate(strings):
+            wanted, off = note + up, pairs["cents"] / 100 if pairs and number else 0
+            nearest = min(recorded, key=lambda other: (abs(other - wanted), other)) if up or not number else self._beside(one, note, recorded)[1]
+            yield nearest, wanted - nearest + off, level, (recording.take - 1 + number) % one["takes"] + 1
+
+    def taken(self, recording):
+        """What its source calls it: one file, one for each string that sounds, or one for each of the two that heard it."""
+        one = self.instruments[recording.instrument]
+        def named(take, note, number):
+            called = f"{one['spelled'].split()[note % 12]}{note // 12 - 1 + one.get('octaves_up', 0)}"
+            return take.format(note=called, strength=list(one["strengths"].values())[recording.strength][0], string=self._string(one, note), take=number)
+        if "chord" in one or "pairs" in one:
+            return [named(one["take"], note, take) for note, _, _, take in self.struck(recording)]
+        return [named(take, recording.note, recording.take) for take in [one["take"]] + ([one["beside"]["take"]] if "beside" in one else [])]
+
+    def together(self, recording):
+        return "a pickup and a microphone" if "beside" in self.instrument(recording) else "a string each"
 
     def place(self, recording):
-        """The folder, in the one for sources, that its source's files go to."""
-        return self.instruments[recording.instrument]["folder"]
+        """The folder, in the one for sources, that its source's files go to: named for the first instrument that uses them."""
+        address = self.instrument(recording)["source"]["download"]
+        return next(one["folder"] for one in self.instruments if one["source"]["download"] == address)
 
     def bands(self, recording):
         """The equaliser bands that its note and its strength ask for, as tools/packs/audio.py takes them."""
@@ -222,6 +295,22 @@ class Notes(Pack):
         first, last = map(key, self.instruments[instrument]["keys"])
         nearest = {number: min(notes, key=lambda note: (abs(note - number), -note)) for number in range(first, last + 1)}
         return {note: [number for number, near in nearest.items() if near == note] for note in notes}
+
+    def _beside(self, one, note, notes):
+        """A recorded note, and after it those of the same string, the nearest first."""
+        return sorted((other for other in notes if self._string(one, other) == self._string(one, note)), key=lambda other: (abs(other - note), other))
+
+    def turns(self, instrument, strength, note):
+        """For each time that a key plays again, the recordings that play at once on the keys that are nearest to a recorded
+        note, and where each stands, from -100, left, to 100. What takes turns are the note's own takes and, with
+        `neighbours`, those of the two notes that are nearest to it on its string, tuned to it. `sides` are two takes at
+        once, one on the left and one on the right, as when a guitarist plays a part twice."""
+        one = self.instruments[instrument]
+        notes = self._beside(one, note, self.notes(instrument))[:3] if one.get("neighbours") else [note]
+        takes = [Recording(instrument, strength, other, take) for other in notes for take in range(1, one["takes"] + 1)]
+        if one.get("sides"):
+            return [[(left, -100), (right, 100)] for left, right in zip(takes, takes[1:] + takes[:1])]
+        return [[(take, 0)] for take in takes]
 
 
 # Drum kits ----------------------------------------------------------------------------------------------------------------
@@ -244,7 +333,7 @@ class Kits(Pack):
 
     def __init__(self, folder, recipe):
         super().__init__(folder, recipe)
-        _look(recipe["source"], SOURCE, "source")
+        _look(recipe["source"], SOURCE, "source", MAY_LACK_IN_A_KIT)
         for microphone, names in recipe["microphones"].items():
             if not isinstance(names, list) or len(names) != 2 or not all(isinstance(name, str) for name in names):
                 raise Mistake(f"microphones: \"{microphone}\" must be the source's two names for it, of its folder and at the end of its files' names")

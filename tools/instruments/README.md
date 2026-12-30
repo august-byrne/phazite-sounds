@@ -1,6 +1,6 @@
 # The tools that make instrument packs
 
-They make a playable instrument from recordings of its notes, as in `basses/`, or of a drum kit's hits, as in `drum-kit/`: an SFZ file that Phazite's Sampler (or any other program that reads SFZ) plays, the recordings it needs, and proof of where each comes from. The recordings stay out of the repository: a pack's folder holds what makes it.
+They make a playable instrument from recordings of its notes, as in `basses/` and `guitars/`, or of a drum kit's hits, as in `drum-kit/`: an SFZ file that Phazite's Sampler (or any other program that reads SFZ) plays, the recordings it needs, and proof of where each comes from. The recordings stay out of the repository: a pack's folder holds what makes it.
 
 | File | What it does |
 |---|---|
@@ -8,7 +8,8 @@ They make a playable instrument from recordings of its notes, as in `basses/`, o
 | `check.py` | Checks the packs as they are committed: recipes, SFZ files, licences, sources. GitHub runs it on every push. With `--made` it looks at a pack that was made, too. |
 | `test_tools.py` | Tests the tools, without any download. |
 | `instruments.py` | Reads recipes, and stops at a word it doesn't know. Its tables list all that a recipe may hold. |
-| `plucked.py` | What is done to a plucked string: its start, its tuning, the hum under it, and how it rings on after the recording ends. |
+| `plucked.py` | What is done to a plucked string: its start and its end, its tuning, the hum under it, how it rings on after the recording ends, and how strings make a chord. |
+| `amplifier.py` | The amplifier and the loudspeaker that an electric guitar is heard through. |
 | `hits.py` | What is done to a drum's hit: its microphones mixed in time, its start and its end, its highest peaks, and the loop of a roll. |
 
 (Phazite Grand Piano, in `piano/`, is made in a way of its own, as the [main README](../../README.md) says. The packs of sounds and loops are made by [tools/packs](../packs/README.md), whose Python packages these tools use too.)
@@ -24,14 +25,15 @@ They make a playable instrument from recordings of its notes, as in `basses/`, o
 
 The same recipe always makes the same files. Once a recording has been used, `sources.json` holds its SHA-256, and `make.py` stops at a download that differs.
 
-To release a pack, zip its folder with `phazite_soundkit --zip`, tag and publish it as the main README says for the piano (as `basses-v1` or `drum-kit-v1`), and never replace a released zip.
+To release a pack, zip its folder with `phazite_soundkit --zip`, tag and publish it as the main README says for the piano (as `basses-v1`, `drum-kit-v1` or `guitars-v1`), and never replace a released zip.
 
 ## What a pack's instrument is like
 
-- **In tune and even:** each recording is measured, and its region says how far to tune it and how loud to play it, so that every note at one velocity is as loud as the others. A bass is −16 LUFS at velocity 100, as Phazite's own presets are.
+- **In tune and even:** each recording is measured, and its region says how far to tune it and how loud to play it, so that every note at one velocity is as loud as the others. At velocity 100 a bass is −16 LUFS and a clean guitar −22 to −25, as Phazite's own presets are, so that a chord of four notes stays under −3 dBFS.
 - **Strengths by velocity:** velocity picks the recording that was plucked that hard, and `velocity` says how much of the loudness it moves besides.
-- **Takes in turn:** a key that repeats plays its recordings one after the other.
-- **Ringing on:** a recording that its maker faded out gets its fade undone. From a moment on, each of its partials is held at the level it had there, a loop without a seam is made of that, and the sampler's envelope lets it fall as fast as the string did.
+- **Takes in turn:** a key that repeats plays its recordings one after the other. Where each note was recorded once, it borrows the recordings of the notes beside it, tuned by a semitone.
+- **Ringing on:** a recording that its maker faded out gets its fade undone. From a moment on, each of its partials is held at the level it had there, a loop without a seam is made of that, and the sampler's envelope lets it fall as fast as the string did. A recording that wasn't faded out plays once, until it has died away.
+- **Through an amplifier:** a guitar that was recorded straight from its pickups gets an amplifier and a loudspeaker. They are in the recordings, since a sampler has none. A distorted amplifier makes one sound of all that it hears, so a power chord is made before it, string by string.
 - **One channel:** a string that was recorded with one microphone is one channel, half as large, and the sampler plays it in the middle.
 
 ## What a drum kit is like
@@ -58,22 +60,34 @@ An instrument's words:
 | Word | What it is |
 |---|---|
 | `file`, `about`, `folder` | The SFZ file, what it says of itself, and the folder in `Samples/` that holds its recordings. |
-| `source` | Where they come from: `title`, `author`, `url` (the folder people see) and `download` (where `make.py` gets them), both pinned to a commit, and `licenceEvidence`, what shows that they are CC0. |
-| `take` | How the source names a file, with `{note}`, `{strength}` and `{take}` in it. |
+| `source` | Where they come from: `title`, `author`, `url` (the folder people see) and `download` (where `make.py` gets them), both pinned to a commit, and `licenceEvidence`, what shows that they are CC0. For a source that comes in one zip, `url` is its release's page, `download` the zip, and `zip` its SHA-256. |
+| `take` | How the source names a file, with `{note}`, `{strength}` and `{take}` in it (`{take:02}` for 01), and `{string}` if it has `strings`. |
+| `strings` | For a source that recorded each string by itself: its names for them, each with the lowest and the highest note that is taken from it. |
 | `spelled`, `octaves_up` | How it spells the twelve notes from C to B, and how many octaves higher it counts them (0). |
 | `strengths` | From the softest: this pack's name for a strength, the source's, and the lowest velocity that plays it. |
 | `takes` | How many times each note was recorded at each strength. |
-| `notes`, `every`, `left_out` | The lowest and the highest recorded note, how many semitones lie between two (1), and notes that aren't used. The keys around one that is left out play its neighbours. |
+| `neighbours` | `true`: a key's turns are its own recordings, then those of the two notes that are nearest to it on its string. |
+| `sides` | `true`: a key plays two of its takes at once, one on the left and one on the right, as a part that was played twice. |
+| `notes`, `every`, `left_out` | The lowest and the highest recorded note, how many semitones lie between two (1), and notes that aren't used. Or `notes` names all that were recorded. The keys around one that is left out play its neighbours. |
 | `keys` | The lowest and the highest key that plays. |
 | `loudness`, `peak` | How loud a note is at velocity 127 in a new song in Phazite, whose master starts at -3 dB, in LUFS; and how many decibels over that its peaks may go. Higher peaks are turned down. |
 | `velocity`, `release` | The SFZ file's `amp_veltrack`, and how long a note dies away when its key is let go. |
 | `start` | How long before the pluck a recording begins (0: where the source's does), and how long it is faded in. |
 | `rumble` | What lies under this many hertz is taken out. |
+| `tuned` | From when to when a note's pitch is measured (0.05 and 1), for notes that are over sooner. |
+| `longest` | How long a recording lasts at most, for an instrument without a `ring`. It ends where the note has died away. |
 | `equalise` | Bands for some of the notes: from which `notes` to which, at which `strengths` (all of them), and the `bands`, each `[hertz, decibels, width]`, with `"low"` or `"high"` for a shelf. |
 | `hum` | For the notes `from` this one up: what sounds beneath them, the body and the other strings, is at least this far `under` them as they start and gone after so many `seconds`. |
 | `faded` | From when to when the source's maker faded the recordings out, in a straight line. |
 | `ring` | How a note rings on: held at its level `from` this moment, with a loop that ends at `end` or a little before, lasts from `shortest` to `longest`, and fades into its start over `cross`. |
+| `chord` | For keys that each play a chord: the `lowest` notes from which to which, and how many semitones apart (`every`, 1); its `strings`, each `[semitones over the lowest, decibels]`; and how long after one string the next is struck (`strum`). |
+| `pairs` | For a guitar with twelve strings: each string gets a second one beside it, an octave higher for the notes below `octave_below` and at the same pitch from there on, so many `cents` higher, so much `later`, and at this `level`. |
+| `stopped` | For strokes that a hand stops: at which `strengths`, how long `after` its start a note stops, and in how many `seconds` it falls by 20 dB. |
+| `amplifier` | See below. |
+| `beside` | A microphone that recorded the same notes: how the source names its files (`take`), its `level`, and the hertz `above` which it is heard. |
 | `processing` | What `sources.json` says was done to each recording. |
+
+An `amplifier` holds the bands `before` it (as those of `equalise`), its `valves` in a row, the bands of its `loudspeaker`, and the `range` of hertz that this plays. A valve is `[how many decibels too loud it is played, how much it leans to one side, the lowest hertz it hears, the highest it lets through]`: the louder it is played, the more it distorts.
 
 A drum kit's `source` is as an instrument's. `microphones` gives each one a name for the recipe, and the source's two names for it, `[in the folder, at the end of a file's name]`. A kit's words:
 

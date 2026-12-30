@@ -6,18 +6,21 @@ import json
 import sys
 import tempfile
 import unittest
+import zipfile
 from pathlib import Path
 from unittest import mock
 
 import numpy as np
 import soundfile
 
+import amplifier
 import check
+import fetch
 import hits
 import instruments
 import make
 import plucked
-from audio import RATE, decibels, gain, loudest, peaks, samples
+from audio import RATE, decibels, gain, loudest, peaks, repitch, samples
 
 LEGAL_CODE = (check.REPOSITORY / "LICENSE.txt").read_text(encoding="utf-8")
 COMMIT = "0123456789abcdef0123456789abcdef01234567"
@@ -80,6 +83,45 @@ class Strings(unittest.TestCase):
         whole = plucked.unfaded(faded, 3.5, 5.0)
         self.assertLess(np.abs(whole - note)[: samples(4.7)].max(), 1e-9)
 
+    def test_a_recording_that_begins_at_its_pluck_keeps_it(self):
+        note = string(110, 0.5) * 0.5
+        note[: samples(0.01)] += np.random.default_rng(1).uniform(-0.5, 0.5, samples(0.01))  # What the pick itself sounds like
+        begins = plucked.started(note, 0.004, 0.002)
+        self.assertEqual(len(begins), len(note))
+        self.assertEqual(begins[0], 0.0)
+        np.testing.assert_array_equal(begins[samples(0.001) :], note[samples(0.001) :])
+        later = plucked.started(np.concatenate([np.zeros(samples(0.05)), note]), 0.004, 0.002)  # One that has time before it
+        np.testing.assert_array_equal(later[samples(0.004) :][: samples(0.1)], note[len(note) - (len(later) - samples(0.004)) :][: samples(0.1)])
+
+    def test_a_note_that_is_damped_soon_is_tuned_by_the_part_that_sounds(self):
+        note = string(plucked.hertz(52) * 2 ** (8 / 1200), 1.0)
+        damped = plucked.stopped(note, 0.2, 0.05) + 0.002 * np.sin(2 * np.pi * plucked.hertz(52) * 2 ** (-40 / 1200) * np.arange(len(note)) / RATE)
+        self.assertAlmostEqual(plucked.cents_off(damped, 52, 0.01, 0.35), 8, delta=1.0)
+
+    def test_a_note_ends_where_it_has_died_away_or_after_so_long(self):
+        note = string(110, 20.0, falls=10.0, partials=1)
+        self.assertAlmostEqual(len(plucked.ended(note, 9.0)) / RATE, 60 / 11.5, delta=0.1)  # By then it has fallen by 60 dB
+        ended = plucked.ended(string(110, 20.0, falls=3.0, partials=1), 9.0)
+        self.assertEqual(len(ended), samples(9.0))
+        np.testing.assert_array_equal(ended[: samples(7.0)], string(110, 20.0, falls=3.0, partials=1)[: samples(7.0)])
+        self.assertLess(np.abs(ended[-samples(0.05) :]).max(), 1e-3)
+        cut_off = plucked.ended(string(110, 1.5, falls=3.0), 9.0)  # A recording that ends while the string still rings
+        self.assertEqual(len(cut_off), samples(1.5))
+        self.assertAlmostEqual(cut_off[-1], 0.0, delta=1e-5)
+
+    def test_strings_are_struck_one_after_the_other(self):
+        one, two = string(110, 1.0), string(165, 1.2)
+        chord = plucked.strummed([one, two], 0.01)
+        self.assertEqual(len(chord), samples(1.21))
+        np.testing.assert_array_equal(chord[: samples(0.01)], one[: samples(0.01)])
+        np.testing.assert_allclose(chord[samples(0.01) : len(one)], one[samples(0.01) :] + two[: len(one) - samples(0.01)])
+
+    def test_a_hand_stops_a_note(self):
+        note = string(220, 1.0)
+        stopped = plucked.stopped(note, 0.15, 0.05)
+        np.testing.assert_array_equal(stopped[: samples(0.15)], note[: samples(0.15)])
+        self.assertAlmostEqual(float(decibels(np.abs(stopped[samples(0.25)]) / np.abs(note[samples(0.25)]))), -40, delta=0.1)
+
     def rung(self, pitch, **how):
         note, first, last, swing, rate = plucked.ringing(string(pitch, **how), pitch, 2.9, 4.6, 0.6, 1.5, 0.3)
         for_long = np.concatenate([note[: last + 1], np.tile(note[first : last + 1], 4)])
@@ -118,6 +160,35 @@ class Strings(unittest.TestCase):
         level = lambda time: decibels((np.exp(-4.615 * time / decay) - np.exp(-4.615)) / (1 - np.exp(-4.615)))  # As Phazite's Sampler has it
         self.assertAlmostEqual(float(level(0.0) - level(0.2)) / 0.2, 6.0 * 0.5, delta=0.1)
         self.assertEqual(plucked.envelope(0.01, 2.9)[1], 40.5 / 0.41)
+
+
+class Amplifiers(unittest.TestCase):
+    """amplifier.py"""
+    plain = {"loudspeaker": [[1000, 0, 1.0]], "range": [40, 15000]}
+
+    def test_valves_add_overtones_that_the_note_hasnt(self):
+        note = string(200, 1.0, partials=1)
+        clean, driven = amplifier.heard(note, self.plain), amplifier.heard(note, {**self.plain, "valves": [[25, 0.2, 20, 15000]]})
+        over = lambda sound, number: level_of(sound, number * 200, 0.1, 0.5) - level_of(sound, 200, 0.1, 0.5)
+        self.assertLess(max(over(clean, 2), over(clean, 3)), -60)
+        self.assertGreater(over(driven, 3), -15)  # The odd ones, as it rounds both sides off
+        self.assertGreater(over(driven, 2), -35)  # And even ones, as it leans to one
+
+    def test_what_valves_add_above_what_can_be_heard_doesnt_fold_back(self):
+        driven = amplifier.heard(string(6100, 1.0, falls=0.0, partials=1), {**self.plain, "valves": [[30, 0.0, 20, 15000]]})
+        for number in (5, 7, 9):  # Where those overtones would come back
+            self.assertLess(level_of(driven, abs((number * 6100 + RATE / 2) % RATE - RATE / 2), 0.1, 0.9), level_of(driven, 6100, 0.1, 0.9) - 60)
+
+    def test_a_note_is_driven_as_hard_however_loud_it_was_recorded(self):
+        note, amp = string(110, 1.0), {**self.plain, "before": [[700, 6, 0.6]], "valves": [[20, 0.2, 100, 7000], [12, 0.1, 90, 6000]]}
+        np.testing.assert_allclose(amplifier.heard(note, amp), amplifier.heard(note * 0.01, amp), atol=1e-9)
+
+    def test_a_loudspeaker_plays_what_is_in_its_range(self):
+        through = lambda hertz: loudest(both(amplifier.heard(string(hertz, 1.0, partials=1), {"loudspeaker": [[2000, 6, 1.0]], "range": [80, 5000]})))
+        self.assertAlmostEqual(through(500), amplifier.FED, delta=0.7)
+        self.assertLess(through(12000), amplifier.FED - 25)
+        self.assertLess(through(25), amplifier.FED - 15)
+        self.assertAlmostEqual(through(2000), amplifier.FED + 6, delta=0.7)
 
 
 def drum(pitch, seconds=1.0, falls=60.0, tick=0.0, before=0.0):
@@ -228,6 +299,51 @@ RECIPE = {
 }
 
 
+def source(title, place="", **more):
+    return {"title": title, "author": "Someone", "url": f"https://example.com/someone/sounds/blob/{COMMIT}/{place}", "download": f"https://example.com/someone/sounds/{COMMIT}/{place}",
+            "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code", **more}
+
+
+SIX = {
+    "source": source("Zipped Strings", zip="0" * 64, url="https://example.com/someone/sounds/releases/tag/strings-v1",
+                     download="https://example.com/someone/sounds/releases/download/strings-v1/strings.zip"),
+    "take": "String{string}_{strength}_{note}.wav", "spelled": "C Cs D Ds E F Fs G Gs A As B", "strings": {"Low": ["C3", "F#3"], "High": ["G#3", "D4"]},
+}
+GUITARS = {
+    "about": "Four small guitars, for the tests.",
+    "pack": {"name": "Small Guitars", "version": 1, "date": "2026-12-31"},
+    "instruments": [
+        {
+            "file": "Six.sfz", "about": "Six strings.", "folder": "Six", **SIX,
+            "strengths": {"P": ["soft", 1], "F": ["hard", 90]}, "takes": 1, "notes": ["C3", "D4"], "every": 2, "keys": ["B2", "D#4"], "neighbours": True,
+            "loudness": -16, "peak": 12, "velocity": 75, "release": 0.15, "start": [0.004, 0.002], "rumble": 40, "longest": 1.2, "processing": "cut to its pluck",
+        },
+        {
+            "file": "Twelve.sfz", "about": "Twelve.", "folder": "Twelve", **SIX,
+            "strengths": {"F": ["hard", 1]}, "takes": 1, "notes": ["C3", "D4"], "every": 2, "keys": ["C3", "D4"], "neighbours": True,
+            "pairs": {"octave_below": "E3", "cents": 5, "later": 0.02, "level": -2},
+            "loudness": -18, "peak": 12, "velocity": 75, "release": 0.15, "start": [0.004, 0.002], "rumble": 40, "longest": 1.2, "processing": "two strings",
+        },
+        {
+            "file": "Chords.sfz", "about": "Chords.", "folder": "Chords", "source": source("Loose Strings", "loose/"),
+            "take": "{note}_{take:02}.wav", "spelled": "C C# D D# E F F# G G# A A# B", "strengths": {"Short": ["any", 1], "Long": ["any", 70]}, "takes": 2, "sides": True,
+            "notes": ["C3", "E3", "A3", "C4"], "keys": ["A#2", "E3"], "chord": {"lowest": ["C3", "D3"], "strings": [[0, 0], [7, -1], [12, -2]], "strum": 0.005},
+            "stopped": {"strengths": "Short", "after": 0.1, "seconds": 0.05},
+            "loudness": -14, "peak": 10, "velocity": 40, "release": 0.1, "start": [0.004, 0.002], "rumble": 40, "longest": 1.0,
+            "amplifier": {"before": [[700, 6, 0.6]], "valves": [[20, 0.2, 100, 7000]], "loudspeaker": [[2000, 3, 1.0]], "range": [70, 5000]},
+            "processing": "three strings made a chord",
+        },
+        {
+            "file": "Dark.sfz", "about": "A pickup and a microphone.", "folder": "Dark", "source": source("Hollow Strings", "hollow/"),
+            "take": "pickup/{note}.wav", "spelled": "c db d eb e f gb g ab a bb b", "strengths": {"M": ["any", 1]}, "takes": 1, "notes": ["C3", "D#3"], "every": 3, "keys": ["B2", "E3"],
+            "loudness": -16, "peak": 12, "velocity": 75, "release": 0.1, "start": [0.004, 0.002], "rumble": 40, "tuned": [0.02, 0.8], "longest": 1.0,
+            "amplifier": {"loudspeaker": [[200, 2, 1.0]], "range": [70, 1000]}, "beside": {"take": "microphone/{note}.wav", "level": -6, "above": 500},
+            "processing": "a microphone mixed in",
+        },
+    ],
+}
+
+
 KITS = {
     "about": "Two small kits, for the tests.",
     "pack": {"name": "Small Kits", "version": 1, "date": "2026-12-30"},
@@ -296,7 +412,7 @@ class SmallPack(unittest.TestCase):
         folder.mkdir(parents=True, exist_ok=True)
         (folder / "recipe.json").write_text(json.dumps(recipe), encoding="utf-8")
         (folder / "README.txt").write_text(f"{cls.recipe['pack']['name']}\n{cls.files}, from someone/sounds at commit {COMMIT}.\n\n{cls.keys}", encoding="utf-8")
-        (folder / "LICENSE.txt").write_text(f"The recordings are from someone/sounds at commit {COMMIT}.\n\n{LEGAL_CODE}", encoding="utf-8")
+        (folder / "LICENSE.txt").write_text(f"The recordings of {cls.files} are from someone/sounds at commit {COMMIT}.\n\n{LEGAL_CODE}", encoding="utf-8")
 
     @classmethod
     def run_make(cls, *more):
@@ -455,6 +571,174 @@ class NotePacks(SmallPack):
         (self.made / "notes.txt").write_text("")
         self.assertIn("doesn't belong to the pack", look())
         (self.made / "notes.txt").unlink()
+
+
+class GuitarPacks(SmallPack):
+    """A pack of instruments whose notes are made of several recordings, or that play two of them at once."""
+    recipe, files = GUITARS, "Six.sfz, Twelve.sfz, Chords.sfz and Dark.sfz, and its release strings-v1"
+
+    @classmethod
+    def record(cls):
+        cls.sources.mkdir()
+        with zipfile.ZipFile(cls.sources / "strings.zip", "w") as archive:
+            for recording in cls.pack.recordings():
+                paths, one = make.places(cls.pack, cls.sources, recording), cls.pack.instrument(recording)
+                played = [note for note, *_ in cls.pack.struck(recording)] if {"chord", "pairs"} & set(one) else [recording.note] * len(paths)
+                for number, (path, note, taken) in enumerate(zip(paths, played, cls.pack.taken(recording))):
+                    sound = string(plucked.hertz(note) * 2 ** (cls.off(path.stem) / 1200), 1.5, 14.0, before=0.02) * (gain(6 * recording.strength - 12))
+                    if number and "beside" in one:
+                        sound = string(plucked.hertz(note), 1.5, 14.0, partials=20, before=0.02)
+                    if "zip" in one["source"]:
+                        if taken not in archive.namelist():
+                            file = io.BytesIO()
+                            soundfile.write(file, both(sound), 48000, subtype="PCM_24", format="WAV")
+                            archive.writestr(taken, file.getvalue())
+                    elif not path.exists():
+                        cls.write_recording(path, sound)
+        cls.recipe = json.loads(json.dumps(cls.recipe))
+        for one in cls.recipe["instruments"][:2]:
+            one["source"]["zip"] = fetch.digest(cls.sources / "strings.zip")
+        cls.write(cls.folder, cls.recipe)
+        cls.pack = instruments.read(cls.folder)
+
+    @staticmethod
+    def off(name):
+        """How far off its pitch a recording is that has this name, in cents. In the zip they are at 48 kHz, but made as if
+        at 44.1, so that they come out higher by that much."""
+        return -1200 * np.log2(48000 / 44100) + 6 if name.startswith("String") else {"01": -9, "02": 12}.get(name[-2:], 4)
+
+    def regions(self, name):
+        return check.regions((self.made / name).read_text(encoding="utf-8"))
+
+    def test_a_note_borrows_its_neighbours_on_the_same_string(self):
+        files = lambda note: [[self.pack.file(recording).rpartition("/")[2] for recording, _ in turn] for turn in self.pack.turns(0, 1, instruments.key(note))]
+        self.assertEqual(files("D3"), [["F D3 1.flac"], ["F C3 1.flac"], ["F E3 1.flac"]])
+        self.assertEqual(files("F#3"), [["F F#3 1.flac"], ["F E3 1.flac"], ["F D3 1.flac"]])  # G#3 is on the next string
+
+    def test_a_pair_is_an_octave_apart_on_the_low_notes_and_the_same_note_on_the_others(self):
+        struck = lambda note: [(instruments.name(recorded), up, level) for recorded, up, level, _ in self.pack.struck(instruments.Recording(1, 0, instruments.key(note), 1))]
+        self.assertEqual(struck("C3"), [("C3", 0, 0), ("C4", 0.05, -2)])
+        self.assertEqual(struck("E3"), [("E3", 0, 0), ("D3", 2.05, -2)])  # Made from the note beside it: no two strings are alike
+        self.assertEqual(self.pack.taken(instruments.Recording(1, 0, instruments.key("D4"), 1)), ["StringHigh_hard_D4.wav", "StringHigh_hard_C4.wav"])
+        self.assertEqual(self.pack.place(self.pack.recordings()[-1]), "Dark")
+        self.assertEqual({self.pack.place(recording) for recording in self.pack.recordings() if recording.instrument < 2}, {"Six"})  # Downloaded once
+
+    def test_the_second_string_of_a_pair_comes_a_moment_later_and_a_little_higher(self):
+        high, low = (soundfile.read(self.made / f"Samples/Twelve/F {note} 1.flac")[0] for note in ("F#3", "C3"))
+        alone = soundfile.read(self.made / "Samples/Six/F F#3 1.flac")[0]
+        alike = lambda start, end: np.corrcoef(high[samples(start) : samples(end)], alone[samples(start) : samples(end)])[0, 1]
+        self.assertGreater(alike(0.004, 0.023), 0.99)  # Until the second string is struck, 20 ms after the first
+        self.assertLess(alike(0.024, 0.06), 0.95)
+        beat = [level_of(high, 12 * plucked.hertz(54), at, at + 0.03) for at in np.arange(0.1, 0.6, 0.01)]  # 5 cents of the 12th partial: 6.4 a second
+        self.assertGreater(np.ptp(np.array(beat) - np.linspace(beat[0], beat[-1], len(beat))), 6)
+        single = soundfile.read(self.made / "Samples/Six/F C3 1.flac")[0]
+        power = lambda note, first: sum(gain(level_of(note, number * plucked.hertz(48), 0.1, 0.9)) ** 2 for number in range(first, 13, 2))
+        even = lambda note: 10 * np.log10(power(note, 4) / power(note, 3))
+        self.assertGreater(even(low), even(single) + 1)  # The octave adds to every other partial
+
+    def test_a_chord_is_made_of_the_nearest_recordings_of_its_strings(self):
+        chord = instruments.Recording(2, 1, instruments.key("C#3"), 2)
+        self.assertEqual(list(self.pack.struck(chord)), [(48, 1, 0, 2), (57, -1, -1, 1), (60, 1, -2, 2)])
+        self.assertEqual(self.pack.taken(chord), ["C3_02.wav", "A3_01.wav", "C4_02.wav"])
+        self.assertIn("a string each", self.pack.made(chord))
+        self.assertEqual(self.pack.notes(2), [48, 49, 50])
+
+    def test_a_recording_is_taken_out_of_its_zip(self):
+        recording = instruments.Recording(0, 1, instruments.key("A#3"), 1)
+        path, = make.places(self.pack, self.sources, recording)
+        self.assertEqual(path, self.sources / "Six/StringHigh_hard_As3.wav")
+        self.assertTrue(path.is_file())
+        self.assertEqual(self.pack.address(recording, "StringHigh_hard_As3.wav", "url"), "https://example.com/someone/sounds/releases/tag/strings-v1")
+        listed = json.loads((self.made / "sources.json").read_text(encoding="utf-8"))["sounds"]
+        named = [source["title"] for sound in listed for source in sound["sources"] if source["title"].startswith("Zipped")]
+        self.assertEqual((len(named), len(set(named))), (16 + 2 * 8, 16))
+
+    def test_another_zip_than_the_one_the_recipe_pins_is_refused(self):
+        path, = make.places(self.pack, self.sources, self.pack.recordings()[0])
+        archive, right, there = self.sources / "strings.zip", (self.sources / "strings.zip").read_bytes(), path.read_bytes()
+        try:
+            path.unlink()
+            archive.write_bytes(right + b"more")
+            with self.assertRaises(SystemExit) as stop:
+                self.run_make()
+            self.assertIn("isn't the zip that the recipe pins", str(stop.exception))
+        finally:
+            archive.write_bytes(right)
+            path.write_bytes(there)
+
+    def test_a_recipe_that_says_something_wrong_is_refused(self):
+        one = lambda number, **words: lambda recipe: recipe["instruments"][number].update(words)
+        self.refused(one(0, strings={"Low": ["C3", "F#3"]}), "each of its notes is played on one")
+        self.refused(one(0, strings={"Low": ["C3", "E3"], "Middle": ["F#3", "G#3"], "High": ["A#3", "D4"]}), "three notes or more")
+        self.refused(one(1, pairs={"octave_below": "F#3", "cents": 5, "level": -2}), "later")
+        self.refused(one(1, chord={"lowest": ["C3", "D3"], "strings": [[0, 0]], "strum": 0}), "not two of them")
+        self.refused(one(1, folder="Six"), "a folder of its own")
+        self.refused(one(2, notes=["C3", "A3", "E3", "C4"]), "from the lowest")
+        self.refused(one(2, every=2), "twice")
+        self.refused(one(2, stopped={"strengths": "Soft", "after": 0.1, "seconds": 0.05}), "names a strength")
+        self.refused(one(2, amplifier={"loudspeaker": [[2000, 3, 1.0]], "range": [70, 5000], "valves": [[20, 0.2]]}), "lean")
+        self.refused(one(2, chord={"lowest": ["D3", "C3"], "strings": [[0, 0]], "strum": 0}), "go up")
+
+    def test_a_pack_that_was_made_passes_its_check(self):
+        self.assertEqual(check.problems(self.folder, self.made)[1], [])
+
+    def test_what_plays_at_once_is_together_as_loud_as_the_recipe_says_and_in_tune(self):
+        for name, loudness in (("Six.sfz", -16), ("Twelve.sfz", -18), ("Chords.sfz", -14), ("Dark.sfz", -16)):
+            played = {}
+            for region in self.regions(name):
+                note = soundfile.read(self.made / (region["default_path"] + region["sample"]))[0]
+                key, low = (region.get(word, region.get("key")) for word in ("pitch_keycenter", "lokey"))
+                recorded = instruments.key(region["sample"].split()[1])
+                keys = self.pack.keys({"Six.sfz": 0, "Twelve.sfz": 1, "Chords.sfz": 2, "Dark.sfz": 3}[name])
+                here = next(note for note, those in keys.items() if low in those)  # What the turn is made for, in the middle of its keys
+                note = repitch(note, here - key + region["tune"] / 100) * gain(region["volume"] - make.SONG)  # As a new song plays it
+                played.setdefault((low, region["lovel"], region["seq_position"]), []).append((region.get("pan", 0), note[:RATE]))
+                self.assertAlmostEqual(region["tune"], {"Six.sfz": -6, "Dark.sfz": -4}.get(name, 0), delta=1)
+                self.assertEqual(recorded, key)
+            self.assertEqual({len(voices) for voices in played.values()}, {2 if name == "Chords.sfz" else 1})
+            for voices in played.values():
+                whole = np.zeros((RATE, 2))
+                for side, note in voices:
+                    whole[: len(note)] += note[:, None] * {0: (1, 1), -100: (gain(3.01), 0), 100: (0, gain(3.01))}[side]
+                self.assertAlmostEqual(loudest(whole), loudness, delta=0.7)  # A neighbour is a little louder or quieter at another pitch
+
+    def test_each_string_of_a_chord_is_tuned(self):
+        chord = soundfile.read(self.made / "Samples/Chords/Long D3 1.flac")[0]
+        for up in (0, 7, 12):
+            pitch = plucked.hertz(50 + up)
+            around = [level_of(chord, pitch * 2 ** (cents / 1200), 0.1, 0.9) for cents in (-12, 0, 12)]
+            self.assertGreater(around[1], max(around[0], around[2]))
+
+    def test_a_soft_chord_is_stopped_and_a_hard_one_rings(self):
+        short, long = (soundfile.read(self.made / f"Samples/Chords/{strength} C3 1.flac")[0] for strength in ("Short", "Long"))
+        self.assertLess(len(short), samples(0.4))
+        self.assertEqual(len(long), samples(1.0))
+
+    def test_a_microphone_is_heard_beside_the_pickup_from_the_same_pluck_on(self):
+        dark = soundfile.read(self.made / "Samples/Dark/M C3 1.flac")[0]
+        pitch = plucked.hertz(48)
+        self.assertGreater(level_of(dark, 14 * pitch, 0.02, 0.2), level_of(dark, pitch, 0.02, 0.2) - 75)  # Which only the microphone has
+        self.assertAlmostEqual(np.argmax(np.abs(dark) > 0.25 * np.abs(dark).max()) / RATE, 0.004, delta=0.0015)
+
+    def test_the_check_finds_what_is_wrong_with_what_plays_at_once(self):
+        text = (self.folder / "Chords.sfz").read_text(encoding="utf-8")
+        right = next(line for line in text.split("\n") if "pan=100" in line)
+        self.found(self.replaced("Chords.sfz", right + "\n", ""), "needs two recordings, one on each side")
+        self.found(self.replaced("Chords.sfz", right, f"{right}\n{right}"), "more than one recording")
+        self.found(self.replaced("Chords.sfz", "pan=100", "pan=-100"), "needs two recordings, one on each side")
+        self.found(self.replaced("Chords.sfz", "pan=100", "pan=50"), "plays on another side")
+        self.found(self.replaced("Six.sfz", "seq_length=3", "seq_length=2"), "takes 3 turns")
+        self.found(self.replaced("Six.sfz", "sample=P E3 1.flac", "sample=P E3 2.flac"), "which recipe.json doesn't make")
+
+    def test_the_check_finds_a_release_that_isnt_named(self):
+        self.found(self.replaced("README.txt", "strings-v1", "strings"), "must name someone/sounds and its release strings-v1")
+        self.found(self.replaced("recipe.json", "/releases/tag/strings-v1", "/releases"), "must be a release")
+        self.found(self.replaced("recipe.json", self.recipe["instruments"][0]["source"]["zip"], "abc"), "SHA-256 of the zip")
+
+    def test_the_same_recipe_makes_the_same_files(self):
+        before = {path: path.read_bytes() for path in self.made.rglob("*") if path.is_file()}
+        self.run_make()
+        self.assertEqual(before, {path: path.read_bytes() for path in self.made.rglob("*") if path.is_file()})
 
 
 class KitPacks(SmallPack):

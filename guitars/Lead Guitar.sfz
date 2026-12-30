@@ -1,0 +1,58 @@
+// Lead Guitar, an instrument of Phazite Guitars 1.
+//
+// An electric guitar through a distorted amplifier, for melodies and solos: nineteen notes over four octaves, twice
+// each, which sing on for seconds. From Electric Guitar FSBS (dist1), by FreePats:
+// https://github.com/freepats/electric-guitar-FSBS-dist1/blob/bbae17f0ad16f5edd7ec22178d181f3e3f6696fa/samples/bridge/
+// Written by tools/instruments/make.py in https://github.com/august-byrne/phazite-sounds from recipe.json.
+// Public domain: CC0 1.0 (LICENSE.txt).
+
+<control>
+default_path=Samples/Lead/
+
+<global>
+amp_veltrack=40
+ampeg_release=0.1
+seq_length=2
+
+// F, velocities 1 to 127
+<group>
+lovel=1
+hivel=127
+<region> lokey=36 hikey=37 pitch_keycenter=36 seq_position=1 tune=4 volume=-2.75 sample=F C2 1.flac
+<region> lokey=36 hikey=37 pitch_keycenter=36 seq_position=2 tune=5 volume=-2.9 sample=F C2 2.flac
+<region> lokey=38 hikey=40 pitch_keycenter=40 seq_position=1 tune=-1 volume=-3.09 sample=F E2 1.flac
+<region> lokey=38 hikey=40 pitch_keycenter=40 seq_position=2 tune=0 volume=-2.22 sample=F E2 2.flac
+<region> lokey=41 hikey=42 pitch_keycenter=41 seq_position=1 tune=1 volume=-4.19 sample=F F2 1.flac
+<region> lokey=41 hikey=42 pitch_keycenter=41 seq_position=2 tune=4 volume=-3.17 sample=F F2 2.flac
+<region> lokey=43 hikey=46 pitch_keycenter=45 seq_position=1 tune=-3 volume=-4.55 sample=F A2 1.flac
+<region> lokey=43 hikey=46 pitch_keycenter=45 seq_position=2 tune=3 volume=-1.88 sample=F A2 2.flac
+<region> lokey=47 hikey=48 pitch_keycenter=48 seq_position=1 tune=2 volume=-1.41 sample=F C3 1.flac
+<region> lokey=47 hikey=48 pitch_keycenter=48 seq_position=2 tune=-1 volume=-4.27 sample=F C3 2.flac
+<region> lokey=49 hikey=50 pitch_keycenter=50 seq_position=1 tune=3 volume=-1.5 sample=F D3 1.flac
+<region> lokey=49 hikey=50 pitch_keycenter=50 seq_position=2 tune=0 volume=-2.67 sample=F D3 2.flac
+<region> lokey=51 hikey=53 pitch_keycenter=52 seq_position=1 tune=-3 volume=-2.78 sample=F E3 1.flac
+<region> lokey=51 hikey=53 pitch_keycenter=52 seq_position=2 tune=-5 volume=-0.6 sample=F E3 2.flac
+<region> lokey=54 hikey=56 pitch_keycenter=55 seq_position=1 tune=7 volume=-3.16 sample=F G3 1.flac
+<region> lokey=54 hikey=56 pitch_keycenter=55 seq_position=2 tune=2 volume=-3.02 sample=F G3 2.flac
+<region> lokey=57 hikey=59 pitch_keycenter=59 seq_position=1 tune=1 volume=-5.77 sample=F B3 1.flac
+<region> lokey=57 hikey=59 pitch_keycenter=59 seq_position=2 tune=1 volume=-4.54 sample=F B3 2.flac
+<region> lokey=60 hikey=62 pitch_keycenter=61 seq_position=1 tune=2 volume=-4.97 sample=F C#4 1.flac
+<region> lokey=60 hikey=62 pitch_keycenter=61 seq_position=2 tune=2 volume=-5.21 sample=F C#4 2.flac
+<region> lokey=63 hikey=65 pitch_keycenter=64 seq_position=1 tune=2 volume=-5.61 sample=F E4 1.flac
+<region> lokey=63 hikey=65 pitch_keycenter=64 seq_position=2 tune=2 volume=-5.97 sample=F E4 2.flac
+<region> lokey=66 hikey=68 pitch_keycenter=67 seq_position=1 tune=1 volume=-6.51 sample=F G4 1.flac
+<region> lokey=66 hikey=68 pitch_keycenter=67 seq_position=2 tune=0 volume=-5.22 sample=F G4 2.flac
+<region> lokey=69 hikey=71 pitch_keycenter=71 seq_position=1 tune=0 volume=-1.89 sample=F B4 1.flac
+<region> lokey=69 hikey=71 pitch_keycenter=71 seq_position=2 tune=1 volume=-4.45 sample=F B4 2.flac
+<region> key=72 seq_position=1 tune=1 volume=-3.09 sample=F C5 1.flac
+<region> key=72 seq_position=2 tune=1 volume=-4.95 sample=F C5 2.flac
+<region> lokey=73 hikey=75 pitch_keycenter=74 seq_position=1 tune=-3 volume=-7.08 sample=F D5 1.flac
+<region> lokey=73 hikey=75 pitch_keycenter=74 seq_position=2 tune=-3 volume=-6.47 sample=F D5 2.flac
+<region> lokey=76 hikey=78 pitch_keycenter=77 seq_position=1 tune=-1 volume=-4.37 sample=F F5 1.flac
+<region> lokey=76 hikey=78 pitch_keycenter=77 seq_position=2 tune=-2 volume=-5 sample=F F5 2.flac
+<region> lokey=79 hikey=80 pitch_keycenter=80 seq_position=1 tune=0 volume=-0.34 sample=F G#5 1.flac
+<region> lokey=79 hikey=80 pitch_keycenter=80 seq_position=2 tune=-1 volume=-2.51 sample=F G#5 2.flac
+<region> lokey=81 hikey=83 pitch_keycenter=82 seq_position=1 tune=-2 volume=-4.28 sample=F A#5 1.flac
+<region> lokey=81 hikey=83 pitch_keycenter=82 seq_position=2 tune=0 volume=-4.44 sample=F A#5 2.flac
+<region> lokey=84 hikey=88 pitch_keycenter=85 seq_position=1 tune=2 volume=-3.87 sample=F C#6 1.flac
+<region> lokey=84 hikey=88 pitch_keycenter=85 seq_position=2 tune=4 volume=-6.27 sample=F C#6 2.flac

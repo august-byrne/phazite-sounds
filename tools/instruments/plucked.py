@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: CC0-1.0
-"""What make.py does to the recording of a plucked string so that a sampler can play it: where it starts, how far it is
-off its pitch, the hum under it, and how it rings on after the recording ends.
+"""What make.py does to the recording of a plucked string so that a sampler can play it: where it starts and ends, how far
+it is off its pitch, the hum under it, how it rings on after the recording ends, and how strings make a chord.
 
 A note here is one channel: a numpy array of 64-bit floats at RATE. Times are in seconds, levels in decibels.
 """
@@ -11,9 +11,10 @@ import numpy as np
 from scipy import ndimage, signal
 
 sys.path.append(str(Path(__file__).resolve().parents[1] / "packs"))
-from audio import RATE, decibels, gain, limited, loudest, peaks, samples  # noqa: E402 (tools/packs/audio.py)
+from audio import RATE, decibels, faded, gain, limited, loudest, peaks, samples  # noqa: E402 (tools/packs/audio.py)
 
 WINDOW, HOP = 8192, 1024  # The windows in which a note's partials are held and turned, in samples
+SOONEST = 12  # In how few samples a note may be faded in: a quarter of a millisecond, which a pluck hides
 AFTER = 64  # How many samples of a loop's start follow its end, for a sampler that reads a little past it
 
 
@@ -21,21 +22,44 @@ def hertz(key):
     return 440.0 * 2.0 ** ((key - 69) / 12.0)
 
 
-def started(note, lead, rise):
-    """The note from `lead` before its pluck, faded in over `rise`. The pluck is where a quarter of the highest early
-    peak is reached, which the noise of a finger on the string isn't. With no lead it starts where the recording does."""
-    if lead > 0:
-        early = np.abs(note[: samples(0.3)])
-        note = note[max(0, int(np.argmax(early > 0.25 * early.max())) - samples(lead)) :]
-    note, count = note.copy(), samples(rise)
+def pluck(note, lead, rise):
+    """The sample at which a recording has come to `lead` before its pluck, which is where a quarter of the highest early
+    peak is reached: the noise of a finger on the string isn't that loud. And over how many samples it is faded in from
+    there: over `rise`, but no longer than until the pluck, for a recording that begins at it. With no lead a note starts
+    where its recording does."""
+    if lead <= 0:
+        return 0, samples(rise)
+    early = np.abs(note[: samples(0.3)])
+    at = int(np.argmax(early > 0.25 * early.max()))
+    first = max(0, at - samples(lead))
+    return first, min(samples(rise), max(at - first, SOONEST))
+
+
+def begun(note, first, count):
+    """The note from its sample `first` on, faded in over `count` samples."""
+    note = note[first:].copy()
     note[:count] *= 0.5 - 0.5 * np.cos(np.pi * np.arange(count) / count)
     return note
 
 
-def cents_off(note, key):
+def started(note, lead, rise):
+    """The note from `lead` before its pluck, faded in over `rise`."""
+    return begun(note, *pluck(note, lead, rise))
+
+
+def ended(note, longest, below=60.0):
+    """The note until it has fallen `below` its loudest moment, or for `longest`. It fades out over its last third, two
+    seconds at most, so that a string that would ring for longer, or whose recording ends too soon, dies away too."""
+    level = ndimage.uniform_filter1d(note**2, samples(0.03))
+    note = note[: min(int(np.flatnonzero(level > level.max() * gain(-below) ** 2)[-1]) + 1, samples(longest))]
+    return faded(note[:, None], fall=min(2.0, len(note) / RATE / 3))[:, 0]
+
+
+def cents_off(note, key, start=0.05, end=1.0):
     """How far the note is from its pitch over its first second, in cents: its first eight partials, each weighed by its
-    level. A string that is plucked hard starts sharp and settles, so a longer look would leave short notes sharp."""
-    part = note[samples(0.05) : samples(1.0)]
+    level. A string that is plucked hard starts sharp and settles, so a longer look would leave short notes sharp. A note
+    that is damped sooner is heard until its `end`, or what comes after it would be measured."""
+    part = note[samples(start) : samples(end)]
     size = 1 << 19
     power = np.abs(np.fft.rfft(part * np.hanning(len(part)), size))
     found = []
@@ -44,7 +68,7 @@ def cents_off(note, key):
         top = low + int(np.argmax(power[low : high + 1]))
         if 30.0 < top * RATE / size < 1500.0:
             before, at, after = np.log(power[top - 1 : top + 2] + 1e-12)
-            top += 0.5 * (before - after) / min(before - 2 * at + after, -1e-9)
+            top += np.clip(0.5 * (before - after) / min(before - 2 * at + after, -1e-9), -1.0, 1.0)
             found.append((1200.0 * np.log2(top * RATE / size / (number * hertz(key))), np.exp(at)))
     cents, levels = np.array(found).T
     return float((cents * levels).sum() / levels.sum())
@@ -72,6 +96,23 @@ def evened(note, most):
         return note, loud, high, 0.0
     early = limited(early, loud + most)
     return np.concatenate([early[:, 0], note[len(early) :]]), *measured(early), over
+
+
+# Several strings ------------------------------------------------------------------------------------------------------
+
+
+def strummed(strings, apart):
+    """Strings that are struck together, each so many seconds after the one before it."""
+    late = [samples(number * apart) for number in range(len(strings))]
+    chord = np.zeros(max(at + len(note) for at, note in zip(late, strings)))
+    for at, note in zip(late, strings):
+        chord[at : at + len(note)] += note
+    return chord
+
+
+def stopped(note, after, seconds):
+    """The note as a hand stops it: `after` its start it dies away, by 20 decibels in so many `seconds`."""
+    return note * gain(-20.0 / seconds * np.maximum(0.0, np.arange(len(note)) / RATE - after))
 
 
 # Ringing on -----------------------------------------------------------------------------------------------------------

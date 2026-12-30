@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: CC0-1.0
 # Checks the packs in styles/ and shared/ on every push and pull request: their recipes can be read, their sounds'
 # names fit Phazite's browser, and every recording is listed as CC0 with where it comes from (tools/packs/check.py);
-# that the instruments in basses/ and drum-kit/ play every key, and list their recordings the same way
+# that the instruments in basses/, guitars/ and drum-kit/ play every key, and list their recordings the same way
 # (tools/instruments/check.py); and that the tools that make them work (their test_tools.py). It downloads no
 # recording and makes no pack.
 # Actions are pinned to full commit hashes, so a moved tag can't change what runs.
