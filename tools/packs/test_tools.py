@@ -546,6 +546,19 @@ class Packs(unittest.TestCase):
     def test_an_instrument_plays_in_tune(self):
         self.assertAlmostEqual(strongest(self.made["Loops/Bass/Test Even Bass 120 BPM D"]), 440 * 2 ** (-7 / 12), delta=0.6)
 
+    def test_a_recording_is_found_by_its_notes_name_or_its_number(self):
+        with mock.patch.dict(self.renderer.pack.instruments, {"numbered": {"take": "here:{key:03} {note}.wav", "notes": "eb3 A3", "octave": 1, "loud": 1}}):
+            self.assertEqual([self.renderer.pack.chosen("numbered", note, 1.0, 0, 0) for note in (62, 70)], [("here:051 eb3.wav", 63), ("here:057 A3.wav", 69)])
+
+    def test_a_recording_can_be_one_note_out_of_a_longer_one(self):
+        third = {"take": "here:late.wav", "start": 2 * 60 / 90, "length": 0.2, "title": "Late", "author": "Someone"}
+        with mock.patch.dict(self.renderer.pack.recordings, {"third tone": third}):
+            whole, part = (self.renderer.recording("third tone", how) for how in ({}, {"start": 0.1, "length": 5}))
+        self.assertAlmostEqual(strongest(whole), 400, delta=8)
+        self.assertAlmostEqual(len(whole) / RATE, 0.175, delta=0.005)  # From where it begins to where the note ends
+        self.assertAlmostEqual(len(part) / RATE, 0.1, delta=0.001)
+        self.assertLess(max(np.abs(sound[-1]).max() for sound in (whole, part)), 0.001)
+
     def test_a_short_note_rings_on_unless_its_player_stops_it(self):
         note = lambda **how: len(self.renderer.note("string", 57, ("here:tone A3.wav", 57, 0), 0.5, audio.seeded("a string"), **how)[0]) / RATE
         self.assertGreater(note(), 2.9)
@@ -700,6 +713,9 @@ seq_length=2
 <region> lokey=50 hikey=62 pitch_keycenter=57 seq_position=1 sample=Hard A3 1.wav
 <region> lokey=50 hikey=62 pitch_keycenter=57 seq_position=2 pan=-50 sample=Hard A3 2.wav
 """
+    HELD = """<region> lokey=50 hikey=62 pitch_keycenter=57 ampeg_hold=1.5 ampeg_decay=4 ampeg_sustain=0 ampeg_release=0.1
+loop_mode=loop_continuous loop_start=60000 loop_end=90000 sample=Samples/Hard A3 1.wav
+"""
     ONE, TWO = ({"title": f"A string {name}", "author": "Someone", "url": "https://example.com/strings/", "licence": "CC0-1.0", "licenceEvidence": "LICENSE", "sha256": name * 64}
                 for name in "ab")
     LISTED = {"pack": "Test Plucks", "sounds": [{"file": "Samples/Soft A3.wav", "sources": [ONE]}, {"file": "Samples/Hard A3 1.wav", "sources": [ONE, TWO]},
@@ -709,6 +725,7 @@ seq_length=2
         "pack": {"name": "Test", "word": "Test", "version": 1, "date": "2026-12-30", "folders": {"Chords": -18, "Loops/Bass": -20, "Loops/Chords": -20, "Loops/Melody": -20}},
         "collections": {"here": {"title": "Made here", "author": "The tests", "url": "https://example.com/a/", "download": "https://example.com/b/", "licenceEvidence": "CC0"}},
         "instruments": {"pluck": {"pack": "plucks", "file": "Pluck.sfz"}, "soft pluck": {"pack": "plucks", "file": "Pluck.sfz", "velocities": [40, 60, 80]},
+                        "held pluck": {"pack": "plucks", "file": "Held.sfz"},
                         "whole stroke": {"take": "here:stroke {turn}.wav", "notes": "E4", "loud": 1, "turns": [1, 2], "short": True, "stroke": True}},
         "synths": {"beep": {"waves": [["saw", 0, 0, 0]]}},
         "sounds": [{"file": "Chords/Two Notes", "about": "a chord of a soft one", "fade": 0.05, "layers": [{"play": "pluck", "notes": "A3 C#4", "softly": True, "seconds": 0.5}]},
@@ -731,6 +748,7 @@ seq_length=2
         for one in (folder / "plucks", made):
             (one / "sources.json").write_text(json.dumps(cls.LISTED), encoding="utf-8")
         (folder / "plucks" / "Pluck.sfz").write_text(cls.SFZ, encoding="utf-8")
+        (folder / "plucks" / "Held.sfz").write_text(cls.HELD, encoding="utf-8")
         for name, hertz in (("Soft A3", 220 * 2 ** (-30 / 1200)), ("Hard A3 1", 220), ("Hard A3 2", 220)):
             soundfile.write(made / "Samples" / f"{name}.wav", 0.3 * sine(hertz), RATE)
         for turn in (1, 2):
@@ -769,6 +787,12 @@ seq_length=2
                 file.write_text(f"<region> key=60 sample=a.wav {words}", encoding="utf-8")
                 with self.assertRaisesRegex(ValueError, why):
                     sfz.Instrument(file)
+
+    def test_a_note_lasts_no_longer_than_its_recording_rings(self):
+        voice = self.pack.played("held pluck", 57, 1.0, 0)[0]
+        self.assertAlmostEqual(len(self.renderer.struck("held pluck", voice, 1.3, audio.seeded("a note"))) / RATE, 1.4, delta=0.01)
+        with self.assertRaisesRegex(recipes.Mistake, "held pluck: a note lasts 1.6 s, and only the Sampler can hold it for more than 1.5"):
+            self.renderer.struck("held pluck", voice, 1.5, audio.seeded("a note"))
 
     def test_a_string_rings_until_it_is_plucked_again_or_its_hand_moves(self):
         notes = recipes.score("C4:1 E4:1 G4:1 C4:1 E4:4 -:4 G4:4 |", 1, "a line")

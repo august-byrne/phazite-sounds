@@ -18,6 +18,7 @@ RANGES = {
 WORDS = {"default_path", "sample", "loop_mode"}
 KEYS = {"key", "lokey", "hikey", "pitch_keycenter", "lovel", "hivel", "seq_length", "seq_position", "tune", "volume", "amp_veltrack", "ampeg_release",
         "pan", "default_path", "sample"}  # Those that Instrument plays
+ON = {"ampeg_hold", "ampeg_decay", "ampeg_sustain", "loop_mode", "loop_start", "loop_end"}  # How the Sampler goes on with a note that is held for longer than ampeg_hold
 
 
 def regions(text):
@@ -49,14 +50,15 @@ def regions(text):
 
 
 class Instrument:
-    """An instrument whose notes ring as they were recorded, as Phazite's Sampler plays it; ValueError at one that doesn't
-    (a drum kit, or one whose notes go round to ring on)."""
+    """An instrument whose notes ring as they were recorded, as Phazite's Sampler plays it, or do so for as long as they
+    `ring`, before their ends go round; ValueError at any other, such as a drum kit."""
 
     def __init__(self, path):
         self.regions = regions(Path(path).read_text(encoding="utf-8"))
-        if unknown := {word for region in self.regions for word in region} - KEYS:
+        if unknown := {word for region in self.regions for word in region.keys() - (KEYS | ON if "ampeg_hold" in region else KEYS)}:
             raise ValueError(f"{Path(path).name} has {min(unknown)}, which only the sampler plays")
         self.release = self.regions[0].get("ampeg_release", 0.0)  # How many seconds a note takes to end
+        self.ring = min(region.get("ampeg_hold", math.inf) for region in self.regions)
 
     def plays(self, key, velocity, turn):
         """What a key plays when it is struck at a velocity for the `turn`th time, counted from 0: of each recording its

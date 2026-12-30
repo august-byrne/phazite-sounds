@@ -111,13 +111,21 @@ class Renderer:
                 self.own[take] = self.render(self.pack.own[take])[0]
                 self.hits, self.samples, self.step = kept
             return self.own[take][samples(table.get("start", 0.0)) :][: samples(table["length"]) if "length" in table else None]
-        collection, path, _ = self.pack.place(take)
-        file = self.sources / collection / path
         if "start" in table:
-            return audio.centred(audio.read(file, table["start"], table.get("length")))
-        sound = audio.centred(audio.read(file))
+            return self.part_of(take, table["start"], table.get("length"))
+        sound = self.part_of(take)
         sound = audio.faded(sound[audio.onset(sound) :], 0.001)
         return sound[: samples(table["length"]) if "length" in table else None]
+
+    def part_of(self, take, start=0.0, length=None):
+        """A recording, or `length` seconds of it from `start`. One that is a note out of a longer recording ends where that
+        note does."""
+        collection, path, named = self.pack.place(take)
+        note = named or {}
+        if "length" in note:
+            length = note["length"] - start if length is None else min(length, note["length"] - start)
+        sound = audio.centred(audio.read(self.sources / collection / path, note.get("start", 0.0) + start, length))
+        return audio.faded(sound, 0.0, 0.02) if "length" in note else sound
 
     def chord(self, layer, random):
         """The notes of a "play" layer, together or strummed."""
@@ -157,7 +165,9 @@ class Renderer:
         (sfz.py), but by a hand: a little louder or softer each time, with the instrument's "vibrato", and on to the notes it
         `slides` to. It is held for `seconds`, and then stops as the instrument's file says, or within `release`."""
         instrument, (take, (up, loud, side), who) = self.pack.instruments[name], voice
-        last = self.pack.packed[name][1].release if release is None else release
+        last, ring = self.pack.packed[name][1].release if release is None else release, self.pack.packed[name][1].ring
+        if seconds + last > ring:
+            raise recipes.Mistake(f"{name}: a note lasts {seconds + last:.1f} s, and only the Sampler can hold it for more than {ring:g}")
         up += 0.04 * (-1) ** who if who else 0.0  # Each further player's guitar is a little out of tune with the first
         whole = int(np.ceil((seconds + last) * 2.0 ** (max([0, *(semitones for _, semitones in slides)]) / 12.0))) + 1
         if (name, take, up, whole) not in self.samples:

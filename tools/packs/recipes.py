@@ -66,7 +66,7 @@ SYNTH = {"waves": WAVES, "string": TABLE, "voices": WHOLE, "spread": NUMBER, "wi
          "slide": NUMBER, "mono": FLAG, "level": NUMBER, **TONE}
 STRING = {"pluck": NUMBER, "pickup": NUMBER, "pick": NUMBER, "rings": TWO, "stiff": NUMBER, "scrape": NUMBER}
 COLLECTION = {"title": TEXT, "author": TEXT, "url": TEXT, "download": TEXT, "licenceEvidence": TEXT}
-RECORDING = {"take": TEXT, "title": TEXT, "author": TEXT, "page": TEXT, "note": TEXT}
+RECORDING = {"take": TEXT, "start": NUMBER, "length": NUMBER, "title": TEXT, "author": TEXT, "page": TEXT, "note": TEXT}
 HALL = {"seconds": NUMBER, "size": NUMBER, "dark": NUMBER, "late": NUMBER, "early": NUMBER, "low_cut": NUMBER, "gate": NUMBER}
 PACK = {"name": TEXT, "word": TEXT, "version": WHOLE, "date": TEXT, "folders": TABLE}
 TOP = {"about": TEXT, "pack": TABLE, "collections": TABLE, "recordings": TABLE, "halls": TABLE, "instruments": TABLE,
@@ -592,13 +592,14 @@ class Pack:
         choices = []
         for written in instrument["notes"].split():
             pitch, _, layer = written.partition(":")
-            own = midi(pitch) + 12 * instrument.get("octave", 0)
+            own = midi(pitch[0].upper() + pitch[1:]) + 12 * instrument.get("octave", 0)  # Its files may have "eb2"
             choices.append((abs(own - note + 0.1), own, pitch, int(layer) if layer else instrument["loud"]))
         _, own, pitch, layer = sorted(choices)[min(player, len(choices) - 1)]
         if strength < 0.5 and "soft" in instrument:
             layer = instrument["soft"]
         turns = instrument.get("turns", [1])
-        return instrument["take"].format(note=pitch, layer=layer, turn=turns[turn % len(turns)]), note if instrument.get("stroke") else own
+        key = own - 12 * instrument.get("octave", 0)
+        return instrument["take"].format(note=pitch, key=key, layer=layer, turn=turns[turn % len(turns)]), note if instrument.get("stroke") else own
 
     def kicks(self, beat):
         """When the first line of a beat is played, in seconds: what its other lines give way to."""
