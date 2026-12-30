@@ -16,6 +16,7 @@ A folder holds what makes a pack and says where it comes from, and no sounds: `r
 | Phazite Hip-Hop | `styles/hip-hop` | 256 | Made, not released |
 | Phazite Trap | `styles/trap` | 269 | Made, not released |
 | Phazite Live Band | `styles/live-band` | 310 | Made, not released |
+| Phazite Dubstep | `styles/dubstep` | 285 | Made, not released |
 
 ## Folders
 
@@ -39,7 +40,7 @@ A style's beats come as three loops: all of the beat, a light one without its lo
 
 Phazite's browser sorts sounds by the words in their names and folders, so a name says what a sound is, and nothing that it isn't. `tools/packs/check.py` checks these rules.
 
-- A one-shot: what it is, the style, what sets it apart, and the note or chord it is tuned to, if any. "Kick Cinematic Deep", "Bass Cinematic Growl D1", "Chord Cinematic Strings Dm".
+- A one-shot: what it is, the style, what sets it apart, and the note or chord it is tuned to, if any. "Kick Cinematic Deep", "Bass Cinematic Growl D1", "Chord Cinematic Strings Dm". One that keeps a tempo tells it before its note: "Bass Dubstep Wobble Triplet 140 BPM F1".
 - A loop: the style, its beat or set, what it is, its tempo, and its key if it has notes. "Cinematic War Percussion Fill 120 BPM", "Cinematic Shadow Bass 100 BPM Cm".
 - A melody that a synth plays is a "Lead", as Phazite lists that word with the synths. "Melody" says nothing to it, and is for every other instrument.
 - A sound of Phazite Textures has no style in its name: "Rain Window", "Door Creak Long".
