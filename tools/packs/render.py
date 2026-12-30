@@ -40,7 +40,7 @@ class Renderer:
     def render(self, sound):
         """A sound of the pack, how loud it is and how much its peaks were turned down."""
         random, self.hits, self.samples = audio.seeded(sound["file"]), {}, {}  # What a sound is made of, and nothing of the last one
-        self.step = 60.0 / sound.get("bpm", 120) / recipes.STEPS  # A 16th note, for echoes
+        self.step = 60.0 / sound.get("bpm", 120) / recipes.STEPS  # A 16th note, for what keeps time: echoes and wobbles
         folder = sound["file"].rpartition("/")[0]
         loud = sound.get("loudness", self.pack.pack["folders"][folder])
         if sound["kind"] == "sound":
@@ -308,12 +308,21 @@ class Renderer:
         for name, kind in (("open", "lowpass"), ("thin", "highpass")):
             if name in table:
                 sound = audio.sweep(sound, kind, audio.curve(table[name], len(sound), logarithmic=True), table.get("sharp", 0.8))
+        beat = recipes.STEPS * self.step
+        if "wobble" in table:
+            sound = audio.wobbled(sound, table["wobble"], beat, table.get("sharp", 0.8))
         if "vowels" in table:
             sound = audio.spoken(sound, table["vowels"])
+        if "talk" in table:
+            sound = audio.talking(sound, table["talk"], beat)
         if "phaser" in table:
             sound = audio.phased(sound, *table["phaser"])
+        if "fold" in table:
+            sound = audio.folded(sound, table["fold"])
         if "drive" in table:
             sound = audio.driven(sound, table["drive"])
+        if "dense" in table:
+            sound = audio.dense(sound, table["dense"])
         if "squash" in table:
             sound = audio.squashed(sound, table["squash"])
         if "crush" in table:

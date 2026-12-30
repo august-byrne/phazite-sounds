@@ -52,7 +52,7 @@ A one-shot is as loud as its folder says in its loudest 400 ms, a loop as a whol
 
 ### Sounds
 
-Each has a `file` (its folder and name, without `.flac`), an `about`, and `layers`. Each layer has one of these, is made −20 LUFS loud, and is then mixed at its own `level`. Any of them plays several times with `times` (`[[seconds, level], ...]`).
+Each has a `file` (its folder and name, without `.flac`), an `about`, and `layers`; one that keeps a tempo has its `bpm` too, which its name tells. Each layer has one of these, is made −20 LUFS loud, and is then mixed at its own `level`. Any of them plays several times with `times` (`[[seconds, level], ...]`).
 
 | Layer | What it is |
 |---|---|
@@ -82,9 +82,13 @@ What is done to a layer, in this order:
 | `cut` | `[low, high]`: takes out what is below and above, in hertz; either may be `null`. |
 | `bands` | `[[hertz, level, width], ...]`: an equaliser. The width is a Q, or `"low"` or `"high"` for a shelf. |
 | `open`, `thin` | A curve of hertz: a low-pass or a high-pass that moves. `sharp` is its resonance (0.8). |
+| `wobble` | `[[beat, times a beat, hertz, hertz], ...]`: a low-pass that swings in time with the music. From that beat on it goes from the one frequency to the other and back, so many times a beat, or stays at the first if that is 0. `sharp` is its resonance too. |
 | `vowels` | `[[seconds, "a"], ...]`: makes it speak, moving from each of `i`, `e`, `a`, `o` and `u` to the next. What is below 100 Hz stays as it is. |
+| `talk` | `[[beat, times a beat, "o", "a"], ...]`: makes it speak in time with the music, between two vowels, as `wobble` swings between two frequencies. |
 | `phaser` | `[hertz, octaves, times a second, sharp]`: four notches that wander so many octaves around a frequency. The nearer `sharp` is to 1, the more only what is between them is left. The lows stay here too. |
+| `fold` | Folds its peaks over, which makes a plain tone hollow and metallic: they reach so many times as far as the wave goes before it turns back. At 2 a peak comes back to the middle, at 3 it reaches the other side. |
 | `drive` | Pushes it so many decibels into a soft limit. |
+| `dense` | Makes it thick and even: in its lows, its middle and its highs, each on its own, what is quiet comes up and what is loud goes down, by at most so many decibels. |
 | `squash` | Evens out its loud parts, by about so many decibels. |
 | `crush` | `[samples a second, bits]`: makes it as coarse as an old sampler does. |
 | `shape` | A curve of levels. |
@@ -97,7 +101,7 @@ Where a layer is put, in this order:
 |---|---|
 | `ensemble` | `true` mixes in slowly wandering copies, for width. |
 | `chorus` | `[times a second, milliseconds]`: a copy on each side that comes a little late, now more and now less. |
-| `echo` | `[16ths, level, less]`: echoes from side to side, so many 16ths apart (at the loop's tempo, or at 120 BPM in a one-shot), the first at a `level` and each next one so many decibels quieter. |
+| `echo` | `[16ths, level, less]`: echoes from side to side, so many 16ths apart (at the tempo of the loop, or of the one-shot: 120 BPM if it has no `bpm`), the first at a `level` and each next one so many decibels quieter. |
 | `width`, `pan` | 1 leaves it as wide as it is, 0 puts it in the middle; −1 is left, 1 is right. |
 | `hall`, `wet` | The room it is in, and how loud that is (−9). |
 | `level`, `delay` | How loud it is, and how many seconds later it plays. |

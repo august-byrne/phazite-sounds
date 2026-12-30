@@ -5,6 +5,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
 from unittest import mock
 
 import numpy as np
@@ -178,6 +179,41 @@ class Sounds(unittest.TestCase):
         self.assertGreater(level(0.0, 2100, 2500), level(0.0, 950, 1250) + 6)
         self.assertGreater(level(2.0, 950, 1250), level(2.0, 2900, 3300) + 6)
 
+    def test_a_wobble_opens_and_closes_in_time(self):
+        wobbled = audio.wobbled(audio.noise(3.0, 0, audio.seeded("a wobble")), [[0, 2, 200, 6000], [2, 0, 200, 6000], [4, 1, 200, 6000]], 0.5)
+        highs = ndimage.uniform_filter1d((audio.cut(wobbled, 2000, order=4) ** 2).mean(axis=1), audio.samples(0.02))
+        level = lambda second: 10 * np.log10(highs[audio.samples(second)] + 1e-12)
+        for opened, closed in ((0.125, 0.25), (0.875, 0.75), (2.25, 2.5), (2.75, 2.5)):  # Twice a beat, and once a beat from the fourth beat on
+            self.assertGreater(level(opened), level(closed) + 30)
+        for second in (1.05, 1.25, 1.5, 1.95):  # In between it stays shut
+            self.assertLess(level(second), level(0.125) - 30)
+
+    def test_a_mouth_can_move_in_time_too(self):
+        said = audio.talking(audio.noise(3.0, 0, audio.seeded("a voice in time")), [[0, 1, "i", "a"], [2, 0, "a", "i"]], 1.0)
+        level = lambda second, low, high: audio.decibels(np.sqrt((audio.cut(said, low, high, order=4)[audio.samples(second - 0.05) :][: RATE // 10] ** 2).mean()))
+        for second in (0.05, 1.0):
+            self.assertGreater(level(second, 2100, 2500), level(second, 950, 1250) + 6)
+        for second in (0.5, 1.5, 2.2, 2.8):
+            self.assertGreater(level(second, 950, 1250), level(second, 2900, 3300) + 6)
+
+    def test_a_folded_tone_is_hollow_and_no_louder(self):
+        level = lambda sound, hertz: audio.decibels(np.abs(np.fft.rfft(sound[RATE // 2 :][:RATE, 0] * np.hanning(RATE)))[hertz] * 4 / RATE)
+        folded = audio.folded(sine(440), 3)
+        self.assertGreater(level(folded, 3 * 440), level(folded, 440) + 2)  # Bessel functions of 3 pi / 2 say 3.1 dB
+        self.assertLess(level(folded, 2 * 440), -80)
+        self.assertLess(np.abs(folded).max(), 1.02)
+        self.assertLess(level(audio.folded(sine(5000), 3), RATE - 5 * 5000), -35)  # Where its fifth harmonic, at -7 dB, would come back as another tone
+        self.assertLess(level(audio.folded(sine(440), 0.1), 3 * 440), -45)  # Hardly touched
+
+    def test_a_dense_sound_is_even_and_its_silence_stays_silent(self):
+        level = lambda sound, second: audio.decibels(np.sqrt((sound[audio.samples(second + 0.3) :][: RATE // 2] ** 2).mean()))
+        steps = audio.noise(3.0, 3, audio.seeded("a dense sound")) * np.repeat(audio.gain(np.array([0.0, -30.0, -75.0])), RATE)[:, None]
+        thick = audio.dense(steps, 12)
+        self.assertLess(level(thick, 0) - level(thick, 1), 20)
+        self.assertAlmostEqual(level(thick, 2), level(steps, 2), delta=1.0)
+        for hertz in (60, 120, 400, 2500, 8000):  # Its three bands add up to the sound again
+            self.assertAlmostEqual(level(audio.dense(sine(hertz), 0), 1), level(sine(hertz), 1), delta=0.05)
+
     def test_a_moving_filter_adds_no_click_to_the_start_of_a_sound(self):
         soft = audio.faded(audio.noise(1.0, 0, audio.seeded("a start")), 0.002)
         for sound in (audio.phased(soft, 1000, 1, 0.2, 0.5), audio.spoken(soft, [[0, "a"], [1, "o"]])):
@@ -342,6 +378,14 @@ class Names(unittest.TestCase):
             with self.subTest(name):
                 self.assertEqual(check.kinds(name), kinds)
 
+    def test_a_name_tells_the_tempo_that_a_sound_keeps(self):
+        named = lambda name, **more: list(check.look_at_names(SimpleNamespace(sounds=[{"file": f"FX/{name}", "kind": "sound", **more}])))
+        self.assertEqual(named("Siren Box 132 BPM", bpm=132), [])
+        self.assertEqual(named("Siren Box"), [])
+        for name in ("Siren Box", "Siren Box 140 BPM"):
+            with self.subTest(name):
+                self.assertRegex(" ".join(named(name, bpm=132)), "keeps a tempo")
+
 
 class Recipes(unittest.TestCase):
     """recipes.py"""
@@ -410,6 +454,8 @@ class Packs(unittest.TestCase):
             {"file": "Textures/Hiss", "about": "a made hiss", "loop": 2, "cross": 0.5, "apart": [1, 0.6], "layers": [{"noise": 3, "seconds": 3}]},
             {"file": "Drums/One Side", "about": "one of two microphones that cancel each other", "layers": [{"take": "here:opposite.wav", "side": "right", "length": 0.5}]},
             {"file": "Drums/Two Taps", "about": "the same tap twice, in a gated hall", "layers": [{"metal": [317, 465], "seconds": 0.05, "times": [[0, 0], [0.5, -6]], "hall": "gate"}]},
+            {"file": "Drums/Tap Again 100 BPM", "about": "a tap and what comes back of it, at a tempo of its own", "bpm": 100, "layers": [{"metal": [317, 465], "seconds": 0.05, "echo": [3, -6, 12]}]},
+            {"file": "Textures/Hum Slow 60 BPM", "about": "a drone that opens once a beat", "bpm": 60, "loop": 2, "cross": 0.5, "layers": [{"saws": "D2 A2", "seconds": 3, "wobble": [[0, 1, 200, 6000]]}]},
         ],
         "beats": [{"name": "Even", "bpm": 120, "bars": 2, "about": "a click", "lines": [{"kit": "click", "hits": "X..."}], "fill": [{"kit": "click", "hits": "X.X.X.X.X.X.X.X."}]},
                   {"name": "Own", "bpm": 120, "bars": 1, "about": "the pack's own drum", "lines": [{"kit": "own", "hits": "X..."}], "fill": [{"kit": "own", "hits": "X.X.X.X.X.X.X.X."}]},
@@ -620,6 +666,13 @@ class Packs(unittest.TestCase):
         self.assertAlmostEqual(audio.decibels(taps[audio.samples(0.5) :].max() / taps[: audio.samples(0.4)].max()), -6, delta=0.5)
         self.assertLess(len(taps) / RATE, 0.5 + 0.05 + 0.02 + 0.2 + 0.01)  # Its hall is cut off
 
+    def test_a_sound_can_keep_a_tempo_of_its_own(self):
+        taps = np.abs(self.made["Drums/Tap Again 100 BPM"]).max(axis=1)
+        self.assertAlmostEqual((audio.samples(0.2) + np.argmax(taps[audio.samples(0.2) :])) / RATE, 3 * 60 / 100 / 4, delta=0.01)
+        highs = ndimage.uniform_filter1d((audio.cut(self.made["Textures/Hum Slow 60 BPM"], 2000, order=4) ** 2).mean(axis=1), audio.samples(0.05))
+        self.assertGreater(highs[RATE // 2], 100 * highs[RATE])
+        self.assertGreater(highs[3 * RATE // 2], 100 * highs[RATE])
+
     def test_midi_files_hold_the_notes(self):
         file = Path(self.place.name) / "part.mid"
         render.write_midi(file, self.renderer.pack, next(sound for sound in self.renderer.pack.sounds if sound["kind"] == "part"))
@@ -674,6 +727,10 @@ class Packs(unittest.TestCase):
         self.refused(lambda pack: pack["beats"][4]["lines"][1].update(duck=[6, 2]), "its kick")
         self.refused(lambda pack: pack["breaks"]["late"].update(stretch=2), "stretch")
         self.refused(lambda pack: pack["sounds"][0]["layers"][0].update(vowels=[[0, "y"]]), "vowels")
+        for swings in ([], [[0, 1, 200]], [[0, -1, 200, 900]], [[0, 1, 0, 900]], [[4, 1, 200, 900], [2, 1, 200, 900]], [[0, 1, "a", "o"]]):
+            self.refused(lambda pack: pack["sounds"][0]["layers"][0].update(wobble=swings), "wobble")
+        self.refused(lambda pack: pack["sounds"][0]["layers"][0].update(talk=[[0, 1, "a", 900]]), "talk")
+        self.refused(lambda pack: pack["sounds"][0].update(bpm="fast"), "bpm")
 
     def test_a_licence_that_only_a_recordings_page_shows_needs_that_page(self):
         def seen(pack):

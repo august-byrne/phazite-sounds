@@ -61,8 +61,8 @@ def look_at_names(pack):
         wrong = kinds(name) - KINDS.get(folder, set(WORDS))
         if wrong:
             yield f"{sound['file']}: Phazite would take it for {' and '.join(sorted(wrong))}, which its folder doesn't hold"
-        if sound["kind"] != "sound" and f"{sound['bpm']} BPM" not in name:
-            yield f"{sound['file']}: a loop's name tells its tempo"
+        if "bpm" in sound and f"{sound['bpm']} BPM" not in name:
+            yield f"{sound['file']}: the name of a loop, or of a sound that keeps a tempo, tells it"
 
 
 def look_at_sources(pack):

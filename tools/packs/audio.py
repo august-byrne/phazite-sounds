@@ -292,13 +292,40 @@ def phased(sound, hertz, octaves, speed, sharp):
 def spoken(sound, vowels):
     """The sound as if a mouth formed it: `vowels` holds [seconds, "a"], ..., and it moves from each to the next."""
     times, names = zip(*vowels)
+    return _formed(sound, lambda time, number: np.interp(time, times, np.log([VOWELS[name][number] for name in names])))
+
+
+def talking(sound, swings, beat):
+    """The sound as if a mouth formed it that moves in time with the music: `swings` are as wobbled()'s, between two vowels."""
+    ends = np.log([[VOWELS[name] for name in names] for _, _, *names in swings])
+    return _formed(sound, lambda time, number: _swinging(time, swings, beat, ends[:, :, number]))
+
+
+def _formed(sound, where):
+    """The sound with the three tones that a mouth rings at: `where` gives the logarithm of each one's hertz as time goes on."""
     def level(pitch, time, _):
         result = 0.05
         for number, (loud, wide) in enumerate(((1.0, 90.0), (0.8, 110.0), (0.4, 170.0))):
-            where = np.exp(np.interp(time, times, np.log([VOWELS[name][number] for name in names])))
-            result = result + loud / np.sqrt(1.0 + ((pitch / where - where / pitch) * where / wide) ** 2)
+            ring = np.exp(where(time, number))
+            result = result + loud / np.sqrt(1.0 + ((pitch / ring - ring / pitch) * ring / wide) ** 2)
         return result
     return shaped(sound, level)
+
+
+def wobbled(sound, swings, beat, sharp=0.8):
+    """The sound through a low-pass that swings in time with the music, whose beats last `beat` seconds. `swings` holds
+    [beat, times a beat, hertz, hertz], ...: from that beat on it goes from the one frequency to the other and back, so many
+    times a beat, or stays at the first if that is 0."""
+    line = _swinging(np.arange(len(sound)) / RATE, swings, beat, np.log([ends for _, _, *ends in swings]))
+    return sweep(sound, "lowpass", np.exp(ndimage.uniform_filter1d(line, samples(0.004))), sharp, steps=6)
+
+
+def _swinging(time, swings, beat, ends):
+    """Where something that swings between two `ends` for each of `swings` is, at each moment of `time`."""
+    starts, often = (np.array(values, dtype=float) for values in zip(*(swing[:2] for swing in swings)))
+    number = np.maximum(np.searchsorted(starts, time / beat, "right") - 1, 0)
+    there = 0.5 - 0.5 * np.cos(2 * np.pi * often[number] * (time / beat - starts[number]))
+    return ends[number, 0] + (ends[number, 1] - ends[number, 0]) * there
 
 
 def crushed(sound, hertz, bits):
@@ -320,6 +347,33 @@ def driven(sound, amount):
     push = gain(amount)
     louder = signal.resample_poly(sound / top, 4, 1, axis=0)
     return signal.resample_poly(np.tanh(louder * push) / np.tanh(push), 1, 4, axis=0) * top
+
+
+def folded(sound, amount):
+    """The sound with its peaks folded over: they reach `amount` times as far as the wave goes before it turns back, which
+    gives a plain tone hollow, metallic highs that change with its level. Worked out at four times the rate, as driven() is."""
+    top = np.abs(sound).max()
+    if top <= 0:
+        return sound
+    finer = signal.resample_poly(sound / top, 4, 1, axis=0)
+    return signal.resample_poly(np.sin(np.pi / 2 * amount * finer), 1, 4, axis=0) * top
+
+
+def dense(sound, amount):
+    """The sound made thick and even: in its lows, its middle and its highs, each on its own, what is quiet comes up and what
+    is loud goes down, by at most `amount` decibels. What is almost silent stays so."""
+    def split(part, hertz):
+        return [signal.sosfilt(np.tile(signal.butter(2, hertz, kind, fs=RATE, output="sos"), (2, 1)), part, axis=0) for kind in ("low", "high")]
+    level = lambda part, seconds: 10 * np.log10(np.maximum(_followed((part**2).mean(axis=1), seconds), 1e-14))
+    low, rest = split(sound, 120.0)
+    middle, high = split(rest, 2500.0)
+    low = sum(split(low, 2500.0))  # Turned as the other two were, so that the three still add up to the sound
+    top, result = level(sound, 0.02).max(), np.zeros_like(sound)
+    for part, less, seconds in ((low, 3.0, 0.04), (middle, 4.0, 0.015), (high, 10.0, 0.008)):
+        now = level(part, seconds)
+        change = np.clip(0.65 * (top - less - now), -amount, amount) * np.clip((now - top + 60.0) / 20.0, 0.0, 1.0)
+        result += part * gain(_followed(change, seconds))[:, None]
+    return result
 
 
 def placed(sound, pan=0.0, width=1.0):

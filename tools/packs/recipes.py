@@ -22,13 +22,15 @@ PAIRS, NUMBERS, TEXTS, TABLE, TABLES = "a list of pairs", "a list of numbers", "
 TWO, THREE, FOUR, FIVE = "a list of 2 numbers", "a list of 3 numbers", "a list of 4 numbers", "a list of 5 numbers"
 FOURS, WAVES = "a list of lists of 4 numbers", "a list of waves, each its shape, semitones, cents and decibels"
 VOWELS = "a list of seconds and vowels, each i, e, a, o or u"
+WOBBLES = "a list of beats in order, each with how many swings a beat has from then on, and 2 frequencies"
+TALKS = "a list of beats in order, each with how many swings a beat has from then on, and 2 vowels, each i, e, a, o or u"
 
 # What is read of a recording. Then what is done to it, or to a made sound, and where it is put, in the order in which it is done.
 READ = {"start": NUMBER, "length": NUMBER, "side": SIDE}
 TONE = {
     "pitch": NUMBER, "beside": NUMBER, "stretch": NUMBER, "grains": TWO, "reverse": FLAG,
-    "scratch": PAIRS, "glide": PAIRS, "wow": TWO, "cut": NUMBERS, "bands": "bands", "open": PAIRS, "thin": PAIRS, "sharp": NUMBER, "vowels": VOWELS, "phaser": FOUR,
-    "drive": NUMBER, "squash": NUMBER, "crush": TWO, "shape": PAIRS, "pulse": NUMBERS, "rise": NUMBER, "fall": NUMBER,
+    "scratch": PAIRS, "glide": PAIRS, "wow": TWO, "cut": NUMBERS, "bands": "bands", "open": PAIRS, "thin": PAIRS, "wobble": WOBBLES, "sharp": NUMBER,
+    "vowels": VOWELS, "talk": TALKS, "phaser": FOUR, "fold": NUMBER, "drive": NUMBER, "dense": NUMBER, "squash": NUMBER, "crush": TWO, "shape": PAIRS, "pulse": NUMBERS, "rise": NUMBER, "fall": NUMBER,
 }
 PLACE = {"ensemble": FLAG, "chorus": TWO, "echo": THREE, "width": NUMBER, "pan": NUMBER, "hall": TEXT, "wet": NUMBER,
          "level": NUMBER, "delay": NUMBER}
@@ -46,7 +48,7 @@ WHOLE_SOUND = {  # What is done to a whole sound, once its layers are mixed
     "drive": NUMBER, "squash": NUMBER, "cut": NUMBERS, "bands": "bands", "hall": TEXT, "wet": NUMBER, "width": NUMBER,
     "backwards": FLAG, "seconds": NUMBER, "fade": NUMBER, "loop": NUMBER, "cross": NUMBER, "apart": NUMBERS, "loudness": NUMBER,
 }
-SOUND = {"file": TEXT, "about": TEXT, "layers": TABLES, **WHOLE_SOUND}
+SOUND = {"file": TEXT, "about": TEXT, "bpm": WHOLE, "layers": TABLES, **WHOLE_SOUND}
 GROUP = {"word": TEXT, "name": TEXT, "bpm": WHOLE, "bars": WHOLE, "steps": WHOLE, "swing": NUMBER,
          "feel": NUMBERS, "loose": NUMBER, "about": TEXT}
 BEAT = {**GROUP, "lines": TABLES, "fill": TABLES, **WHOLE_SOUND}
@@ -89,6 +91,8 @@ class Mistake(Exception):
 def _right(value, kind):
     number = lambda v: isinstance(v, (int, float)) and not isinstance(v, bool)
     numbers = lambda v, count: isinstance(v, list) and len(v) == count and all(map(number, v))
+    vowel = lambda v: v in ("i", "e", "a", "o", "u")
+    swings = lambda v, end: isinstance(v, list) and v != [] and all(isinstance(s, list) and len(s) == 4 and numbers(s[:2], 2) and s[1] >= 0 and end(s[2]) and end(s[3]) for s in v) and all(s[0] < t[0] for s, t in zip(v, v[1:]))
     return {
         NUMBER: lambda: number(value),
         WHOLE: lambda: isinstance(value, int) and not isinstance(value, bool),
@@ -100,7 +104,9 @@ def _right(value, kind):
         PAIRS: lambda: isinstance(value, list) and value != [] and all(numbers(v, 2) for v in value),
         FOURS: lambda: isinstance(value, list) and value != [] and all(numbers(v, 4) for v in value),
         WAVES: lambda: isinstance(value, list) and value != [] and all(isinstance(v, list) and v[:1] and v[0] in SHAPES and numbers(v[1:], 3) for v in value),
-        VOWELS: lambda: isinstance(value, list) and value != [] and all(isinstance(v, list) and len(v) == 2 and number(v[0]) and v[1] in ("i", "e", "a", "o", "u") for v in value),
+        VOWELS: lambda: isinstance(value, list) and value != [] and all(isinstance(v, list) and len(v) == 2 and number(v[0]) and vowel(v[1]) for v in value),
+        WOBBLES: lambda: swings(value, lambda v: number(v) and v > 0),
+        TALKS: lambda: swings(value, vowel),
         TEXTS: lambda: isinstance(value, list) and value != [] and all(isinstance(v, str) and v.strip() for v in value),
         TABLE: lambda: isinstance(value, dict),
         TABLES: lambda: isinstance(value, list) and all(isinstance(v, dict) for v in value),
