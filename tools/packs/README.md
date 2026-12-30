@@ -12,7 +12,7 @@ They make every pack in `styles/` and `shared/` from its `recipes.json` and from
 | `audio.py` | The sound itself: tuning, filters, halls, echoes, levels, seams. |
 | `synth.py` | The synthesiser: waves and plucked strings, a filter that moves, envelopes. |
 
-(The Phazite Sounds pack in `pack/` is made by Phazite's `phazite_soundkit`, as the [main README](../../README.md) says.)
+(The Phazite Sounds pack in `pack/` is made by Phazite's `phazite_soundkit`, as the [main README](../../README.md) says. Instruments that are played note by note, as in `basses/`, are made by [tools/instruments](../instruments/README.md).)
 
 ## Making a pack
 

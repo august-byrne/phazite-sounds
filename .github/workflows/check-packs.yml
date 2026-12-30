@@ -1,7 +1,8 @@
 # SPDX-License-Identifier: CC0-1.0
 # Checks the packs in styles/ and shared/ on every push and pull request: their recipes can be read, their sounds'
 # names fit Phazite's browser, and every recording is listed as CC0 with where it comes from (tools/packs/check.py);
-# and the tools that make them work (tools/packs/test_tools.py). It downloads no recording and makes no pack.
+# that the instruments in basses/ play every key, and list their recordings the same way (tools/instruments/check.py);
+# and that the tools that make them work (their test_tools.py). It downloads no recording and makes no pack.
 # Actions are pinned to full commit hashes, so a moved tag can't change what runs.
 name: Check packs
 
@@ -27,8 +28,12 @@ jobs:
       - name: The packs (recipes, names, licences, sources)
         run: python3 tools/packs/check.py
 
+      - name: The instruments (recipes, keys, licences, sources)
+        run: python3 tools/instruments/check.py
+
       - name: The tools that make them
         run: |
           python3 -m venv "$RUNNER_TEMP/packs"
           "$RUNNER_TEMP/packs/bin/pip" install --quiet --only-binary :all: -r tools/packs/requirements.txt
           "$RUNNER_TEMP/packs/bin/python" tools/packs/test_tools.py
+          "$RUNNER_TEMP/packs/bin/python" tools/instruments/test_tools.py
