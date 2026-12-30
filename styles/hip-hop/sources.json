@@ -1589,25 +1589,52 @@
    "file": "Bass/Bass Hip-Hop Keys A1.flac",
    "licence": "CC0-1.0",
    "about": "the low end of an electric piano",
-   "made": "synthesized by tools/packs/render.py",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_035__B1_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_035__B1_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "a227fdd8182e4a542a866cc95f6c5182e981177b899653a46e031a2f3679e876"
+    }
+   ]
   },
   {
    "file": "Bass/Bass Hip-Hop Muted A1.flac",
    "licence": "CC0-1.0",
-   "about": "a palm on the strings, for lines with holes in them",
-   "made": "synthesized by tools/packs/render.py",
+   "about": "every note stopped short, for lines with holes in them",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Black And Blue Basses: darkblack_a2_stac_rr1",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/stac/darkblack_a2_stac_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f700667af72cb33898191fb22319eda35fa997629341708c8b444231ffa3fcf2"
+    }
+   ]
   },
   {
    "file": "Bass/Bass Hip-Hop Picked A1.flac",
    "licence": "CC0-1.0",
-   "about": "played with a coin",
-   "made": "synthesized by tools/packs/render.py",
+   "about": "a hard pick, so that every note has a front edge",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Black And Blue Basses: babyblue_a2_ff_rr1",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/babyblue/reg/babyblue_a2_ff_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "33229e4c4ef2980861c71a409d6be97fb307587e55e9b219c1e26954a9e62d81"
+    }
+   ]
   },
   {
    "file": "Bass/Bass Hip-Hop Round A1.flac",
@@ -1621,9 +1648,18 @@
    "file": "Bass/Bass Hip-Hop Slap A1.flac",
    "licence": "CC0-1.0",
    "about": "a thumb that bounces off the string",
-   "made": "synthesized by tools/packs/render.py",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "SlapBass_GrooveLo0p_C#m_1, from FSD50K, a collection of Freesound's sounds",
+     "author": "GRD-music-",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/413898.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 413898 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "9116757e73db950e616a049e48bd9ab537f4d3c8d87ebee7f47ba0aee39cde02"
+    }
+   ]
   },
   {
    "file": "Bass/Bass Hip-Hop Sub A1.flac",
@@ -1808,25 +1844,148 @@
    "file": "Chords/Chord Hip-Hop Keys Am9.flac",
    "licence": "CC0-1.0",
    "about": "an electric piano, a tremolo and a rainy window",
-   "made": "synthesized by tools/packs/render.py",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_045__A2_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_045__A2_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "3688af2425db5df663790761432cacd22f9b43006c22d98005fc4d80f56e1ca2"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_050__D3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_050__D3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "3a04b412345ea0b973370cccfd0e3ac46a2bab80cfa20121fb71b6903c196b23"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_059__B3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_059__B3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "6f9a23dfa45fce4cca920bab53658baa998e4d6bb98576f0494d2b5788ddbf43"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_065__F4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_065__F4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "47d276e1134f2036687a2e292df78d46328b7278c7e68db72084a4d249321098"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_071__B4_4",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_071__B4_4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "1f62eb0af7cfb2fb88e739c0ac1278986c3f5eaef46bcebffb2494ffa2c6d0da"
+    }
+   ]
   },
   {
    "file": "Chords/Chord Hip-Hop Keys Dm9.flac",
    "licence": "CC0-1.0",
    "about": "the chord it moves on to",
-   "made": "synthesized by tools/packs/render.py",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_040__E2_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_040__E2_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "e5836a938d1d1da9f915306ee9f00763af539254d6e7cf2ba8d716fa8df7ffb3"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_055__G3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_055__G3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "b88b90e7d01a159cb18cd8ebaf1d53aec6e99e3f5637279acfc148aae0d98cc2"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_059__B3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_059__B3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "6f9a23dfa45fce4cca920bab53658baa998e4d6bb98576f0494d2b5788ddbf43"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_065__F4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_065__F4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "47d276e1134f2036687a2e292df78d46328b7278c7e68db72084a4d249321098"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_071__B4_4",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_071__B4_4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "1f62eb0af7cfb2fb88e739c0ac1278986c3f5eaef46bcebffb2494ffa2c6d0da"
+    }
+   ]
   },
   {
    "file": "Chords/Chord Hip-Hop Keys E7.flac",
    "licence": "CC0-1.0",
    "about": "and the one that leads back, with a sharp nine in it",
-   "made": "synthesized by tools/packs/render.py",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_040__E2_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_040__E2_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "e5836a938d1d1da9f915306ee9f00763af539254d6e7cf2ba8d716fa8df7ffb3"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_055__G3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_055__G3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "b88b90e7d01a159cb18cd8ebaf1d53aec6e99e3f5637279acfc148aae0d98cc2"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_062__D4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_062__D4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "2ba9b967ddefb10992b5f6fc17285c878764ea8f653664ae7053e761f226a68a"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_065__F4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_065__F4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "47d276e1134f2036687a2e292df78d46328b7278c7e68db72084a4d249321098"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_071__B4_4",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_071__B4_4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "1f62eb0af7cfb2fb88e739c0ac1278986c3f5eaef46bcebffb2494ffa2c6d0da"
+    }
+   ]
   },
   {
    "file": "Chords/Chord Hip-Hop Lo-Fi Am9.flac",
@@ -2025,12 +2184,45 @@
    ]
   },
   {
-   "file": "Chords/Chord Hip-Hop Reed Am7.flac",
+   "file": "Chords/Chord Hip-Hop Mellow Keys Am7.flac",
    "licence": "CC0-1.0",
-   "about": "the other electric piano: reeds, and a bark when you hit them",
-   "made": "synthesized by tools/packs/render.py",
+   "about": "the same electric piano with less treble, for later in the evening",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_045__A2_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_045__A2_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "3688af2425db5df663790761432cacd22f9b43006c22d98005fc4d80f56e1ca2"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_050__D3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_050__D3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "3a04b412345ea0b973370cccfd0e3ac46a2bab80cfa20121fb71b6903c196b23"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_055__G3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_055__G3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "b88b90e7d01a159cb18cd8ebaf1d53aec6e99e3f5637279acfc148aae0d98cc2"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_059__B3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_059__B3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "6f9a23dfa45fce4cca920bab53658baa998e4d6bb98576f0494d2b5788ddbf43"
+    }
+   ]
   },
   {
    "file": "Chords/Chord Hip-Hop Strings Am.flac",
@@ -8459,6 +8651,46 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_050__D3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_050__D3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "3a04b412345ea0b973370cccfd0e3ac46a2bab80cfa20121fb71b6903c196b23"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_055__G3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_055__G3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "b88b90e7d01a159cb18cd8ebaf1d53aec6e99e3f5637279acfc148aae0d98cc2"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_062__D4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_062__D4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "2ba9b967ddefb10992b5f6fc17285c878764ea8f653664ae7053e761f226a68a"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_065__F4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_065__F4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "47d276e1134f2036687a2e292df78d46328b7278c7e68db72084a4d249321098"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_059__B3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_059__B3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "6f9a23dfa45fce4cca920bab53658baa998e4d6bb98576f0494d2b5788ddbf43"
+    },
+    {
      "title": "VSCO 2 Community Edition: VlnEns_susVib_C4_v2",
      "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
      "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_C4_v2.wav",
@@ -8763,9 +8995,50 @@
    "file": "Loops/Chords/Hip-Hop West Chords 95 BPM Em.flac",
    "licence": "CC0-1.0",
    "about": "palm trees, chrome and a whistle that knows every street: the chords",
-   "made": "synthesized by tools/packs/render.py",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_055__G3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_055__G3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "b88b90e7d01a159cb18cd8ebaf1d53aec6e99e3f5637279acfc148aae0d98cc2"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_059__B3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_059__B3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "6f9a23dfa45fce4cca920bab53658baa998e4d6bb98576f0494d2b5788ddbf43"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_062__D4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_062__D4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "2ba9b967ddefb10992b5f6fc17285c878764ea8f653664ae7053e761f226a68a"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_065__F4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_065__F4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "47d276e1134f2036687a2e292df78d46328b7278c7e68db72084a4d249321098"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_050__D3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_050__D3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "3a04b412345ea0b973370cccfd0e3ac46a2bab80cfa20121fb71b6903c196b23"
+    }
+   ]
   },
   {
    "file": "Loops/Melody/Hip-Hop West Lead 95 BPM Em.flac",
@@ -8927,6 +9200,46 @@
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_050__D3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_050__D3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "3a04b412345ea0b973370cccfd0e3ac46a2bab80cfa20121fb71b6903c196b23"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_055__G3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_055__G3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "b88b90e7d01a159cb18cd8ebaf1d53aec6e99e3f5637279acfc148aae0d98cc2"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_059__B3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_059__B3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "6f9a23dfa45fce4cca920bab53658baa998e4d6bb98576f0494d2b5788ddbf43"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_062__D4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_062__D4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "2ba9b967ddefb10992b5f6fc17285c878764ea8f653664ae7053e761f226a68a"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_065__F4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_065__F4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "47d276e1134f2036687a2e292df78d46328b7278c7e68db72084a4d249321098"
+    },
     {
      "title": "VSCO 2 Community Edition: susvib_D2_v3_1",
      "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
@@ -9257,9 +9570,338 @@
    "file": "Loops/Bass/Hip-Hop Funk Bass 102 BPM E.flac",
    "licence": "CC0-1.0",
    "about": "a guitar, a thumb and four horns in a very small room: the bass",
-   "made": "synthesized by tools/packs/render.py",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Black And Blue Basses: darkblack_e2_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_e2_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5546aeae5697f721422aae2a9badbd9a8ce2f2fb724003c4c2ff509a1c35e602"
+    },
+    {
+     "title": "SlapBass_GrooveLo0p_C#m_6, from FSD50K, a collection of Freesound's sounds",
+     "author": "GRD-music-",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/413865.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 413865 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "ccb2aee3792eadd32fb43724010ad0f0723ce176ace449319fa214bdda5203e1"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_d3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_d3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa80713090e86abdcecb854cc6013c5582cdce9608811417decc901d713d40bc"
+    },
+    {
+     "title": "SlapBass_GrooveLo0p_C#m_1, from FSD50K, a collection of Freesound's sounds",
+     "author": "GRD-music-",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/413898.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 413898 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "9116757e73db950e616a049e48bd9ab537f4d3c8d87ebee7f47ba0aee39cde02"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_e2_f_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_e2_f_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "0bf29a5d1d79efe5ed16ccaebe2d89d869773638b13402124c5401edc78644ed"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_g2_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_g2_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "0f73a2f48a9b4130ee0e161af1f1f49f3abf116a03f11f4049849a32fad64b71"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_ab2_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_ab2_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "78455b075c8d2b6d2f6550f82ad8bfd30297903c63ef16be97619f94de341b58"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_b2_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_b2_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "084b48616b7c27c739c1ac47b94cbfb640bec0eae5e46fed8deb2baa2b5ec213"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_d3_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_d3_mf_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c39e78931738301bf31d202561b1840ce280d1a7aa79f7d8fabeb4cc954f50d0"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_e2_f_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_e2_f_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e53c7817c7d6a89e8c8b15e02ab8ee957fb767a7db2127c22b19af449d947ce4"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_d3_mf_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_d3_mf_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c696ec5efa86ab019311b0b0869d3f78adf39134bac6d60de3b4fd511c274595"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_a2_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_a2_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "a6383986468556b968be25d1267dda49183b3bd0c2200f7369d6357750db9fef"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_b2_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_b2_mf_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c9f37c27339e4f1fd3428a08e452abefe235f9116575e156a03b481bd4b90d41"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_db3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_db3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ce41911b3659551b5501d5d67fc863726c321fe255ffe1a6391751da6be833a4"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_d3_mf_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_d3_mf_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "46248ac89d46692ce0af457fae51cd887abb46847ab7671ebbab589a2f6519a4"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_db3_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_db3_mf_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "338114887914419bb2417f4b93313a97aea94dc2cb139b86937fc3abbbd444fb"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_a2_f_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_a2_f_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e80a35eeb418f7a4ccc574300d5d58281c719f46f95a6c0c8484d2d3395f05df"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_a2_f_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_a2_f_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "546fb494b67e562674657ffdb793172f8c7af9e53a64d39673586bae426b2744"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_c3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_c3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ab23f262cef3bbf1f889a06501d85362d263199ca9a7299d4129f861d307507d"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_db3_mf_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_db3_mf_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5692d9e5879547871cb93505f9bdade80ecbea78cb4eaf384dc36efb5ca7a1c1"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_e3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_e3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "89da37087d0d2e42a6ed04e77f766442c19fdf84e681e0863bb240eaa36b06a8"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_b2_f_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_b2_f_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "76448f678cb80c2cff17ab75beb1235c9679b287912b805576c024651f500214"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_b2_f_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_b2_f_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7a6fd45330851428d672c5c074449148aa5078c6411cb6022a1ac4e51000cb5c"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_a2_mf_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_a2_mf_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1d825ec0f8ccce238add27dce194a05944c5ec8360f327ac6c1306641b6b8bc6"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_g2_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_g2_mf_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "a7db56eb7e957ec6121ff32bedb9541e0e80ff5b4beb29f2acd084b6c20327fb"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_gb2_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_gb2_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7dd167250c4bcb53fd21dc030569ebcd1de9a722b0e3c04b1a359aed72deed60"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_e3_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_e3_mf_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4c2aad9b2958c576e746ac700eb262a96fed95f45c09ffded79e14f189a5e6ef"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_e3_mf_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_e3_mf_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "28648ccde86249d06ee3c912e5fe7da2bed6aad2bd831a389b23ca312add745d"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_e3_mf_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_e3_mf_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "15e6e15b600bf24ae378fe9ad47854775c69dbf222ea973dd5de62090808842a"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_a3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_a3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "0b83d7186503fd59c2c6d270f156be8599e50049effde71589e29dcc6596a575"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_g3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_g3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "83f1778bcf15a4fa73b3460ce4fd039079e62aad134bd1ddc25dbd76691cb378"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_a3_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_a3_mf_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fdfa66aee528f70dfa6fc505d5dea20af49b076419fda807e72ac29995a493bd"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_g3_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_g3_mf_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "855521454c455aac6bbc21d09ea5f81331f05bebf137ffd5af0b267cca30a771"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_b3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_b3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "eec57024a96a0c27f7c376ab352fe902539ab77c143432595376c2bcdb5c1443"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_a3_mf_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_a3_mf_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "50325ada543c5e3535cc89873ace9d9a600b3f9eafe34d7c6908b2f00dfdb760"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_b3_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_b3_mf_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "76659e504cc4e7ef8928b47e085800de6a286d02acbee7ed31bfd27cecfa43e7"
+    },
+    {
+     "title": "Swagbass: noise_mutedslap_rr1",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.swagbass/blob/9d10fcae71af1975988ddecd5af1c95d372c7355/noises/noise_mutedslap_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4bc2709cf174b852d75ebef1a1d64e600a34354195252e9c231d6dae795df0c7"
+    },
+    {
+     "title": "Swagbass: noise_mutedslap_rr2",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.swagbass/blob/9d10fcae71af1975988ddecd5af1c95d372c7355/noises/noise_mutedslap_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5d3c89c3e006e3f01cad26bea14774d7bceca5efae17f5e9901cba73c5fc26f0"
+    },
+    {
+     "title": "Swagbass: noise_mutedslap_rr3",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.swagbass/blob/9d10fcae71af1975988ddecd5af1c95d372c7355/noises/noise_mutedslap_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3fb6f7d31dab7a29e06e3eaa95fc36fa750c44723c687cc2590d94d466134855"
+    },
+    {
+     "title": "Swagbass: noise_mutedslap_rr4",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.swagbass/blob/9d10fcae71af1975988ddecd5af1c95d372c7355/noises/noise_mutedslap_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "43af91bd1f40b3501a5f64f9d05bc111f93d36da2a00533103228892ed1dbd74"
+    },
+    {
+     "title": "Swagbass: noise_mutedslap_rr5",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.swagbass/blob/9d10fcae71af1975988ddecd5af1c95d372c7355/noises/noise_mutedslap_rr5.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2ecc036a3e9a1464bcfd6bc0958dea8ddf5b836f9c11eb76e6a1390e329aad9e"
+    }
+   ]
   },
   {
    "file": "Loops/Chords/Hip-Hop Funk Chords 102 BPM E.flac",
@@ -9771,9 +10413,50 @@
    "file": "Loops/Chords/Hip-Hop Loose Chords 86 BPM G.flac",
    "licence": "CC0-1.0",
    "about": "late, later, and exactly right: the chords",
-   "made": "synthesized by tools/packs/render.py",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_050__D3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_050__D3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "3a04b412345ea0b973370cccfd0e3ac46a2bab80cfa20121fb71b6903c196b23"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_055__G3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_055__G3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "b88b90e7d01a159cb18cd8ebaf1d53aec6e99e3f5637279acfc148aae0d98cc2"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_059__B3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_059__B3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "6f9a23dfa45fce4cca920bab53658baa998e4d6bb98576f0494d2b5788ddbf43"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_062__D4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_062__D4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "2ba9b967ddefb10992b5f6fc17285c878764ea8f653664ae7053e761f226a68a"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_065__F4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_065__F4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "47d276e1134f2036687a2e292df78d46328b7278c7e68db72084a4d249321098"
+    }
+   ]
   },
   {
    "file": "Loops/Melody/Hip-Hop Loose Melody 86 BPM G.flac",

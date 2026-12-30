@@ -52,7 +52,19 @@
   "strokes": {"title": "Shinyguitar", "author": "Drogomir Smolken (Karoryfer Samples)",
    "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/",
    "download": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.shinyguitar/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/",
-   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"}
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "bass guitars": {"title": "Black And Blue Basses", "author": "Drogomir Smolken (Karoryfer Samples)",
+   "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/",
+   "download": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.black-and-blue-basses/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/",
+   "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code"},
+  "muted bass": {"title": "Pastabass", "author": "spacecoyote and Drogomir Smolken (Karoryfer Samples)",
+   "url": "https://github.com/sfzinstruments/karoryfer.pastabass/blob/90135cd026db5d4fa0fe538240b4203f085f5244/samples/",
+   "download": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.pastabass/90135cd026db5d4fa0fe538240b4203f085f5244/samples/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "electric pianos": {"title": "Discord SFZ GM Bank, Electric Piano 1", "author": "Jeff Learman",
+   "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/",
+   "download": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/",
+   "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman"}
  },
  "recordings": {
   "bass guitar D1": {"take": "clips:dev/266462.wav", "title": "26.wav", "author": "kubriel"},
@@ -201,7 +213,9 @@
   "clap small room": {"take": "clips:dev/185707.wav", "title": "Applause.wav", "author": "bcginn"},
   "clap club": {"take": "clips:eval/199277.wav", "title": "Applause", "author": "KentVideoProduction"},
   "clap bar": {"take": "clips:eval/397010.wav", "title": "Crowd clapping inside a bar in Chile (Valparaiso)", "author": "felix.blume"},
-  "crowd cheer": {"take": "clips:dev/346685.wav", "title": "Crowd Cheer.wav", "author": "Adam_N"}
+  "crowd cheer": {"take": "clips:dev/346685.wav", "title": "Crowd Cheer.wav", "author": "Adam_N"},
+  "slapped bass A#1 1": {"take": "clips:dev/413898.wav", "start": 1.79, "length": 0.46, "title": "SlapBass_GrooveLo0p_C#m_1", "author": "GRD-music-"},
+  "popped bass G#2": {"take": "clips:dev/413865.wav", "start": 4.185, "length": 0.2, "title": "SlapBass_GrooveLo0p_C#m_6", "author": "GRD-music-"}
  },
  "halls": {
   "room": {"seconds": 0.4, "size": 0.3, "dark": 5000, "late": 0.003, "early": -3, "low_cut": 200},
@@ -248,14 +262,13 @@
   "twang guitar": {"pack": "guitars", "file": "Clean Electric Guitar.sfz", "bands": [[180, -4, 0.9], [3000, 7, 0.7]]},
   "muted guitar": {"pack": "guitars", "file": "Muted Electric Guitar.sfz"},
   "lead guitar": {"pack": "guitars", "file": "Lead Guitar.sfz", "vibrato": [16, 5.6, 0.3]},
-  "dead guitar": {"take": "strokes:electric/mute_strings{layer}_rr{turn}_2.wav", "notes": "E4", "loud": 1, "soft": 2, "turns": [1, 2, 3, 4, 5], "short": true, "stroke": true, "cut": [250, null], "bands": [[2800, 8, 0.8]]}
+  "dead guitar": {"take": "strokes:electric/mute_strings{layer}_rr{turn}_2.wav", "notes": "E4", "loud": 1, "soft": 2, "turns": [1, 2, 3, 4, 5], "short": true, "stroke": true, "cut": [250, null], "bands": [[2800, 8, 0.8]]},
+  "electric bass": {"pack": "basses", "file": "Electric Bass.sfz", "velocities": [60, 90, 115]},
+  "picked bass": {"take": "bass guitars:babyblue/reg/babyblue_{note}_ff_rr{turn}.wav", "notes": "b1 c2 db2 d2 eb2 e2 f2 gb2 g2 ab2 a2 bb2 b2 c3 db3 d3 eb3 e3 f3 gb3 g3 ab3 a3 bb3 b3 c4 db4 d4 eb4", "octave": -1, "loud": 1, "turns": [1, 2, 3, 4, 5], "short": true, "early": 0.015, "cut": [34, null], "bands": [[75, 3, 1.0], [900, 4, 0.7], [2800, 4, 0.8]], "drive": 4},
+  "muted bass": {"take": "muted bass:tagliatelle/{note}_vl{layer}_rr{turn}.wav", "notes": "db2 e2 g2 bb2 db3 e3 g3 bb3", "octave": -1, "loud": 3, "soft": 2, "turns": [1, 2, 3], "short": true, "cut": [34, null], "bands": [[85, 2, 1.0], [1200, 6, 0.6]], "drive": 4},
+  "electric piano": {"take": "electric pianos:A_{key:03}__{note}_{layer}.wav", "notes": "F1 B1 E2 A2 D3 G3 B3 D4 F4 B4:4 E5:4 A5:4 D6:4 G6:4 C7:4", "loud": 3, "cut": [40, null]}
  },
  "synths": {
-  "picked bass": {"string": {"pluck": 0.12, "pickup": 0.17, "pick": 3800, "rings": [4, 9], "stiff": 0.00012, "scrape": -24}, "bend": [0.12, 0.05], "adsr": [0.0008, 0.1, 1.0, 0.05], "cut": [34, null], "bands": [[85, 3, 1.0], [700, 3, 0.8]], "drive": 4},
-  "muted bass": {"string": {"pluck": 0.2, "pickup": 0.22, "pick": 1500, "rings": [0.8, 3], "stiff": 0.0001}, "bend": [0.1, 0.05], "adsr": [0.001, 0.1, 1.0, 0.05], "cut": [34, null], "bands": [[85, 3, 1.0]], "drive": 4},
-  "slap bass": {"string": {"pluck": 0.05, "pickup": 0.1, "pick": 9500, "rings": [3, 14], "stiff": 0.00015, "scrape": -9}, "bend": [0.35, 0.03], "adsr": [0.0005, 0.1, 1.0, 0.04], "cut": [34, null], "bands": [[80, 5, 1.0], [2600, 5, 0.8]], "drive": 5},
-  "drive bass": {"string": {"pluck": 0.1, "pickup": 0.12, "pick": 6500, "rings": [5, 11], "stiff": 0.00012, "scrape": -16}, "bend": [0.15, 0.04], "adsr": [0.0006, 0.1, 1.0, 0.04], "cut": [34, null], "bands": [[80, 3, 1.0]]},
-  "reed keys": {"in_step": true, "waves": [["saw", 0, 0, 0], ["sine", 0, 0, -2]], "drift": 1, "adsr": [0.002, 1.6, 0.1, 0.15], "filter": [1500, 0.7, 0.6], "sweep": [1.2, 0.001, 0.6, 0.1, 0.2], "touch": 0.7, "cut": [80, null]},
   "funk keys": {"string": {"pluck": 0.06, "pickup": 0.1, "pick": 9000, "rings": [1.6, 14], "stiff": 5e-05, "scrape": -14}, "adsr": [0.0005, 0.1, 1.0, 0.03], "filter": [5200, 1.5, 0.2], "bands": [[1400, 5, 0.9]], "cut": [140, null]}
  },
  "kits": {
@@ -556,9 +569,8 @@
    {"take": "metals:Vibraslap/Legacy/vibraslap_rr2.wav", "length": 1.6, "fall": 0.8, "cut": [500, null], "level": 0}]},
   {"file": "Drums/Percussion/Woodblock Live Small", "about": "a horse on the way home", "loudness": -18, "seconds": 0.18, "fade": 0.08, "drive": 5, "squash": 3, "hall": "room", "wet": -12, "cut": [24, null], "layers": [
    {"take": "metals:Woodblock/wood_click3_vl2.wav", "length": 0.14, "fall": 0.08, "cut": [350, null], "level": 0}]},
-  {"file": "Bass/Bass Live Driven A1", "about": "an amplifier that is asking for help", "seconds": 1.6, "fade": 0.3, "squash": 4, "drive": 4, "cut": [26, null], "layers": [
-   {"play": "drive bass", "notes": "A1", "seconds": 1.4, "drive": 24, "cut": [34, 3600], "bands": [[90, 3, 1.0], [450, -3, 1.0], [1500, 4, 0.9]], "level": 0},
-   {"play": "bass guitar", "notes": "A1", "seconds": 1.4, "cut": [34, 260], "release": 0.1, "level": -5}]},
+  {"file": "Bass/Bass Live Driven A1", "about": "an amplifier that is asking for help", "seconds": 1.6, "fade": 0.3, "squash": 3, "drive": 16, "cut": [30, 5000], "bands": [[65, 4, 1.0], [420, -4, 1.0], [2500, 6, 0.8]], "layers": [
+   {"play": "electric bass", "notes": "A1", "seconds": 1.4, "release": 0.06, "bands": [[140, -8, "low"], [1800, 9, 0.6]], "level": 0}]},
   {"file": "Bass/Bass Live Finger A1", "about": "two fingers and an amplifier the size of a fridge", "seconds": 1.8, "fade": 0.35, "squash": 5, "drive": 5, "cut": [26, null], "layers": [
    {"play": "bass guitar", "notes": "A1", "seconds": 1.5, "release": 0.2, "level": 0}]},
   {"file": "Bass/Bass Live Finger E1", "about": "the lowest string, left open", "seconds": 2.0, "fade": 0.4, "squash": 5, "drive": 5, "cut": [26, null], "layers": [
@@ -567,15 +579,15 @@
    {"play": "bass guitar", "notes": "A1", "seconds": 1.6, "release": 0.2, "glide": [[0, -0.45], [0.07, 0], [0.35, 0], [0.45, 0.16], [0.55, -0.1], [0.65, 0.18], [0.75, -0.12], [0.85, 0.18], [0.95, -0.12], [1.05, 0.16], [1.15, -0.1], [1.25, 0.12], [1.4, 0]], "bands": [[650, 6, 0.8], [3000, -8, "high"]], "level": 0}]},
   {"file": "Bass/Bass Live Muted A1", "about": "the side of the hand on the strings", "seconds": 0.5, "fade": 0.16, "squash": 4, "drive": 5, "cut": [26, null], "layers": [
    {"play": "bass guitar", "notes": "A1", "seconds": 0.4, "release": 0.08, "cut": [34, 900], "fall": 0.22, "level": 0}]},
-  {"file": "Bass/Bass Live Pick A1", "about": "a pick, close to the bridge", "seconds": 1.4, "fade": 0.3, "squash": 4, "drive": 6, "cut": [26, null], "layers": [
+  {"file": "Bass/Bass Live Pick A1", "about": "a pick, and the pickup by the bridge", "seconds": 1.4, "fade": 0.3, "squash": 4, "drive": 6, "cut": [26, null], "layers": [
    {"play": "picked bass", "notes": "A1", "seconds": 1.2, "bands": [[1800, 4, 0.8]], "level": 0}]},
   {"file": "Bass/Bass Live Pop A2", "about": "and the finger that answers it", "seconds": 0.42, "fade": 0.12, "squash": 4, "drive": 6, "cut": [50, null], "layers": [
-   {"play": "slap bass", "notes": "A2", "seconds": 0.3, "bands": [[2500, 4, "high"]], "level": 0}]},
+   {"take": "popped bass G#2", "pitch": 0.74, "level": 0},
+   {"play": "electric bass", "notes": "A2", "seconds": 0.3, "release": 0.06, "level": -4}]},
   {"file": "Bass/Bass Live Reggae A1", "about": "all the treble turned off, and the wall behind it moves", "seconds": 1.35, "fade": 0.28, "squash": 5, "drive": 3, "cut": [26, null], "layers": [
    {"play": "bass guitar", "notes": "A1", "seconds": 1.1, "release": 0.1, "cut": [30, 420], "bands": [[62, 4, 1.0]], "level": 0}]},
   {"file": "Bass/Bass Live Slap A1", "about": "the thumb", "seconds": 0.85, "fade": 0.2, "squash": 4, "drive": 5, "cut": [26, null], "layers": [
-   {"play": "bass guitar", "notes": "A1", "seconds": 0.7, "release": 0.06, "level": 0},
-   {"play": "slap bass", "notes": "A1", "seconds": 0.7, "cut": [500, null], "level": -4}]},
+   {"take": "slapped bass A#1 1", "pitch": -1.23, "cut": [34, null], "level": 0}]},
   {"file": "Bass/Bass Live Slide A1", "about": "up the neck and into the first beat", "seconds": 1.8, "fade": 0.35, "squash": 5, "drive": 5, "cut": [26, null], "layers": [
    {"play": "bass guitar", "notes": "A1", "seconds": 1.5, "release": 0.2, "glide": [[0, -9], [0.26, -0.3], [0.3, 0]], "level": 0}]},
   {"file": "Bass/Bass Live Surf A1", "about": "a bass and a muted guitar on the same note, an octave apart", "seconds": 0.95, "fade": 0.25, "squash": 3, "drive": 5, "hall": "plate", "wet": -20, "cut": [26, null], "layers": [
@@ -639,10 +651,8 @@
   {"file": "Chords/Chord Live Power G", "about": "the one after it", "seconds": 3.4, "fade": 0.6, "drive": 3, "hall": "room", "wet": -13, "cut": [24, null], "layers": [
    {"play": "power left", "notes": "G2", "seconds": 3.0, "pan": -0.75, "release": 0.12, "level": 0},
    {"play": "power right", "notes": "G2", "seconds": 3.0, "pan": 0.75, "release": 0.12, "level": 0}]},
-  {"file": "Chords/Chord Live Reed Am7", "about": "an electric piano with a bark, and the vibrato on", "seconds": 2.1, "fade": 0.75, "hall": "room", "wet": -13, "layers": [
-   {"play": "reed keys", "notes": "A2 E3 G3 C4", "seconds": 1.5, "strum": 0.009, "pulse": [5.4, 3], "drive": 2, "level": 0},
-   {"thump": [190, 95], "bend": 0.012, "seconds": 0.05, "level": -22},
-   {"noise": 1.5, "seconds": 0.02, "cut": [200, 2500], "level": -24}]},
+  {"file": "Chords/Chord Live Keys Am7", "about": "an electric piano with its tremolo on", "seconds": 2.1, "fade": 0.75, "hall": "room", "wet": -13, "layers": [
+   {"play": "electric piano", "notes": "A2 E3 G3 C4", "seconds": 1.5, "strum": 0.009, "pulse": [5.4, 3], "drive": 2, "level": 0}]},
   {"file": "Chords/Chord Live Skank Am", "about": "the off-beat, and nothing but the off-beat", "seconds": 0.4, "fade": 0.17, "drive": 5, "squash": 3, "hall": "room", "wet": -12, "cut": [24, null], "layers": [
    {"play": "skank minor", "notes": "A3", "seconds": 0.24, "release": 0.05, "level": 0}]},
   {"file": "Chords/Chord Live Skank C", "about": "the same wrist, one chord further", "seconds": 0.4, "fade": 0.17, "drive": 5, "squash": 3, "hall": "room", "wet": -12, "cut": [24, null], "layers": [
@@ -1060,7 +1070,7 @@
     {"notes": "-:4 B3:2 E4:2 G#4:6!~ F#4:2 | E4:6 C#4:2~ E4:8 | -:4 C#4:2 E4:2 G#4:4! B4:4~ | A4:3 F#4:3~ E4:2 C#4:8 | -:4 B3:2 E4:2 G#4:6!~ F#4:2 | E4:4 G#4:2 B4:2~ C#5:8 | C#5:3!~ B4:3 A4:2 F#4:4~ E4:4 | F#4:6 G#4:2~ F#4:8 |", "with": [{"play": "lead guitar", "up": -12, "hold": 1.02, "level": 0}]}]}}},
   {"name": "Indie", "bpm": 132, "key": "D", "bars": 8, "about": "a guitar that jangles, a guitar that sparkles and a bass that can't stand still", "loose": 0.004, "parts": {
    "Bass": {"cut": [24, null], "drive": 6, "squash": 5, "voices": [
-    {"notes": "D2:2! D2:2 D3:2 D2:2 D2:2! D2:2 D3:2 D2:2 | D2:2! D2:2 D3:2 D2:2 D2:2! D2:2 D3:2 D2:2 | B1:2! B1:2 B2:2 B1:2 B1:2! B1:2 B2:2 B1:2 | B1:2! B1:2 B2:2 B1:2 B1:2! B1:2 B2:2 B1:2 | G1:2! G1:2 G2:2 G1:2 G1:2! G1:2 G2:2 G1:2 | G1:2! G1:2 G2:2 G1:2 G1:2! G1:2 G2:2 G1:2 | A1:2! A1:2 A2:2 A1:2 A1:2! A1:2 A2:2 A1:2 | A1:2! A1:2 A2:2 A1:2 A1:2! A1:2 A2:2 A1:2 |", "with": [{"play": "picked bass", "hold": 0.9, "level": 0}]}]},
+    {"notes": "D2:2! D2:2 D3:2 D2:2 D2:2! D2:2 D3:2 D2:2 | D2:2! D2:2 D3:2 D2:2 D2:2! D2:2 D3:2 D2:2 | B1:2! B1:2 B2:2 B1:2 B1:2! B1:2 B2:2 B1:2 | B1:2! B1:2 B2:2 B1:2 B1:2! B1:2 B2:2 B1:2 | G1:2! G1:2 G2:2 G1:2 G1:2! G1:2 G2:2 G1:2 | G1:2! G1:2 G2:2 G1:2 G1:2! G1:2 G2:2 G1:2 | A1:2! A1:2 A2:2 A1:2 A1:2! A1:2 A2:2 A1:2 | A1:2! A1:2 A2:2 A1:2 A1:2! A1:2 A2:2 A1:2 |", "with": [{"play": "picked bass", "hold": 0.9, "release": 0.04, "level": 0}]}]},
    "Chords": {"drive": 4, "squash": 3, "hall": "room", "wet": -13, "cut": [28, null], "voices": [
     {"notes": "D3+A3+D4+F#4+A4:2! D3+A3+D4+F#4+A4:1 A4+F#4+D4:1? D3+A3+D4+F#4+A4:2! -:1 A4+F#4+D4:2? A4+F#4+D4:1? D3+A3+D4+F#4+A4:1 A4+F#4+D4:1? D3+A3+D4+F#4+A4:2! -:1 A4+F#4+D4:1? | D3+A3+D4+F#4+A4:2! D3+A3+D4+F#4+A4:1 A4+F#4+D4:1? D3+A3+D4+F#4+A4:2! -:1 A4+F#4+D4:2? A4+F#4+D4:1? D3+A3+D4+F#4+A4:1 A4+F#4+D4:1? D3+A3+D4+F#4+A4:1! A4+F#4+D4:1? D3+A3+D4+F#4+A4:1 A4+F#4+D4:1? | B2+F#3+B3+D4+F#4:2! B2+F#3+B3+D4+F#4:1 F#4+D4+B3:1? B2+F#3+B3+D4+F#4:2! -:1 F#4+D4+B3:2? F#4+D4+B3:1? B2+F#3+B3+D4+F#4:1 F#4+D4+B3:1? B2+F#3+B3+D4+F#4:2! -:1 F#4+D4+B3:1? | B2+F#3+B3+D4+F#4:2! B2+F#3+B3+D4+F#4:1 F#4+D4+B3:1? B2+F#3+B3+D4+F#4:2! -:1 F#4+D4+B3:2? F#4+D4+B3:1? B2+F#3+B3+D4+F#4:1 F#4+D4+B3:1? B2+F#3+B3+D4+F#4:1! F#4+D4+B3:1? B2+F#3+B3+D4+F#4:1 F#4+D4+B3:1? | G2+D3+G3+B3+D4+G4:2! G2+D3+G3+B3+D4+G4:1 G4+D4+B3:1? G2+D3+G3+B3+D4+G4:2! -:1 G4+D4+B3:2? G4+D4+B3:1? G2+D3+G3+B3+D4+G4:1 G4+D4+B3:1? G2+D3+G3+B3+D4+G4:2! -:1 G4+D4+B3:1? | G2+D3+G3+B3+D4+G4:2! G2+D3+G3+B3+D4+G4:1 G4+D4+B3:1? G2+D3+G3+B3+D4+G4:2! -:1 G4+D4+B3:2? G4+D4+B3:1? G2+D3+G3+B3+D4+G4:1 G4+D4+B3:1? G2+D3+G3+B3+D4+G4:1! G4+D4+B3:1? G2+D3+G3+B3+D4+G4:1 G4+D4+B3:1? | A2+E3+A3+C#4+E4:2! A2+E3+A3+C#4+E4:1 E4+C#4+A3:1? A2+E3+A3+C#4+E4:2! -:1 E4+C#4+A3:2? E4+C#4+A3:1? A2+E3+A3+C#4+E4:1 E4+C#4+A3:1? A2+E3+A3+C#4+E4:2! -:1 E4+C#4+A3:1? | A2+E3+A3+C#4+E4:2! A2+E3+A3+C#4+E4:1 E4+C#4+A3:1? A2+E3+A3+C#4+E4:2! -:1 E4+C#4+A3:2? E4+C#4+A3:1? A2+E3+A3+C#4+E4:1 E4+C#4+A3:1? A2+E3+A3+C#4+E4:1! E4+C#4+A3:1? A2+E3+A3+C#4+E4:1 E4+C#4+A3:1? |", "with": [{"play": "twang guitar", "strum": 0.011, "hand": 32, "pan": -0.45, "drive": 5, "level": 0}]},
     {"notes": "-:6 A3+D4+F#4+A4:1 -:7 A3+D4+F#4+A4:1 -:1 | -:6 A3+D4+F#4+A4:1 -:9 | -:6 F#3+B3+D4+F#4:1 -:7 F#3+B3+D4+F#4:1 -:1 | -:6 F#3+B3+D4+F#4:1 -:9 | -:6 G3+B3+D4+G4:1 -:7 G3+B3+D4+G4:1 -:1 | -:6 G3+B3+D4+G4:1 -:9 | -:6 E3+A3+C#4+E4:1 -:7 E3+A3+C#4+E4:1 -:1 | -:6 E3+A3+C#4+E4:1 -:9 |", "with": [{"play": "dead guitar", "pan": -0.45, "level": -5}]},

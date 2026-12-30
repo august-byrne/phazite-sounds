@@ -12,9 +12,9 @@ What is in it
   Drums     kicks, snares, claps, hats and cymbals, and 75 percussion sounds: congas, bongos, timbales, cowbells,
             claves, guiros, maracas and a cajon; the drums, bells, shaker and whistle of a samba band; and djembe,
             dundun, talking drum, udu, slit drum, shekere and hand drums from Ghana
-  Bass      ten basses, all of them on A: a plucked double bass, a giant thumb piano, and synthesized ones, such as
-            the log drum of amapiano
-  Chords    piano, brass, accordion, vibraphone, marimba, thumb piano, a strummed lute, organ, electric keys and a
+  Bass      ten basses, all of them on A: a plucked double bass, an electric bass, a giant thumb piano, and synthesized
+            ones, such as the log drum of amapiano
+  Chords    piano, brass, accordion, vibraphone, marimba, thumb piano, a strummed lute, organ, electric piano and a
             pluck, in A minor and the chord that leads back to it
   FX        risers, downlifters, impacts, an echoing drum, a rainstick, chimes, a siren, an air horn and a whistle
   Textures  thumb pianos, an accordion, an ocean drum, a rainstick and seeds, which run on without a seam when you
@@ -51,6 +51,10 @@ Most of these sounds are made from recordings that are dedicated to the public d
     https://github.com/sgossner/VSCO-2-CE
   - Gogodze Phu Vol I, five drums from Ghana and a cajon, by Karoryfer Lecolds:
     https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-i
+  - an electric bass from Black And Blue Basses, by Drogomir Smolken (Karoryfer Samples):
+    https://github.com/sfzinstruments/karoryfer.black-and-blue-basses
+  - an electric piano by Jeff Learman, from the Discord SFZ GM Bank:
+    https://github.com/sfzinstruments/Discord-SFZ-GM-Bank
   - clips by six of Freesound's authors: hand drums and shakers by soneproject, timbales by Suicidity, maracas by
     juancamiloorjuela, a shekere by memexikon, rainsticks by cabled_mess and an accordion by hammondman. They are from
     FSD50K, a collection of Freesound's sounds by Eduardo Fonseca and others at the Music Technology Group of
@@ -60,8 +64,8 @@ Credit isn't required, but they deserve it.
 
 No recording under CC0 was found of some instruments, so others stand in for them. The surdos, caixa, repique, tamborim,
 pandeiro, dunduns, talking drum, udu, guira, caxixi and the shake of the shekere are made from frame drums, snares,
-congas, orchestra drums, the hand drums from Ghana, tambourines, a cabasa and shakers, some with a synthesized part.
-The cuica, the log drum, the air horn, the organ, the electric keys and most of the basses are synthesized.
+congas, orchestra drums, the hand drums from Ghana, tambourines, a cabasa and shakers, some with a synthesized part. The
+cuica, the log drum, the air horn, the organ and half of the basses are synthesized.
 
 The rhythms follow the traditions of each dance. The music was written for Phazite. All of that is dedicated to the
 public domain under CC0 1.0 as well.

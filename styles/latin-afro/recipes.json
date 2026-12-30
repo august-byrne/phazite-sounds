@@ -64,7 +64,11 @@
   "clips": {"title": "FSD50K, a collection of Freesound's sounds", "author": "The authors that each sound names",
    "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/",
    "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/",
-   "licenceEvidence": "The licence of clip {file} in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)"}
+   "licenceEvidence": "The licence of clip {file} in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)"},
+  "electric pianos": {"title": "Discord SFZ GM Bank, Electric Piano 1", "author": "Jeff Learman",
+   "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/",
+   "download": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/",
+   "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman"}
  },
  "recordings": {
   "djembe bass": {"take": "clips:dev/422315.wav", "title": "36.flac", "author": "soneproject"},
@@ -146,7 +150,10 @@
   "marimba": {"take": "metals:Marimba/Marimba_hit_Outrigger_{note}_loud_01.wav", "notes": "F1 C2 G2 B2 F3 C4 G4 B4 F5 C6", "octave": 1, "loud": 1, "short": true, "cut": [60, null]},
   "balafon": {"take": "metals:Balafon/Traditional Mallet/EthnicXylo_tradM_{note}_vl{layer}_rr1_Mid.wav", "notes": "C#3 F3 C4 F4 C5 F5", "octave": 1, "loud": 3, "soft": 2, "short": true, "cut": [110, null]},
   "vibraphone": {"take": "metals:Vibraphone/Soft Mallets/Vibes_soft_{note}_v{layer}_rr1_Main.wav", "notes": "F2 A2 C3 E3 G3 B3 D4 F4 A4 C5 E5", "octave": 1, "loud": 2, "cut": [120, null]},
-  "strumstick": {"take": "harps:Strumstick/Finger/Strumstick_Finger_Str{layer}_Main_{note}_vl3_rr1.wav", "notes": "D2:1 E2:1 G2:1 A2:2 B2:2 C#3:2 D3:2 E3:3 F#3:3 G3:3 A3:3 B3:3 C#4:3 D4:3 E4:3 F#4:3 G4:3 A4:3", "octave": 1, "loud": 1, "short": true, "cut": [110, null]}
+  "strumstick": {"take": "harps:Strumstick/Finger/Strumstick_Finger_Str{layer}_Main_{note}_vl3_rr1.wav", "notes": "D2:1 E2:1 G2:1 A2:2 B2:2 C#3:2 D3:2 E3:3 F#3:3 G3:3 A3:3 B3:3 C#4:3 D4:3 E4:3 F#4:3 G4:3 A4:3", "octave": 1, "loud": 1, "short": true, "cut": [110, null]},
+  "round bass": {"pack": "basses", "file": "Electric Bass.sfz", "velocities": [50, 80, 100], "cut": [32, 2600]},
+  "electric piano": {"take": "electric pianos:A_{key:03}__{note}_{layer}.wav", "notes": "F1 B1 E2 A2 D3 G3 B3 D4 F4 B4:4 E5:4 A5:4 D6:4 G6:4 C7:4", "loud": 3, "cut": [40, null], "bands": [[1200, 4, 0.6], [2600, 10, "high"]], "drive": 3},
+  "mellow electric piano": {"take": "electric pianos:A_{key:03}__{note}_{layer}.wav", "notes": "F1 B1 E2 A2 D3 G3 B3 D4 F4 B4:4 E5:4 A5:4 D6:4 G6:4 C7:4", "loud": 3, "cut": [40, null]}
  },
  "synths": {
   "deep bass": {"in_step": true, "waves": [["sine", 0, 0, 0], ["triangle", 0, 0, -4], ["saw", 0, 4, -6]], "drift": 0, "adsr": [0.003, 0.5, 0.72, 0.06], "filter": [700, 0.9, 0.4], "sweep": [1.9, 0.001, 0.09, 0.15, 0.05], "drive": 9, "cut": [28, null]},
@@ -154,11 +161,9 @@
   "log drum": {"waves": [["sine", 0, 0, 0]], "fm": [[1, 1.5, 0.16, 0.25], [2, 1.7, 0.045, 0.0], [5, 0.5, 0.014, 0]], "drift": 0, "bend": [9, 0.03], "slide": 0.05, "adsr": [0.001, 0.42, 0.1, 0.16], "drive": 6, "cut": [30, null]},
   "house bass": {"in_step": true, "waves": [["sine", 0, 0, -1], ["saw", 0, -4, -3], ["pulse", 0, 4, -7]], "drift": 1, "adsr": [0.004, 0.35, 0.6, 0.08], "filter": [560, 1.3, 0.4], "sweep": [1.9, 0.002, 0.16, 0.2, 0.06], "touch": 1.0, "drive": 5, "cut": [30, null]},
   "soft sub": {"in_step": true, "waves": [["sine", 0, 0, 0], ["triangle", 0, 0, -7]], "drift": 0, "adsr": [0.008, 0.9, 0.75, 0.1], "slide": 0.06, "drive": 6, "cut": [28, null]},
-  "round bass": {"in_step": true, "waves": [["triangle", 0, 0, 0], ["sine", 0, 0, -3], ["saw", 0, 3, -4]], "drift": 1, "adsr": [0.004, 0.6, 0.5, 0.08], "filter": [1050, 0.9, 0.5], "sweep": [1.4, 0.002, 0.14, 0.2, 0.06], "touch": 0.8, "drive": 5, "cut": [32, null]},
   "beach pluck": {"in_step": true, "waves": [["triangle", 0, -3, 0], ["pulse", 0, 4, -8], ["sine", 12, 0, -8]], "voices": 2, "spread": 6, "wide": 0.6, "duty": [0.35, 0, 0], "adsr": [0.002, 0.55, 0.0, 0.14], "filter": [1100, 1.0, 0.6], "sweep": [2.4, 0.001, 0.16, 0.0, 0.1], "touch": 1.0, "cut": [140, null]},
   "beach lead": {"in_step": true, "waves": [["saw", 0, -5, 0], ["pulse", 0, 5, -3], ["sine", 0, 0, -3]], "voices": 2, "spread": 5, "wide": 0.4, "drift": 2, "duty": [0.4, 0.05, 0.3], "adsr": [0.006, 0.3, 0.7, 0.12], "filter": [1800, 1.1, 0.5], "sweep": [1.3, 0.004, 0.25, 0.3, 0.12], "vibrato": [14, 5.3, 0.25], "slide": 0.04, "touch": 1.0, "drive": 2, "cut": [180, null]},
   "warm pad": {"waves": [["saw", 0, -6, 0], ["saw", 0, 6, -1], ["triangle", 0, 0, -3]], "voices": 2, "spread": 8, "wide": 0.85, "drift": 4, "adsr": [0.25, 1.5, 0.9, 0.6], "filter": [800, 0.8, 0.5], "sweep": [0.7, 0.4, 1.8, 0.6, 0.6], "sway": [0.2, 0.13], "cut": [150, null]},
-  "soft keys": {"in_step": true, "waves": [["sine", 0, -2, 0], ["sine", 12, 3, -16]], "voices": 2, "spread": 3, "wide": 0.5, "fm": [[1, 1.1, 1.4, 0.3], [14, 0.22, 0.12, 0.0]], "drift": 1, "adsr": [0.002, 2.4, 0.1, 0.28], "cut": [85, null]},
   "club organ": {"in_step": true, "waves": [["sine", 0, 0, 0], ["sine", 12, 0, -3], ["sine", 19, 0, -8], ["sine", 24, 0, -11], ["pulse", 0, 3, -16]], "drift": 1, "adsr": [0.002, 0.25, 0.55, 0.06], "fm": [[1, 0.5, 0.05, 0.1]], "vibrato": [6, 6.2, 0.1], "drive": 3, "cut": [110, null]},
   "dark stab": {"in_step": true, "waves": [["saw", 0, -9, 0], ["saw", 0, 9, 0], ["pulse", 0, 0, -4]], "voices": 2, "spread": 6, "wide": 0.7, "drift": 2, "adsr": [0.002, 0.3, 0.2, 0.08], "filter": [900, 1.6, 0.5], "sweep": [2.2, 0.001, 0.14, 0.05, 0.07], "touch": 1.0, "drive": 5, "cut": [150, null]},
   "air horn": {"in_step": true, "waves": [["pulse", 0, 0, 0], ["pulse", 0, 9, -2], ["saw", 0, -7, -3]], "duty": [0.22, 0, 0], "voices": 2, "spread": 7, "wide": 0.35, "drift": 2, "bend": [-3, 0.05], "adsr": [0.006, 0.2, 0.9, 0.06], "filter": [3200, 1.3, 0.3], "sweep": [0.8, 0.02, 0.2, 0.6, 0.05], "drive": 9, "cut": [250, 9000]},
@@ -547,15 +552,14 @@
    {"play": "boom", "notes": "A1", "seconds": 1.6}]},
   {"file": "Bass/Bass Latin Dembow A1", "about": "a deep, blunt bass that stands between the kicks", "seconds": 1.0, "fade": 0.15, "layers": [
    {"play": "deep bass", "notes": "A1", "seconds": 0.85}]},
-  {"file": "Bass/Bass Latin Round A1", "about": "the plump sound of an electric upright in a dance band", "seconds": 1.2, "fade": 0.25, "layers": [
-   {"play": "round bass", "notes": "A1", "seconds": 0.95},
-   {"play": "double bass", "notes": "A1", "seconds": 0.9, "cut": [300, 4000], "fall": 0.3, "level": -10}]},
+  {"file": "Bass/Bass Latin Round A1", "about": "a plump electric bass from a dance band, its treble turned down", "seconds": 1.2, "fade": 0.25, "layers": [
+   {"play": "round bass", "notes": "A1", "seconds": 0.95, "release": 0.15}]},
   {"file": "Bass/Bass Latin Upright A1", "about": "a double bass, plucked", "seconds": 2.0, "fade": 0.8, "layers": [
    {"play": "double bass", "notes": "A1", "seconds": 2.0, "bands": [[1200, 3, "high"]], "level": 0, "hall": "patio", "wet": -18}]},
   {"file": "Bass/Bass Latin Upright Slide A1", "about": "the same double bass, sliding up into its note", "seconds": 1.8, "fade": 0.7, "layers": [
    {"play": "double bass", "notes": "A1", "seconds": 2.0, "glide": [[0, -5], [0.05, -5], [0.17, 0]], "bands": [[1200, 3, "high"]], "level": 0, "hall": "patio", "wet": -18}]},
-  {"file": "Chords/Chord Afro Keys Am9", "about": "a soft, bent electric piano with a jazz chord", "seconds": 3.1, "fade": 1.3, "layers": [
-   {"play": "soft keys", "notes": "A2 E3 G3 C4 E4 B4", "seconds": 2.5, "strum": 0.005, "chorus": [0.5, 3], "hall": "plate", "wet": -13}]},
+  {"file": "Chords/Chord Afro Keys Am9", "about": "a soft electric piano with a jazz chord", "seconds": 3.1, "fade": 1.3, "layers": [
+   {"play": "mellow electric piano", "notes": "A2 E3 G3 C4 E4 B4", "seconds": 2.5, "strum": 0.005, "chorus": [0.5, 3], "hall": "plate", "wet": -13}]},
   {"file": "Chords/Chord Afro Marimba Am", "about": "four mallets on a marimba", "seconds": 1.6, "fade": 0.7, "layers": [
    {"play": "marimba", "notes": "A2 E3 A3 C4 E4", "seconds": 1.5, "strum": 0.004, "level": 0, "hall": "patio", "wet": -13}]},
   {"file": "Chords/Chord Afro Mbira Am", "about": "a thumb piano, one tongue after the other", "seconds": 3.0, "fade": 1.3, "layers": [
@@ -911,7 +915,7 @@
      {"play": "trumpets short", "level": -3, "pan": 0.35, "hall": "ballroom", "wet": -12},
      {"play": "trumpets", "hold": 0.85, "release": 0.07, "level": -7, "pan": 0.35, "hall": "ballroom", "wet": -12}]}]}}},
   {"word": "Latin", "name": "Cumbia", "bpm": 94, "key": "Am", "bars": 4, "about": "a village square, and an accordion that doesn't want to go home", "loose": 0.005, "parts": {
-   "Bass": {"voices": [{"notes": "A1:4! E2:2 C2:2 A1:4! C2:2 E2:2 | D2:4! A1:2 F2:2 D2:4! F2:2 D2:2 | E2:4! B1:2 G#1:2 E2:4! D2:2 B1:2 | A1:4! E2:2 C2:2 A1:4! E2:2 G#1:2 |", "with": [{"play": "round bass", "hold": 0.75}, {"play": "double bass", "hold": 0.75, "release": 0.08, "cut": [250, 4500], "level": -8}]}]},
+   "Bass": {"voices": [{"notes": "A1:4! E2:2 C2:2 A1:4! C2:2 E2:2 | D2:4! A1:2 F2:2 D2:4! F2:2 D2:2 | E2:4! B1:2 G#1:2 E2:4! D2:2 B1:2 | A1:4! E2:2 C2:2 A1:4! E2:2 G#1:2 |", "with": [{"play": "round bass", "hold": 0.75, "release": 0.08}]}]},
    "Chords": {"voices": [{"notes": "-:2 C4+E4+A4:1! -:3 C4+E4+A4:1 -:3 C4+E4+A4:1! -:3 C4+E4+A4:1 -:1 | -:2 D4+F4+A4:1! -:3 D4+F4+A4:1 -:3 D4+F4+A4:1! -:3 D4+F4+A4:1 -:1 | -:2 D4+E4+G#4+B4:1! -:3 D4+E4+G#4+B4:1 -:3 D4+E4+G#4+B4:1! -:3 D4+E4+G#4+B4:1 -:1 | -:2 C4+E4+A4:1! -:3 C4+E4+A4:1 -:3 C4+E4+A4:1! -:3 E4+A4+C5:1 -:1 |", "with": [
      {"play": "accordion", "hold": 0.9, "release": 0.08, "level": 0, "pan": -0.1, "hall": "patio", "wet": -13},
      {"play": "club organ", "hold": 0.8, "level": -9, "pan": 0.25, "hall": "patio", "wet": -13}]}]},
@@ -933,17 +937,17 @@
   {"word": "Afro", "name": "Amapiano", "bpm": 112, "key": "Fm", "bars": 4, "swing": 0.14, "about": "a slow Sunday in a township garden", "parts": {
    "Bass": {"voices": [{"notes": "F1:3! F1:4 C2:3 Eb2:3 F2:3! | Bb1:3! Bb1:4 Db2:3 F2:3 Bb1:3! | Db2:3! Db2:4 Ab1:3 C2:3 Db2:3! | C2:3! C2:4 G1:3 Bb1:3 E2:1! C2:1 G1:1 |", "with": [{"play": "log drum", "hold": 0.9, "hall": "box", "wet": -17}]}]},
    "Chords": {"voices": [
-    {"notes": "F2+C3:16 | Bb2+F3:16 | Db3+Ab3:16 | C3+G3:16 |", "with": [{"play": "soft keys", "softly": true, "hold": 0.95, "level": -4, "chorus": [0.5, 3], "hall": "plate", "wet": -15}]},
-    {"notes": "Ab3+C4+Eb4+G4:6! -:1 Ab3+C4+Eb4+G4:3 -:2 Ab3+C4+Eb4+G4:4 | Ab3+C4+Db4+F4:6! -:1 Ab3+C4+Db4+F4:3 -:2 Ab3+Db4+F4+C5:4 | Ab3+C4+Eb4+F4:6! -:1 Ab3+C4+Eb4+F4:3 -:2 Ab3+C4+F4+Ab4:4 | G3+Bb3+Db4+E4:6! -:1 G3+Bb3+Db4+E4:3 -:2 Bb3+Db4+E4+G4:4 |", "with": [{"play": "soft keys", "hold": 0.92, "level": 0, "chorus": [0.5, 3], "hall": "plate", "wet": -13}]}]},
+    {"notes": "F2+C3:16 | Bb2+F3:16 | Db3+Ab3:16 | C3+G3:16 |", "with": [{"play": "electric piano", "softly": true, "hold": 0.95, "level": -4, "chorus": [0.5, 3], "hall": "plate", "wet": -15}]},
+    {"notes": "Ab3+C4+Eb4+G4:6! -:1 Ab3+C4+Eb4+G4:3 -:2 Ab3+C4+Eb4+G4:4 | Ab3+C4+Db4+F4:6! -:1 Ab3+C4+Db4+F4:3 -:2 Ab3+Db4+F4+C5:4 | Ab3+C4+Eb4+F4:6! -:1 Ab3+C4+Eb4+F4:3 -:2 Ab3+C4+F4+Ab4:4 | G3+Bb3+Db4+E4:6! -:1 G3+Bb3+Db4+E4:3 -:2 Bb3+Db4+E4+G4:4 |", "with": [{"play": "electric piano", "hold": 0.92, "level": 0, "chorus": [0.5, 3], "hall": "plate", "wet": -13}]}]},
    "Melody": {"loose": 0.004, "voices": [{"notes": "-:3 C5:1 Eb5:2 G5:4! F5:2 Eb5:4 | -:3 Db5:1 F5:2 Ab5:4! G5:2 F5:4 | -:3 Eb5:1 F5:2 C6:4! Ab5:2 F5:4 | -:3 E5:1 G5:2 Bb5:4! Ab5:2 G5:4 |", "with": [{"play": "vibraphone", "hold": 0.95, "release": 0.3, "echo": [3, -14, 6], "hall": "ballroom", "wet": -13}]}]}}},
   {"word": "Afro", "name": "Beats", "bpm": 104, "key": "C#m", "bars": 4, "swing": 0.1, "about": "a warm night with every window of the city open", "parts": {
    "Bass": {"voices": [{"notes": "A1:5! -:1 A1:2 -:2 E2:2 A1:4! | B1:5! -:1 B1:2 -:2 F#2:2 B1:4! | C#2:5! -:1 C#2:2 -:2 G#1:2 C#2:4! | G#1:5! -:1 G#1:2 -:2 D#2:2 G#1:2! B1:2 |", "with": [{"play": "soft sub", "hold": 0.9}]}]},
    "Chords": {"voices": [{"notes": "E3+A3+C#4+G#4:1! -:2 E3+A3+C#4+G#4:1 -:2 E3+A3+C#4+G#4:2! -:2 E3+A3+C#4+G#4:1 -:1 E3+A3+C#4+G#4:2! -:2 | F#3+B3+D#4+F#4:1! -:2 F#3+B3+D#4+F#4:1 -:2 F#3+B3+D#4+F#4:2! -:2 F#3+B3+D#4+F#4:1 -:1 F#3+B3+D#4+F#4:2! -:2 | E3+B3+C#4+G#4:1! -:2 E3+B3+C#4+G#4:1 -:2 E3+B3+C#4+G#4:2! -:2 E3+B3+C#4+G#4:1 -:1 E3+B3+C#4+G#4:2! -:2 | F#3+B3+D#4+G#4:1! -:2 F#3+B3+D#4+G#4:1 -:2 F#3+B3+D#4+G#4:2! -:2 F#3+B3+D#4+G#4:1 -:1 F#3+B3+D#4+B4:2! -:2 |", "with": [
-     {"play": "soft keys", "hold": 0.9, "level": 0, "chorus": [0.5, 3], "hall": "plate", "wet": -13},
+     {"play": "electric piano", "hold": 0.9, "level": 0, "chorus": [0.5, 3], "hall": "plate", "wet": -13},
      {"play": "beach pluck", "hold": 0.6, "up": 12, "level": -7, "echo": [3, -14, 6], "hall": "plate", "wet": -12}]}]},
    "Melody": {"loose": 0.004, "voices": [{"notes": "E5:1! -:1 C#5:1 E5:2 G#5:1 F#5:2! E5:2 C#5:2 B4:2 C#5:2 | D#5:1! -:1 B4:1 D#5:2 F#5:1 E5:2! D#5:2 B4:2 F#4:2 B4:2 | E5:1! -:1 C#5:1 E5:2 G#5:1 B5:2! G#5:2 E5:2 C#5:2 E5:2 | D#5:1! -:1 B4:1 D#5:2 F#5:1 D#5:2! B4:2 G#4:4 -:2 |", "with": [{"play": "marimba", "echo": [3, -14, 6], "hall": "patio", "wet": -12}]}]}}},
   {"word": "Afro", "name": "Highlife", "bpm": 118, "key": "D", "bars": 4, "about": "a dance band by the harbour, with nowhere else to be", "loose": 0.005, "parts": {
-   "Bass": {"voices": [{"notes": "D2:3! D2:3 F#2:2 A2:4! B2:2 A2:2 | G1:3! G1:3 B1:2 D2:4! E2:2 D2:2 | A1:3! A1:3 C#2:2 E2:4! F#2:2 E2:2 | D2:3! D2:3 F#2:2 A2:2! F#2:2 E2:2 C#2:2 |", "with": [{"play": "round bass", "hold": 0.85}, {"play": "double bass", "hold": 0.85, "release": 0.08, "cut": [250, 4500], "level": -8}]}]},
+   "Bass": {"voices": [{"notes": "D2:3! D2:3 F#2:2 A2:4! B2:2 A2:2 | G1:3! G1:3 B1:2 D2:4! E2:2 D2:2 | A1:3! A1:3 C#2:2 E2:4! F#2:2 E2:2 | D2:3! D2:3 F#2:2 A2:2! F#2:2 E2:2 C#2:2 |", "with": [{"play": "round bass", "hold": 0.85, "release": 0.08}]}]},
    "Chords": {"voices": [{"notes": "F#4+A4+D5:2! F#4+A4+D5:1 F#4+A4+D5:2! F#4+A4+D5:1 F#4+A4+D5:2 F#4+A4+D5:2! F#4+A4+D5:2 F#4+A4+D5:2! F#4+A4+D5:2 | G4+B4+D5:2! G4+B4+D5:1 G4+B4+D5:2! G4+B4+D5:1 G4+B4+D5:2 G4+B4+D5:2! G4+B4+D5:2 G4+B4+D5:2! G4+B4+D5:2 | E4+A4+C#5:2! E4+A4+C#5:1 E4+A4+C#5:2! E4+A4+C#5:1 E4+A4+C#5:2 E4+A4+C#5:2! E4+A4+C#5:2 G4+A4+C#5:2! G4+A4+C#5:2 | F#4+A4+D5:2! F#4+A4+D5:1 F#4+A4+D5:2! F#4+A4+D5:1 F#4+A4+D5:2 F#4+A4+D5:4! -:2 F#4+A4+D5:2 |", "with": [
      {"play": "strumstick", "hold": 0.8, "release": 0.07, "level": 0, "pan": -0.2, "hall": "patio", "wet": -13},
      {"play": "club organ", "hold": 0.7, "up": -12, "level": -8, "pan": 0.2, "hall": "patio", "wet": -13}]}]},

@@ -61,6 +61,8 @@ The rest is made from recordings that people have dedicated to the public domain
     https://github.com/facebookincubator/Meta-open-sound
   - an electric guitar from Black And Green Guitars, by Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood:
     https://github.com/sfzinstruments/karoryfer.black-and-green-guitars
+  - an electric piano by Jeff Learman, from the Discord SFZ GM Bank:
+    https://github.com/sfzinstruments/Discord-SFZ-GM-Bank
   - the voices of davidkyoku, maurolupo and adharca, of jukkis111 and friends and of fons and friends, the claps and
     snaps of meisterleise, lafashion and newagesoup, the coins, the water, the lock and the crowds of Adam_N, a lighter
     by 13FPanska_Kolar_Jan, a door by j1987, scissors by Daphne_in_Wonderland, a camera by _stubb, a spray can by

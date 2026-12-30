@@ -1,7 +1,7 @@
 Phazite Hip-Hop
 ===============
 
-256 free sounds for hip-hop, from a dusty cellar to a block party: loud and quiet drums, basses, electric pianos,
+256 free sounds for hip-hop, from a dusty cellar to a block party: loud and quiet drums, basses, an electric piano,
 horns, strings, a turntable, and eighteen beats from 75 to 106 BPM, fourteen of them with music to go with them, as
 44.1 kHz FLAC files. They work in Phazite and in any other program that reads FLAC.
 
@@ -12,9 +12,9 @@ What is in it
   Drums     fourteen kicks and eighteen snares, clean, dusty and from the end of a tape; claps, hats, rides and crashes;
             congas, bongos, a tambourine, a shaker, a cowbell, side sticks, snapping fingers, and a pen on a table
   Bass      fourteen basses, all of them on A: a double bass, a bass guitar that is fingered, picked, muted and slapped,
-            subs, two 808s, and a slow and shiny one from the west
-  Chords    two electric pianos, a grand, an old upright, an organ, guitars, a harp, a vibraphone, a music box and
-            strings, and six stabs; all in A minor, or in the D minor and the E7 that go with it
+            the low end of an electric piano, subs, two 808s, and a slow and shiny one from the west
+  Chords    an electric piano, bright or mellow, a grand, an old upright, an organ, guitars, a harp, a vibraphone, a
+            music box and strings, and six stabs; all in A minor, or in the D minor and the E7 that go with it
   Vocals    long and short notes of two singers, a choir made of them, somebody who hums, and three shouts
   FX        seven scratches and two phrases of them, a turntable that stops and one that starts, a rewind, a needle,
             horns that fall off their chairs, impacts, reverses, a riser, a siren and a street full of people
@@ -50,7 +50,7 @@ any song, sell what you make with them, and change them, without asking or givin
 Where they come from
 --------------------
 
-One in five of the sounds, with most of the basses, are synthesized by the program that makes this pack. No drum
+One in seven of the sounds, with half of the basses, are synthesized by the program that makes this pack. No drum
 machine, synthesizer or preset was recorded for them, and nothing was sampled from a record: what sounds as if it were
 was played for this pack and then worn down, and the scratches are made of the pack's own sounds. The beats and the
 music were written for Phazite. All of that is dedicated to the public domain under CC0 1.0 as well.
@@ -67,15 +67,21 @@ The rest is made from recordings that people have dedicated to the public domain
     Samples): https://github.com/sfzinstruments/karoryfer.shinyguitar
   - a clean electric guitar from Black And Green Guitars, by Drogomir Smolken (Karoryfer Samples), recorded by Brian
     Wood: https://github.com/sfzinstruments/karoryfer.black-and-green-guitars
+  - a bass guitar, fingered, picked and stopped short, from Black And Blue Basses, by Drogomir Smolken (Karoryfer
+    Samples): https://github.com/sfzinstruments/karoryfer.black-and-blue-basses
+  - the dead strokes between the notes of a slapped bass from Swagbass, by Drogomir Smolken (Karoryfer Samples):
+    https://github.com/sfzinstruments/karoryfer.swagbass
+  - an electric piano by Jeff Learman, from the Discord SFZ GM Bank:
+    https://github.com/sfzinstruments/Discord-SFZ-GM-Bank
   - a nylon guitar from Meta Nylon Guitar, by Meta (Meta Open Sound):
     https://github.com/facebookincubator/Meta-open-sound
-  - the drums and the drum loops of RytmenPinnen, the bass guitar of kubriel, a nylon guitar of j_e_f_f_g, the
-    tonewheel organ of hammondman, the voices of davidkyoku, maurolupo, MadamVicious, druki and jukkis111 and
-    friends, the claps of meisterleise, lafashion and jimmygu3, records without music by dayvonjersen, Groschi and
-    musicvision31, a platform by derjuli, a crowd by Adam_N, and most of the snares, hats and cymbals, by minorr,
-    stomachache, captain k man, Heigh-hoo, bigjoedrummer, tvfs, RutgerMuller, zinzan_101, Matias.Reccius, Sajmund,
-    pjcohen, trivialAccapella, shpira, folktelemetry, CBeeching and beskhu, from FSD50K, a collection of Freesound's
-    sounds by Eduardo Fonseca and others at the Music Technology Group of Universitat Pompeu Fabra:
+  - the drums and the drum loops of RytmenPinnen, a bass guitar of kubriel, the slapped bass of GRD-music-, a nylon
+    guitar of j_e_f_f_g, the tonewheel organ of hammondman, the voices of davidkyoku, maurolupo, MadamVicious, druki and
+    jukkis111 and friends, the claps of meisterleise, lafashion and jimmygu3, records without music by dayvonjersen,
+    Groschi and musicvision31, a platform by derjuli, a crowd by Adam_N, and most of the snares, hats and cymbals, by
+    minorr, stomachache, captain k man, Heigh-hoo, bigjoedrummer, tvfs, RutgerMuller, zinzan_101, Matias.Reccius,
+    Sajmund, pjcohen, trivialAccapella, shpira, folktelemetry, CBeeching and beskhu, from FSD50K, a collection of
+    Freesound's sounds by Eduardo Fonseca and others at the Music Technology Group of Universitat Pompeu Fabra:
     https://zenodo.org/records/4060432
     Each clip in FSD50K has a licence of its own, and only clips under CC0 are used here.
 Credit isn't required, but they deserve it.

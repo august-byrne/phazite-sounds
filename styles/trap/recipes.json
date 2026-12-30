@@ -44,7 +44,11 @@
   "clips": {"title": "FSD50K, a collection of Freesound's sounds", "author": "The authors that each sound names",
    "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/",
    "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/",
-   "licenceEvidence": "The licence of clip {file} in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)"}
+   "licenceEvidence": "The licence of clip {file} in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)"},
+  "electric pianos": {"title": "Discord SFZ GM Bank, Electric Piano 1", "author": "Jeff Learman",
+   "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/",
+   "download": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/",
+   "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman"}
  },
  "recordings": {
   "kick live": {"take": "clips:dev/102037.wav", "title": "Kick.wav", "author": "RytmenPinnen"},
@@ -140,7 +144,8 @@
   "violins late": {"take": "strings:Violin Section/susVib/VlnEns_susVib_{note}_v{layer}.wav", "notes": "G2 A2 B2 D3 F#3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "cut": [140, null], "early": 0.15},
   "cellos late": {"take": "strings:Cello Section/susvib/susvib_{note}_v{layer}_1.wav", "notes": "C1 E1 G1 B1 D2 F2 A2 C3 E3 G3 B3 D4 F4", "octave": 1, "loud": 3, "soft": 1, "cut": [60, null], "early": 0.15},
   "nylon guitar": {"pack": "guitars", "file": "Nylon-String Guitar.sfz", "velocities": [60, 85, 105]},
-  "clean guitar": {"pack": "guitars", "file": "Clean Electric Guitar.sfz"}
+  "clean guitar": {"pack": "guitars", "file": "Clean Electric Guitar.sfz"},
+  "electric piano": {"take": "electric pianos:A_{key:03}__{note}_{layer}.wav", "notes": "F1 B1 E2 A2 D3 G3 B3 D4 F4 B4:4 E5:4 A5:4 D6:4 G6:4 C7:4", "loud": 3, "cut": [40, null], "bands": [[1200, 6, 0.6], [2600, 12, "high"]], "drive": 6}
  },
  "synths": {
   "whistle": {"in_step": true, "waves": [["sine", 0, 0, 0], ["triangle", 0, 0, -9], ["noise", 0, 0, -30]], "drift": 2, "adsr": [0.03, 0.3, 0.85, 0.15], "filter": [2400, 1.4, 0.8], "vibrato": [22, 5.2, 0.25], "slide": 0.11, "cut": [250, null]},
@@ -168,7 +173,6 @@
   "dark strings": {"waves": [["saw", 0, -7, 0], ["saw", 0, 7, 0], ["saw", 12, 2, -11]], "voices": 3, "spread": 9, "wide": 0.9, "drift": 6, "adsr": [0.05, 0.6, 0.85, 0.22], "filter": [2400, 0.7, 0.35], "cut": [180, 8500]},
   "dark pad": {"waves": [["saw", 0, -8, 0], ["saw", 0, 8, 0], ["triangle", -12, 0, -5]], "voices": 3, "spread": 11, "wide": 0.9, "drift": 6, "adsr": [0.5, 1.5, 0.9, 0.9], "filter": [520, 0.8, 0.4], "sway": [0.7, 0.11], "cut": [110, null]},
   "cloud pad": {"waves": [["triangle", 0, -5, 0], ["triangle", 0, 5, 0], ["saw", 12, 3, -15], ["noise", 0, 0, -36]], "voices": 3, "spread": 10, "wide": 1.0, "drift": 5, "adsr": [0.4, 1.2, 0.9, 0.9], "filter": [1900, 0.8, 0.4], "sway": [0.5, 0.13], "cut": [170, null]},
-  "tine keys": {"in_step": true, "waves": [["sine", 0, 0, 0], ["sine", 12, 0, -14], ["triangle", 0, 4, -6]], "fm": [[1, 0.9, 1.5, 0.4], [14, 0.3, 0.05, 0.0]], "drift": 3, "adsr": [0.0015, 2.4, 0.0, 0.2], "cut": [80, null]},
   "air horn": {"in_step": true, "waves": [["saw", 0, 0, 0], ["saw", 0, 31, -2], ["pulse", 0, -23, -3]], "drift": 6, "duty": [0.3, 0.05, 9], "bend": [-1.6, 0.05], "adsr": [0.012, 0.2, 0.95, 0.07], "filter": [4200, 1.1, 0.1], "cut": [280, 9000], "drive": 6},
   "laser": {"in_step": true, "waves": [["pulse", 0, 0, 0], ["sine", 0, 0, 0]], "duty": [0.4, 0, 0], "drift": 0, "bend": [46, 0.5], "adsr": [0.001, 0.4, 0.4, 0.12], "cut": [110, 9000]}
  },
@@ -554,7 +558,7 @@
   {"file": "Chords/Chord Trap Guitar Cm", "about": "nylon strings and one candle", "seconds": 2.3, "fade": 0.8, "squash": 2, "hall": "studio", "wet": -10, "layers": [
    {"play": "nylon guitar", "notes": "C3 G3 C4 Eb4 G4", "seconds": 1.9, "strum": 0.03, "level": 0}]},
   {"file": "Chords/Chord Trap Keys Cm9", "about": "an electric piano that has seen the bill", "seconds": 2.4, "fade": 0.9, "squash": 2, "hall": "studio", "wet": -11, "layers": [
-   {"play": "tine keys", "notes": "C3 G3 Bb3 D4 Eb4", "seconds": 2.0, "pulse": [4.4, 4], "strum": 0.012, "drive": 4, "level": 0}]},
+   {"play": "electric piano", "notes": "C3 G3 Bb3 D4 Eb4", "seconds": 2.0, "pulse": [4.4, 4], "strum": 0.012, "drive": 4, "level": 0}]},
   {"file": "Chords/Chord Trap Organ Cm", "about": "a church on the wrong side of midnight", "seconds": 3.4, "fade": 1.3, "drive": 3, "hall": "hall", "wet": -9, "layers": [
    {"play": "organ", "notes": "C3 G3 C4 Eb4", "seconds": 2.2, "release": 0.4, "level": 0}]},
   {"file": "Chords/Chord Trap Pad Cm9", "about": "air, slowly", "seconds": 4.6, "fade": 1.5, "hall": "hall", "wet": -9, "layers": [
@@ -964,7 +968,7 @@
    "Bass": {"cut": [24, null], "drive": 4, "squash": 3, "voices": [
     {"notes": "Db2:10! Db2:6 | -:2 Db2:8! Db2:3 F2:3 | Eb2:10! Eb2:6 | -:2 Eb2:8! Eb2:3 G2:3 | F1:10! F1:6 | -:2 F1:8! F1:3 Ab1:3 | C2:10! C2:6 | -:2 C2:8! C2:3 G1:3 |", "with": [{"play": "808", "hold": 1.0, "level": 0}]}]},
    "Chords": {"drive": 3, "hall": "hall", "wet": -12, "duck": [8, 3, 3], "voices": [
-    {"notes": "Db3+Ab3+C4+F4:16 | Db3+Ab3+Eb4+F4:16 | Eb3+Bb3+Db4+G4:16 | Eb3+Bb3+F4+G4:16 | F3+C4+Eb4+Ab4:16 | F3+C4+G4+Ab4:16 | C3+G3+Bb3+Eb4:16 | C3+G3+Bb3+F4:16 |", "with": [{"play": "cloud pad", "hold": 0.97, "level": 0}, {"play": "tine keys", "hold": 1.0, "strum": 0.012, "drive": 3, "level": -7}]}]},
+    {"notes": "Db3+Ab3+C4+F4:16 | Db3+Ab3+Eb4+F4:16 | Eb3+Bb3+Db4+G4:16 | Eb3+Bb3+F4+G4:16 | F3+C4+Eb4+Ab4:16 | F3+C4+G4+Ab4:16 | C3+G3+Bb3+Eb4:16 | C3+G3+Bb3+F4:16 |", "with": [{"play": "cloud pad", "hold": 0.97, "level": 0}, {"play": "electric piano", "hold": 1.0, "strum": 0.012, "drive": 3, "level": -7}]}]},
    "Arp": {"voices": [
     {"notes": "F4:1! C5:1? Ab4:1 Eb5:1! C5:1 Ab4:1? Eb5:1! C5:1 F4:1 C5:1? Ab4:1! Eb5:1 C5:1 Ab4:1? Eb5:1 C5:1 | F4:1! C5:1? Ab4:1 F5:1! C5:1 Ab4:1? F5:1! C5:1 F4:1 C5:1? Ab4:1! F5:1 C5:1 Ab4:1? F5:1 C5:1 | G4:1! Db5:1? Bb4:1 F5:1! Db5:1 Bb4:1? F5:1! Db5:1 G4:1 Db5:1? Bb4:1! F5:1 Db5:1 Bb4:1? F5:1 Db5:1 | G4:1! Eb5:1? Bb4:1 F5:1! Eb5:1 Bb4:1? F5:1! Eb5:1 G4:1 Eb5:1? Bb4:1! F5:1 Eb5:1 Bb4:1? F5:1 Eb5:1 | Ab4:1! Eb5:1? C5:1 G5:1! Eb5:1 C5:1? G5:1! Eb5:1 Ab4:1 Eb5:1? C5:1! G5:1 Eb5:1 C5:1? G5:1 Eb5:1 | Ab4:1! F5:1? C5:1 G5:1! F5:1 C5:1? G5:1! F5:1 Ab4:1 F5:1? C5:1! G5:1 F5:1 C5:1? G5:1 F5:1 | G4:1! C5:1? Bb4:1 Eb5:1! C5:1 Bb4:1? Eb5:1! C5:1 G4:1 C5:1? Bb4:1! Eb5:1 C5:1 Bb4:1? Eb5:1 C5:1 | G4:1! C5:1? Bb4:1 F5:1! C5:1 Bb4:1? F5:1! C5:1 G4:1 C5:1? Bb4:1! F5:1 C5:1 Bb4:1? F5:1 C5:1 |", "with": [{"play": "night pluck", "hold": 0.8, "echo": [3, -13, 5], "hall": "plate", "wet": -12, "level": 0}]}]},
    "Lead": {"drive": 3, "voices": [
@@ -997,7 +1001,7 @@
    "Bass": {"cut": [24, null], "drive": 4, "squash": 3, "voices": [
     {"notes": "Eb2:6! Eb2:8 Eb2:2 | -:2 D2:4! D2:4 A2:6 | C2:6! C2:8 C2:2 | -:2 Bb1:4! Bb1:4 D2:6 | Eb2:6! Eb2:8 Eb2:2 | -:2 D2:4! D2:4 G1:6 | C2:6! C2:8 C2:2 | -:2 F1:4! F1:4 A1:6 |", "with": [{"play": "soft 808", "hold": 1.0, "level": 0}]}]},
    "Chords": {"drive": 3, "squash": 3, "hall": "studio", "wet": -12, "voices": [
-    {"notes": "Eb3+Bb3+D4+F4+G4:6! Eb3+Bb3+D4+F4+G4:6? Eb3+Bb3+D4+F4+G4:4 | -:2 D3+A3+C4+F4+G4:8! D3+A3+C4+F4+G4:6? | C3+G3+Bb3+D4+Eb4:6! C3+G3+Bb3+D4+Eb4:6? C3+G3+Bb3+D4+Eb4:4 | -:2 Bb2+F3+A3+C4+D4:8! Bb2+F3+A3+C4+D4:6? | Eb3+Bb3+D4+F4+G4:6! Eb3+Bb3+D4+F4+G4:6? Eb3+Bb3+D4+F4+G4:4 | -:2 G2+F3+B3+D4+Ab4:8! G2+F3+B3+D4+Ab4:6? | C3+G3+Bb3+D4+Eb4:6! C3+G3+Bb3+D4+Eb4:6? C3+G3+Bb3+D4+Eb4:4 | -:2 F2+Eb3+A3+D4+G4:8! F2+Eb3+A3+D4+G4:6? |", "with": [{"play": "tine keys", "hold": 0.97, "strum": 0.01, "pulse": [4.8, 3], "drive": 4, "level": 0}, {"play": "cloud pad", "hold": 0.97, "level": -9}]}]},
+    {"notes": "Eb3+Bb3+D4+F4+G4:6! Eb3+Bb3+D4+F4+G4:6? Eb3+Bb3+D4+F4+G4:4 | -:2 D3+A3+C4+F4+G4:8! D3+A3+C4+F4+G4:6? | C3+G3+Bb3+D4+Eb4:6! C3+G3+Bb3+D4+Eb4:6? C3+G3+Bb3+D4+Eb4:4 | -:2 Bb2+F3+A3+C4+D4:8! Bb2+F3+A3+C4+D4:6? | Eb3+Bb3+D4+F4+G4:6! Eb3+Bb3+D4+F4+G4:6? Eb3+Bb3+D4+F4+G4:4 | -:2 G2+F3+B3+D4+Ab4:8! G2+F3+B3+D4+Ab4:6? | C3+G3+Bb3+D4+Eb4:6! C3+G3+Bb3+D4+Eb4:6? C3+G3+Bb3+D4+Eb4:4 | -:2 F2+Eb3+A3+D4+G4:8! F2+Eb3+A3+D4+G4:6? |", "with": [{"play": "electric piano", "hold": 0.97, "strum": 0.01, "pulse": [4.8, 3], "drive": 4, "level": 0}, {"play": "cloud pad", "hold": 0.97, "level": -9}]}]},
    "Melody": {"drive": 3, "voices": [
     {"notes": "D5:3! F5:3 G5:2 Bb5:4! G5:2 F5:2 | F5:6! D5:2 -:2 C5:2 D5:4 | Eb5:3! D5:3 C5:2 G5:4! F5:2 Eb5:2 | D5:6! C5:2 -:2 A4:2 Bb4:4 | D5:3! F5:3 G5:2 Bb5:4! C6:2 Bb5:2 | Ab5:6! F5:2 -:2 G5:2 F5:4 | G5:3! Eb5:3 D5:2 C5:4! D5:2 Eb5:2 | D5:4! G5:4 A4:4? C5:4 |", "with": [{"play": "plugg pluck", "hold": 1.2, "echo": [3, -12, 5], "hall": "plate", "wet": -11, "level": 0}]}]}}},
   {"name": "Festival", "bpm": 148, "key": "Em", "bars": 8, "about": "brass made of electricity, and a chorus with no words in it", "parts": {
@@ -1045,7 +1049,7 @@
    "Bass": {"cut": [24, null], "drive": 6, "squash": 4, "voices": [
     {"notes": "F1:4! F1:4 F1:3! F1:3 F1:2 | G1:4! G1:4 G1:3! G1:3 G1:2 | A1:4! A1:4 A1:3! A1:3 A1:2 | E2:4! E2:4 E2:3! E2:3 E2:2 | F1:4! F1:4 F1:3! F1:3 F1:2 | G1:4! G1:4 G1:3! G1:3 G1:2 | A1:4! A1:4 A1:3! A1:3 A1:2 | C2:4! C2:4 C2:3! C2:3 C2:2 |", "with": [{"play": "square 808", "hold": 0.95, "level": 0}]}]},
    "Chords": {"drive": 5, "squash": 4, "hall": "studio", "wet": -12, "voices": [
-    {"notes": "-:2 A3+C4+E4+G4:2! -:3 A3+C4+E4+G4:1 -:2 A3+C4+E4+G4:2! -:1 A3+C4+E4+G4:1 A3+C4+E4+G4:2 | -:2 B3+D4+F4+A4:2! -:3 B3+D4+F4+A4:1 -:2 B3+D4+F4+A4:2! -:1 B3+D4+F4+A4:1 B3+D4+F4+A4:2 | -:2 C4+E4+G4+B4:2! -:3 C4+E4+G4+B4:1 -:2 C4+E4+G4+B4:2! -:1 C4+E4+G4+B4:1 C4+E4+G4+B4:2 | -:2 B3+D4+E4+G4:2! -:3 B3+D4+E4+G4:1 -:2 B3+D4+E4+G4:2! -:1 B3+D4+E4+G4:1 B3+D4+E4+G4:2 | -:2 A3+C4+E4+G4:2! -:3 A3+C4+E4+G4:1 -:2 A3+C4+E4+G4:2! -:1 A3+C4+E4+G4:1 A3+C4+E4+G4:2 | -:2 B3+D4+F4+G4:2! -:3 B3+D4+F4+G4:1 -:2 B3+D4+F4+G4:2! -:1 B3+D4+F4+G4:1 B3+D4+F4+G4:2 | -:2 C4+E4+G4+B4:2! -:3 C4+E4+G4+B4:1 -:2 C4+E4+G4+B4:2! -:1 C4+E4+G4+B4:1 C4+E4+G4+B4:2 | -:2 C4+E4+G4+D5:2! -:3 C4+E4+G4+D5:1 -:2 C4+E4+G4+D5:2! -:1 C4+E4+G4+D5:1 C4+E4+G4+D5:2 |", "with": [{"play": "night pluck", "hold": 1.2, "level": 0}, {"play": "tine keys", "hold": 1.0, "drive": 5, "level": -5}]}]},
+    {"notes": "-:2 A3+C4+E4+G4:2! -:3 A3+C4+E4+G4:1 -:2 A3+C4+E4+G4:2! -:1 A3+C4+E4+G4:1 A3+C4+E4+G4:2 | -:2 B3+D4+F4+A4:2! -:3 B3+D4+F4+A4:1 -:2 B3+D4+F4+A4:2! -:1 B3+D4+F4+A4:1 B3+D4+F4+A4:2 | -:2 C4+E4+G4+B4:2! -:3 C4+E4+G4+B4:1 -:2 C4+E4+G4+B4:2! -:1 C4+E4+G4+B4:1 C4+E4+G4+B4:2 | -:2 B3+D4+E4+G4:2! -:3 B3+D4+E4+G4:1 -:2 B3+D4+E4+G4:2! -:1 B3+D4+E4+G4:1 B3+D4+E4+G4:2 | -:2 A3+C4+E4+G4:2! -:3 A3+C4+E4+G4:1 -:2 A3+C4+E4+G4:2! -:1 A3+C4+E4+G4:1 A3+C4+E4+G4:2 | -:2 B3+D4+F4+G4:2! -:3 B3+D4+F4+G4:1 -:2 B3+D4+F4+G4:2! -:1 B3+D4+F4+G4:1 B3+D4+F4+G4:2 | -:2 C4+E4+G4+B4:2! -:3 C4+E4+G4+B4:1 -:2 C4+E4+G4+B4:2! -:1 C4+E4+G4+B4:1 C4+E4+G4+B4:2 | -:2 C4+E4+G4+D5:2! -:3 C4+E4+G4+D5:1 -:2 C4+E4+G4+D5:2! -:1 C4+E4+G4+D5:1 C4+E4+G4+D5:2 |", "with": [{"play": "night pluck", "hold": 1.2, "level": 0}, {"play": "electric piano", "hold": 1.0, "drive": 5, "level": -5}]}]},
    "Melody": {"drive": 6, "squash": 5, "hall": "studio", "wet": -12, "voices": [
     {"notes": "A4:1! -:1 A4:1 C5:1 -:1 E5:1! -:2 E5:1 -:1 D5:1! C5:1 -:1 A4:1 C5:2 | B4:1! -:1 B4:1 D5:1 -:1 G4:1! -:2 G4:1 -:1 A4:1! B4:1 -:1 D5:1 B4:2 | C5:1! -:1 C5:1 E5:1 -:1 G5:1! -:2 E5:1 -:1 D5:1! C5:1 -:1 A4:1 G4:2 | E4:1! -:1 G4:1 B4:1 -:1 D5:1! -:2 B4:1 -:1 G4:1! B4:1 -:1 E5:1 D5:2 | A4:1! -:1 A4:1 C5:1 -:1 E5:1! -:2 E5:1 -:1 D5:1! C5:1 -:1 A4:1 C5:2 | B4:1! -:1 B4:1 D5:1 -:1 G5:1! -:2 F5:1 -:1 D5:1! B4:1 -:1 G4:1 B4:2 | C5:1! -:1 E5:1 G5:1 -:1 E5:1! -:2 C5:1 -:1 B4:1! C5:1 -:1 E5:1 A4:2 | E5:1! D5:1 C5:1 -:1 E5:1! D5:1 C5:1 -:1 E5:1! D5:1 C5:1 D5:1 C5:4! |", "with": [{"play": "voice", "hold": 0.9, "release": 0.05, "cut": [200, 9000], "crush": [24000, 12], "echo": [3, -14, 4], "level": 0}]}]}}},
   {"name": "Royal", "bpm": 146, "key": "Dm", "bars": 8, "about": "trumpets on the balcony, fiddles on the stairs and an 808 in the cellar", "parts": {

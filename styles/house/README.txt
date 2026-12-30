@@ -13,8 +13,8 @@ What is in it
             congas, bongos, shakers, tambourines, triangles, a cowbell, side sticks and snapping fingers
   Bass      fifteen basses, all of them on A: subs, the short organ bass of the nineties, an acid bass, a warped one, a
             bass guitar and a double bass
-  Chords    pianos, organs, electric keys, strings, a guitar, a marimba, a vibraphone, a super saw and pads; and five
-            stabs; all in A minor but the F that leads back to it
+  Chords    pianos, organs, an electric piano, strings, a guitar, a marimba, a vibraphone, a super saw and pads; and
+            five stabs; all in A minor but the F that leads back to it
   Vocals    long and short notes of two singers, a choir made of them, and two shouts
   FX        risers, downlifters, sweeps, impacts, reverses, a stutter, a siren, a laser and a crowd that has waited for
             the drop
@@ -49,7 +49,7 @@ any song, sell what you make with them, and change them, without asking or givin
 Where they come from
 --------------------
 
-Two in five of the sounds, with nearly all of the basses, are synthesized by the program that makes this pack. No drum
+More than a third of the sounds, with most of the basses, are synthesized by the program that makes this pack. No drum
 machine, synthesizer or preset was recorded for them, and nothing was sampled from a record. The beats and the music
 were written for Phazite. All of that is dedicated to the public domain under CC0 1.0 as well.
 
@@ -63,7 +63,11 @@ The rest is made from recordings that people have dedicated to the public domain
     https://github.com/sfzinstruments/karoryfer.black-and-green-guitars
   - strokes on strings that a hand holds still from Shinyguitar, by Drogomir Smolken (Karoryfer Samples):
     https://github.com/sfzinstruments/karoryfer.shinyguitar
-  - the voices of davidkyoku, maurolupo, druki and jukkis111 and friends, the bass guitar of kubriel, the tonewheel
+  - a bass guitar that is played with a pick from Black And Blue Basses, by Drogomir Smolken (Karoryfer Samples):
+    https://github.com/sfzinstruments/karoryfer.black-and-blue-basses
+  - an electric piano by Jeff Learman, from the Discord SFZ GM Bank:
+    https://github.com/sfzinstruments/Discord-SFZ-GM-Bank
+  - the voices of davidkyoku, maurolupo, druki and jukkis111 and friends, another bass guitar by kubriel, the tonewheel
     organ of hammondman, the claps of meisterleise and lafashion, the crowds of BeeProductive and Adam_N, a record's
     lead-in by dayvonjersen, and most of the snares, hats and cymbals, by minorr, stomachache, pjcohen, shpira,
     CBeeching, bigjoedrummer, Heigh-hoo, Matias.Reccius, RytmenPinnen and beskhu, from FSD50K, a collection of

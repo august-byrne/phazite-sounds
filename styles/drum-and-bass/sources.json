@@ -1785,9 +1785,42 @@
    "file": "Chords/Chord DnB Keys Am.flac",
    "licence": "CC0-1.0",
    "about": "an electric piano, a minor ninth, the first chord of a hundred liquid tunes",
-   "made": "synthesized by tools/packs/render.py",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_045__A2_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_045__A2_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "3688af2425db5df663790761432cacd22f9b43006c22d98005fc4d80f56e1ca2"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_055__G3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_055__G3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "b88b90e7d01a159cb18cd8ebaf1d53aec6e99e3f5637279acfc148aae0d98cc2"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_059__B3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_059__B3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "6f9a23dfa45fce4cca920bab53658baa998e4d6bb98576f0494d2b5788ddbf43"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_065__F4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_065__F4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "47d276e1134f2036687a2e292df78d46328b7278c7e68db72084a4d249321098"
+    }
+   ]
   },
   {
    "file": "Chords/Chord DnB Pad Am.flac",
@@ -5536,6 +5569,70 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_045__A2_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_045__A2_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "3688af2425db5df663790761432cacd22f9b43006c22d98005fc4d80f56e1ca2"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_055__G3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_055__G3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "b88b90e7d01a159cb18cd8ebaf1d53aec6e99e3f5637279acfc148aae0d98cc2"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_062__D4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_062__D4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "2ba9b967ddefb10992b5f6fc17285c878764ea8f653664ae7053e761f226a68a"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_065__F4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_065__F4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "47d276e1134f2036687a2e292df78d46328b7278c7e68db72084a4d249321098"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_071__B4_4",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_071__B4_4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "1f62eb0af7cfb2fb88e739c0ac1278986c3f5eaef46bcebffb2494ffa2c6d0da"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_059__B3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_059__B3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "6f9a23dfa45fce4cca920bab53658baa998e4d6bb98576f0494d2b5788ddbf43"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_050__D3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_050__D3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "3a04b412345ea0b973370cccfd0e3ac46a2bab80cfa20121fb71b6903c196b23"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_040__E2_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_040__E2_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "e5836a938d1d1da9f915306ee9f00763af539254d6e7cf2ba8d716fa8df7ffb3"
+    },
+    {
      "title": "VSCO 2 Community Edition: VlnEns_susVib_F#3_v1",
      "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
      "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_F%233_v1.wav",
@@ -6084,12 +6181,60 @@
      "sha256": "aa5626038a653de08057e1dae8a7160b12f2ce26c85a525bc545b8d14843ce80"
     },
     {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_062__D4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_062__D4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "2ba9b967ddefb10992b5f6fc17285c878764ea8f653664ae7053e761f226a68a"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_065__F4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_065__F4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "47d276e1134f2036687a2e292df78d46328b7278c7e68db72084a4d249321098"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_071__B4_4",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_071__B4_4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "1f62eb0af7cfb2fb88e739c0ac1278986c3f5eaef46bcebffb2494ffa2c6d0da"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_076__E5_4",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_076__E5_4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "9c167eb907f7829ac7cae219ce852936d6f13912387e4fbd40361e60bec4d376"
+    },
+    {
      "title": "Versilian Community Sample Library: Vibes_soft_C3_v2_rr1_Main",
      "author": "Versilian Studios",
      "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_C3_v2_rr1_Main.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "83950902ab4323f372bbf81b924fc05c6bd0ea42c9742db44464d562c20414bf"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_055__G3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_055__G3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "b88b90e7d01a159cb18cd8ebaf1d53aec6e99e3f5637279acfc148aae0d98cc2"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_059__B3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_059__B3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "6f9a23dfa45fce4cca920bab53658baa998e4d6bb98576f0494d2b5788ddbf43"
     }
    ]
   },
@@ -6186,9 +6331,34 @@
    "file": "Loops/Melody/DnB Deep Melody 172 BPM A#m.flac",
    "licence": "CC0-1.0",
    "about": "under the bridge, where the river carries the echo away: the melody",
-   "made": "synthesized by tools/packs/render.py",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
+   "sources": [
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_076__E5_4",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_076__E5_4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "9c167eb907f7829ac7cae219ce852936d6f13912387e4fbd40361e60bec4d376"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_071__B4_4",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_071__B4_4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "1f62eb0af7cfb2fb88e739c0ac1278986c3f5eaef46bcebffb2494ffa2c6d0da"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_065__F4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_065__F4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "47d276e1134f2036687a2e292df78d46328b7278c7e68db72084a4d249321098"
+    }
+   ]
   },
   {
    "file": "Loops/Bass/DnB Sambass Bass 174 BPM Dm.flac",

@@ -12,8 +12,8 @@ What is in it
   Drums     thirteen kicks and twenty-one snares, from a ghost note to a backbeat that fills a hall; claps, hats, rides
             and crashes, nearly all of them real; toms, congas, bongos, agogos, shakers and rimshots
   Bass      26 basses, all of them on A: subs, six Reeses, growls, horns, wobbles, a donk, and a plucked double bass
-  Chords    pads, strings, a piano, keys, a vibraphone and a super saw; and seven stabs, from a dub chord to a whole
-            orchestra; all in A minor
+  Chords    pads, strings, a piano, an electric piano, a vibraphone and a super saw; and seven stabs, from a dub chord
+            to a whole orchestra; all in A minor
   FX        risers, downlifters, sweeps, impacts, reverses, an air horn, a dub siren, a pull-up, and a turntable that
             stops
   Textures  drones, pads, an underground train, a ventilation shaft and the dust of a record, which run on without a
@@ -60,6 +60,8 @@ The rest is made from recordings that people have dedicated to the public domain
     Community Sample Library, by Versilian Studios: https://github.com/sgossner/VCSL
   - strings, trumpets, trombones, a flute, a double bass and struck metal from VSCO 2 Community Edition, by Versilian
     Studios (Sam Gossner) and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
+  - an electric piano by Jeff Learman, from the Discord SFZ GM Bank:
+    https://github.com/sfzinstruments/Discord-SFZ-GM-Bank
   - the breaks, three kick drums, most of the snares, hats and cymbals, a train, a ventilation system and the needle of
     a record player, by 23 of Freesound's authors (the four above, and minorr, stomachache, Heigh-hoo, CBeeching,
     pjcohen, shpira, bigjoedrummer, Matias.Reccius, Sajmund, zinzan_101, captain k man, folktelemetry,
