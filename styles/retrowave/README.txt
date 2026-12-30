@@ -1,9 +1,9 @@
-Phazite Synthwave
+Phazite Retrowave
 =================
 
-128 free sounds for synthwave and other music that remembers the 1980s: gated drums, drum machines, rolling
-basses, wide pads, arpeggios, risers and loops, as 44.1 kHz FLAC files. They work in Phazite and in any other
-program that reads FLAC.
+128 free sounds for retrowave, which is also called synthwave, and other music that remembers the 1980s: gated
+drums, drum machines, rolling basses, wide pads, arpeggios, risers and loops, as 44.1 kHz FLAC files. They work in
+Phazite and in any other program that reads FLAC.
 
 
 What is in it
@@ -28,8 +28,8 @@ A loop's name says its tempo, and its key if it has notes: "Retrowave Comet Bass
 that tempo. Next to each loop with notes is a MIDI file of them: drag that in to play them with an instrument of
 your own. A sound with a note or a chord at the end of its name ("Bass Retrowave Rolling A1") is tuned to it.
 
-The sounds are called "Retrowave", another name for this music, because Phazite takes every sound with "Synth" in
-its name for a synthesizer, even a kick.
+The pack isn't called "Synthwave", because Phazite takes every sound with "Synth" in its name or its folder's for a
+synthesizer, even a kick.
 
 
 Use them in anything

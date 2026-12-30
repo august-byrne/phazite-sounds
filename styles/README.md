@@ -7,7 +7,7 @@ A folder holds what makes a pack and says where it comes from, and no sounds: `r
 | Pack | Folder | Sounds | State |
 |---|---|---|---|
 | Phazite Cinematic | `styles/cinematic` | 107 | Made, not released |
-| Phazite Synthwave | `styles/synthwave` | 128 | Made, not released |
+| Phazite Retrowave | `styles/retrowave` | 128 | Made, not released |
 | Phazite Latin and Afro | `styles/latin-afro` | 208 | Made, not released |
 | Phazite Techno | `styles/techno` | 196 | Made, not released |
 | Phazite DnB | `styles/drum-and-bass` | 262 | Made, not released |
@@ -46,5 +46,5 @@ Phazite's browser sorts sounds by the words in their names and folders, so a nam
 - A few sounds of one kind are numbered (1, 2), never lettered: an A or a B at the end would be read as a note.
 - A word that means another kind of sound to Phazite stays out. "Metal", "Wood", "Glass" and "Door" make a sound foley, "Bell", "Pad" and "Organ" a synth, "Ride" and "Crash" a cymbal, "Break" a loop.
 - Names have letters, digits, spaces and `# ( ) ' & -` only, as some computers refuse others. No maker's name or trademark goes in them.
-- A style's word is short: "DnB" for Drum and Bass. It is another word than the pack's where that one would mislead Phazite: the sounds of Phazite Synthwave are called "Retrowave", as "Synthwave" would make a synth of every kick. Phazite Latin and Afro is two styles in one pack, so it has a word for each: "Latin" and "Afro".
-- The drum and bass pack is itself called Phazite DnB, as a folder called "Phazite Drum and Bass" would make a bass of every kick in it. "DnB" is never the last word of a name, where it would be read as the note B.
+- A style's word is short: "DnB" for Drum and Bass. Phazite Latin and Afro is two styles in one pack, so it has a word for each: "Latin" and "Afro".
+- Phazite reads a pack's name too, as it is the folder that the sounds are in. "Phazite Drum and Bass" would make a bass of every kick in it, and "Phazite Synthwave" a synth, so those two are Phazite DnB and Phazite Retrowave. "DnB" is never the last word of a name, where it would be read as the note B.

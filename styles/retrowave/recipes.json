@@ -1,7 +1,7 @@
 {
- "about": "How each sound of Phazite Synthwave is made. tools/packs/README.md explains the format; tools/packs/render.py makes the sounds from it. Pitched one-shots are in A minor, so that they fit together; a beat and a set of music loops with the same name go together, and the beats are played on this pack's own drums.",
+ "about": "How each sound of Phazite Retrowave is made. tools/packs/README.md explains the format; tools/packs/render.py makes the sounds from it. Pitched one-shots are in A minor, so that they fit together; a beat and a set of music loops with the same name go together, and the beats are played on this pack's own drums.",
  "pack": {
-  "name": "Phazite Synthwave", "word": "Retrowave", "version": 1, "date": "2026-12-29",
+  "name": "Phazite Retrowave", "word": "Retrowave", "version": 1, "date": "2026-12-29",
   "folders": {
    "Drums/Kicks": -12, "Drums/Snares": -14, "Drums/Claps": -17, "Drums/Hats": -21, "Drums/Cymbals": -16, "Drums/Percussion": -15,
    "Bass": -15, "Chords": -16, "FX": -15, "Textures": -24,
