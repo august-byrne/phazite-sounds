@@ -673,7 +673,7 @@
    {"take": "Drums/Kicks/Kick Trap Hard", "hall": "club", "wet": -9, "level": -1},
    {"take": "Drums/Snares/Snare Trap Trash", "pitch": -6, "level": -6}]},
   {"file": "FX/Laser Trap Short", "about": "a toy with fresh batteries", "seconds": 1.0, "fade": 0.4, "drive": 5, "layers": [
-   {"play": "laser", "notes": "C5", "seconds": 0.16, "times": [[0, 0], [0.21429, -2], [0.32143, -1]], "cut": [200, 9500], "echo": [0.16071, -10, 5], "hall": "studio", "wet": -13, "level": 0}]},
+   {"play": "laser", "notes": "C5", "seconds": 0.16, "times": [[0, 0], [0.21429, -2], [0.32143, -1]], "cut": [200, 9500], "echo": [1.286, -10, 5], "hall": "studio", "wet": -13, "level": 0}]},
   {"file": "FX/Noise Trap Gate 1 Bar 140 BPM", "about": "static that knows the beat", "seconds": 1.71429, "fade": 0.02, "drive": 6, "hall": "room", "wet": -12, "layers": [
    {"noise": 0.3, "seconds": 0.075, "cut": [600, null], "shape": [[0, 0], [0.06, -3], [0.075, -26]], "times": [[0.0, 0], [0.21429, -5], [0.32143, 0], [0.53571, -5], [0.64286, 0], [0.85714, -5], [0.96429, 0], [1.17857, -5], [1.28571, 0], [1.5, 0]], "pan": -0.6, "level": 0},
    {"noise": 0.3, "seconds": 0.075, "cut": [600, null], "shape": [[0, 0], [0.06, -3], [0.075, -26]], "times": [[0.0, 0], [0.21429, -5], [0.32143, 0], [0.53571, -5], [0.64286, 0], [0.85714, -5], [0.96429, 0], [1.17857, -5], [1.28571, 0], [1.5, 0]], "pan": 0.6, "level": 0}]},

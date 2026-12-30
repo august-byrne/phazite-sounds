@@ -721,7 +721,7 @@
   {"file": "Chords/Lead Live Trumpet Muted A4", "about": "the same player, thinking of something else", "seconds": 2.1, "fade": 0.4, "drive": 2, "hall": "studio", "wet": -12, "cut": [24, null], "layers": [
    {"play": "muted trumpet", "notes": "A4", "seconds": 1.7, "release": 0.12, "level": 0}]},
   {"file": "Chords/Lead Live Twang A3", "about": "a very bright guitar, with its echo right behind it", "seconds": 2.2, "fade": 0.7, "squash": 3, "hall": "plate", "wet": -13, "layers": [
-   {"play": "twang guitar", "notes": "A3", "seconds": 1.6, "drive": 6, "echo": [0.12, -11, 2], "level": 0}]},
+   {"play": "twang guitar", "notes": "A3", "seconds": 1.6, "drive": 6, "echo": [0.96, -11, 8], "level": 0}]},
   {"file": "Chords/Stab Live Band Am", "about": "everybody at once, on the first beat", "seconds": 1.4, "fade": 0.6, "squash": 5, "drive": 6, "hall": "room", "wet": -13, "cut": [24, null], "layers": [
    {"take": "Drums/Kicks/Kick Live Rock", "level": -3},
    {"take": "Drums/Cymbals/Crash Live Rock", "length": 1.3, "fall": 0.6, "level": -9},
