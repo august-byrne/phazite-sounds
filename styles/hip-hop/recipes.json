@@ -727,7 +727,7 @@
   {"file": "Chords/Lead Hip-Hop Haunt E5", "about": "a hand in the air that never quite finds the note: science fiction from a damp cellar", "seconds": 4.4, "fade": 1.4, "layers": [
    {"play": "haunt", "notes": "E5", "seconds": 3.0, "glide": [[0, -7], [0.28, 0.25], [0.5, 0], [2.3, 0], [3.0, -3]], "level": 0, "echo": [3, -16, 6], "hall": "hall", "wet": -9}]},
   {"file": "Chords/Lead Hip-Hop Tape Flute A4", "about": "every key of the old machine starts a strip of tape, and on each strip somebody plays a flute", "seconds": 3.2, "fade": 0.3, "layers": [
-   {"play": "flute", "notes": "A4", "seconds": 3.0, "wow": [0.35, 9], "cut": [160, 5200], "drive": 4, "crush": [28000, 12], "level": 0, "hall": "room", "wet": -13},
+   {"play": "flute", "notes": "A4", "seconds": 3.0, "wow": [10, 0.9], "cut": [160, 5200], "drive": 4, "crush": [28000, 12], "level": 0, "hall": "room", "wet": -13},
    {"noise": 1, "seconds": 3.0, "cut": [400, 6000], "fall": 0.3, "level": -38}]},
   {"file": "Chords/Lead Hip-Hop Whine A4", "about": "one thin, high, sunburnt note: the sound of a car that has all day", "seconds": 3.2, "fade": 0.5, "layers": [
    {"play": "whine", "notes": "A4", "seconds": 2.6, "level": 0, "echo": [2.4, -17, 6], "hall": "studio", "wet": -16}]},

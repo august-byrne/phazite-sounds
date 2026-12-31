@@ -1,26 +1,35 @@
 Phazite Trap
 ============
 
-236 free sounds for trap, from a dark street to the main stage of a festival: hard and quiet drums, 808s, bells, pianos,
-strings, a choir, sirens, and fourteen beats from 130 to 155 BPM with music to go with each of them, as 44.1 kHz FLAC
-files. They work in Phazite and in any other program that reads FLAC.
+287 free sounds for trap, from a dark street to the main stage of a festival: hard and quiet drums, 808s, bells, pianos,
+strings, a choir, sirens, a rapper on a worn-out cassette, and seventeen beats from 130 to 155 BPM with music to go with
+each of them, as 44.1 kHz FLAC files. They work in Phazite and in any other program that reads FLAC.
 
 
 What is in it
 -------------
 
-  Drums     twelve kicks and eleven snares; claps, twelve hats and crashes; congas, toms, cowbells, rims and snapping
-            fingers; and a lock, a lighter, scissors, coins, a camera and a can of spray paint to play as drums
+  Drums     thirteen kicks and eleven snares; claps, twelve hats and crashes; congas, toms, cowbells, rims, snapping
+            fingers and a kettledrum, hit and rolled; the rim and the maracas of a drum machine; and a lock, a lighter,
+            scissors, coins, a camera and a can of spray paint to play as drums
   Bass      nine 808s, long, short, clean, dirty and made to be bent, a sub and a Reese, all of them on C
-  Chords    five bells, three plucks, five leads, seven chords and three stabs, all on a C, or in C minor
-  Vocals    long notes of two singers, a choir made of them, a group that shouts and somebody who chants
-  FX        risers, downlifters, impacts, sirens, horns, a noise gate, a phone, a heartbeat and two crowds
-  Textures  two pads, a low note on a tape, a night train, an underpass and a road in the rain, which run on without a
-            seam when you loop them
-  Loops     fourteen drum beats, each with a version without its low drums and a fill; and fourteen pieces of music,
+  Chords    six bells, three plucks, six leads, seven chords and three stabs, all on a C, or in C minor, but for the
+            lead that squeals, on an E
+  Vocals    six lines of a rapper from a cassette that was copied too often, each a bar or two long; "What?!", "Uh",
+            "Hi", "Yeah", "Hol' up", "What's up, baby?" and "Hell yeah! That's what I'm talking about!" to answer a
+            verse with; a countdown, a laugh from the cellar and a sung hook; long notes of two singers, a choir made of
+            them, a group that shouts and somebody who chants
+  FX        risers, downlifters, impacts, sirens, horns, a noise gate, a phone, a heartbeat and two crowds; a gunshot,
+            the clicks before it and the shell after it; tires, an engine and a turbo; and a tiger
+  Textures  two pads, a low note on a tape, an empty cassette, the end of a record, a night train, an underpass and a
+            road in the rain, which run on without a seam when you loop them
+  Loops     seventeen drum beats, each with a version without its low drums and a fill; and seventeen pieces of music,
             each with its bass, its chords and one or two tunes as loops
 
-The styles: Dark, Drill, Melodic, Rage, Phonk, Cloud, Plugg, Festival, Flute, Gothic, Guitar, Winter, Club and Royal.
+The styles: Dark, Drill (London's kind), Chicago (the kind that London heard first: a snare on the third beat of every
+bar, crashes, bells and brass), Bronx (London's hats, a harder kick, and a singer where others put a sample), Melodic,
+Rage, Phonk (slow, with a cowbell and a cassette), Drift (phonk for fast cars, four kicks to the bar), Cloud, Plugg,
+Festival, Flute, Gothic, Guitar, Winter, Club and Royal.
 
 A beat and a piece of music with the same name go together: "Trap Drill Percussion 142 BPM" with the bass, chords and
 melody of "Trap Drill". The beats are played on the drums of this pack, so you can build on them with the same sounds.
@@ -32,7 +41,7 @@ to each loop with notes is a MIDI file of them: drag that in to play them with a
 a note or a chord at the end of its name ("808 Trap Long C2") is tuned to it.
 
 The end of a kick is a low note too. "Short", "Knock" and "Deep" end on a C, "Punch", "Hard", "Round" and "Festival" on
-a G, "Dirty" on a G sharp, "Drill" on an A and "Club" on a B. Tune the kick to your 808 if the two rub.
+a G, "Dirty" on a G sharp, "Drill" and "Drift" on an A and "Club" on a B. Tune the kick to your 808 if the two rub.
 
 
 Use them in anything
@@ -45,14 +54,15 @@ any song, sell what you make with them, and change them, without asking or givin
 Where they come from
 --------------------
 
-More than a third of the sounds, with all of the basses, are synthesized by the program that makes this pack. No drum
-machine, synthesizer or preset was recorded for them, and nothing was sampled from a record: an 808 here is a sine that
-starts high, falls to its note in a hundredth of a second and is pushed until it has a sound. The beats and the music
-were written for Phazite. All of that is dedicated to the public domain under CC0 1.0 as well.
+A third of the sounds, with all of the basses, are synthesized by the program that makes this pack. No drum machine,
+synthesizer or preset was recorded for them, and nothing was sampled from a record: an 808 here is a sine that starts
+high, falls to its note in a hundredth of a second and is pushed until it has a sound. The beats and the music were
+written for Phazite. All of that is dedicated to the public domain under CC0 1.0 as well.
 
 The rest is made from recordings that people have dedicated to the public domain under CC0:
-  - a grand piano, a pipe organ, hand chimes, congas, cowbells, shakers, a triangle, a woodblock and some of the drums
-    and hats from the Versilian Community Sample Library, by Versilian Studios: https://github.com/sgossner/VCSL
+  - a grand piano, a pipe organ, hand chimes, tubular bells, kettledrums, congas, cowbells, shakers, a triangle, a
+    woodblock and some of the drums and hats from the Versilian Community Sample Library, by Versilian Studios:
+    https://github.com/sgossner/VCSL
   - strings, trumpets, trombones, horns, a tuba, a flute, and pieces of metal and glass from VSCO 2 Community Edition,
     by Versilian Studios (Sam Gossner) and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
   - a nylon guitar from Meta Nylon Guitar, by Meta (Meta Open Sound):
@@ -67,9 +77,14 @@ The rest is made from recordings that people have dedicated to the public domain
     megashroom, glasses by 13F_Panska_Tlolkova_Matilda, a chair by Alexsani, a train by bsumusictech, a tunnel by
     Travesia_Sonora, rain by jjastr1, and kicks, snares, hats, cymbals and a tambourine by minorr, stomachache,
     RytmenPinnen, captain k man, Heigh-hoo, bigjoedrummer, tvfs, RutgerMuller, zinzan_101, Matias.Reccius, pjcohen,
-    shpira, folktelemetry, CBeeching and beskhu, from FSD50K, a collection of Freesound's sounds by Eduardo Fonseca
-    and others at the Music Technology Group of Universitat Pompeu Fabra: https://zenodo.org/records/4060432
+    shpira, folktelemetry, CBeeching and beskhu, from FSD50K, a collection of Freesound's sounds by Eduardo Fonseca and
+    others at the Music Technology Group of Universitat Pompeu Fabra: https://zenodo.org/records/4060432
     Each clip in FSD50K has a licence of its own, and only clips under CC0 are used here.
+  - the rapper, the shouts, the countdown, the laugh, the singer of the hook and of "Bronx", the shot and what goes with
+    it, the car, the tiger, the empty cassette and the record's dust, by nineteen of Freesound's authors (Plaedo,
+    JapanYoshiTheGamer, Andy_de_Rue, unfa, Sami_Kullström, Dragunnitum, kintana24, metrostock99, owstu, morganpurkis,
+    martian, GryffDavid, audible-edge, VacekH, lauramellis, mcpable, tahirahg1991, TRP and mitchanary):
+    https://freesound.org
 Credit isn't required, but they deserve it.
 
 sources.json says how each sound was made. It links to every recording at the version it was taken from, and says

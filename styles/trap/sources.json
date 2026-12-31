@@ -55,6 +55,14 @@
    "sources": []
   },
   {
+   "file": "Drums/Kicks/Kick Trap Drift.flac",
+   "licence": "CC0-1.0",
+   "about": "a kick that was turned up until the needle bent: for a kick on every beat",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
    "file": "Drums/Kicks/Kick Trap Drill.flac",
    "licence": "CC0-1.0",
    "about": "dry and round, and never where you expect it",
@@ -1136,6 +1144,40 @@
    ]
   },
   {
+   "file": "Drums/Percussion/Perc Trap Timpani C3.flac",
+   "licence": "CC0-1.0",
+   "about": "one stroke on a kettle the size of a bath",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Timpani3A_hit_v5_rr1_main",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Timpani%202/Hit/Timpani3A_hit_v5_rr1_main.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9619d502be476840f170bf75c3643eceb2ef88aa4329622c014059b3de6cbad6"
+    }
+   ]
+  },
+  {
+   "file": "Drums/Percussion/Perc Trap Timpani Roll C3 1 Bar 140 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "two sticks that start far away and end very near",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Timpani3_Roll_v5_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Timpani%201/Roll/Timpani3_Roll_v5_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "423a57aaab07fe6e406a7e066ba78ab7c5196b3c62067e58a5718a780d22264c"
+    }
+   ]
+  },
+  {
    "file": "Drums/Percussion/Perc Trap Zap.flac",
    "licence": "CC0-1.0",
    "about": "a spark between two notes",
@@ -1176,6 +1218,22 @@
      "sha256": "2b7c08d43aeb0b0e0ecea5ec89656cb9363c323a4749d10c7b397195164a680a"
     }
    ]
+  },
+  {
+   "file": "Drums/Percussion/Rim Trap Machine.flac",
+   "licence": "CC0-1.0",
+   "about": "the machine's idea of a stick on the edge of a drum: a tick with a hole in it",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Drums/Percussion/Shaker Trap Maracas.flac",
+   "licence": "CC0-1.0",
+   "about": "the machine's idea of beans in a gourd",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
   },
   {
    "file": "Drums/Percussion/Shaker Trap Short.flac",
@@ -1429,6 +1487,23 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "89980f18db9e08a137d1fc18f0505281bd6c192021b9dd33dafb7d3117ef608c"
+    }
+   ]
+  },
+  {
+   "file": "Chords/Bell Trap Church C4.flac",
+   "licence": "CC0-1.0",
+   "about": "a long brass tube on a rope: the bell of an orchestra that can't afford a tower",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: TB_hit_C4_v4_1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Tubular%20Bells%202/TB_hit_C4_v4_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d11d52910e0fc03c348bec0b0969960d737a6fdd3fa7380804f5751959e422c2"
     }
    ]
   },
@@ -1759,6 +1834,14 @@
    "sources": []
   },
   {
+   "file": "Chords/Lead Trap Squeal E6.flac",
+   "licence": "CC0-1.0",
+   "about": "two octaves of glide and no brakes",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
    "file": "Chords/Lead Trap Whistle C6.flac",
    "licence": "CC0-1.0",
    "about": "somebody whistles on the other side of the street",
@@ -2036,6 +2119,40 @@
    ]
   },
   {
+   "file": "Vocals/Vocal Trap Evil Laugh.flac",
+   "licence": "CC0-1.0",
+   "about": "five steps down into the cellar",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "evil laugh, from Freesound",
+     "author": "kintana24",
+     "url": "https://freesound.org/s/478934/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 478934 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "e5b6ada71a43d44470ceabffaa647af7d2b3e21e93f54a7f80e4b61e74044985"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Trap Hell Yeah.flac",
+   "licence": "CC0-1.0",
+   "about": "\"Hell yeah! That's what I'm talking about!\"",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Hell yeah! shout, from Freesound",
+     "author": "JapanYoshiTheGamer",
+     "url": "https://freesound.org/s/384981/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 384981 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "28f6518f117392b17e9ee2ce1fbfd6446719ed415dc1d204f9cdbf9082997a29"
+    }
+   ]
+  },
+  {
    "file": "Vocals/Vocal Trap Hey Group.flac",
    "licence": "CC0-1.0",
    "about": "six people who agree on one thing",
@@ -2065,6 +2182,40 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 45605 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "86c6e772dd3dd9066c449faaf675d2144160ecd686a676159071ed1b56703445"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Trap Hi.flac",
+   "licence": "CC0-1.0",
+   "about": "\"Hi\", an octave higher than anybody says it",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Hi or Higher, from Freesound",
+     "author": "unfa",
+     "url": "https://freesound.org/s/207995/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 207995 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "7f5b1b3edea5a6de26acc6e2807c1267d3ba4b3de2aaf4320bc2abd6fce0cd37"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Trap Hold Up.flac",
+   "licence": "CC0-1.0",
+   "about": "\"Hol' up\": and everything does",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "“Hol’ up” voice one-shot, from Freesound",
+     "author": "JapanYoshiTheGamer",
+     "url": "https://freesound.org/s/402711/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 402711 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "96c0b3d7e8e147a687ca7a7557e1c39c426ba185b5bf7bdd34ccecc2cd4823ad"
     }
    ]
   },
@@ -2099,6 +2250,210 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 62378 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "55bcff49c488a1f6523addfe53020019b3ebe057697d84458dfe845a5eb5d06b"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Trap Tape City 2 Bars 140 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "\"The city is sick, it needs to be healed\": slow, low and late",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "The CIty is Sick Vocals, from Freesound",
+     "author": "Plaedo",
+     "url": "https://freesound.org/s/207621/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 207621 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "bba9b2a411d67e5473fe40fc2ec32e9b05055b82a2da30aa909dafc173687c47"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Trap Tape Lesson 1 Bar 140 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "\"Lesson number one\": and then a pause, so that you can sit down",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Ode 2 Tha Travelers Verse, from Freesound",
+     "author": "Plaedo",
+     "url": "https://freesound.org/s/182736/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 182736 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "e3b56330bed118545366d5126462b26d045046f03cdbe5eba8adad20ef319a39"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Trap Tape Life 2 Bars 134 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "\"Life is short. How you want to live it? I am talking to you\"",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Plaedo Vocals (Rise Up Together) , from Freesound",
+     "author": "Plaedo",
+     "url": "https://freesound.org/s/182718/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 182718 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "0108ea8bbb25460c654c6ae7f7bf71e76e410273119e357d4f8297ad008e927d"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Trap Tape Richer 2 Bars 134 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "\"The richer getting richer, the poor getting poor. I am talking to you\"",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Plaedo Vocals (Rise Up Together) , from Freesound",
+     "author": "Plaedo",
+     "url": "https://freesound.org/s/182718/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 182718 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "0108ea8bbb25460c654c6ae7f7bf71e76e410273119e357d4f8297ad008e927d"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Trap Tape Talking 1 Bar 134 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "\"I am talking to you\", from a cassette that has been copied too often",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Plaedo Vocals (Rise Up Together) , from Freesound",
+     "author": "Plaedo",
+     "url": "https://freesound.org/s/182718/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 182718 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "0108ea8bbb25460c654c6ae7f7bf71e76e410273119e357d4f8297ad008e927d"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Trap Tape Warrior 1 Bar 140 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "\"I am ready for battle\"",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Befriending Shadows Acapella 2014, from Freesound",
+     "author": "Plaedo",
+     "url": "https://freesound.org/s/250818/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 250818 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "b8ad2b0969c8f066e044e8e5e659f5fa96099ef2af1f6ae9d5db58c5de061867"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Trap Three Two One.flac",
+   "licence": "CC0-1.0",
+   "about": "a very deep countdown from three, a second and a half between the numbers",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "3 2 1 countdown deep voice male, from Freesound",
+     "author": "Dragunnitum",
+     "url": "https://freesound.org/s/403034/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 403034 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "be04b0457ad5057b7e95e3ead5ee8f5f4bdf151920f962b01e1a48ef970f718b"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Trap Uh.flac",
+   "licence": "CC0-1.0",
+   "about": "\"Uh\": the shortest verse of all",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Uh, from Freesound",
+     "author": "Sami_Kullström",
+     "url": "https://freesound.org/s/585036/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 585036 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "71635c3a94c05e5c8c90a1ffc6f814d1b23754ea6cb0500a283e30d9c310493f"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Trap What.flac",
+   "licence": "CC0-1.0",
+   "about": "\"What?!\", from somebody who heard you perfectly well",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "WHAT?!, from Freesound",
+     "author": "unfa",
+     "url": "https://freesound.org/s/580321/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 580321 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "d510f4eac4168f7de0c3cda54508eac252db784ea6ca467514e30072a90e4a28"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Trap What's Up.flac",
+   "licence": "CC0-1.0",
+   "about": "\"What's up, baby?\"",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "whats up baby, from Freesound",
+     "author": "Andy_de_Rue",
+     "url": "https://freesound.org/s/345619/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 345619 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "d11b9d61006c5a66efcf210b637639f1418994b909e6b172b7b7aaa37978962d"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Trap Who Hook 2 Bars 144 BPM Em.flac",
+   "licence": "CC0-1.0",
+   "about": "\"Who's waiting out there?\": a singer from some old record that never was, sped up three semitones",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "who is waiting out there , from Freesound",
+     "author": "owstu",
+     "url": "https://freesound.org/s/555983/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 555983 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "f31cc3caf062544afbc70a010eaf0897d8dd658344ccdcea8ae4e74ef93ab8f6"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Trap Yeah.flac",
+   "licence": "CC0-1.0",
+   "about": "\"Yeah\", with sand in it",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "YEAAAUH RASP NORMAL TONE, from Freesound",
+     "author": "metrostock99",
+     "url": "https://freesound.org/s/345087/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 345087 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "8701dcbf6426fc02f8d130602bc1428881d2fdfd466057208650b68eef19a6fd"
     }
    ]
   },
@@ -2169,6 +2524,40 @@
    "sources": []
   },
   {
+   "file": "FX/Fx Trap Engine.flac",
+   "licence": "CC0-1.0",
+   "about": "eight cylinders pass by and take the windows along",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "mustang 1, from Freesound",
+     "author": "VacekH",
+     "url": "https://freesound.org/s/205504/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 205504 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "145cf52a1e72b046623b182656b9b67df6340de190b7029248695a6e938aeb0c"
+    }
+   ]
+  },
+  {
+   "file": "FX/Fx Trap Gun Cock.flac",
+   "licence": "CC0-1.0",
+   "about": "two clicks that end most conversations",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "gun cock slow, from Freesound",
+     "author": "martian",
+     "url": "https://freesound.org/s/182234/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 182234 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "478608f81e99852efa69a082fd17cdb5027337fa7fce8e21c10e2330b656891c"
+    }
+   ]
+  },
+  {
    "file": "FX/Fx Trap Heartbeat.flac",
    "licence": "CC0-1.0",
    "about": "yours, one bar before the drop",
@@ -2190,6 +2579,82 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 335754 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "12304f58cf3dfa6eb493a80118e97aadd024ecd9ddfb6982205a1e99f6ca54c8"
+    }
+   ]
+  },
+  {
+   "file": "FX/Fx Trap Roar.flac",
+   "licence": "CC0-1.0",
+   "about": "a tiger, who was asked only once",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Tiger Roar, from Freesound",
+     "author": "lauramellis",
+     "url": "https://freesound.org/s/263115/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 263115 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "56a42fe17285b3a852f3f751d20b09bff64821f0d56b07ca68d48e0831d181ab"
+    },
+    {
+     "title": "Roar, from Freesound",
+     "author": "tahirahg1991",
+     "url": "https://freesound.org/s/420466/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 420466 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "c8316fd999c9ce82dab34365b8296eae35271dad50111153f14208766fbe99d0"
+    }
+   ]
+  },
+  {
+   "file": "FX/Fx Trap Shell.flac",
+   "licence": "CC0-1.0",
+   "about": "a small brass tube on a stone floor",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Bouncing Shell Casings (Various Sizes), from Freesound",
+     "author": "GryffDavid",
+     "url": "https://freesound.org/s/318964/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 318964 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "46b153d1e57da945545f11adbf0e32487f2712ee961c77790b3d624a8903f7e5"
+    }
+   ]
+  },
+  {
+   "file": "FX/Fx Trap Tires.flac",
+   "licence": "CC0-1.0",
+   "about": "a car goes round a corner that is too small for it",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "AE0090 Volvo 740 GLE handbrake turn 01, from Freesound",
+     "author": "audible-edge",
+     "url": "https://freesound.org/s/76804/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 76804 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "b8455c27124b9d434015446963dd466c40fc764e15d15188ae5c9a33b7c3bf6a"
+    }
+   ]
+  },
+  {
+   "file": "FX/Fx Trap Turbo.flac",
+   "licence": "CC0-1.0",
+   "about": "the foot comes off, and the pressure has to go somewhere",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Slips air release v4, from Freesound",
+     "author": "mcpable",
+     "url": "https://freesound.org/s/131931/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 131931 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "9534090e17f190b9cef119a168b4bd1a73ced2b99d53aef14e41ed2230fa5248"
     }
    ]
   },
@@ -2330,6 +2795,23 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "8f549e5ada5acf07b139762e0c1191062e21777c8a672e732729f0f197259f0d"
+    }
+   ]
+  },
+  {
+   "file": "FX/Impact Trap Gunshot.flac",
+   "licence": "CC0-1.0",
+   "about": "one shot, and a street that repeats it",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Single Gunshot 6, from Freesound",
+     "author": "morganpurkis",
+     "url": "https://freesound.org/s/388054/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 388054 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "611ce8b22c1fb038e81467e3b77864be0cd8632a8aab43fa4f5ba71e071415a0"
     }
    ]
   },
@@ -2529,6 +3011,23 @@
    "sources": []
   },
   {
+   "file": "Textures/Trap Cassette Hiss.flac",
+   "licence": "CC0-1.0",
+   "about": "an empty cassette, played with great attention",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Cassette tape hiss, from Freesound",
+     "author": "TRP",
+     "url": "https://freesound.org/s/572531/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 572531 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "f7f2a490370fe0136edf6ad6dc3de1f3c2b7277d0768541017f3bec89322391d"
+    }
+   ]
+  },
+  {
    "file": "Textures/Trap Dark Pad Cm.flac",
    "licence": "CC0-1.0",
    "about": "the room before anybody comes in",
@@ -2558,6 +3057,23 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 62475 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "e68bf8699d92d26de2ed6c994a81916396583c5d753b1132add9900b4e90d457"
+    }
+   ]
+  },
+  {
+   "file": "Textures/Trap Record Dust.flac",
+   "licence": "CC0-1.0",
+   "about": "the last song is over and nobody gets up",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Vinyl Dust 0, from Freesound",
+     "author": "mitchanary",
+     "url": "https://freesound.org/s/515130/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 515130 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "9db2113eadd72d34161097d9b21c9e204659b7529751b21573d0b892e9e79eee"
     }
    ]
   },
@@ -2713,7 +3229,7 @@
   {
    "file": "Loops/Drums/Trap Drill Percussion 142 BPM.flac",
    "licence": "CC0-1.0",
-   "about": "hats that count to eight as three, three and two, and a snare that is late on purpose",
+   "about": "London's kind: hats that count to eight as three, three and two, and a snare that is late on purpose",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -2778,7 +3294,7 @@
   {
    "file": "Loops/Drums/Trap Drill Percussion Light 142 BPM.flac",
    "licence": "CC0-1.0",
-   "about": "hats that count to eight as three, three and two, and a snare that is late on purpose, without the low drums",
+   "about": "London's kind: hats that count to eight as three, three and two, and a snare that is late on purpose, without the low drums",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -2835,7 +3351,7 @@
   {
    "file": "Loops/Drums/Trap Drill Percussion Fill 142 BPM.flac",
    "licence": "CC0-1.0",
-   "about": "hats that count to eight as three, three and two, and a snare that is late on purpose, as a fill",
+   "about": "London's kind: hats that count to eight as three, three and two, and a snare that is late on purpose, as a fill",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -2878,6 +3394,284 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 44863 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "2b7c08d43aeb0b0e0ecea5ec89656cb9363c323a4749d10c7b397195164a680a"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trap Chicago Percussion 140 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the snare on the third beat of every bar, without a joke, and a crash that says where the song begins",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "snare - Premier Artist Maple - tight 3 eq.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "bigjoedrummer",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/111657.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 111657 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "86020f1d90911af038354be0737d3d824719c6c931c95620c445de959721c8e9"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare4_Xstick_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_Xstick_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "547988ba9c75ac4cb54222c240f0ee56f6224b0578fa87a044e182b9cfd8c135"
+    },
+    {
+     "title": "CRASH Zildian A Custom 16'' centr FF.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104218.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104218 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "c44d64a0706ee689930b16a3489c47a59ee2d5d2480a171e98c216acafd38114"
+    },
+    {
+     "title": "Versilian Community Sample Library: Timpani3A_hit_v5_rr1_main",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Timpani%202/Hit/Timpani3A_hit_v5_rr1_main.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9619d502be476840f170bf75c3643eceb2ef88aa4329622c014059b3de6cbad6"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trap Chicago Percussion Light 140 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the snare on the third beat of every bar, without a joke, and a crash that says where the song begins, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "snare - Premier Artist Maple - tight 3 eq.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "bigjoedrummer",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/111657.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 111657 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "86020f1d90911af038354be0737d3d824719c6c931c95620c445de959721c8e9"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare4_Xstick_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_Xstick_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "547988ba9c75ac4cb54222c240f0ee56f6224b0578fa87a044e182b9cfd8c135"
+    },
+    {
+     "title": "CRASH Zildian A Custom 16'' centr FF.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104218.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104218 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "c44d64a0706ee689930b16a3489c47a59ee2d5d2480a171e98c216acafd38114"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trap Chicago Percussion Fill 140 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the snare on the third beat of every bar, without a joke, and a crash that says where the song begins, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "snare - Premier Artist Maple - tight 3 eq.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "bigjoedrummer",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/111657.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 111657 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "86020f1d90911af038354be0737d3d824719c6c931c95620c445de959721c8e9"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare4_Xstick_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_Xstick_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "547988ba9c75ac4cb54222c240f0ee56f6224b0578fa87a044e182b9cfd8c135"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trap Bronx Percussion 144 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the same three, three and two as in London, played as if somebody were late for it",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Bass kick drum normal.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "captain k man",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/124999.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 124999 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "2012e909cd91f49fc81767b7493bd64c62e9b80b7fbb3206e18399f615b77412"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare4_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5d3a3a632bd2da7f3edc698de86ebcb5f596d4397990312598bca36b6c75e0e7"
+    },
+    {
+     "title": "Simple 37.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "lafashion",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361740.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 361740 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5f53ff96224b145ec6be42f21610a40e010293c4cbc034e51c60976ef0721fb9"
+    },
+    {
+     "title": "Simple 16.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "lafashion",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361719.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 361719 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "62df2f0e26942250ab04ebef6a67909cfeecd4cb2e2dd82a448057d2f2ce7326"
+    },
+    {
+     "title": "hat cl hit2.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "shpira",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/317086.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 317086 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5b7c9c776e93f4a9d94028fbf967596d5888b6e75355a23599398ab35468f551"
+    },
+    {
+     "title": "Uh, from Freesound",
+     "author": "Sami_Kullström",
+     "url": "https://freesound.org/s/585036/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 585036 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "71635c3a94c05e5c8c90a1ffc6f814d1b23754ea6cb0500a283e30d9c310493f"
+    },
+    {
+     "title": "CRASH Zildian A Custom 16'' centr FF.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104218.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104218 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "c44d64a0706ee689930b16a3489c47a59ee2d5d2480a171e98c216acafd38114"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trap Bronx Percussion Light 144 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the same three, three and two as in London, played as if somebody were late for it, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare4_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5d3a3a632bd2da7f3edc698de86ebcb5f596d4397990312598bca36b6c75e0e7"
+    },
+    {
+     "title": "Simple 37.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "lafashion",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361740.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 361740 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5f53ff96224b145ec6be42f21610a40e010293c4cbc034e51c60976ef0721fb9"
+    },
+    {
+     "title": "Simple 16.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "lafashion",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361719.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 361719 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "62df2f0e26942250ab04ebef6a67909cfeecd4cb2e2dd82a448057d2f2ce7326"
+    },
+    {
+     "title": "hat cl hit2.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "shpira",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/317086.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 317086 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5b7c9c776e93f4a9d94028fbf967596d5888b6e75355a23599398ab35468f551"
+    },
+    {
+     "title": "Uh, from Freesound",
+     "author": "Sami_Kullström",
+     "url": "https://freesound.org/s/585036/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 585036 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "71635c3a94c05e5c8c90a1ffc6f814d1b23754ea6cb0500a283e30d9c310493f"
+    },
+    {
+     "title": "CRASH Zildian A Custom 16'' centr FF.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104218.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104218 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "c44d64a0706ee689930b16a3489c47a59ee2d5d2480a171e98c216acafd38114"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trap Bronx Percussion Fill 144 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the same three, three and two as in London, played as if somebody were late for it, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Bass kick drum normal.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "captain k man",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/124999.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 124999 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "2012e909cd91f49fc81767b7493bd64c62e9b80b7fbb3206e18399f615b77412"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare4_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5d3a3a632bd2da7f3edc698de86ebcb5f596d4397990312598bca36b6c75e0e7"
+    },
+    {
+     "title": "Simple 37.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "lafashion",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361740.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 361740 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5f53ff96224b145ec6be42f21610a40e010293c4cbc034e51c60976ef0721fb9"
+    },
+    {
+     "title": "Simple 16.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "lafashion",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361719.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 361719 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "62df2f0e26942250ab04ebef6a67909cfeecd4cb2e2dd82a448057d2f2ce7326"
+    },
+    {
+     "title": "hat cl hit2.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "shpira",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/317086.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 317086 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5b7c9c776e93f4a9d94028fbf967596d5888b6e75355a23599398ab35468f551"
+    },
+    {
+     "title": "Uh, from Freesound",
+     "author": "Sami_Kullström",
+     "url": "https://freesound.org/s/585036/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 585036 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "71635c3a94c05e5c8c90a1ffc6f814d1b23754ea6cb0500a283e30d9c310493f"
     }
    ]
   },
@@ -3403,6 +4197,233 @@
    ]
   },
   {
+   "file": "Loops/Drums/Trap Drift Percussion 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "four kicks to the bar, all of them red in the face, and a hat between any two",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Handclap-08-ten.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterleise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377783.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 377783 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "d1001221867aa97605ad8ce5c4abad6eaad84c187608ec71424e067b88f2a292"
+    },
+    {
+     "title": "Handclap-05-six.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterleise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377780.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 377780 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1d8963999b78751c89ea597321d2c7f8406ac37601a6f2e683224d8fd19c7b43"
+    },
+    {
+     "title": "Handclap-03-two.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterleise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377782.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 377782 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "8ecb8e2cb45c6fd325add8583967706487824ff56c24ffe072382f836a32c5ae"
+    },
+    {
+     "title": "Simple 16.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "lafashion",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361719.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 361719 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "62df2f0e26942250ab04ebef6a67909cfeecd4cb2e2dd82a448057d2f2ce7326"
+    },
+    {
+     "title": "rim_shot_open.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "Heigh-hoo",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/19437.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 19437 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "e090c95b4874629cefe8d35028cd63f2aa1c13a0152d6ef312de34f4b05e9029"
+    },
+    {
+     "title": "VSCO 2 Community Edition: metal_hit5",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Miscellania%20Raw/Misc%201/metal_hit5.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "130af1645d01a41b17c8be4c3a6f6eb7fa136a47622c6b3c8ad835ed11b934eb"
+    },
+    {
+     "title": "SkibaCustomHiHats1145Top1215BottomOpenEdgeShank.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "pjcohen",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/93913.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 93913 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "33e6b9cc80808f65eb58cb80f11cbcbb11d7da532b928b4bfe060b1e029b0bd3"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Down_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Down_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cf4cb388ffcff5a042149e0645123b089ae85e8342876421e817dce55ce66a5a"
+    },
+    {
+     "title": "CRASH Zildian A Custom 16'' centr FF.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104218.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104218 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "c44d64a0706ee689930b16a3489c47a59ee2d5d2480a171e98c216acafd38114"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trap Drift Percussion Light 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "four kicks to the bar, all of them red in the face, and a hat between any two, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Handclap-08-ten.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterleise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377783.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 377783 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "d1001221867aa97605ad8ce5c4abad6eaad84c187608ec71424e067b88f2a292"
+    },
+    {
+     "title": "Handclap-05-six.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterleise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377780.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 377780 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1d8963999b78751c89ea597321d2c7f8406ac37601a6f2e683224d8fd19c7b43"
+    },
+    {
+     "title": "Handclap-03-two.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterleise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377782.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 377782 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "8ecb8e2cb45c6fd325add8583967706487824ff56c24ffe072382f836a32c5ae"
+    },
+    {
+     "title": "Simple 16.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "lafashion",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361719.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 361719 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "62df2f0e26942250ab04ebef6a67909cfeecd4cb2e2dd82a448057d2f2ce7326"
+    },
+    {
+     "title": "rim_shot_open.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "Heigh-hoo",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/19437.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 19437 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "e090c95b4874629cefe8d35028cd63f2aa1c13a0152d6ef312de34f4b05e9029"
+    },
+    {
+     "title": "VSCO 2 Community Edition: metal_hit5",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Miscellania%20Raw/Misc%201/metal_hit5.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "130af1645d01a41b17c8be4c3a6f6eb7fa136a47622c6b3c8ad835ed11b934eb"
+    },
+    {
+     "title": "SkibaCustomHiHats1145Top1215BottomOpenEdgeShank.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "pjcohen",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/93913.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 93913 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "33e6b9cc80808f65eb58cb80f11cbcbb11d7da532b928b4bfe060b1e029b0bd3"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Down_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Down_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cf4cb388ffcff5a042149e0645123b089ae85e8342876421e817dce55ce66a5a"
+    },
+    {
+     "title": "CRASH Zildian A Custom 16'' centr FF.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104218.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104218 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "c44d64a0706ee689930b16a3489c47a59ee2d5d2480a171e98c216acafd38114"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trap Drift Percussion Fill 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "four kicks to the bar, all of them red in the face, and a hat between any two, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Handclap-08-ten.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterleise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377783.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 377783 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "d1001221867aa97605ad8ce5c4abad6eaad84c187608ec71424e067b88f2a292"
+    },
+    {
+     "title": "Handclap-05-six.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterleise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377780.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 377780 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1d8963999b78751c89ea597321d2c7f8406ac37601a6f2e683224d8fd19c7b43"
+    },
+    {
+     "title": "Handclap-03-two.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterleise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377782.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 377782 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "8ecb8e2cb45c6fd325add8583967706487824ff56c24ffe072382f836a32c5ae"
+    },
+    {
+     "title": "Simple 16.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "lafashion",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361719.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 361719 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "62df2f0e26942250ab04ebef6a67909cfeecd4cb2e2dd82a448057d2f2ce7326"
+    },
+    {
+     "title": "rim_shot_open.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "Heigh-hoo",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/19437.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 19437 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "e090c95b4874629cefe8d35028cd63f2aa1c13a0152d6ef312de34f4b05e9029"
+    },
+    {
+     "title": "VSCO 2 Community Edition: metal_hit5",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Miscellania%20Raw/Misc%201/metal_hit5.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "130af1645d01a41b17c8be4c3a6f6eb7fa136a47622c6b3c8ad835ed11b934eb"
+    },
+    {
+     "title": "SkibaCustomHiHats1145Top1215BottomOpenEdgeShank.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "pjcohen",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/93913.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 93913 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "33e6b9cc80808f65eb58cb80f11cbcbb11d7da532b928b4bfe060b1e029b0bd3"
+    }
+   ]
+  },
+  {
    "file": "Loops/Drums/Trap Cloud Percussion 130 BPM.flac",
    "licence": "CC0-1.0",
    "about": "hardly a beat at all: a kick, four fingers and a tap that drips",
@@ -3608,7 +4629,7 @@
   {
    "file": "Loops/Drums/Trap Plugg Percussion 145 BPM.flac",
    "licence": "CC0-1.0",
-   "about": "light on its feet: the hat does the talking and the kick only nods",
+   "about": "light on its feet: a hat on the beat, a machine's rim around it, and plenty of room for what isn't there",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -3645,22 +4666,6 @@
      "sha256": "92eb0c97eba0788851a1b538f67831f183c7de14974f9684fea33c19861f4edf"
     },
     {
-     "title": "wine_glass.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "13F_Panska_Tlolkova_Matilda",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/378332.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 378332 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "4ed3a9c65a36a0ef91893ae943a7e944e0fb10f8cb1507854d5775d22ee13206"
-    },
-    {
-     "title": "Versilian Community Sample Library: wood_click_f_rr1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_f_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "86b690a393ad62d65dc6832948adb0cc164fe22f544a8065809f000c65d615fc"
-    },
-    {
      "title": "Handclap-03-two.aif, from FSD50K, a collection of Freesound's sounds",
      "author": "meisterleise",
      "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377782.wav",
@@ -3675,13 +4680,29 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 361725 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "98cd03def49794036b5022f3d7fc0627babe012751b17b7e768d529935f49b57"
+    },
+    {
+     "title": "snare - Premier Artist Maple - tight 3 eq.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "bigjoedrummer",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/111657.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 111657 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "86020f1d90911af038354be0737d3d824719c6c931c95620c445de959721c8e9"
+    },
+    {
+     "title": "CRASH Paiste Pst5 18'' rigtht FF.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104214.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104214 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "bef043596a8d13112edab7cf574d695a0c88cb89bc5ebd4dd80a3017290e796b"
     }
    ]
   },
   {
    "file": "Loops/Drums/Trap Plugg Percussion Light 145 BPM.flac",
    "licence": "CC0-1.0",
-   "about": "light on its feet: the hat does the talking and the kick only nods, without the low drums",
+   "about": "light on its feet: a hat on the beat, a machine's rim around it, and plenty of room for what isn't there, without the low drums",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -3710,22 +4731,6 @@
      "sha256": "92eb0c97eba0788851a1b538f67831f183c7de14974f9684fea33c19861f4edf"
     },
     {
-     "title": "wine_glass.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "13F_Panska_Tlolkova_Matilda",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/378332.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 378332 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "4ed3a9c65a36a0ef91893ae943a7e944e0fb10f8cb1507854d5775d22ee13206"
-    },
-    {
-     "title": "Versilian Community Sample Library: wood_click_f_rr1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_f_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "86b690a393ad62d65dc6832948adb0cc164fe22f544a8065809f000c65d615fc"
-    },
-    {
      "title": "Handclap-03-two.aif, from FSD50K, a collection of Freesound's sounds",
      "author": "meisterleise",
      "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377782.wav",
@@ -3740,13 +4745,29 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 361725 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "98cd03def49794036b5022f3d7fc0627babe012751b17b7e768d529935f49b57"
+    },
+    {
+     "title": "snare - Premier Artist Maple - tight 3 eq.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "bigjoedrummer",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/111657.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 111657 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "86020f1d90911af038354be0737d3d824719c6c931c95620c445de959721c8e9"
+    },
+    {
+     "title": "CRASH Paiste Pst5 18'' rigtht FF.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104214.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104214 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "bef043596a8d13112edab7cf574d695a0c88cb89bc5ebd4dd80a3017290e796b"
     }
    ]
   },
   {
    "file": "Loops/Drums/Trap Plugg Percussion Fill 145 BPM.flac",
    "licence": "CC0-1.0",
-   "about": "light on its feet: the hat does the talking and the kick only nods, as a fill",
+   "about": "light on its feet: a hat on the beat, a machine's rim around it, and plenty of room for what isn't there, as a fill",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -3781,22 +4802,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 361766 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "92eb0c97eba0788851a1b538f67831f183c7de14974f9684fea33c19861f4edf"
-    },
-    {
-     "title": "wine_glass.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "13F_Panska_Tlolkova_Matilda",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/378332.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 378332 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "4ed3a9c65a36a0ef91893ae943a7e944e0fb10f8cb1507854d5775d22ee13206"
-    },
-    {
-     "title": "Versilian Community Sample Library: wood_click_f_rr1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_f_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "86b690a393ad62d65dc6832948adb0cc164fe22f544a8065809f000c65d615fc"
     }
    ]
   },
@@ -5456,6 +6461,370 @@
    "sources": []
   },
   {
+   "file": "Loops/Bass/Trap Chicago Bass 140 BPM Cm.flac",
+   "licence": "CC0-1.0",
+   "about": "brass with no trumpets in it, three notes that never change, and a bell for whom it may concern: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Trap Chicago Chords 140 BPM Cm.flac",
+   "licence": "CC0-1.0",
+   "about": "brass with no trumpets in it, three notes that never change, and a bell for whom it may concern: the chords",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "VSCO 2 Community Edition: tenortbn_sus_A#1_v3_1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/sus/tenortbn_sus_A%231_v3_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9385dcf9b1a1b32db2d29b696d051fe8fe00aac9bfbd81270ff3570c57970d39"
+    },
+    {
+     "title": "VSCO 2 Community Edition: tenortbn_sus_F1_v3_1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/sus/tenortbn_sus_F1_v3_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7993b96b4a0643f413332cd1321ce992c31a883343a992511d343b9b6ff979b6"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Melody/Trap Chicago Melody 140 BPM Cm.flac",
+   "licence": "CC0-1.0",
+   "about": "brass with no trumpets in it, three notes that never change, and a bell for whom it may concern: the melody",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: TB_hit_C5_v4_1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Tubular%20Bells%202/TB_hit_C5_v4_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "6ffc24c2ac7fba7158cd05ea0489bf4695a72388f45726c8fe68c4320a608661"
+    },
+    {
+     "title": "Versilian Community Sample Library: TB_hit_D5_v4_1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Tubular%20Bells%202/TB_hit_D5_v4_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d318b3ae041debbaf8205ddca22c6d2bc0b5cc435fa4ec5d7ea26e36158ea707"
+    },
+    {
+     "title": "Versilian Community Sample Library: TB_hit_G4_v4_1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Tubular%20Bells%202/TB_hit_G4_v4_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "de3df68f1dd86e71819de9c3a8284d5b5b11650e6f1c37483f505f86aa07cf68"
+    },
+    {
+     "title": "Versilian Community Sample Library: TB_hit_F5_v4_1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Tubular%20Bells%202/TB_hit_F5_v4_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "73092de8cf6e23ee4b4d1e0ad8df28743b7ec3c04de3afe48f1c01f7d1ebd2bc"
+    },
+    {
+     "title": "Versilian Community Sample Library: TB_hit_B4_v4_1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Tubular%20Bells%202/TB_hit_B4_v4_1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "46dd90b325c971e8a37a9282e143da8cf457dfee1650276ba47b40480e74538f"
+    },
+    {
+     "title": "Versilian Community Sample Library: JHPiano_Sus_Close_C6_vl4_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_C6_vl4_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "a82af5b0bfef82f70c32c4f8af49c8491d533fee9228492d7f4d07065d4a898c"
+    },
+    {
+     "title": "Versilian Community Sample Library: JHPiano_Sus_Close_F#5_vl4_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_F%235_vl4_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "0d96590304bf9480ef90201e16db53d3a67f6d4b8fca12752699877f3ccd4fbf"
+    },
+    {
+     "title": "Versilian Community Sample Library: JHPiano_Sus_Close_G#5_vl4_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_G%235_vl4_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "57a5a31891005ed223ff27fb6b8eded41ca7aff35e496c6095bb92a133f903c7"
+    },
+    {
+     "title": "Versilian Community Sample Library: JHPiano_Sus_Close_A#5_vl4_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_A%235_vl4_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5dd05a835c9763179e3557c5336027371ea546dfce5c02b0aacbd46573e931ad"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Bass/Trap Bronx Bass 144 BPM Em.flac",
+   "licence": "CC0-1.0",
+   "about": "a love song that nobody recorded, a singer who only remembers its vowels, and a bass that has no manners: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Trap Bronx Chords 144 BPM Em.flac",
+   "licence": "CC0-1.0",
+   "about": "a love song that nobody recorded, a singer who only remembers its vowels, and a bass that has no manners: the chords",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_050__D3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_050__D3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "3a04b412345ea0b973370cccfd0e3ac46a2bab80cfa20121fb71b6903c196b23"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_059__B3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_059__B3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "6f9a23dfa45fce4cca920bab53658baa998e4d6bb98576f0494d2b5788ddbf43"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_062__D4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_062__D4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "2ba9b967ddefb10992b5f6fc17285c878764ea8f653664ae7053e761f226a68a"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_065__F4_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_065__F4_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "47d276e1134f2036687a2e292df78d46328b7278c7e68db72084a4d249321098"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_susVib_D3_v2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_D3_v2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "77893dbf1ea1be8c40ad756d16b916298e6b1b0742495e9853e020375592357c"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_susVib_C4_v2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_C4_v2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5857387b40c412f756ef281c1171247664432a4e5078c98142d595d15cd92ef9"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_susVib_G4_v2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_G4_v2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "a1d6d5a0397541692e2f88a0cd9820eabe90407784ee631aa3bfa74772637a65"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_susVib_D3_v1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_D3_v1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "583e660bc5daa4e094aef5fc014fbb92751040be8741ed7a16847306a1fe0a99"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_susVib_C4_v1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_C4_v1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c07edd5b2119fa1da2207aba996961b50dd616f69bbcf2300ab271bc6c16239f"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_susVib_G4_v1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_G4_v1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ed2a89cf254432d2af073699fa43ebfa16cfbc5552c7fc964a184fc434eaaa39"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_055__G3_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_055__G3_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "b88b90e7d01a159cb18cd8ebaf1d53aec6e99e3f5637279acfc148aae0d98cc2"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_susVib_B2_v2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_B2_v2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "a822fd195e60881afac5e0801d8d494b782a8f6787a08f3c711f5e00290b3fb6"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_susVib_F#3_v2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_F%233_v2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d7bc6b4c259b9543de4fe66228ee107205b8f539c8d7c1de71f5781d45a14fc7"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_susVib_E4_v2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_E4_v2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "030c09a631ebbc7304fc0b47bb5c346cd646e7451d9fdc531870f2534c60d9e9"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_susVib_B2_v1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_B2_v1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1a873970a86da78ed8c9aa068303958496c34eee6fa94fcab39d499dbdfb7826"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_susVib_F#3_v1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_F%233_v1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "8dc13d197373f0d1fe1b0744de57796800bde372906d3667398c55d473a383ea"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_susVib_E4_v1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_E4_v1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "787fb4bcfb47d5c88ee1573c8db15f32d345386301be4a8eea6a825847413ae2"
+    },
+    {
+     "title": "Discord SFZ GM Bank, Electric Piano 1: A_045__A2_3",
+     "author": "Jeff Learman",
+     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_045__A2_3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
+     "sha256": "3688af2425db5df663790761432cacd22f9b43006c22d98005fc4d80f56e1ca2"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_susVib_A2_v2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_A2_v2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "db6bad06c78577a105f6c2a5dc5c7ac0643c36e6904742411f0506dd9d6fa84b"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_susVib_A2_v1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_A2_v1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5b3ff9f991642a6dc2fdad56a7d94f581077d2c4082cc1ed89156737716ff22c"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_susVib_A3_v2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_A3_v2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3fc4a9e22037643fce11e755da72c61c664893f83e637c24a7b5c2d3824ab986"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_susVib_A3_v1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_A3_v1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "72817a53dfd2eb61eca94658c14e1cab6017629ca2f27bab8e394c6675bfaad7"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Melody/Trap Bronx Melody 144 BPM Em.flac",
+   "licence": "CC0-1.0",
+   "about": "a love song that nobody recorded, a singer who only remembers its vowels, and a bass that has no manners: the melody",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Female Vocal SIngle Note B (2), from Freesound",
+     "author": "owstu",
+     "url": "https://freesound.org/s/508332/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 508332 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "3be87fdce84fd861156c59e062c6541bde3c43996a87e39006799c530e64c3b8"
+    },
+    {
+     "title": "Female Vocal SIngle Note A  (2), from Freesound",
+     "author": "owstu",
+     "url": "https://freesound.org/s/508327/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 508327 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "8381ad262feea8c183933ce9e286b98ca3107dd3155ef276b0198a556bfd13b4"
+    },
+    {
+     "title": "Female Vocal SIngle Note G (2), from Freesound",
+     "author": "owstu",
+     "url": "https://freesound.org/s/508359/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 508359 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "e49da36b17cd232de896c38173b9ecb0382cccd553c62c1d498e75346ffb238a"
+    },
+    {
+     "title": "Female Vocal SIngle Note F# (2), from Freesound",
+     "author": "owstu",
+     "url": "https://freesound.org/s/508362/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 508362 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "3bfad8fc460153cccceb20d0789afd096075b97da1fc07adf5d5265ed3c9b010"
+    },
+    {
+     "title": "Female Vocal SIngle Note E, from Freesound",
+     "author": "owstu",
+     "url": "https://freesound.org/s/508344/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 508344 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "e74d6ea89b81940a302371a843e1079d115d5985ff413e7fc130eb3216e9fed2"
+    },
+    {
+     "title": "Female Vocal SIngle Note C (3), from Freesound",
+     "author": "owstu",
+     "url": "https://freesound.org/s/508348/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 508348 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "a6f3b8406c1225330debef8cef7c3b0f4210fafde899cee3e072c0fd623150ca"
+    }
+   ]
+  },
+  {
    "file": "Loops/Bass/Trap Melodic Bass 150 BPM Fm.flac",
    "licence": "CC0-1.0",
    "about": "three chords, one apology and a synthesizer that can't sleep: the bass",
@@ -5589,6 +6958,47 @@
    "file": "Loops/Melody/Trap Phonk Lead 134 BPM Gm.flac",
    "licence": "CC0-1.0",
    "about": "a cowbell with a plan, and a choir that knows about it: the lead",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Trap Drift Bass 130 BPM Am.flac",
+   "licence": "CC0-1.0",
+   "about": "one cowbell, five notes and a road that never ends: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Trap Drift Chords 130 BPM Am.flac",
+   "licence": "CC0-1.0",
+   "about": "one cowbell, five notes and a road that never ends: the chords",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Singing one note II, from FSD50K, a collection of Freesound's sounds",
+     "author": "davidkyoku",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/156554.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 156554 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "847842c023beadd0bbd4283ef683427fe8c15ea0261d9401d5db91462c7b4263"
+    },
+    {
+     "title": "Singing one note, from FSD50K, a collection of Freesound's sounds",
+     "author": "davidkyoku",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/156553.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 156553 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "770e66c8b29df3c9183f9327e44f69c9ebb34ccfcaf5093c121f2942ef41511d"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Melody/Trap Drift Lead 130 BPM Am.flac",
+   "licence": "CC0-1.0",
+   "about": "one cowbell, five notes and a road that never ends: the lead",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -5840,6 +7250,14 @@
    "file": "Loops/Melody/Trap Festival Lead 148 BPM Em.flac",
    "licence": "CC0-1.0",
    "about": "brass made of electricity, and a chorus with no words in it: the lead",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Trap Festival Melody 148 BPM Em.flac",
+   "licence": "CC0-1.0",
+   "about": "brass made of electricity, and a chorus with no words in it: the melody",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
