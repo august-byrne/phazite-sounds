@@ -62,7 +62,7 @@ PLAYER = {"play": TEXT, "up": WHOLE, "players": WHOLE, "strum": NUMBER, "hold": 
 KIT = {"hard": TEXTS, "medium": TEXTS, "soft": TEXTS, "level": NUMBER, **READ, **TONE}
 BREAK = {"take": TEXT, "bpm": NUMBER, "level": NUMBER, **READ, **{word: kind for word, kind in TONE.items() if word not in ("stretch", "grains", "reverse", "scratch", "glide", "wow")}}
 INSTRUMENT = {"take": TEXT, "notes": TEXT, "octave": WHOLE, "loud": WHOLE, "soft": WHOLE, "turns": NUMBERS, "short": FLAG,
-              "early": NUMBER, "lead": NUMBER, "untuned": FLAG, "stroke": FLAG, "level": NUMBER, **READ, **TONE}
+              "early": NUMBER, "lead": NUMBER, "vibrato": THREE, "slide": NUMBER, "untuned": FLAG, "stroke": FLAG, "level": NUMBER, **READ, **TONE}
 PACKED = {"pack": TEXT, "file": TEXT, "velocities": THREE, "vibrato": THREE, "level": NUMBER, **TONE}  # An instrument of an instrument pack
 SYNTH = {"waves": WAVES, "string": TABLE, "voices": WHOLE, "spread": NUMBER, "wide": NUMBER, "drift": NUMBER, "in_step": FLAG, "duty": THREE,
          "fm": FOURS, "adsr": FOUR, "filter": THREE, "sweep": FIVE, "touch": NUMBER, "sway": TWO, "vibrato": THREE, "bend": TWO,
@@ -341,6 +341,9 @@ class Pack:
             for word in ("early", "short"):
                 if "lead" in table and word in table:
                     raise Mistake(f"instruments: {name}: \"lead\" is for a slow start that is kept, not with \"{word}\"")
+            for word in ("vibrato", "slide"):
+                if table.get("stroke") and word in table:
+                    raise Mistake(f"instruments: {name}: \"{word}\" is for notes, not for a \"stroke\"")
         for name, table in self.synths.items():
             if ("waves" in table) == ("string" in table):
                 raise Mistake(f"synths: {name}: needs its \"waves\", or a \"string\"")
@@ -458,13 +461,13 @@ class Pack:
             raise Mistake(f"{where}: {name} has no {named(note)}")
 
     def _look_at_line(self, notes, player, where):
-        """Whether a player can play a voice's notes: a synth that is "mono" plays one at a time, and only it and the
-        instruments of an instrument pack slide."""
+        """Whether a player can play a voice's notes: a synth that is "mono" plays one at a time, and no other synth slides,
+        nor does a stroke over the strings."""
         alone = self.synths.get(player["play"], {}).get("mono")
         if alone and any(len(chord) > 1 for _, _, chord, *_ in notes):
             raise Mistake(f"{where}: {player['play']} is \"mono\": it plays no chords")
-        if not alone and player["play"] not in self.packed and any(slides for *_, slides in notes):
-            raise Mistake(f"{where}: a note slides (~), which only a synth that is \"mono\" and an instrument from an instrument pack do")
+        if (player["play"] in self.synths and not alone or self.instruments.get(player["play"], {}).get("stroke")) and any(slides for *_, slides in notes):
+            raise Mistake(f"{where}: a note slides (~), which a synth only does if it is \"mono\", and a \"stroke\" never")
         if player.get("hand", 1) <= 0:
             raise Mistake(f"{where}: \"hand\" is how many steps a hand holds a chord")
         for _, _, chord, strength, _ in notes:
@@ -634,9 +637,9 @@ class Pack:
 
     def events(self, sound):
         """What a loop plays: for the kits of a beat (seconds, strength, line, take, its line's number), for a part (seconds,
-        length, MIDI note, strength, player's table, what played() says, whether it slides); a synth needs no takes. A note
-        of an instrument pack that slides lasts as long as all those it slides to, and says where they are: [(how many
-        seconds later, how many semitones up), ...]."""
+        length, MIDI note, strength, player's table, what played() says, whether it slides); a synth needs no takes. An
+        instrument's note that slides lasts as long as all those it slides to, and says where they are: [(how many seconds
+        later, how many semitones up), ...]."""
         steps = sound.get("steps", STEPS)
         step = 60.0 / sound["bpm"] / steps
         if sound["kind"] == "beat":
@@ -654,13 +657,13 @@ class Pack:
                 line, struck = score(voice["notes"], sound["bars"], sound["file"], steps), collections.Counter()
                 for number, (at, length, notes, strength, slides) in enumerate(line):
                     for player in voice["with"]:
-                        loud, packed = min(strength, 0.4) if player.get("softly") else strength, player["play"] in self.packed
-                        if packed and number and line[number - 1][4]:
-                            continue  # The string that the note before it plucked is still ringing
+                        loud, recorded = min(strength, 0.4) if player.get("softly") else strength, player["play"] not in self.synths
+                        if recorded and number and line[number - 1][4]:
+                            continue  # The string that the note before it plucked is still ringing, or its singer still singing
                         for place, note in enumerate(self.strings(player["play"], notes)):
                             up, lasts = note + player.get("up", 0), rings(line, number, note, player["hand"]) if "hand" in player else length
                             places = slides
-                            if packed:
+                            if recorded:
                                 places, lasts = slid(line, number, place) if slides else ([], lasts)
                                 places = [((later + late(sound, at + later) - late(sound, at)) * step, semitones) for later, semitones in places]
                             # The takes of an instrument pack's key take turns each time that it is struck, as in a sampler

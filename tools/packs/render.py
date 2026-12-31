@@ -180,12 +180,12 @@ class Renderer:
         sound = audio.placed(audio.faded(sound[:length], 0.0, last), side) * gain(loud + instrument.get("level", 0.0) + random.uniform(-0.7, 0.7))
         return late_by(audio.placed(sound, beside(who)), random.uniform(0.0, 0.014)) if who else sound
 
-    def note(self, name, note, voice, seconds, random, release=None, room=0.0):
+    def note(self, name, note, voice, seconds, random, release=None, room=0.0, slides=()):
         """An instrument's MIDI note, in tune and leveled, from the recording that recipes.py chose for it: held for
         `seconds`, or as long as it rings if it is a short one, unless a `release` says that it is stopped. A `voice` also
         says which player of a section plays it: each has a recording, a place, a moment and a tuning of its own. An
         instrument with a "lead" begins that much sooner, if there is `room` for it: how many seconds of the sound come
-        before its note is also returned."""
+        before its note is also returned. It `slides` on to other notes in one breath, with the instrument's "vibrato"."""
         instrument, (take, own, who) = self.pack.instruments[name], voice
         lead = samples(min(instrument.get("lead", 0.0), room))
         if (name, take, lead) not in self.samples:
@@ -202,8 +202,13 @@ class Renderer:
         up = note - own - off + mistuned
         sound, before = audio.repitch(sound, up), lead_in / RATE / 2.0 ** (up / 12.0)
         short, last = instrument.get("short", False), 0.35 if release is None else release
+        bends = np.zeros(samples(before + seconds + last))
+        if slides or "vibrato" in instrument:
+            bends = fingered(instrument.get("vibrato"), [(before + at, semitones) for at, semitones in slides], len(bends), random, instrument.get("slide"))
         if not short:
-            sound = audio.held(sound, samples(before + seconds + last))
+            sound = audio.held(sound, len(bends) if not bends.any() else int((2.0 ** (bends / 12.0)).sum()) + 2)
+        if bends.any():
+            sound = audio.glide(sound, bends)
         if not short or release is not None:
             sound = audio.faded(sound[: samples(before + seconds + last)], 0.0, last)
         if who:
@@ -272,7 +277,7 @@ class Renderer:
                 if voice and player["play"] in self.pack.packed:
                     sound, lead, strength = self.struck(player["play"], voice, held, random, player.get("release"), slides), 0.0, 1.0  # Its velocity made it as loud
                 elif voice:
-                    sound, lead = self.note(player["play"], note, voice, held, random, player.get("release"), at)
+                    sound, lead = self.note(player["play"], note, voice, held, random, player.get("release"), at, slides)
                 else:
                     sound, lead = self.tone(player["play"], note, held, strength, random, before if abs(ended - at) < 1e-6 else None, turned(player, part, at)), 0.0
                 late = at + random.uniform(0.0, part.get("loose", 0.0)) * (at > 0)
@@ -380,14 +385,14 @@ def turned(player, part, start=0.0):
     return lambda time: np.interp((start + time) * part["bpm"] / 60.0, beats, octaves)
 
 
-def fingered(vibrato, slides, length, random):
+def fingered(vibrato, slides, length, random, takes=None):
     """How many semitones a finger moves each of a note's samples: up or down the string to the notes it `slides` to, and
-    shaking it, never quite the same twice, on each of them that lasts."""
+    shaking it, never quite the same twice, on each of them that lasts. A voice `takes` so many seconds for each slide."""
     time, up, since = np.arange(length) / RATE, np.zeros(length), np.zeros(length)
     before = 0.0
     for at, semitones in slides:
-        takes = 0.012 + 0.008 * abs(semitones - before)  # Hammered on or pulled off when it is near, slid when it isn't
-        there = np.clip((time - at) / takes + 0.5, 0.0, 1.0)
+        across = takes or 0.012 + 0.008 * abs(semitones - before)  # Hammered on or pulled off when it is near, slid when it isn't
+        there = np.clip((time - at) / across + 0.5, 0.0, 1.0)
         up += (semitones - before) * there * there * (3.0 - 2.0 * there)
         since, before = np.where(time >= at, at, since), semitones
     if vibrato:

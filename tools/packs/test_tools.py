@@ -464,7 +464,8 @@ class Packs(unittest.TestCase):
         "breaks": {"late": {"take": "here:late.wav", "bpm": 90, "pitch": 5}},
         "instruments": {"tone": {"take": "here:tone {note}.wav", "notes": "A3", "loud": 1}, "string": {"take": "here:tone {note}.wav", "notes": "A3", "loud": 1, "short": True},
                         "bow": {"take": "here:slow {note}.wav", "notes": "A3", "loud": 1}, "ready bow": {"take": "here:slow {note}.wav", "notes": "A3", "loud": 1, "early": 0.05},
-                        "whole bow": {"take": "here:slow {note}.wav", "notes": "A3", "loud": 1, "lead": 0.05}},
+                        "whole bow": {"take": "here:slow {note}.wav", "notes": "A3", "loud": 1, "lead": 0.05},
+                        "singer": {"take": "here:tone {note}.wav", "notes": "A3", "loud": 1, "slide": 0.1, "vibrato": [40, 5, 0.3]}},
         "synths": {"acid": {"mono": True, "waves": [["saw", 0, 0, 0]], "slide": 0.05, "filter": [1500, 0.1, 0.5]}, "beep": {"waves": [["pulse", 0, 0, 0], ["saw", 0, 5, -6]], "voices": 2, "adsr": [0.002, 0.1, 0.5, 0.05], "filter": [1500, 1.0, 0.5], "sweep": [1.0, 0.002, 0.1, 0.3, 0.05]},
                    "guitar": {"string": {"pickup": 0.2}, "adsr": [0.001, 0.1, 1.0, 0.05]}},
         "sounds": [
@@ -496,7 +497,9 @@ class Packs(unittest.TestCase):
                  {"word": "Other", "name": "Strummed", "bpm": 120, "key": "D", "bars": 1, "about": "a strummed chord", "parts": {
             "Bass": {"voices": [{"notes": "D3+A3+D4:8! D4+A3+D3:8 |", "with": [{"play": "guitar", "strum": 0.02}]}]}}},
                  {"word": "Other", "name": "Bowed", "bpm": 120, "key": "A", "bars": 1, "about": "a slow bow", "parts": {
-            "Bass": {"voices": [{"notes": "A3:2 -:6 A3:4 -:4 |", "with": [{"play": "whole bow"}]}]}}}],
+            "Bass": {"voices": [{"notes": "A3:2 -:6 A3:4 -:4 |", "with": [{"play": "whole bow"}]}]}}},
+                 {"word": "Other", "name": "Sung", "bpm": 120, "key": "A", "bars": 1, "about": "a melody in one breath", "parts": {
+            "Bass": {"voices": [{"notes": "A3:4~ C4:4~ B3:4 A3:4 |", "with": [{"play": "singer", "release": 0.02}]}]}}}],
     }
 
     @classmethod
@@ -588,6 +591,20 @@ class Packs(unittest.TestCase):
         file = Path(self.place.name) / "slides.mid"
         render.write_midi(file, self.renderer.pack, part)
         self.assertIn(b"\x90\x39\x70" + render.variable(30) + b"\x80\x3e\0" + render.variable(450) + b"\x80\x39\0\0\x90\x39\x5a", file.read_bytes())
+
+    def test_a_singer_slides_from_note_to_note_in_one_breath(self):
+        part = next(sound for sound in self.renderer.pack.sounds if sound["file"] == "Loops/Bass/Other Sung Bass 120 BPM A")
+        events = [(at, seconds, note, slides) for at, seconds, note, *_, slides in self.renderer.pack.events(part)]
+        self.assertEqual(events, [(0, 1.5, 57, [(0.5, 3), (1.0, 2)]), (1.5, 0.5, 57, [])])
+        loop = self.made[part["file"]]
+        for at, semitones in ((0.05, 0), (0.6, 3), (1.1, 2), (1.55, 0)):
+            self.assertAlmostEqual(strongest(loop[audio.samples(at) : audio.samples(at + 0.2)]), 220 * 2 ** (semitones / 12), delta=2.5)
+        level = lambda at: np.sqrt((loop[audio.samples(at) :][: RATE // 50] ** 2).mean())
+        for at in (0.5, 1.0):
+            self.assertAlmostEqual(level(at) / level(at - 0.1), 1, delta=0.1)
+        file = Path(self.place.name) / "sung.mid"
+        render.write_midi(file, self.renderer.pack, part)
+        self.assertEqual([file.read_bytes().count(bytes([0x90, note])) for note in (57, 60, 59)], [2, 1, 1])
 
     def test_a_break_is_cut_at_its_hits_and_played_in_its_new_order_on_time(self):
         beat = next(sound for sound in self.renderer.pack.sounds if sound["file"].endswith("Chopped Percussion 120 BPM"))
@@ -979,11 +996,11 @@ loop_mode=loop_continuous loop_start=60000 loop_end=90000 sample=Samples/Hard A3
         self.refused(lambda pack: pack["instruments"]["pluck"].pop("file"), "needs \"file\"")
         self.refused(lambda pack: pack["instruments"]["pluck"].update(short=True), "doesn't know \"short\"")
         self.refused(lambda pack: pack["instruments"]["pluck"].update(velocities=[60, 90, 128]), "from 1 to 127")
-        self.refused(lambda pack: pack["instruments"]["whole stroke"].update(vibrato=[9, 5, 0.3]), "doesn't know \"vibrato\"")
+        self.refused(lambda pack: pack["instruments"]["whole stroke"].update(vibrato=[9, 5, 0.3]), "for notes, not for a \"stroke\"")
         self.refused(lambda pack: pack["sounds"][0]["layers"][0].update(notes="A3 E4"), "pluck has no E4")
         self.refused(lambda pack: voice(pack, "Bass")["with"][0].update(up=-12), "pluck has no A2")
         self.refused(lambda pack: voice(pack, "Arp")["with"][0].update(hand=0), "how many steps a hand holds a chord")
-        self.refused(lambda pack: voice(pack, "Chords").update(notes="A3+C4:4~ D4+A3:4 -:8 |"), "only a synth that is \"mono\" and an instrument from an instrument pack do")
+        self.refused(lambda pack: voice(pack, "Chords").update(notes="A3+C4:4~ D4+A3:4 -:8 |"), "only does if it is \"mono\", and a \"stroke\" never")
         self.refused(lambda pack: voice(pack, "Lead").update(notes="A3:4~ A3+C4:4 -:8 |"), "a chord slides into one with more or fewer notes, in bar 1")
 
 
