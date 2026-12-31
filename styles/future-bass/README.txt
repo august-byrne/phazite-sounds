@@ -3,7 +3,8 @@ Phazite Future
 
 341 free sounds for future bass, from the kind that fills a field to the kind that fits in a toy box: super-saw chords
 that breathe in time, voices cut into pieces, tuned snares, plucks, music boxes, coins, cameras and squeaky toys, and
-twelve beats from 90 to 170 BPM with music to go with them. Stereo WAV files, 24 bits at 44.1 kHz.
+twelve beats from 90 to 170 BPM with music to go with them, as 44.1 kHz FLAC files. They work in Phazite and in any
+other program that reads FLAC.
 
 What is in it
 -------------
