@@ -27,6 +27,7 @@ from audio import RATE, gain, samples
 LAYER = -20.0  # What every recording, note and made sound is leveled to, in LUFS, before its own "level"
 CEILING = -1.0  # The highest peak a sound may have, in dB
 SQUEEZE = 3.0  # How many dB the limiter may take off the peaks to make a sound as loud as its folder's
+STOP = 0.03  # How many seconds a drum takes to stop when another one of its kit stops it
 
 
 class Renderer:
@@ -218,18 +219,34 @@ class Renderer:
     def beat(self, beat, random):
         """The lines of a beat, each hit a recording of its kit's."""
         lines = [[] for _ in beat["lines"]]
-        for at, strength, line, take, number in self.pack.events(beat):
+        for at, strength, line, take, number, how in self.pack.events(beat):
             kit = self.pack.kits[line["kit"]]
-            if (line["kit"], take) not in self.hits:
-                sound = self.toned(self.recording(take, kit), kit, random)
-                self.hits[line["kit"], take] = audio.leveled(sound, LAYER + kit.get("level", 0.0))
+            if how:
+                hit = self.drummed(line["kit"], take, how, random)
+            else:
+                if (line["kit"], take) not in self.hits:
+                    sound = self.toned(self.recording(take, kit), kit, random)
+                    self.hits[line["kit"], take] = audio.leveled(sound, LAYER + kit.get("level", 0.0))
+                hit = self.hits[line["kit"], take] * strength
             late = at + random.uniform(0.0, beat.get("loose", 0.0)) * (at > 0)
-            lines[number].append(late_by(self.hits[line["kit"], take] * strength * gain(random.uniform(-0.7, 0.7)), late))
+            lines[number].append(late_by(hit * gain(random.uniform(-0.7, 0.7)), late))
         for number, line in enumerate(beat["lines"]):
             if "break" in line:
                 lines[number].append(self.chopped(line, beat, random))
         played = [(self.put(self.toned(mixed(hits), line, random), line), line) for hits, line in zip(lines, beat["lines"]) if hits]
         return mixed([self.pushed(sound, beat, *line["duck"]) if "duck" in line else sound for sound, line in played])
+
+    def drummed(self, name, take, how, random):
+        """A hit on a drum of an instrument pack's kit, played as Phazite's Sampler plays it: as loud as the kit has it, and
+        until another drum of the kit stops it."""
+        kit, (up, loud, side, stopped) = self.pack.kits[name], how
+        if (name, take) not in self.hits:
+            collection, path, _ = self.pack.place(take)
+            self.hits[name, take] = self.toned(audio.repitch(audio.read(self.sources / collection / path), up), kit, random)
+        sound = self.hits[name, take]
+        if stopped is not None and samples(stopped + STOP) < len(sound):
+            sound = audio.faded(sound[: samples(stopped + STOP)], 0.0, STOP)
+        return audio.placed(sound, side) * gain(loud + kit.get("level", 0.0))
 
     def broken(self, name, random):
         """A break as its table makes it, and at which of its samples each of its steps begins."""

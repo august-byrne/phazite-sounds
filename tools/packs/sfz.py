@@ -18,6 +18,7 @@ RANGES = {
 WORDS = {"default_path", "sample", "loop_mode"}
 KEYS = {"key", "lokey", "hikey", "pitch_keycenter", "lovel", "hivel", "seq_length", "seq_position", "tune", "volume", "amp_veltrack", "ampeg_release",
         "pan", "default_path", "sample"}  # Those that Instrument plays
+DRUMS = KEYS | {"loop_mode", "group", "off_by"}  # Those that Drum plays
 ON = {"ampeg_hold", "ampeg_decay", "ampeg_sustain", "loop_mode", "loop_start", "loop_end"}  # How the Sampler goes on with a note that is held for longer than ampeg_hold
 
 
@@ -49,6 +50,38 @@ def regions(text):
     return found
 
 
+def struck(regions, key, velocity, turn):
+    """What a key plays when it is struck at a velocity for the `turn`th time, counted from 0: of each recording its path in
+    the pack, how many semitones up it plays, how loud, in decibels, and where, from -1 (left) to 1."""
+    found = []
+    for region in regions:
+        low, high = region.get("key", region.get("lokey", 0)), region.get("key", region.get("hikey", 127))
+        if low <= key <= high and region.get("lovel", 1) <= velocity <= region.get("hivel", 127) and turn % region.get("seq_length", 1) == region.get("seq_position", 1) - 1:
+            follows = region.get("amp_veltrack", 100.0) / 100.0
+            found.append((region.get("default_path", "") + region["sample"],
+                          key - region.get("pitch_keycenter", region.get("key", 60)) + region.get("tune", 0.0) / 100.0,
+                          region.get("volume", 0.0) + 20.0 * math.log10(1.0 - follows + follows * (velocity / 127.0) ** 2),
+                          region.get("pan", 0.0) / 100.0))
+    return found
+
+
+class Drum:
+    """One key of a drum kit, each hit of which rings as it was recorded, or until another key of the kit stops it: those of
+    the `group` that it is `off_by`. ValueError at a key that has no drum, or that goes on for as long as it is held."""
+
+    def __init__(self, path, key):
+        self.key, self.regions = key, [region for region in regions(Path(path).read_text(encoding="utf-8")) if region.get("key", region.get("lokey", 0)) <= key <= region.get("key", region.get("hikey", 127))]
+        if not self.regions:
+            raise ValueError(f"{Path(path).name} has no drum there")
+        if unknown := {word for region in self.regions for word in region.keys() - DRUMS} or {"loop_mode" for region in self.regions if region.get("loop_mode", "one_shot") != "one_shot"}:
+            raise ValueError(f"{Path(path).name} has {min(unknown)} there, which only the sampler plays")
+        self.group, self.off_by = self.regions[0].get("group"), self.regions[0].get("off_by")
+
+    def plays(self, velocity, turn):
+        """What a hit plays, as struck() has it."""
+        return struck(self.regions, self.key, velocity, turn)
+
+
 class Instrument:
     """An instrument whose notes ring as they were recorded, as Phazite's Sampler plays it, or do so for as long as they
     `ring`, before their ends go round; ValueError at any other, such as a drum kit."""
@@ -61,15 +94,5 @@ class Instrument:
         self.ring = min(region.get("ampeg_hold", math.inf) for region in self.regions)
 
     def plays(self, key, velocity, turn):
-        """What a key plays when it is struck at a velocity for the `turn`th time, counted from 0: of each recording its
-        path in the pack, how many semitones up it plays, how loud, in decibels, and where, from -1 (left) to 1."""
-        found = []
-        for region in self.regions:
-            low, high = region.get("key", region.get("lokey", 0)), region.get("key", region.get("hikey", 127))
-            if low <= key <= high and region.get("lovel", 1) <= velocity <= region.get("hivel", 127) and turn % region.get("seq_length", 1) == region.get("seq_position", 1) - 1:
-                follows = region.get("amp_veltrack", 100.0) / 100.0
-                found.append((region.get("default_path", "") + region["sample"],
-                              key - region.get("pitch_keycenter", region.get("key", 60)) + region.get("tune", 0.0) / 100.0,
-                              region.get("volume", 0.0) + 20.0 * math.log10(1.0 - follows + follows * (velocity / 127.0) ** 2),
-                              region.get("pan", 0.0) / 100.0))
-        return found
+        """What a key plays, as struck() has it."""
+        return struck(self.regions, key, velocity, turn)

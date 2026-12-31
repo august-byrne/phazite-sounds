@@ -60,6 +60,7 @@ VOICE = {"notes": TEXT, "with": TABLES}
 PLAYER = {"play": TEXT, "up": WHOLE, "players": WHOLE, "strum": NUMBER, "hold": NUMBER, "hand": WHOLE, "release": NUMBER, "softly": FLAG, "turn": PAIRS,
           **TONE, **PLACE}
 KIT = {"hard": TEXTS, "medium": TEXTS, "soft": TEXTS, "level": NUMBER, **READ, **TONE}
+DRUM = {"pack": TEXT, "file": TEXT, "key": TEXT, "velocities": THREE, "level": NUMBER, **TONE}  # A drum of an instrument pack's kit
 BREAK = {"take": TEXT, "bpm": NUMBER, "level": NUMBER, **READ, **{word: kind for word, kind in TONE.items() if word not in ("stretch", "grains", "reverse", "scratch", "glide", "wow")}}
 INSTRUMENT = {"take": TEXT, "notes": TEXT, "octave": WHOLE, "loud": WHOLE, "soft": WHOLE, "turns": NUMBERS, "short": FLAG,
               "early": NUMBER, "lead": NUMBER, "vibrato": THREE, "slide": NUMBER, "untuned": FLAG, "stroke": FLAG, "level": NUMBER, **READ, **TONE}
@@ -332,8 +333,10 @@ class Pack:
                                       ("synths", SYNTH, ())):
             setattr(self, part, self.data.get(part, {}))
             for name, table in getattr(self, part).items():
-                packed = part == "instruments" and "pack" in table
-                _look(table, PACKED if packed else allowed, f"{part}: {name}", ("pack", "file") if packed else needed)
+                if "pack" in table and part in ("instruments", "kits"):
+                    _look(table, *((PACKED, f"{part}: {name}", ("pack", "file")) if part == "instruments" else (DRUM, f"{part}: {name}", ("pack", "file", "key"))))
+                else:
+                    _look(table, allowed, f"{part}: {name}", needed)
         self._open_packs()
         for name in self.instruments.keys() & self.synths.keys():
             raise Mistake(f"synths: {name}: an instrument has this name too")
@@ -373,20 +376,25 @@ class Pack:
     # What the recipes hold --------------------------------------------------------------------------------------------
 
     def _open_packs(self):
-        """Reads the instrument packs that instruments are from: `packs` by their names, and the instruments' SFZ files."""
-        folders, self.packs, self.packed = {}, {}, {}
-        for name, table in self.instruments.items():
+        """Reads the instrument packs that instruments and drums are from: `packs` by their names, and what their SFZ files
+        have, of the instruments in `packed` and of the drums in `drums`."""
+        folders, self.packs, self.packed, self.drums = {}, {}, {}, {}
+        for part, name, table in [(part, *item) for part in ("instruments", "kits") for item in getattr(self, part).items()]:
             if "pack" not in table:
                 continue
             try:
                 if not re.fullmatch(r"[a-z-]+", table["pack"]) or "/" in table["file"]:
                     raise ValueError("\"pack\" is a folder of this repository, and \"file\" an SFZ file in it")
                 pack = folders[table["pack"]] = folders.get(table["pack"]) or InstrumentPack(table["pack"])
-                self.packs[pack.name], self.packed[name] = pack, (pack, sfz.Instrument(pack.folder / table["file"]))
+                self.packs[pack.name] = pack
+                if part == "instruments":
+                    self.packed[name] = pack, sfz.Instrument(pack.folder / table["file"])
+                else:
+                    self.drums[name] = pack, sfz.Drum(pack.folder / table["file"], midi(table["key"]))
             except (OSError, ValueError, KeyError) as error:
-                raise Mistake(f"instruments: {name}: {error}") from error
+                raise Mistake(f"{part}: {name}: {error}") from error
             if not all(isinstance(velocity, int) and 1 <= velocity <= 127 for velocity in table.get("velocities", VELOCITIES)):
-                raise Mistake(f"instruments: {name}: \"velocities\" are whole numbers from 1 to 127")
+                raise Mistake(f"{part}: {name}: \"velocities\" are whole numbers from 1 to 127")
 
     def _look_at_places(self):
         for name, instrument in self.instruments.items():
@@ -418,8 +426,8 @@ class Pack:
         if "swing" in group and ("feel" in group or group.get("steps") == 3):
             raise Mistake(f"{where}: \"swing\" is for 16ths without a \"feel\"")
         feel = group.get("feel", [0.0])
-        if "feel" in group and len(feel) != group.get("steps", STEPS) or feel[0] != 0 or max(map(abs, feel)) > 0.5:
-            raise Mistake(f"{where}: \"feel\" says how late each step of a beat is, half a step at most, and 0 for the first")
+        if "feel" in group and len(feel) not in (group.get("steps", STEPS), BEATS * group.get("steps", STEPS)) or feel[0] != 0 or max(map(abs, feel)) > 0.5:
+            raise Mistake(f"{where}: \"feel\" says how late each step of a beat, or of a bar, is, half a step at most, and 0 for the first")
         self._look_at_whole(group, where)
 
     def _look_at_layer(self, layer, where):
@@ -642,22 +650,21 @@ class Pack:
     # Which recordings a sound needs -----------------------------------------------------------------------------------
 
     def events(self, sound):
-        """What a loop plays: for the kits of a beat (seconds, strength, line, take, its line's number), for a part (seconds,
-        length, MIDI note, strength, player's table, what played() says, whether it slides); a synth needs no takes. An
-        instrument's note that slides lasts as long as all those it slides to, and says where they are: [(how many seconds
-        later, how many semitones up), ...]."""
+        """What a loop plays: for the kits of a beat (seconds, strength, line, take, its line's number, and of a drum of an
+        instrument pack what hits() says), for a part (seconds, length, MIDI note, strength, player's table, what played()
+        says, whether it slides); a synth needs no takes. An instrument's note that slides lasts as long as all those it
+        slides to, and says where they are: [(how many seconds later, how many semitones up), ...]."""
         steps = sound.get("steps", STEPS)
         step = 60.0 / sound["bpm"] / steps
         if sound["kind"] == "beat":
-            for number, line in enumerate(sound["lines"]):
-                if "break" in line:
-                    continue
-                kit, played = self.kits[line["kit"]], {}
-                for at, strength in strokes(line["hits"], sound["bars"], sound["file"], steps):
-                    word = "hard" if strength > 0.8 else "medium" if strength > 0.45 else "soft"
-                    takes = kit.get(word) or kit.get("medium") or kit["hard"]
-                    played[word] = played.get(word, -1) + 1
-                    yield at * step + late(sound, at) * step, strength, line, takes[played[word] % len(takes)], number
+            drummed = collections.Counter()
+            hits = [hit for number, line in enumerate(sound["lines"]) if "break" not in line for hit in self._hits(sound, line, number, drummed)]
+            whole = sound["bars"] * BEATS * steps * step
+            for *hit, how, drum in hits:
+                if drum and drum[1].off_by is not None:  # Another hit of the same kit, in this round of the loop or the next, may stop it
+                    after = [(at - hit[0]) % whole for at, *_, other in hits if other and other[0] == drum[0] and other[1].group == drum[1].off_by and at != hit[0]]
+                    how = (*how[:3], min(after, default=None))
+                yield *hit, how
         else:
             for voice in sound["voices"]:
                 line, struck = score(voice["notes"], sound["bars"], sound["file"], steps), collections.Counter()
@@ -679,6 +686,25 @@ class Pack:
                             swung, strummed = late(sound, at) * step, place * player.get("strum", 0.0)
                             yield (at * step + swung + strummed, lasts * step + late(sound, at + lasts) * step - swung - strummed, up, strength, player,
                                    takes, places)
+
+    def _hits(self, beat, line, number, drummed):
+        """What a line of a beat plays, as events() has it, and then, for a drum of an instrument pack's kit, how: how many
+        semitones up, how loud, where, and after how many seconds another drum of the kit stops it, which events() knows; and
+        which drum of which file it is. `drummed` counts how often each drum was struck, as its takes take turns."""
+        steps = beat.get("steps", STEPS)
+        step, kit, played = 60.0 / beat["bpm"] / steps, self.kits[line["kit"]], {}
+        for at, strength in strokes(line["hits"], beat["bars"], beat["file"], steps):
+            word, when = "hard" if strength > 0.8 else "medium" if strength > 0.45 else "soft", at * step + late(beat, at) * step
+            if line["kit"] in self.drums:
+                pack, drum = self.drums[line["kit"]]
+                turn = drummed[pack.name, kit["file"], drum.key]
+                drummed[pack.name, kit["file"], drum.key] += 1
+                for path, *how in drum.plays(kit.get("velocities", VELOCITIES)[("soft", "medium", "hard").index(word)], turn):
+                    yield when, strength, line, f"{pack.name}:{path}", number, (*how, None), ((pack.name, kit["file"]), drum)
+            else:
+                takes = kit.get(word) or kit.get("medium") or kit["hard"]
+                played[word] = played.get(word, -1) + 1
+                yield when, strength, line, takes[played[word] % len(takes)], number, None, None
 
     def takes(self, sound):
         """The recordings a sound is made from, each once, in the order they are used."""

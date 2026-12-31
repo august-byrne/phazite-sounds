@@ -118,14 +118,14 @@ A pack holds no sound that is only another of its sounds cut, repeated, reversed
 
 ### Beats
 
-A kit has recordings for `hard`, `medium` and `soft` hits, which take turns, a `level`, and any of the words for a layer's sound. It can play one of the pack's own sounds too, by its `file`, so that a beat has the pack's own drums. A beat has a `name`, a `bpm`, `bars`, an `about`, `lines` and a `fill` (lines too), and makes three loops: all of it, a light one without the lines marked `low`, and the fill. It can have these too, as a set can:
+A kit has recordings for `hard`, `medium` and `soft` hits, which take turns, a `level`, and any of the words for a layer's sound. It can play one of the pack's own sounds too, by its `file`, so that a beat has the pack's own drums. Or a kit is one drum of an instrument pack's kit: `pack` is the pack's folder (`"drum-kits"`), `file` the SFZ file in it, and `key` the drum's key (`"D2"`), with `velocities` (`[65, 90, 112]`: how hard its soft, plain and accented hits are struck), a `level`, and any of the words for a layer's sound. It sounds as Phazite's Sampler plays it: a drum's takes take turns, all drums of one file are as loud beside each other as in that kit, and an open hat rings until another hat of its file closes it. A beat has a `name`, a `bpm`, `bars`, an `about`, `lines` and a `fill` (lines too), and makes three loops: all of it, a light one without the lines marked `low`, and the fill. It can have these too, as a set can:
 
 | Word | What it does |
 |---|---|
 | `word` | The style's word in its names, where it is another than the pack's. |
 | `steps` | How many steps a beat has: 4, 16ths, if not given, or 3, for a 12/8 feel. |
 | `swing` | How late every other 16th is, as a share of a 16th. |
-| `feel` | How late each of a beat's steps is (`[0, 0, -0.1, -0.15]`), as a share of a step, for music that swings in a way of its own. Less than 0 is early. |
+| `feel` | How late each of a beat's steps is (`[0, 0, -0.1, -0.15]`), or each of a bar's, as a share of a step, for music that swings in a way of its own. Less than 0 is early. |
 | `loose` | Each hit or note is late by up to so many seconds. |
 
 A line has a `kit` and its `hits`, a mark for every step: `X` accented, `x` a hit, `o` a soft one, `.` nothing. For rolls, `r` is two hits in the time of one step, `t` three and `f` four, and `T` three in the time of two steps, the next of which is a `.`. Spaces and `|` are for the eye. A shorter pattern repeats. A line can also have a `level`, any of the words for a layer's sound and place, and `duck` (`[decibels, 16ths]`), which turns it down by so much at every hit of the beat's first line, its kick, and up again within so many 16ths. A line that holds both lows and highs, as a break does, can have a `light` instead of being `low`: so many hertz, below which the light loop leaves it out.

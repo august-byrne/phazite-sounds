@@ -825,21 +825,35 @@ seq_length=2
     HELD = """<region> lokey=50 hikey=62 pitch_keycenter=57 ampeg_hold=1.5 ampeg_decay=4 ampeg_sustain=0 ampeg_release=0.1
 loop_mode=loop_continuous loop_start=60000 loop_end=90000 sample=Samples/Hard A3 1.wav
 """
+    KIT = """<global>
+default_path=Samples/ amp_veltrack=0 loop_mode=one_shot
+<region> key=36 volume=-3 sample=Soft A3.wav
+<region> key=42 group=1 off_by=1 pan=100 sample=Soft A3.wav
+<group> key=46 group=1 off_by=1 seq_length=2
+<region> seq_position=1 lovel=1 hivel=100 sample=Hard A3 1.wav
+<region> seq_position=2 lovel=1 hivel=100 sample=Hard A3 2.wav
+<region> lovel=101 volume=2 sample=Hard A3 2.wav
+<region> key=24 loop_mode=loop_continuous sample=Soft A3.wav
+"""
     ONE, TWO = ({"title": f"A string {name}", "author": "Someone", "url": "https://example.com/strings/", "licence": "CC0-1.0", "licenceEvidence": "LICENSE", "sha256": name * 64}
                 for name in "ab")
     LISTED = {"pack": "Test Plucks", "sounds": [{"file": "Samples/Soft A3.wav", "sources": [ONE]}, {"file": "Samples/Hard A3 1.wav", "sources": [ONE, TWO]},
                                                 {"file": "Samples/Hard A3 2.wav", "sources": [TWO]}]}
     RECIPES = {
         "about": "A pack for the tests that plays an instrument pack's instrument.",
-        "pack": {"name": "Test", "word": "Test", "version": 1, "date": "2026-12-30", "folders": {"Chords": -18, "Loops/Bass": -20, "Loops/Chords": -20, "Loops/Melody": -20}},
+        "pack": {"name": "Test", "word": "Test", "version": 1, "date": "2026-12-30", "folders": {"Chords": -18, "Loops/Bass": -20, "Loops/Chords": -20, "Loops/Drums": -20, "Loops/Melody": -20}},
         "collections": {"here": {"title": "Made here", "author": "The tests", "url": "https://example.com/a/", "download": "https://example.com/b/", "licenceEvidence": "CC0"}},
         "instruments": {"pluck": {"pack": "plucks", "file": "Pluck.sfz"}, "soft pluck": {"pack": "plucks", "file": "Pluck.sfz", "velocities": [40, 60, 80]},
                         "held pluck": {"pack": "plucks", "file": "Held.sfz"},
                         "whole stroke": {"take": "here:stroke {turn}.wav", "notes": "E4", "loud": 1, "turns": [1, 2], "short": True, "stroke": True}},
         "synths": {"beep": {"waves": [["saw", 0, 0, 0]]}},
+        "kits": {"kick": {"pack": "plucks", "file": "Kit.sfz", "key": "C2"}, "closed": {"pack": "plucks", "file": "Kit.sfz", "key": "F#2", "level": -6},
+                 "open": {"pack": "plucks", "file": "Kit.sfz", "key": "A#2", "velocities": [30, 100, 101]}},
         "sounds": [{"file": "Chords/Two Notes", "about": "a chord of a soft one", "fade": 0.05, "layers": [{"play": "pluck", "notes": "A3 C#4", "softly": True, "seconds": 0.5}]},
                    {"file": "Chords/One Stroke", "about": "a stroke over the strings", "layers": [{"play": "whole stroke", "notes": "A3 C#4 E4", "seconds": 0.5, "strum": 0.1}]}],
-        "beats": [],
+        "beats": [{"name": "Struck", "bpm": 120, "bars": 1, "about": "a hat that closes now and then", "feel": [0, 0, 0, 0, 0, 0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0],
+                   "lines": [{"kit": "closed", "hits": "x...x..........."}, {"kit": "open", "hits": "..x..o......X..."}, {"kit": "kick", "hits": "........x......."}],
+                   "fill": [{"kit": "kick", "hits": "x..............."}]}],
         "sets": [{"name": "Picked", "bpm": 120, "key": "A", "bars": 1, "about": "strings that ring on, and one that a finger slides on", "parts": {
             "Bass": {"voices": [{"notes": "A3:4! A3:4! A3:4 C4:4! |", "with": [{"play": "pluck", "hold": 0.5}]}]},
             "Arp": {"voices": [{"notes": "D3:2 A3:2 D3:2 A3:2 E3:2 A3:2 -:4 |", "with": [{"play": "pluck", "hand": 8}]}]},
@@ -858,6 +872,7 @@ loop_mode=loop_continuous loop_start=60000 loop_end=90000 sample=Samples/Hard A3
             (one / "sources.json").write_text(json.dumps(cls.LISTED), encoding="utf-8")
         (folder / "plucks" / "Pluck.sfz").write_text(cls.SFZ, encoding="utf-8")
         (folder / "plucks" / "Held.sfz").write_text(cls.HELD, encoding="utf-8")
+        (folder / "plucks" / "Kit.sfz").write_text(cls.KIT, encoding="utf-8")
         for name, hertz in (("Soft A3", 220 * 2 ** (-30 / 1200)), ("Hard A3 1", 220), ("Hard A3 2", 220)):
             soundfile.write(made / "Samples" / f"{name}.wav", 0.3 * sine(hertz), RATE)
         for turn in (1, 2):
@@ -896,6 +911,23 @@ loop_mode=loop_continuous loop_start=60000 loop_end=90000 sample=Samples/Hard A3
                 file.write_text(f"<region> key=60 sample=a.wav {words}", encoding="utf-8")
                 with self.assertRaisesRegex(ValueError, why):
                     sfz.Instrument(file)
+
+    def test_a_beat_plays_a_kit_as_the_sampler_does(self):
+        hits = sorted(((round(at / 0.125, 6), line["kit"], take.split("/")[-1], *how) for at, _, line, take, _, how in self.pack.events(self.part("Test Struck Percussion 120 BPM"))))
+        self.assertEqual(hits, [
+            (0.0, "closed", "Soft A3.wav", 0.0, 0.0, 1.0, 0.25), (2.0, "open", "Hard A3 1.wav", 0.0, 0.0, 0.0, 0.25),  # Until the hat closes on the fifth step
+            (4.0, "closed", "Soft A3.wav", 0.0, 0.0, 1.0, 0.125), (5.0, "open", "Hard A3 2.wav", 0.0, 0.0, 0.0, 0.875),  # The two takes take turns, and the hat stops itself
+            (8.5, "kick", "Soft A3.wav", 0.0, -3.0, 0.0, None), (12.0, "open", "Hard A3 2.wav", 0.0, 2.0, 0.0, 0.5)])  # Struck hard, until the loop begins again
+
+    def test_a_hat_that_closes_stops_the_open_one(self):
+        self.renderer.hits = {}
+        level = lambda sound: 10 * np.log10(np.mean(sound ** 2))
+        take, ringing = "Test Plucks:Samples/Hard A3 1.wav", (0.0, 0.0, 0.0, None)
+        whole, stopped = (self.renderer.drummed("open", take, (*ringing[:3], seconds), audio.seeded("a")) for seconds in (None, 0.25))
+        self.assertEqual((len(whole), len(stopped)), (len(TIME), audio.samples(0.25 + render.STOP)))
+        self.assertTrue(np.array_equal(whole[: audio.samples(0.25)], stopped[: audio.samples(0.25)]))
+        quiet, loud = (self.renderer.drummed(name, "Test Plucks:Samples/Soft A3.wav", ringing, audio.seeded("a")) for name in ("closed", "kick"))
+        self.assertAlmostEqual(level(quiet) - level(loud), -6.0, places=3)
 
     def test_a_note_lasts_no_longer_than_its_recording_rings(self):
         voice = self.pack.played("held pluck", 57, 1.0, 0)[0]
@@ -1007,6 +1039,13 @@ loop_mode=loop_continuous loop_start=60000 loop_end=90000 sample=Samples/Hard A3
         self.refused(lambda pack: pack["instruments"]["pluck"].pop("file"), "needs \"file\"")
         self.refused(lambda pack: pack["instruments"]["pluck"].update(short=True), "doesn't know \"short\"")
         self.refused(lambda pack: pack["instruments"]["pluck"].update(velocities=[60, 90, 128]), "from 1 to 127")
+        self.refused(lambda pack: pack["kits"]["kick"].update(key="C3"), "kits: kick: Kit.sfz has no drum there")
+        self.refused(lambda pack: pack["kits"]["kick"].update(key="C1"), "loop_mode there, which only the sampler plays")
+        self.refused(lambda pack: pack["kits"]["kick"].update(key="Kick"), "isn't a note")
+        self.refused(lambda pack: pack["kits"]["kick"].pop("key"), "needs \"key\"")
+        self.refused(lambda pack: pack["kits"]["kick"].update(hard=["here:stroke 1.wav"]), "doesn't know \"hard\"")
+        self.refused(lambda pack: pack["kits"]["kick"].update(velocities=[0, 90, 120]), "from 1 to 127")
+        self.refused(lambda pack: pack["beats"][0].update(feel=[0, 0, 0, 0, 0, 0, 0, 0]), "each step of a beat, or of a bar")
         self.refused(lambda pack: pack["instruments"]["whole stroke"].update(vibrato=[9, 5, 0.3]), "for notes, not for a \"stroke\"")
         self.refused(lambda pack: pack["sounds"][0]["layers"][0].update(notes="A3 E4"), "pluck has no E4")
         self.refused(lambda pack: voice(pack, "Bass")["with"][0].update(up=-12), "pluck has no A2")
