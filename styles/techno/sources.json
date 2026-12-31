@@ -1966,7 +1966,7 @@
   {
    "file": "Vocals/Vocal Techno Keep Moving 1 Bar 126 BPM.flac",
    "licence": "CC0-1.0",
-   "about": "\"We gotta keep moving\", three semitones deeper than he was that day",
+   "about": "\"We gotta keep moving\", three semitones deeper than on the day",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [

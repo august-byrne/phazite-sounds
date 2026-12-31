@@ -608,7 +608,7 @@
    {"take": "don't stop", "start": 68.02, "length": 1.55, "fall": 0.06, "cut": [130, null], "rise": 0.004, "bands": [[3500, 3, "high"]], "drive": 4, "squash": 7, "level": 0}]},
   {"file": "Vocals/Vocal Techno German Count 1 Bar 126 BPM", "about": "\"Eins, zwei, drei, vier\"", "bpm": 126, "seconds": 1.90476, "fade": 0.03, "hall": "bunker", "wet": -16, "layers": [
    {"take": "eins zwei", "start": 1.96, "length": 1.97, "grains": [0.05, 0.96], "fall": 0.05, "cut": [110, null], "bands": [[200, -5, 0.8], [2500, 10, "high"]], "drive": 5, "squash": 7, "level": 0}]},
-  {"file": "Vocals/Vocal Techno Keep Moving 1 Bar 126 BPM", "about": "\"We gotta keep moving\", three semitones deeper than he was that day", "bpm": 126, "seconds": 1.90476, "fade": 0.03, "hall": "warehouse", "wet": -16, "layers": [
+  {"file": "Vocals/Vocal Techno Keep Moving 1 Bar 126 BPM", "about": "\"We gotta keep moving\", three semitones deeper than on the day", "bpm": 126, "seconds": 1.90476, "fade": 0.03, "hall": "warehouse", "wet": -16, "layers": [
    {"take": "keep moving", "start": 59.85, "length": 1.2, "pitch": -3, "fall": 0.06, "cut": [70, null], "rise": 0.004, "bands": [[3500, 3, "high"]], "drive": 4, "squash": 7, "level": 0}]},
   {"file": "Vocals/Vocal Techno One Hundred", "about": "\"One hundred percent\"", "seconds": 3.0, "fade": 0.7, "hall": "bunker", "wet": -13, "layers": [
    {"take": "hundred percent", "start": 0.03, "length": 2.05, "fall": 0.08, "cut": [60, null], "rise": 0.004, "bands": [[3500, 3, "high"]], "drive": 4, "squash": 7, "level": 0}]},

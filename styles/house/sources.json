@@ -3301,7 +3301,7 @@
   {
    "file": "Vocals/Vocal UKG Ay Low.flac",
    "licence": "CC0-1.0",
-   "about": "the man at the bar shouts \"ay!\" back",
+   "about": "somebody at the bar shouts \"ay!\" back",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -3352,7 +3352,7 @@
   {
    "file": "Vocals/Vocal UKG Come On.flac",
    "licence": "CC0-1.0",
-   "about": "a man, sped up until he sparkles: \"Come on!\"",
+   "about": "a voice, sped up until it sparkles: \"Come on!\"",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [

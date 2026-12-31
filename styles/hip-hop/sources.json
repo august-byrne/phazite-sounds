@@ -3436,7 +3436,7 @@
   {
    "file": "Vocals/Vocal Hip-Hop Two Turntables.flac",
    "licence": "CC0-1.0",
-   "about": "\"Two turntables, spinning labels\": a DJ who announces himself, since nobody else will",
+   "about": "\"Two turntables, spinning labels\": a DJ with nobody else around to do the announcing",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -4103,7 +4103,7 @@
   {
    "file": "FX/Whistle Hip-Hop Parade.flac",
    "licence": "CC0-1.0",
-   "about": "the man at the head of the parade wants everybody in step",
+   "about": "whoever leads the parade wants everybody in step",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -11766,7 +11766,7 @@
   {
    "file": "Loops/Drums/Hip-Hop Roachclip Style Percussion 97 BPM.flac",
    "licence": "CC0-1.0",
-   "about": "a warm loop that rolls downhill, with a second man who does nothing but shake a tambourine",
+   "about": "a warm loop that rolls downhill, with a second player who does nothing but shake a tambourine",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -12279,7 +12279,7 @@
   {
    "file": "Loops/Drums/Hip-Hop Roachclip Style Percussion Light 97 BPM.flac",
    "licence": "CC0-1.0",
-   "about": "a warm loop that rolls downhill, with a second man who does nothing but shake a tambourine, without the low drums",
+   "about": "a warm loop that rolls downhill, with a second player who does nothing but shake a tambourine, without the low drums",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -12720,7 +12720,7 @@
   {
    "file": "Loops/Drums/Hip-Hop Roachclip Style Percussion Fill 97 BPM.flac",
    "licence": "CC0-1.0",
-   "about": "a warm loop that rolls downhill, with a second man who does nothing but shake a tambourine, as a fill",
+   "about": "a warm loop that rolls downhill, with a second player who does nothing but shake a tambourine, as a fill",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [

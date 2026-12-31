@@ -882,13 +882,13 @@
    {"take": "voice all right", "start": 1.05, "length": 0.95, "fall": 0.1, "cut": [170, null], "bands": [[2600, 4, 0.8]], "drive": 5, "squash": 8, "level": 0, "hall": "room", "wet": -13}]},
   {"file": "Vocals/Vocal UKG Ay", "about": "the shout of UK garage: one bright \"ay!\", a third too high and gone at once", "seconds": 0.42, "fade": 0.12, "layers": [
    {"take": "voice ay", "start": 4.8, "length": 0.42, "rise": 0.004, "fall": 0.12, "pitch": 3, "cut": [170, null], "bands": [[3000, 3, 0.8]], "drive": 4, "squash": 6, "level": 0, "hall": "room", "wet": -13}]},
-  {"file": "Vocals/Vocal UKG Ay Low", "about": "the man at the bar shouts \"ay!\" back", "seconds": 0.5, "fade": 0.14, "layers": [
+  {"file": "Vocals/Vocal UKG Ay Low", "about": "somebody at the bar shouts \"ay!\" back", "seconds": 0.5, "fade": 0.14, "layers": [
    {"take": "voice ay low", "start": 0.05, "length": 0.4, "rise": 0.004, "fall": 0.14, "cut": [130, null], "bands": [[2800, 3, 0.8]], "drive": 4, "squash": 6, "level": 0, "hall": "room", "wet": -13}]},
   {"file": "Vocals/Vocal UKG Call", "about": "a word from no language at all, sped up until it is cheerful", "seconds": 0.7, "fade": 0.34, "drive": 5, "squash": 4, "hall": "plate", "wet": -11, "layers": [
    {"take": "call one", "pitch": 5, "cut": [200, null], "bands": [[3000, 3, "high"]], "fall": 0.08, "level": 0}]},
   {"file": "Vocals/Vocal UKG Chop A4", "about": "one syllable of one singer, too fast: the sound of a whole genre", "seconds": 0.5, "fade": 0.26, "drive": 5, "squash": 4, "hall": "plate", "wet": -11, "layers": [
    {"play": "chopped voice", "notes": "A4", "seconds": 0.17, "release": 0.03, "level": 0}]},
-  {"file": "Vocals/Vocal UKG Come On", "about": "a man, sped up until he sparkles: \"Come on!\"", "seconds": 0.8, "fade": 0.25, "layers": [
+  {"file": "Vocals/Vocal UKG Come On", "about": "a voice, sped up until it sparkles: \"Come on!\"", "seconds": 0.8, "fade": 0.25, "layers": [
    {"take": "voice come on", "start": 0.66, "length": 0.64, "fall": 0.08, "pitch": 3, "cut": [180, null], "drive": 4, "squash": 6, "level": 0, "hall": "studio", "wet": -12}]},
   {"file": "Vocals/Vocal UKG Oi", "about": "\"Oi!\": the tune is about to be wheeled back", "seconds": 0.7, "fade": 0.2, "layers": [
    {"take": "voice oi", "length": 0.5, "fall": 0.06, "cut": [120, null], "bands": [[2600, 3, 0.8]], "drive": 4, "squash": 6, "level": 0, "hall": "room", "wet": -12}]},
