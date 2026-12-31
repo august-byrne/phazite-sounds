@@ -10,7 +10,7 @@ A folder holds what makes a pack and says where it comes from, and no sounds: `r
 | Phazite Retrowave | `styles/retrowave` | 121 | Made, not released |
 | Phazite Latin and Afro | `styles/latin-afro` | 202 | Made, not released |
 | Phazite Techno | `styles/techno` | 186 | Made, not released |
-| Phazite DnB | `styles/drum-and-bass` | 245 | Made, not released |
+| Phazite DnB | `styles/drum-and-bass` | 275 | Made, not released |
 | Phazite Textures | `shared/textures` | 156 | Made, not released |
 | Phazite House | `styles/house` | 351 | Made, not released |
 | Phazite Hip-Hop | `styles/hip-hop` | 238 | Made, not released |
