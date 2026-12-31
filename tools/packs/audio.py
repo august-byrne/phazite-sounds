@@ -544,6 +544,13 @@ def hall(seconds, size=1.0, dark=5000.0, late=0.02, early=-3.0, low_cut=90.0, ga
     return paths / np.sqrt((paths**2).sum(axis=0).mean() * 2)
 
 
+def recorded_hall(answer, late=0.0, low_cut=None):
+    """A hall whose answer to a click was recorded, as hall() has it, `late` seconds later than the recording. What was
+    recorded with one microphone, such as a spring, answers from the middle."""
+    paths = cut(np.pad(answer, ((samples(late), 0), (0, 0))), low_cut)
+    return np.concatenate([paths, paths], axis=1) / np.sqrt((paths**2).sum(axis=0).mean()) / 2
+
+
 def in_hall(sound, answer, wet):
     """The sound in a hall, `wet` decibels as loud as the sound itself, and as long as the hall still rings."""
     length = len(sound) + len(answer) - 1

@@ -73,6 +73,7 @@ STRING = {"pluck": NUMBER, "pickup": NUMBER, "pick": NUMBER, "rings": TWO, "stif
 COLLECTION = {"title": TEXT, "author": TEXT, "url": TEXT, "download": TEXT, "inside": TEXT, "licenceEvidence": TEXT}
 RECORDING = {"take": TEXT, "start": NUMBER, "length": NUMBER, "title": TEXT, "author": TEXT, "page": TEXT, "row": TEXT, "note": TEXT}
 HALL = {"seconds": NUMBER, "size": NUMBER, "dark": NUMBER, "late": NUMBER, "early": NUMBER, "low_cut": NUMBER, "gate": NUMBER}
+RECORDED_HALL = {"take": TEXT, "late": NUMBER, "low_cut": NUMBER}  # One whose answer to a click was recorded: a place's, or a spring's
 PACK = {"name": TEXT, "word": TEXT, "version": WHOLE, "date": TEXT, "folders": TABLE}
 TOP = {"about": TEXT, "pack": TABLE, "collections": TABLE, "recordings": TABLE, "halls": TABLE, "instruments": TABLE,
        "synths": TABLE, "kits": TABLE, "breaks": TABLE, "sounds": TABLES, "beats": TABLES, "sets": TABLES}
@@ -350,6 +351,8 @@ class Pack:
             for name, table in getattr(self, part).items():
                 if "pack" in table and part in ("instruments", "kits"):
                     _look(table, *((PACKED, f"{part}: {name}", ("pack", "file")) if part == "instruments" else (DRUM, f"{part}: {name}", ("pack", "file", "key"))))
+                elif part == "halls" and "take" in table:
+                    _look(table, RECORDED_HALL, f"{part}: {name}")
                 else:
                     _look(table, allowed, f"{part}: {name}", needed)
         self._open_packs()
@@ -424,6 +427,7 @@ class Pack:
         for kit in self.kits.values():
             yield [take for strength in ("hard", "medium", "soft") for take in kit.get(strength, []) if take not in self.own]
         yield [table["take"] for table in self.breaks.values()]
+        yield [table["take"] for table in self.halls.values() if "take" in table]
         yield list(self.recordings)
 
     def _look_at_whole(self, table, where):
@@ -724,7 +728,7 @@ class Pack:
                 yield when, strength, line, takes[played[word] % len(takes)], number, None, None
 
     def takes(self, sound):
-        """The recordings a sound is made from, each once, in the order they are used."""
+        """The recordings a sound is made from, each once, in the order they are used, and then those of its halls."""
         found = []
         if sound["kind"] == "beat":
             for take in dict.fromkeys(event[3] for event in self.events(sound)):
@@ -739,6 +743,8 @@ class Pack:
                 if layer.get("play") in self.instruments:
                     for number, note in enumerate(self.strings(layer["play"], layer["notes"].split())):
                         found += [take for take, *_ in self.played_at_once(layer, number, midi(note))]
+        placed = [sound, *sound.get("lines", []), *sound.get("layers", []), *(player for voice in sound.get("voices", []) for player in voice["with"])]
+        found += [self.halls[table["hall"]]["take"] for table in placed if "hall" in table and "take" in self.halls[table["hall"]]]
         return list(dict.fromkeys(found))
 
     def all_takes(self):

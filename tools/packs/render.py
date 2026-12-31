@@ -376,7 +376,8 @@ class Renderer:
         if "hall" not in table:
             return sound
         if table["hall"] not in self.halls:
-            self.halls[table["hall"]] = audio.hall(**self.pack.halls[table["hall"]])
+            how = dict(self.pack.halls[table["hall"]])
+            self.halls[table["hall"]] = audio.recorded_hall(self.part_of(how.pop("take")), **how) if "take" in how else audio.hall(**how)
         return audio.in_hall(sound, self.halls[table["hall"]], table.get("wet", -9.0))
 
     def bus(self, sound, table):

@@ -100,6 +100,14 @@ class Sounds(unittest.TestCase):
         self.assertEqual(len(gated), audio.samples(0.02 + 0.3))
         self.assertGreater(len(open_hall), 2 * RATE)
 
+    def test_a_recorded_spring_answers_from_the_middle(self):
+        spring = np.where(np.arange(4000) == 100, 0.5, 0.0)[:, None].repeat(2, axis=1)  # A click 100 samples late
+        tone = np.concatenate([0.4 * sine(440, 0.05), np.zeros((9000, 2))])
+        rung = audio.in_hall(tone, audio.recorded_hall(spring, late=0.1), -6.0)[audio.samples(0.1) + 100 :][: audio.samples(0.05)]
+        self.assertAlmostEqual(audio.decibels(np.abs(rung).max() / 0.4), -6, delta=0.05)
+        rung = audio.in_hall(tone * [1, 0], audio.recorded_hall(spring, late=0.1), -6.0)[audio.samples(0.1) + 100 :][: audio.samples(0.05)]
+        self.assertTrue(np.allclose(rung[:, 0], rung[:, 1]))
+
     def test_echoes_come_on_time_from_side_to_side_and_die_away(self):
         click = np.zeros((100, 2))
         click[0] = 1.0
@@ -538,6 +546,7 @@ class Packs(unittest.TestCase):
         for beat, hertz in enumerate((200, 300, 400, 500)):
             loop[audio.samples(beat * 60 / 90 + 0.025) :][: RATE // 4] = 0.4 * sine(hertz, 0.25) * np.exp(-TIME[: RATE // 4] * 14)[:, None]
         soundfile.write(folder / "here" / "late.wav", loop, RATE)
+        soundfile.write(folder / "here" / "spring.wav", np.where(np.arange(RATE) == audio.samples(0.05), 0.5, 0.0), RATE)
         cls.renderer = render.Renderer(folder, folder)
         cls.made = {sound["file"]: cls.renderer.render(sound)[0] for sound in cls.renderer.pack.sounds}
 
@@ -734,6 +743,27 @@ class Packs(unittest.TestCase):
         taps = np.abs(self.made["Drums/Two Taps"]).max(axis=1)
         self.assertAlmostEqual(audio.decibels(taps[audio.samples(0.5) :].max() / taps[: audio.samples(0.4)].max()), -6, delta=0.5)
         self.assertLess(len(taps) / RATE, 0.5 + 0.05 + 0.02 + 0.2 + 0.01)  # Its hall is cut off
+
+    def test_a_hall_can_be_a_recorded_answer_and_is_a_source_of_what_is_in_it(self):
+        def springs(pack):
+            pack["recordings"] = {"a spring": {"take": "here:spring.wav", "title": "Spring", "author": "Someone"}}
+            pack["halls"]["spring"] = {"take": "a spring", "late": 0.1}
+            pack["sounds"].append({"file": "Drums/Tap", "about": "a tap and a spring", "layers": [{"metal": [317, 465], "seconds": 0.05, "width": 0, "hall": "spring", "wet": -6}]})
+            pack["beats"][1]["lines"][0]["hall"] = "spring"
+        with tempfile.TemporaryDirectory() as folder:
+            pack = json.loads(json.dumps(self.RECIPES))
+            springs(pack)
+            (Path(folder) / "recipes.json").write_text(json.dumps(pack), encoding="utf-8")
+            renderer = render.Renderer(Path(folder), self.place.name)
+        sounds = {sound["file"].rpartition("/")[2]: sound for sound in renderer.pack.sounds}
+        tap = renderer.render(sounds["Tap"])[0]
+        self.assertEqual([[source["title"] for _, source in renderer.pack.sources(sounds[name])] for name in ("Tap", "Test Own Percussion 120 BPM", "Thump")],
+                         [["Spring, from Made here"], ["Spring, from Made here"], []])
+        loud = [np.sqrt((tap[audio.samples(at) :][: audio.samples(0.01)] ** 2).mean()) for at in (0, 0.13, 0.15)]
+        self.assertAlmostEqual(audio.decibels(loud[2] / loud[0]), -6, delta=0.2)  # The tap again, when the spring answers
+        self.assertLess(loud[1], loud[2] / 100)
+        self.refused(lambda pack: (springs(pack), pack["halls"]["spring"].update(seconds=2)), "seconds")
+        self.refused(lambda pack: (springs(pack), pack["halls"]["spring"].update(take="a sprint")), "a sprint")
 
     def test_a_sound_can_keep_a_tempo_of_its_own(self):
         taps = np.abs(self.made["Drums/Tap Again 100 BPM"]).max(axis=1)
