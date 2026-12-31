@@ -12,7 +12,7 @@ A folder holds what makes a pack and says where it comes from, and no sounds: `r
 | Phazite Techno | `styles/techno` | 186 | Made, not released |
 | Phazite DnB | `styles/drum-and-bass` | 275 | Made, not released |
 | Phazite Textures | `shared/textures` | 156 | Made, not released |
-| Phazite House | `styles/house` | 351 | Made, not released |
+| Phazite House | `styles/house` | 410 | Made, not released |
 | Phazite Hip-Hop | `styles/hip-hop` | 238 | Made, not released |
 | Phazite Trap | `styles/trap` | 236 | Made, not released |
 | Phazite Live Band | `styles/live-band` | 300 | Made, not released |
@@ -21,7 +21,7 @@ A folder holds what makes a pack and says where it comes from, and no sounds: `r
 | Phazite Future | `styles/future-bass` | 297 | Made, not released |
 | Phazite RnB | `styles/rnb` | 322 | Made, not released |
 
-Phazite House holds two of its relatives too: UK garage and bass house.
+Phazite House holds its relatives too: UK garage, bass house, G-house and UK bass.
 
 ## Folders
 
@@ -54,5 +54,5 @@ Phazite's browser sorts sounds by the words in their names and folders, so a nam
 - A few sounds of one kind are numbered (1, 2), never lettered: an A or a B at the end would be read as a note.
 - A word that means another kind of sound to Phazite stays out. "Metal", "Wood", "Glass" and "Door" make a sound foley, "Bell", "Pad" and "Organ" a synth, "Ride" and "Crash" a cymbal, "Break" a loop.
 - Names have letters, digits, spaces and `# ( ) ' & -` only, as some computers refuse others. No maker's name or trademark goes in them.
-- A style's word is short: "DnB" for Drum and Bass, "RnB" for R&B and neo-soul. Phazite Latin and Afro is two styles in one pack, so it has a word for each: "Latin" and "Afro". In Phazite House, the sounds of UK garage say "UKG" and all others "House".
+- A style's word is short: "DnB" for Drum and Bass, "RnB" for R&B and neo-soul. Phazite Latin and Afro is two styles in one pack, so it has a word for each: "Latin" and "Afro". In Phazite House, the sounds of UK garage say "UKG", those of G-house "G House", those of UK bass "UK", and all others "House".
 - Phazite reads a pack's name too, as it is the folder that the sounds are in. "Phazite Drum and Bass" and "Phazite Future Bass" would make a bass of every kick in them, and "Phazite Synthwave" a synth, so those three are Phazite DnB, Phazite Future and Phazite Retrowave. "DnB" and "RnB" are never the last word of a name, where they would be read as the note B.
