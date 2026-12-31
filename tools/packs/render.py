@@ -83,6 +83,8 @@ class Renderer:
         else:
             if kind == "play":
                 sound = self.chord(layer, random)
+            elif kind == "kit":
+                sound = mixed([self.drummed(layer["kit"], take, how, random) for take, how in self.pack.one_hit(layer)])
             elif kind == "thump":
                 sound = audio.thump(layer["seconds"], *layer["thump"], layer.get("bend", 0.05))
             elif kind == "noise":

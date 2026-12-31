@@ -40,6 +40,7 @@ LAYERS = {
     "take": {"take": TEXT, "times": PAIRS, **READ},
     "takes": {"takes": TEXTS, "loose": NUMBER, "wide": NUMBER, "times": PAIRS, **READ},
     "play": {"play": TEXT, "notes": TEXT, "seconds": NUMBER, "players": WHOLE, "strum": NUMBER, "softly": FLAG, "release": NUMBER, "lead": NUMBER, "times": PAIRS},
+    "kit": {"kit": TEXT, "softly": FLAG, "times": PAIRS},
     "thump": {"thump": TWO, "bend": NUMBER, "seconds": NUMBER, "times": PAIRS},
     "noise": {"noise": NUMBER, "seconds": NUMBER, "times": PAIRS},
     "metal": {"metal": NUMBERS, "seconds": NUMBER, "times": PAIRS},
@@ -451,9 +452,11 @@ class Pack:
 
     def _look_at_layer(self, layer, where):
         kind = layer_kind(layer, where)
-        _look(layer, {**LAYERS[kind], **TONE, **PLACE}, where, {"take": (), "takes": (), "play": ("notes", "seconds"),
+        _look(layer, {**LAYERS[kind], **TONE, **PLACE}, where, {"take": (), "takes": (), "kit": (), "play": ("notes", "seconds"),
                                                        "tones": ("seconds", "partials")}.get(kind, ("seconds",)))
         self._look_at_whole(layer, where)
+        if kind == "kit" and layer["kit"] not in self.drums:
+            raise Mistake(f"{where}: no drum of an instrument pack's kit is called \"{layer['kit']}\"")
         if kind == "play":
             self._look_at_player(layer, where)
             for name in layer["notes"].split():
@@ -708,6 +711,13 @@ class Pack:
                             yield (at * step + swung + strummed, lasts * step + late(sound, at + lasts) * step - swung - strummed, up, strength, player,
                                    takes, places)
 
+    def one_hit(self, layer):
+        """What a one-shot's layer that hits a drum of an instrument pack's kit plays: its takes, each with how, as _hits()
+        has it."""
+        (pack, drum), kit = self.drums[layer["kit"]], self.kits[layer["kit"]]
+        velocity = kit.get("velocities", VELOCITIES)[0 if layer.get("softly") else -1]
+        return [(f"{pack.name}:{path}", (*how, None)) for path, *how in drum.plays(velocity, 0)]
+
     def _hits(self, beat, line, number, drummed):
         """What a line of a beat plays, as events() has it, and then, for a drum of an instrument pack's kit, how: how many
         semitones up, how loud, where, and after how many seconds another drum of the kit stops it, which events() knows; and
@@ -740,6 +750,8 @@ class Pack:
             for layer in sound["layers"]:
                 for take in taken(layer):
                     found += self.takes(self.own[take]) if take in self.own else [take]
+                if "kit" in layer:
+                    found += [take for take, _ in self.one_hit(layer)]
                 if layer.get("play") in self.instruments:
                     for number, note in enumerate(self.strings(layer["play"], layer["notes"].split())):
                         found += [take for take, *_ in self.played_at_once(layer, number, midi(note))]

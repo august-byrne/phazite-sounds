@@ -923,7 +923,8 @@ default_path=Samples/ amp_veltrack=0 loop_mode=one_shot
         "kits": {"kick": {"pack": "plucks", "file": "Kit.sfz", "key": "C2"}, "closed": {"pack": "plucks", "file": "Kit.sfz", "key": "F#2", "level": -6},
                  "open": {"pack": "plucks", "file": "Kit.sfz", "key": "A#2", "velocities": [30, 100, 101]}},
         "sounds": [{"file": "Chords/Two Notes", "about": "a chord of a soft one", "fade": 0.05, "layers": [{"play": "pluck", "notes": "A3 C#4", "softly": True, "seconds": 0.5}]},
-                   {"file": "Chords/One Stroke", "about": "a stroke over the strings", "layers": [{"play": "whole stroke", "notes": "A3 C#4 E4", "seconds": 0.5, "strum": 0.1}]}],
+                   {"file": "Chords/One Stroke", "about": "a stroke over the strings", "layers": [{"play": "whole stroke", "notes": "A3 C#4 E4", "seconds": 0.5, "strum": 0.1}]},
+                   {"file": "Chords/One Hit", "about": "a hat that opens once", "layers": [{"kit": "open"}]}],
         "beats": [{"name": "Struck", "bpm": 120, "bars": 1, "about": "a hat that closes now and then", "feel": [0, 0, 0, 0, 0, 0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0],
                    "lines": [{"kit": "closed", "hits": "x...x..........."}, {"kit": "open", "hits": "..x..o......X..."}, {"kit": "kick", "hits": "........x......."}],
                    "fill": [{"kit": "kick", "hits": "x..............."}]}],
@@ -991,6 +992,14 @@ default_path=Samples/ amp_veltrack=0 loop_mode=one_shot
             (0.0, "closed", "Soft A3.wav", 0.0, 0.0, 1.0, 0.25), (2.0, "open", "Hard A3 1.wav", 0.0, 0.0, 0.0, 0.25),  # Until the hat closes on the fifth step
             (4.0, "closed", "Soft A3.wav", 0.0, 0.0, 1.0, 0.125), (5.0, "open", "Hard A3 2.wav", 0.0, 0.0, 0.0, 0.875),  # The two takes take turns, and the hat stops itself
             (8.5, "kick", "Soft A3.wav", 0.0, -3.0, 0.0, None), (12.0, "open", "Hard A3 2.wav", 0.0, 2.0, 0.0, 0.5)])  # Struck hard, until the loop begins again
+
+    def test_a_one_shot_hits_a_drum_of_a_kit(self):
+        takes = lambda **layer: [take for take, _ in self.pack.one_hit(layer)]
+        self.assertEqual((takes(kit="open"), takes(kit="open", softly=True)), (["Test Plucks:Samples/Hard A3 2.wav"], ["Test Plucks:Samples/Hard A3 1.wav"]))
+        self.assertEqual(self.pack.takes(self.part("One Hit")), ["Test Plucks:Samples/Hard A3 2.wav"])
+        self.assertAlmostEqual(strongest(self.made["Chords/One Hit"]), 220, delta=1)
+        with self.assertRaisesRegex(recipes.Mistake, "a sound: no drum of an instrument pack's kit is called \"pluck\""):
+            self.pack._look_at_layer({"kit": "pluck"}, "a sound")
 
     def test_a_hat_that_closes_stops_the_open_one(self):
         self.renderer.hits = {}

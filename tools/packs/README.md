@@ -59,6 +59,7 @@ Each has a `file` (its folder and name, without `.flac`), an `about`, and `layer
 | `take` | A recording: its name, or `"collection:path"`. Or one of the pack's own sounds, by its `file`. |
 | `takes` | Several recordings at once, each up to `loose` seconds late, spread `wide` (0 to 1) from side to side. |
 | `play` | An instrument's or a synth's `notes` (`"D3 F3 A3"`), held for `seconds`, each note `strum` seconds after the last, `softly` or not; an instrument's by a number of `players`, and with a `release` as in a set. With `lead`, the sound begins up to so many seconds before its notes, for an instrument that has a `lead`; without it, right at them. |
+| `kit` | One hit on a drum of an instrument pack's kit, by the name it has under `kits`: a hard one, or a soft one `softly`. |
 | `thump` | A drum's body: a sine that falls from one frequency to another (`[120, 45]`), `bend` seconds fast (0.05), dying away in `seconds`. |
 | `noise` | Noise that falls by so many decibels an octave (0 white, 3 pink, 6 brown), for `seconds`. |
 | `metal` | Pulses at pitches that don't belong together (`[317, 465, 529]`, in hertz), for `seconds`: the hats, cymbals and cowbells of a drum machine. |
