@@ -118,7 +118,7 @@
  },
  "instruments": {
   "grand piano": {"take": "pianos:Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_{note}_vl{layer}_rr1.wav", "notes": "C2 D2 E2 F#2 G#2 A#2 C3 D3 E3 F#3 G#3 A#3 C4 D4 E4 F#4 G#4 A#4 C5 D5 E5 F#5 G#5 A#5 C6", "loud": 4, "soft": 2, "early": 0.006, "cut": [70, null], "bands": [[2500, 3, "high"]]},
-  "contrabass": {"take": "strings:Solo Contrabass/Pizz/BKCtbss_Pizz_{note}_v{layer}_rr{turn}.wav", "notes": "E0 F#0 G0 A#0 C1 E1 G#1:1 A1:1 C#2:1 E2:1", "octave": 1, "loud": 3, "soft": 1, "turns": [1, 2], "short": true, "early": 0.006, "cut": [32, null]},
+  "upright bass": {"pack": "basses", "file": "Upright Bass.sfz", "velocities": [40, 68, 96]},
   "vibraphone": {"take": "metals:Vibraphone/Soft Mallets/Vibes_soft_{note}_v{layer}_rr1_Main.wav", "notes": "C3 E3 G3 B3 D4 F4 A4 C5 E5", "octave": 1, "loud": 2, "early": 0.006, "cut": [120, null]},
   "muted trumpet": {"take": "brass:Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_{note}_v{layer}_rr1.wav", "notes": "A#2 C3 D#3 G#3 A#3 D4 F4 A4", "octave": 1, "loud": 3, "soft": 1, "early": 0.015, "cut": [220, 6000], "bands": [[600, 6, 0.6], [3000, -12, 0.6]]},
   "flute": {"take": "winds:Flute/susvib/LDFlute_susvib_{note}_v1_1.wav", "notes": "C3 E3 A3 C4 E4 A4 C5 E5 A5 C6", "octave": 1, "loud": 1, "early": 0.022, "cut": [180, null]},
@@ -563,8 +563,8 @@
   {"file": "Bass/Bass DnB Wobble Triplet A1 174 BPM", "about": "a bar of it: the filter opens three times a beat", "seconds": 1.37931, "fade": 0.03, "drive": 5, "cut": [28, 10000], "layers": [
    {"play": "clean sub", "notes": "A1", "seconds": 1.36, "level": -1},
    {"play": "wobbler", "notes": "A1", "seconds": 1.36, "cut": [120, null], "open": [[0, 4200], [0.09, 240], [0.1149, 2600], [0.2, 240], [0.2299, 3200], [0.32, 240], [0.3448, 4200], [0.435, 240], [0.4598, 2600], [0.55, 240], [0.5747, 3200], [0.665, 240], [0.6897, 4200], [0.78, 240], [0.8046, 2600], [0.895, 240], [0.9195, 3200], [1.01, 240], [1.0345, 4200], [1.125, 240], [1.1494, 2600], [1.24, 240], [1.2644, 3200], [1.355, 240]], "sharp": 2.4, "drive": 4, "level": 4, "bands": [[1800, 5, "high"]]}]},
-  {"file": "Bass/Bass DnB Upright A1", "about": "a plucked contrabass, for jazzy steps, with a sub to carry it", "seconds": 1.0, "fade": 0.3, "drive": 3, "cut": [30, null], "layers": [
-   {"play": "contrabass", "notes": "A1", "seconds": 0.9, "bands": [[900, 8, 0.7], [2500, 5, "high"]], "squash": 5, "level": 0},
+  {"file": "Bass/Bass DnB Upright A1", "about": "a plucked double bass, for jazzy steps, with a sub to carry it", "seconds": 1.0, "fade": 0.3, "drive": 2, "cut": [30, null], "layers": [
+   {"play": "upright bass", "notes": "A1", "seconds": 0.9, "squash": 3, "level": 0},
    {"play": "clean sub", "notes": "A1", "seconds": 0.5, "shape": [[0, 0], [0.7, -16]], "level": -5}]},
   {"file": "Chords/Chord DnB Air Am", "about": "a thin, high pad that is mostly breath", "seconds": 5.6, "fade": 1.6, "layers": [
    {"play": "air pad", "notes": "A3 C4 E4 G4 B4", "seconds": 4.2, "level": 0, "chorus": [0.3, 5], "hall": "hall", "wet": -6}]},
@@ -790,8 +790,8 @@
    "Arp": {"voices": [
     {"notes": "D#5:3! A#4:3 F#4:2 E5:3! D#5:3 A#4:2 | D#5:3! A#4:3 F#4:2 C#5:3! A#4:3 F#4:2 | D#5:3! A#4:3 F#4:2 E5:3! D#5:3 A#4:2 | F#5:3! D#5:3 B4:2 E5:3! D#5:3 B4:2 |", "with": [{"play": "glass", "hold": 0.9, "cut": [250, 6000], "echo": [3, -11, 5], "hall": "hall", "wet": -8}]}]}}},
   {"name": "Drumfunk", "bpm": 170, "key": "Cm", "bars": 8, "about": "a jazz club, long after closing, and nobody has told the drummer", "swing": 0.12, "parts": {
-   "Bass": {"drive": 3, "cut": [20, null], "voices": [
-    {"notes": "C2:4! -:2 C2:2 -:2 Eb2:2 G1:4 | C2:4! -:2 Bb1:2 -:2 C2:2 Eb2:4 | F1:4! -:2 F1:2 -:2 Ab1:2 C2:4 | F1:4! -:2 Eb2:2 -:2 C2:2 Ab1:4 | Ab1:4! -:2 Ab1:2 -:2 C2:2 Eb2:4 | Ab1:4! -:2 G1:2 -:2 Ab1:2 Bb1:4 | G1:4! -:2 G1:2 -:2 B1:2 D2:4 | G1:4! -:2 F2:2 -:2 D2:2 B1:4 |", "with": [{"play": "contrabass", "hold": 1.0, "release": 0.12, "bands": [[900, 7, 0.7]], "squash": 4}, {"play": "clean sub", "hold": 0.7, "level": -6}]}]},
+   "Bass": {"drive": 2, "cut": [20, null], "voices": [
+    {"notes": "C2:4! -:2 C2:2 -:2 Eb2:2 G1:4 | C2:4! -:2 Bb1:2 -:2 C2:2 Eb2:4 | F1:4! -:2 F1:2 -:2 Ab1:2 C2:4 | F1:4! -:2 Eb2:2 -:2 C2:2 Ab1:4 | Ab1:4! -:2 Ab1:2 -:2 C2:2 Eb2:4 | Ab1:4! -:2 G1:2 -:2 Ab1:2 Bb1:4 | G1:4! -:2 G1:2 -:2 B1:2 D2:4 | G1:4! -:2 F2:2 -:2 D2:2 B1:4 |", "with": [{"play": "upright bass", "hold": 1.0, "release": 0.12, "squash": 3}, {"play": "clean sub", "hold": 0.7, "level": -6}]}]},
    "Chords": {"voices": [
     {"notes": "-:4 Eb4+G4+Bb4+D5:3! -:3 Eb4+G4+Bb4+D5:2 -:4 | -:6 Eb4+G4+Bb4+D5:2? -:4 Eb4+G4+Bb4+D5:3 -:1 | -:4 Ab3+Eb4+G4+C5:3! -:3 Ab3+Eb4+G4+C5:2 -:4 | -:6 Ab3+Eb4+G4+C5:2? -:4 Ab3+Eb4+G4+C5:3 -:1 | -:4 C4+Eb4+G4+Bb4:3! -:3 C4+Eb4+G4+Bb4:2 -:4 | -:6 C4+Eb4+G4+Bb4:2? -:4 C4+Eb4+G4+Bb4:3 -:1 | -:4 F4+Ab4+B4+D5:3! -:3 F4+Ab4+B4+D5:2 -:4 | -:6 F4+Ab4+B4+D5:2? -:4 F4+Ab4+B4+D5:3 -:1 |", "with": [{"play": "vibraphone", "hold": 1.4, "release": 0.6, "hall": "studio", "wet": -9}, {"play": "electric piano", "level": -5, "hold": 1.0, "hall": "studio", "wet": -11}]}]},
    "Melody": {"voices": [

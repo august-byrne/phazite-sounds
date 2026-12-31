@@ -55,11 +55,6 @@
    "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"}
  },
  "recordings": {
-  "bass guitar F#1": {"take": "clips:dev/266464.wav", "title": "30.wav", "author": "kubriel"},
-  "bass guitar A1": {"take": "clips:dev/266480.wav", "title": "33.wav", "author": "kubriel"},
-  "bass guitar A#1": {"take": "clips:dev/266479.wav", "title": "34.wav", "author": "kubriel"},
-  "bass guitar C#2": {"take": "clips:dev/266484.wav", "title": "37.wav", "author": "kubriel"},
-  "bass guitar B2": {"take": "clips:dev/266475.wav", "title": "47.wav", "author": "kubriel"},
   "tonewheel organ E4": {"take": "clips:dev/245074.wav", "title": "e4.wav", "author": "hammondman"},
   "tonewheel organ G4": {"take": "clips:dev/245078.wav", "title": "g4.wav", "author": "hammondman"},
   "tonewheel organ B4": {"take": "clips:dev/245063.wav", "title": "b4.wav", "author": "hammondman"},
@@ -145,7 +140,7 @@
  },
  "instruments": {
   "grand piano": {"take": "pianos:Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_{note}_vl{layer}_rr1.wav", "notes": "C2 D2 E2 F#2 G#2 A#2 C3 D3 E3 F#3 G#3 A#3 C4 D4 E4 F#4 G#4 A#4 C5 D5 E5 F#5 G#5 A#5 C6", "loud": 4, "soft": 2, "early": 0.006, "cut": [70, null], "bands": [[2500, 3, "high"]]},
-  "contrabass": {"take": "strings:Solo Contrabass/Pizz/BKCtbss_Pizz_{note}_v{layer}_rr{turn}.wav", "notes": "E0 F#0 G0 A#0 C1 E1 G#1:1 A1:1 C#2:1 E2:1", "octave": 1, "loud": 3, "soft": 1, "turns": [1, 2], "short": true, "early": 0.006, "cut": [32, null]},
+  "upright bass": {"pack": "basses", "file": "Upright Bass.sfz", "velocities": [40, 68, 96]},
   "vibraphone": {"take": "metals:Vibraphone/Soft Mallets/Vibes_soft_{note}_v{layer}_rr1_Main.wav", "notes": "C3 E3 G3 B3 D4 F4 A4 C5 E5", "octave": 1, "loud": 2, "early": 0.006, "cut": [120, null]},
   "muted trumpet": {"take": "brass:Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_{note}_v{layer}_rr1.wav", "notes": "A#2 C3 D#3 G#3 A#3 D4 F4 A4", "octave": 1, "loud": 3, "soft": 1, "early": 0.015, "cut": [220, 6000], "bands": [[600, 6, 0.6], [3000, -12, 0.6]]},
   "flute": {"take": "winds:Flute/susvib/LDFlute_susvib_{note}_v1_1.wav", "notes": "C3 E3 A3 C4 E4 A4 C5 E5 A5 C6", "octave": 1, "loud": 1, "early": 0.022, "cut": [180, null]},
@@ -156,7 +151,6 @@
   "trombones short": {"take": "brass:Tenor Trombone/stac/tenortbn_stac_{note}_v{layer}_rr{turn}.wav", "notes": "A#0 F1 A#1 F2 A#2:3 D3 F3", "octave": 1, "loud": 4, "turns": [1, 2], "short": true, "cut": [60, null]},
   "marimba": {"take": "metals:Marimba/Marimba_hit_Outrigger_{note}_loud_01.wav", "notes": "F1 C2 G2 B2 F3 C4 G4 B4 F5 C6", "octave": 1, "loud": 1, "short": true, "cut": [60, null]},
   "upright piano": {"take": "pianos:Upright Piano, Knight/Sustains/Player_vl{layer}_rr1_{note}.wav", "notes": "F1 G1 A1 B1 C#2 D#2 F2 G2 A2 B2 C#3 D#3 F3 G3 A3 B3 C#4 D#4 F4 G4 A4 B4 C#5 D#5 F5 G5", "octave": 1, "loud": 2, "soft": 1, "cut": [60, null], "bands": [[2500, 3, "high"]]},
-  "bass guitar": {"take": "bass guitar {note}", "notes": "F#1 A1 A#1 C#2 B2", "loud": 1, "short": true, "early": 0.004, "cut": [34, null], "bands": [[80, 1.5, 1.0], [260, -2, 1.0], [900, 6, 0.7], [2400, 8, "high"]]},
   "band bass": {"pack": "basses", "file": "Electric Bass.sfz", "velocities": [60, 90, 115], "bands": [[80, 2, 1.0], [300, -2.5, 0.9]]},
   "tonewheel organ": {"take": "tonewheel organ {note}", "notes": "E4 G4 B4 C5 F5", "loud": 1, "cut": [60, null], "bands": [[2600, 5, "high"]]},
   "voice": {"take": "voice {note}", "notes": "C3 C4 G#4", "loud": 1, "cut": [110, null], "bands": [[3500, 3, "high"]]},
@@ -697,7 +691,7 @@
    {"play": "round sub", "notes": "A1", "seconds": 0.92238, "level": -2},
    {"play": "house growl", "notes": "A1", "seconds": 0.92238, "cut": [90, null], "talk": [[0, 3, "o", "a"]], "fold": 1.6, "drive": 9, "dense": 10, "chorus": [0.5, 2], "bands": [[300, 2, 0.8], [2000, 5, "high"]], "level": 5}]},
   {"file": "Bass/Bass House Guitar A1", "about": "a real bass guitar, played with the fingers", "seconds": 1.6, "fade": 0.3, "squash": 4, "drive": 4, "cut": [24, null], "layers": [
-   {"play": "bass guitar", "notes": "A1", "seconds": 1.4, "release": 0.2, "level": 0}]},
+   {"play": "band bass", "notes": "A1", "seconds": 1.4, "release": 0.2, "level": 0}]},
   {"file": "Bass/Bass House Hollow A1", "about": "a square drainpipe", "seconds": 0.44, "fade": 0.06, "cut": [28, null], "drive": 1.0, "layers": [
    {"play": "round sub", "notes": "A1", "seconds": 0.32, "level": -2},
    {"play": "hollow", "notes": "A1", "seconds": 0.32, "cut": [90, null], "drive": 7.0, "dense": 12.0, "bands": [[300, -0.0, 0.8], [2000, 6.0, "high"]], "open": [[0, 1404.0], [0.138, 2557.0], [0.3, 771.0]], "sharp": 1.2, "fold": 2.41, "level": 6.0}]},
@@ -726,7 +720,7 @@
   {"file": "Bass/Bass House Tropical A1", "about": "a soft, woody note with sand on it", "seconds": 0.62, "fade": 0.18, "cut": [24, null], "layers": [
    {"play": "tropical bass", "notes": "A1", "seconds": 0.42, "level": 0}]},
   {"file": "Bass/Bass House Upright A1", "about": "a double bass, plucked close to the microphone", "seconds": 1.4, "fade": 0.35, "squash": 3, "cut": [24, null], "layers": [
-   {"play": "contrabass", "notes": "A1", "seconds": 1.1, "release": 0.25, "cut": [36, null], "bands": [[900, 3, 0.8]], "level": 0}]},
+   {"play": "upright bass", "notes": "A1", "seconds": 1.1, "release": 0.25, "level": 0}]},
   {"file": "Bass/Bass House Warp A1", "about": "bent up from below, with a growl in its throat", "seconds": 0.75, "fade": 0.16, "drive": 3, "cut": [24, null], "layers": [
    {"play": "warp bass", "notes": "A1", "seconds": 0.6, "level": 0}]},
   {"file": "Bass/Bass UKG Donk A1", "about": "a plank, tuned", "seconds": 0.4, "fade": 0.06, "cut": [28, null], "drive": 1.0, "layers": [
@@ -1543,8 +1537,8 @@
    "Melody": {"loose": 0.005, "voices": [
     {"notes": "-:4 F5:2! A5:2 G5:1 F5:1 D5:2 C5:4 | -:4 E5:2! G5:2 E5:1 C5:1 A4:2 G4:4? | -:2 A4:2 C5:2 E5:2 F5:4! E5:2 C5:2 | D5:6! -:2 D5:1 Eb5:1 G5:2 F5:4 | -:4 F5:2! A5:2 C6:1 A5:1 F5:2 D5:4 | E5:4! -:4 Eb5:2 C5:2 A4:4 | -:2 Bb4:2 D5:2 F5:2 A5:4! G5:2 F5:2 | E5:4! D5:2 Bb4:2 G4:4? -:4 |", "with": [{"play": "flute", "hold": 0.95, "release": 0.12, "echo": [3, -13, 5], "hall": "plate", "wet": -11, "level": 0}]}]}}},
   {"name": "Jackin", "bpm": 126, "key": "Cm", "bars": 4, "about": "a jazz club that let the wrong band in, and didn't regret it", "swing": 0.24, "parts": {
-   "Bass": {"cut": [24, null], "squash": 5, "drive": 4, "voices": [
-    {"notes": "C2:2! -:2 Eb2:1 -:1 F2:1! -:1 G2:2 -:1 Bb1:1 C2:2! G1:2 | F1:2! -:2 A1:1 -:1 C2:1! -:1 Eb2:2 -:1 C2:1 A1:2! F1:2 | C2:2! -:2 Eb2:1 -:1 F2:1! -:1 G2:2 -:1 Bb2:1 G2:2! Eb2:2 | Ab1:2! -:2 C2:1 -:1 Ab1:1! -:1 G1:2 -:1 B1:1 D2:2! G1:2 |", "with": [{"play": "contrabass", "hold": 0.95, "release": 0.05, "cut": [36, null], "bands": [[900, 4, 0.8]], "level": 0}]}]},
+   "Bass": {"cut": [24, null], "squash": 3, "drive": 2, "voices": [
+    {"notes": "C2:2! -:2 Eb2:1 -:1 F2:1! -:1 G2:2 -:1 Bb1:1 C2:2! G1:2 | F1:2! -:2 A1:1 -:1 C2:1! -:1 Eb2:2 -:1 C2:1 A1:2! F1:2 | C2:2! -:2 Eb2:1 -:1 F2:1! -:1 G2:2 -:1 Bb2:1 G2:2! Eb2:2 | Ab1:2! -:2 C2:1 -:1 Ab1:1! -:1 G1:2 -:1 B1:1 D2:2! G1:2 |", "with": [{"play": "upright bass", "hold": 0.95, "release": 0.05, "level": 0}]}]},
    "Chords": {"squash": 4, "voices": [
     {"notes": "-:2 Eb4+G4+Bb4+D5:1! -:3 Eb4+G4+Bb4+D5:1! -:3 Eb4+G4+Bb4+D5:1! -:2 Eb4+G4+Bb4+D5:1 -:2 | -:2 Eb4+G4+A4+C5:1! -:3 Eb4+G4+A4+C5:1! -:2 Eb4+G4+A4+C5:1! Eb4+G4+A4+C5:1 -:5 | -:2 Eb4+G4+Bb4+D5:1! -:3 Eb4+G4+Bb4+D5:1! -:3 Eb4+G4+Bb4+D5:1! -:2 Eb4+G4+Bb4+D5:1 -:2 | -:2 F4+Ab4+B4+Eb5:1! -:3 F4+Ab4+B4+Eb5:1! -:2 F4+Ab4+B4+Eb5:1! F4+Ab4+B4+Eb5:1 -:5 |", "with": [{"play": "tonewheel organ", "hold": 0.9, "release": 0.03, "drive": 8, "chorus": [6.4, 1.6], "hall": "studio", "wet": -13, "level": 0}]},
     {"notes": "-:16 | -:12 Eb4+A4+C5:1! -:1 Eb4+A4+C5:1! -:1 | -:16 | C5+Eb5+Ab5:1! -:2 C5+Eb5+Ab5:1! -:4 B4+D5+F5:1! -:2 B4+D5+G5:2! -:3 |", "with": [{"play": "trumpets short", "players": 2, "hall": "studio", "wet": -10, "level": 0}, {"play": "trombones short", "up": -12, "players": 2, "hall": "studio", "wet": -10, "level": -3}]}]},

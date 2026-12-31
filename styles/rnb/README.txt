@@ -62,9 +62,8 @@ The rest is made from recordings that people have dedicated to the public domain
     cajon, snares, a tom, a kettledrum, cymbals, congas, bongos, claps, shakers, a cabasa, a tambourine, triangles,
     cowbells, a woodblock, finger cymbals, a vibraslap, a mark tree, wind chimes and a bell tree from the Versilian
     Community Sample Library, by Versilian Studios: https://github.com/sgossner/VCSL
-  - violins, violas, cellos, a double bass, trumpets, a trombone, a flute and runs on a glockenspiel from VSCO 2
-    Community Edition, by Versilian Studios (Sam Gossner) and Ivy Audio (Simon Dalzell):
-    https://github.com/sgossner/VSCO-2-CE
+  - violins, violas, cellos, trumpets, a trombone, a flute and runs on a glockenspiel from VSCO 2 Community Edition, by
+    Versilian Studios (Sam Gossner) and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
   - an electric guitar, clean and with a palm on its strings, from Black And Green Guitars, by Drogomir Smolken
     (Karoryfer Samples), recorded by Brian Wood: https://github.com/sfzinstruments/karoryfer.black-and-green-guitars
   - a hollow guitar and a steel-string guitar from Shinyguitar, by Drogomir Smolken (Karoryfer Samples):
@@ -75,6 +74,8 @@ The rest is made from recordings that people have dedicated to the public domain
     https://github.com/sfzinstruments/karoryfer.black-and-blue-basses
   - a muted bass from Pastabass, by spacecoyote and Drogomir Smolken (Karoryfer Samples):
     https://github.com/sfzinstruments/karoryfer.pastabass
+  - an upright bass from Meatbass, by Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof:
+    https://github.com/sfzinstruments/karoryfer.meatbass
   - an electric piano by Jeff Learman, from the Discord SFZ GM Bank:
     https://github.com/sfzinstruments/Discord-SFZ-GM-Bank
   - voices recorded by maurolupo, davidkyoku, notembug, GrowingUp, bone666138, ProtoSounds, Artmasterrich, ecfike,

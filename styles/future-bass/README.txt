@@ -58,12 +58,14 @@ The rest is made from recordings that people have dedicated to the public domain
   - a grand piano, a harp, a kalimba, a glockenspiel, a marimba, a xylophone, an ocarina, a toy train whistle, a mark
     tree, a bell tree, a conga, a slit drum, claps, shakers, a tambourine, a triangle and a woodblock from the
     Versilian Community Sample Library, by Versilian Studios: https://github.com/sgossner/VCSL
-  - violins, violas, cellos, a double bass, runs on a glockenspiel and a breaking glass from VSCO 2 Community Edition,
-    by Versilian Studios (Sam Gossner) and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
+  - violins, violas, cellos, runs on a glockenspiel and a breaking glass from VSCO 2 Community Edition, by Versilian
+    Studios (Sam Gossner) and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
   - an electric guitar from Black And Green Guitars, by Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood:
     https://github.com/sfzinstruments/karoryfer.black-and-green-guitars
   - a bass guitar from Black And Blue Basses, by Drogomir Smolken (Karoryfer Samples):
     https://github.com/sfzinstruments/karoryfer.black-and-blue-basses
+  - an upright bass from Meatbass, by Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof:
+    https://github.com/sfzinstruments/karoryfer.meatbass
   - a nylon-string guitar from Meta Nylon Guitar, by Meta (Meta Open Sound):
     https://github.com/facebookincubator/Meta-open-sound
   - an electric piano by Jeff Learman, from the Discord SFZ GM Bank:

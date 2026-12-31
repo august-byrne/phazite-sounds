@@ -59,8 +59,8 @@ The rest is made from recordings that people have dedicated to the public domain
   - pianos, a harp, a vibraphone, claps, congas, bongos, shakers, triangles, cowbells, claves, a guiro, a woodblock and
     some of the drums from the Versilian Community Sample Library, by Versilian Studios:
     https://github.com/sgossner/VCSL
-  - strings, trumpets, trombones, horns, a flute and a double bass from VSCO 2 Community Edition, by Versilian Studios
-    (Sam Gossner) and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
+  - strings, trumpets, trombones, horns and a flute from VSCO 2 Community Edition, by Versilian Studios (Sam Gossner)
+    and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
   - a cajon from Gogodze Phu Vol I, by Karoryfer Lecolds:
     https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-i
   - a hollow guitar, and strokes on strings that a hand holds still, from Shinyguitar, by Drogomir Smolken (Karoryfer
@@ -71,18 +71,19 @@ The rest is made from recordings that people have dedicated to the public domain
     Samples): https://github.com/sfzinstruments/karoryfer.black-and-blue-basses
   - the dead strokes between the notes of a slapped bass from Swagbass, by Drogomir Smolken (Karoryfer Samples):
     https://github.com/sfzinstruments/karoryfer.swagbass
+  - an upright bass from Meatbass, by Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof:
+    https://github.com/sfzinstruments/karoryfer.meatbass
   - an electric piano by Jeff Learman, from the Discord SFZ GM Bank:
     https://github.com/sfzinstruments/Discord-SFZ-GM-Bank
   - a nylon guitar from Meta Nylon Guitar, by Meta (Meta Open Sound):
     https://github.com/facebookincubator/Meta-open-sound
-  - the drums and the drum loops of RytmenPinnen, a bass guitar of kubriel, the slapped bass of GRD-music-, a nylon
-    guitar of j_e_f_f_g, the tonewheel organ of hammondman, the voices of davidkyoku, maurolupo, MadamVicious, druki and
-    jukkis111 and friends, the claps of meisterleise, lafashion and jimmygu3, records without music by dayvonjersen,
-    Groschi and musicvision31, a platform by derjuli, a crowd by Adam_N, and most of the snares, hats and cymbals, by
-    minorr, stomachache, captain k man, Heigh-hoo, bigjoedrummer, tvfs, RutgerMuller, zinzan_101, Matias.Reccius,
-    Sajmund, pjcohen, trivialAccapella, shpira, folktelemetry, CBeeching and beskhu, from FSD50K, a collection of
-    Freesound's sounds by Eduardo Fonseca and others at the Music Technology Group of Universitat Pompeu Fabra:
-    https://zenodo.org/records/4060432
+  - the drums and the drum loops of RytmenPinnen, the slapped bass of GRD-music-, a nylon guitar of j_e_f_f_g, the
+    tonewheel organ of hammondman, the voices of davidkyoku, maurolupo, MadamVicious, druki and jukkis111 and friends,
+    the claps of meisterleise, lafashion and jimmygu3, records without music by dayvonjersen, Groschi and musicvision31,
+    a platform by derjuli, a crowd by Adam_N, and most of the snares, hats and cymbals, by minorr, stomachache, captain
+    k man, Heigh-hoo, bigjoedrummer, tvfs, RutgerMuller, zinzan_101, Matias.Reccius, Sajmund, pjcohen, trivialAccapella,
+    shpira, folktelemetry, CBeeching and beskhu, from FSD50K, a collection of Freesound's sounds by Eduardo Fonseca and
+    others at the Music Technology Group of Universitat Pompeu Fabra: https://zenodo.org/records/4060432
     Each clip in FSD50K has a licence of its own, and only clips under CC0 are used here.
 Credit isn't required, but they deserve it.
 

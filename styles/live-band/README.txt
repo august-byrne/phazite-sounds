@@ -61,9 +61,8 @@ The rest is made from recordings that people have dedicated to the public domain
   - a grand piano, an upright piano, a vibraphone, a strumstick, claps, congas, shakers, a triangle, cowbells, a cabasa,
     a vibraslap, a woodblock and many of the drums and cymbals from the Versilian Community Sample Library, by Versilian
     Studios: https://github.com/sgossner/VCSL
-  - strings, a violin, a double bass, trumpets, trombones, a tuba, a clarinet, a flute and a piece of metal from VSCO 2
-    Community Edition, by Versilian Studios (Sam Gossner) and Ivy Audio (Simon Dalzell):
-    https://github.com/sgossner/VSCO-2-CE
+  - strings, a violin, trumpets, trombones, a tuba, a clarinet, a flute and a piece of metal from VSCO 2 Community
+    Edition, by Versilian Studios (Sam Gossner) and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
   - a cajon from Gogodze Phu Vol I, by Karoryfer Lecolds:
     https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-i
   - the acoustic guitars from Meta Steel Guitar and Meta Nylon Guitar, by Meta (Meta Open Sound):
@@ -78,17 +77,19 @@ The rest is made from recordings that people have dedicated to the public domain
     https://github.com/sfzinstruments/karoryfer.black-and-blue-basses
   - a muted bass from Pastabass, by spacecoyote and Drogomir Smolken (Karoryfer Samples):
     https://github.com/sfzinstruments/karoryfer.pastabass
+  - an upright bass, plucked and bowed, from Meatbass, by Drogomir Smolken (Karoryfer Samples), recorded by Ludwik
+    Zamenhof: https://github.com/sfzinstruments/karoryfer.meatbass
   - an electric piano by Jeff Learman, from the Discord SFZ GM Bank:
     https://github.com/sfzinstruments/Discord-SFZ-GM-Bank
-  - a bass guitar of kubriel, the slapped bass of GRD-music-, a slap on a double bass by pjcohen, the guitars of
-    stomachache, SpeedY and guitarmaster, the slides and guitar noises of FullMetalJedi, jlevenfeld and davidkyoku, the
-    ukulele of heiskr, the harmonica of StevenT2112, the tonewheel organ and the accordion of hammondman, the voices of
-    davidkyoku, maurolupo, druki, dr_skitz and jukkis111 and friends, the claps and snaps of meisterleise, lafashion and
-    jimmygu3, the tambourines of beskhu and cabled_mess, the audiences of Adam_N, bcginn, felix.blume and
-    KentVideoProduction, the end of a song by Mynk-01 and friends, the kick of RytmenPinnen, and more kicks, snares,
-    hats and cymbals, by captain k man, stomachache, Matias.Reccius, minorr, bigjoedrummer, CBeeching, trivialAccapella,
-    pjcohen and Sajmund, from FSD50K, a collection of Freesound's sounds by Eduardo Fonseca and others at the Music
-    Technology Group of Universitat Pompeu Fabra: https://zenodo.org/records/4060432
+  - the slapped and the fretless bass of GRD-music-, a slap on a double bass by pjcohen, the guitars of stomachache,
+    SpeedY and guitarmaster, the slides and guitar noises of FullMetalJedi, jlevenfeld and davidkyoku, the ukulele of
+    heiskr, the harmonica of StevenT2112, the tonewheel organ and the accordion of hammondman, the voices of davidkyoku,
+    maurolupo, druki, dr_skitz and jukkis111 and friends, the claps and snaps of meisterleise, lafashion and jimmygu3,
+    the tambourines of beskhu and cabled_mess, the audiences of Adam_N, bcginn, felix.blume and KentVideoProduction, the
+    end of a song by Mynk-01 and friends, the kick of RytmenPinnen, and more kicks, snares, hats and cymbals, by captain
+    k man, stomachache, Matias.Reccius, minorr, bigjoedrummer, CBeeching, trivialAccapella, pjcohen and Sajmund, from
+    FSD50K, a collection of Freesound's sounds by Eduardo Fonseca and others at the Music Technology Group of
+    Universitat Pompeu Fabra: https://zenodo.org/records/4060432
     Each clip in FSD50K has a licence of its own, and only clips under CC0 are used here.
 Credit isn't required, but they deserve it.
 

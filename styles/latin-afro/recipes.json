@@ -45,10 +45,6 @@
    "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/VSCO%201%20Percussion/",
    "download": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/52ceb8232052f43e60090dbdccc6eff7d0252ac2/VSCO%201%20Percussion/",
    "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
-  "strings": {"title": "VSCO 2 Community Edition", "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-   "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/",
-   "download": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/",
-   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
   "brass": {"title": "VSCO 2 Community Edition", "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
    "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/",
    "download": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/",
@@ -137,7 +133,7 @@
  },
  "instruments": {
   "piano": {"take": "pianos:Upright Piano, Knight/Sustains/Player_vl{layer}_rr1_{note}.wav", "notes": "F1 G1 A1 B1 C#2 D#2 F2 G2 A2 B2 C#3 D#3 F3 G3 A3 B3 C#4 D#4 F4 G4 A4 B4 C#5 D#5 F5 G5", "octave": 1, "loud": 2, "soft": 1, "cut": [60, null], "bands": [[2500, 3, "high"]]},
-  "double bass": {"take": "strings:Solo Contrabass/Pizz/BKCtbss_Pizz_{note}_v{layer}_rr{turn}.wav", "notes": "E0 F#0 G0 A#0 C1 E1 G#1:1 A1:1 C#2:1 E2:1", "octave": 1, "loud": 3, "soft": 1, "turns": [1, 2], "short": true, "cut": [32, null]},
+  "upright bass": {"pack": "basses", "file": "Upright Bass.sfz", "velocities": [40, 68, 96]},
   "trumpets": {"take": "brass:Trumpet/sus/Sum_SHTrumpet_sus_{note}_v{layer}_rr1.wav", "notes": "F2 A2 C3 D#3 G3 A#3 D4 F4 A4 C5", "octave": 1, "loud": 3, "soft": 1, "cut": [140, null]},
   "trumpets short": {"take": "brass:Trumpet/stac/Sum_SHTrumpet_stac_{note}_v{layer}_rr{turn}.wav", "notes": "F2 A2 C3 D#3 F3 G3 A#3 D4 F4 A4 C5", "octave": 1, "loud": 3, "turns": [1, 2], "short": true, "cut": [140, null]},
   "trombones": {"take": "brass:Tenor Trombone/sus/tenortbn_sus_{note}_v{layer}_1.wav", "notes": "A#0:2 C#1:2 D#1 F1 A#1 D2 F2 C3 C#3 D#3 F3", "octave": 1, "loud": 3, "soft": 1, "lead": 0.1, "cut": [60, null]},
@@ -555,9 +551,9 @@
   {"file": "Bass/Bass Latin Round A1", "about": "a plump electric bass from a dance band, its treble turned down", "seconds": 1.2, "fade": 0.25, "layers": [
    {"play": "round bass", "notes": "A1", "seconds": 0.95, "release": 0.15}]},
   {"file": "Bass/Bass Latin Upright A1", "about": "a double bass, plucked", "seconds": 2.0, "fade": 0.8, "layers": [
-   {"play": "double bass", "notes": "A1", "seconds": 2.0, "bands": [[1200, 3, "high"]], "level": 0, "hall": "patio", "wet": -18}]},
+   {"play": "upright bass", "notes": "A1", "seconds": 2.0, "level": 0, "hall": "patio", "wet": -18}]},
   {"file": "Bass/Bass Latin Upright Slide A1", "about": "the same double bass, sliding up into its note", "seconds": 1.8, "fade": 0.7, "layers": [
-   {"play": "double bass", "notes": "A1", "seconds": 2.0, "glide": [[0, -5], [0.05, -5], [0.17, 0]], "bands": [[1200, 3, "high"]], "level": 0, "hall": "patio", "wet": -18}]},
+   {"play": "upright bass", "notes": "A1", "seconds": 2.0, "glide": [[0, -5], [0.05, -5], [0.17, 0]], "level": 0, "hall": "patio", "wet": -18}]},
   {"file": "Chords/Chord Afro Keys Am9", "about": "a soft electric piano with a jazz chord", "seconds": 3.1, "fade": 1.3, "layers": [
    {"play": "mellow electric piano", "notes": "A2 E3 G3 C4 E4 B4", "seconds": 2.5, "strum": 0.005, "chorus": [0.5, 3], "hall": "plate", "wet": -13}]},
   {"file": "Chords/Chord Afro Marimba Am", "about": "four mallets on a marimba", "seconds": 1.6, "fade": 0.7, "layers": [
@@ -903,7 +899,7 @@
    "Arp": {"voices": [{"notes": "F#5:1! D5:1 B4:1 F#5:1! D5:1 B4:1 F#5:1! D5:1 B5:1! F#5:1 D5:1 B5:1! F#5:1 D5:1 F#5:1! D5:1 | G5:1! D5:1 B4:1 G5:1! D5:1 B4:1 G5:1! D5:1 B5:1! G5:1 D5:1 B5:1! G5:1 D5:1 G5:1! D5:1 | F#5:1! D5:1 A4:1 F#5:1! D5:1 A4:1 F#5:1! D5:1 A5:1! F#5:1 D5:1 A5:1! F#5:1 D5:1 F#5:1! D5:1 | E5:1! C#5:1 A4:1 E5:1! C#5:1 A4:1 E5:1! C#5:1 A5:1! E5:1 C#5:1 A5:1! E5:1 C#5:1 E5:1! A4:1 |", "with": [{"play": "beach pluck", "hold": 0.6, "cut": [300, null], "echo": [3, -9, 5], "hall": "plate", "wet": -12}]}]},
    "Lead": {"voices": [{"notes": "F#5:3! E5:3 D5:2 C#5:2 D5:4 B4:2 | -:2 B4:2 D5:2 G5:4! F#5:2 E5:4 | F#5:3! E5:3 D5:2 A4:4 D5:2 E5:2 | E5:3! D5:3 C#5:4 -:2 A4:2 C#5:2 |", "with": [{"play": "beach lead", "hold": 0.9, "chorus": [0.6, 2], "echo": [3, -12, 6], "hall": "plate", "wet": -12}]}]}}},
   {"word": "Latin", "name": "Salsa", "bpm": 96, "key": "Gm", "bars": 4, "about": "a dance hall at midnight, over a 2-3 clave", "loose": 0.005, "parts": {
-   "Bass": {"voices": [{"notes": "G1:3? D2:3 C2:5! G1:3 D2:5! A1:3 C2:5! G2:3 G1:5! D2:3 C2:5! G1:3 D2:5! A1:3 D2:5! F#1:3 G1:2!", "with": [{"play": "double bass", "hold": 0.92, "release": 0.09, "bands": [[1000, 4, "high"]], "drive": 3, "hall": "patio", "wet": -18}]}]},
+   "Bass": {"voices": [{"notes": "G1:3? D2:3 C2:5! G1:3 D2:5! A1:3 C2:5! G2:3 G1:5! D2:3 C2:5! G1:3 D2:5! A1:3 D2:5! F#1:3 G1:2!", "with": [{"play": "upright bass", "hold": 0.92, "release": 0.09, "hall": "patio", "wet": -18}]}]},
    "Chords": {"voices": [{"notes": "G3+G4+G5:2! Bb3+D4+Bb4+D5:1 G3+G4+G5:2! Bb3+D4+Bb4+D5:2 G3+G4+G5:2! C4+Eb4+C5+Eb5:2 G3+G4+G5:2! C4+Eb4+C5+Eb5:2 F#3+F#4+F#5:1! | F#3+F#4+F#5:2! A3+C4+A4+C5:1 F#3+F#4+F#5:2! A3+C4+A4+C5:2 G3+G4+G5:2! C4+Eb4+C5+Eb5:2 G3+G4+G5:2! C4+Eb4+C5+Eb5:2 G3+G4+G5:1! | G3+G4+G5:2! Bb3+D4+Bb4+D5:1 G3+G4+G5:2! Bb3+D4+Bb4+D5:2 G3+G4+G5:2! C4+Eb4+C5+Eb5:2 G3+G4+G5:2! C4+Eb4+C5+Eb5:2 F#3+F#4+F#5:1! | F#3+F#4+F#5:2! A3+C4+A4+C5:1 F#3+F#4+F#5:2! A3+C4+A4+C5:2 A3+A4+A5:2! C4+Eb4+C5+Eb5:2 F#3+F#4+F#5:2! A3+C4+A4+C5:2 G3+G4+G5:1! |", "with": [{"play": "piano", "hold": 0.85, "release": 0.07, "bands": [[350, -2, 0.8]], "hall": "ballroom", "wet": -17}]}]},
    "Melody": {"drive": 2, "voices": [
     {"notes": "-:2 D5:2! Eb5:2 D5:1 C5:3! Bb4:2 C5:4! | -:2 A4:2! C5:2 A4:1 G4:3! Bb4:2 C5:4! | -:2 D5:2! G5:2 F5:1 Eb5:3! D5:2 C5:4! | D5:1! -:1 D5:1! -:2 D5:1! -:2 F#5:2! A5:4! -:2 |", "with": [
@@ -921,7 +917,7 @@
      {"play": "club organ", "hold": 0.8, "level": -9, "pan": 0.25, "hall": "patio", "wet": -13}]}]},
    "Melody": {"voices": [{"notes": "C5+E5:2! C5+E5:1 B4+D5:1 A4+C5:2 C5+E5:2 E5+A5:4! E5+G5:2 C5+E5:2 | D5+F5:2! D5+F5:1 C5+E5:1 A4+D5:2 D5+F5:2 F5+A5:4! E5+G5:2 D5+F5:2 | B4+E5:2! B4+E5:1 D5+F5:1 E5+G#5:2 G#5+B5:2 G#5+B5:4! F5+A5:2 E5+G#5:2 | E5+A5:2! C5+E5:2 A4+C5:2 C5+E5:2 C5+A4:4! -:4 |", "with": [{"play": "accordion", "hold": 0.92, "release": 0.07, "hall": "patio", "wet": -12}]}]}}},
   {"word": "Latin", "name": "Bossa", "bpm": 132, "key": "C", "bars": 4, "about": "an open window, a cool evening and the sea", "loose": 0.006, "parts": {
-   "Bass": {"voices": [{"notes": "D2:6! A1:2 A1:6! G1:2 | G1:6! D2:2 D2:6! C2:2 | C2:6! G1:2 G1:6! A1:2 | A1:6! E2:2 E2:6! D2:2 |", "with": [{"play": "double bass", "softly": true, "hold": 0.95, "release": 0.12, "bands": [[700, 6, "high"]], "hall": "patio", "wet": -18}]}]},
+   "Bass": {"voices": [{"notes": "D2:6! A1:2 A1:6! G1:2 | G1:6! D2:2 D2:6! C2:2 | C2:6! G1:2 G1:6! A1:2 | A1:6! E2:2 E2:6! D2:2 |", "with": [{"play": "upright bass", "softly": true, "hold": 0.95, "release": 0.12, "hall": "patio", "wet": -18}]}]},
    "Chords": {"voices": [{"notes": "F3+A3+C4+E4:4! -:2 F3+A3+C4+E4:4 -:2 F3+A3+C4+E4:4 | -:4 F3+A3+B3+E4:4! -:2 F3+A3+B3+E4:4 E3+G3+B3+D4:2 | E3+G3+B3+D4:4! -:2 E3+G3+B3+D4:4 -:2 E3+G3+B3+D4:4 | -:4 E3+G3+Bb3+C#4:4! -:2 E3+G3+Bb3+C#4:4 -:2 |", "with": [{"play": "piano", "softly": true, "hold": 0.8, "release": 0.16, "hall": "patio", "wet": -14}]}]},
    "Melody": {"voices": [{"notes": "-:2 A4:2 C5:2 E5:6! D5:4 | -:2 E5:4 D5:2 B4:8! | -:2 G4:2 B4:2 D5:6! C5:4 | -:2 C#5:4 Bb4:2 A4:8! |", "with": [{"play": "flute", "hold": 0.96, "release": 0.14, "hall": "ballroom", "wet": -13}]}]}}},
   {"word": "Latin", "name": "Baile Funk", "bpm": 130, "key": "Dm", "bars": 4, "about": "a wall of loudspeakers under the open sky", "parts": {
@@ -963,7 +959,7 @@
      {"play": "trombones short", "level": -4, "pan": -0.25, "hall": "ballroom", "wet": -12},
      {"play": "trombones", "hold": 0.9, "release": 0.08, "level": -4, "pan": -0.25, "hall": "ballroom", "wet": -12}]}]}}},
   {"word": "Afro", "name": "Bembe", "bpm": 112, "key": "E", "bars": 4, "steps": 3, "about": "thumb pianos in a circle, three beats against four", "loose": 0.005, "parts": {
-   "Bass": {"voices": [{"notes": "E2:3! -:2 E2:1 B1:3! E2:2 G#1:1 | A1:3! -:2 A1:1 E2:3! C#2:2 A1:1 | C#2:3! -:2 C#2:1 G#1:3! E2:2 C#2:1 | B1:3! -:2 B1:1 F#2:3! D#2:2 B1:1 |", "with": [{"play": "double bass", "hold": 0.92, "release": 0.1, "bands": [[1000, 3, "high"]], "level": 0, "hall": "patio", "wet": -17}, {"play": "soft sub", "hold": 0.85, "level": -8}]}]},
+   "Bass": {"voices": [{"notes": "E2:3! -:2 E2:1 B1:3! E2:2 G#1:1 | A1:3! -:2 A1:1 E2:3! C#2:2 A1:1 | C#2:3! -:2 C#2:1 G#1:3! E2:2 C#2:1 | B1:3! -:2 B1:1 F#2:3! D#2:2 B1:1 |", "with": [{"play": "upright bass", "hold": 0.92, "release": 0.1, "level": 0, "hall": "patio", "wet": -17}, {"play": "soft sub", "hold": 0.85, "level": -8}]}]},
    "Chords": {"voices": [{"notes": "B3+E4+G#4:3! B3+E4+G#4:3 B3+E4+G#4:2! E4+G#4+B4:2 E4+G#4+B4:2 | A3+C#4+E4:3! A3+C#4+E4:3 A3+C#4+E4:2! C#4+E4+A4:2 C#4+E4+A4:2 | G#3+C#4+E4:3! G#3+C#4+E4:3 G#3+C#4+E4:2! C#4+E4+G#4:2 C#4+E4+G#4:2 | F#3+B3+D#4:3! F#3+B3+D#4:3 F#3+B3+D#4:2! B3+D#4+F#4:2 B3+D#4+F#4:2 |", "with": [{"play": "marimba", "hall": "patio", "wet": -12}]}]},
    "Arp": {"voices": [
     {"notes": "E3:3! B3:3 E3:3! G#3:3 | A3:3! E3:3 A3:3! E3:3 | G#3:3! E3:3 G#3:3! E3:3 | F#3:3! B3:3 F#3:3! B3:3 |", "with": [{"play": "low mbira", "level": 0, "pan": -0.15, "hall": "patio", "wet": -13}]},

@@ -53,6 +53,8 @@ Most of these sounds are made from recordings that are dedicated to the public d
     https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-i
   - an electric bass from Black And Blue Basses, by Drogomir Smolken (Karoryfer Samples):
     https://github.com/sfzinstruments/karoryfer.black-and-blue-basses
+  - an upright bass from Meatbass, by Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof:
+    https://github.com/sfzinstruments/karoryfer.meatbass
   - an electric piano by Jeff Learman, from the Discord SFZ GM Bank:
     https://github.com/sfzinstruments/Discord-SFZ-GM-Bank
   - clips by six of Freesound's authors: hand drums and shakers by soneproject, timbales by Suicidity, maracas by

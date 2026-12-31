@@ -2128,12 +2128,12 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_A#0_v3_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A%230_v3_rr1.wav",
+     "title": "Meatbass: a1_vl3_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/a1_vl3_rr1.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "ffdcf783332627d78bb09c348ce5bbf64e833d529a1cfd48e05362f27a857c0a"
+     "sha256": "060f2fee87767e2a8b2e87cf194cc971634b07be6886a423108b2b84f5c76146"
     }
    ]
   },
@@ -2145,12 +2145,12 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_A#0_v3_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A%230_v3_rr1.wav",
+     "title": "Meatbass: a1_vl3_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/a1_vl3_rr1.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "ffdcf783332627d78bb09c348ce5bbf64e833d529a1cfd48e05362f27a857c0a"
+     "sha256": "060f2fee87767e2a8b2e87cf194cc971634b07be6886a423108b2b84f5c76146"
     }
    ]
   },
@@ -8997,68 +8997,140 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_G0_v1_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G0_v1_rr1.wav",
+     "title": "Meatbass: gb1_vl1_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/gb1_vl1_rr1.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "6c8ed06c816b2aee6443a3df4d8c24dd05d1e6fa72595d47b0e3755cd251e60f"
+     "sha256": "9a4761663e7af3265352334148fcf39727e91666b8e789e69364d7777326144b"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_C1_v3_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr2.wav",
+     "title": "Meatbass: eb2_vl2_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/eb2_vl2_rr1.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "242a0638d0571084b3a40da3a21a3f2dd67585e31601babf85f4251b4f67a3d3"
+     "sha256": "7af31126e4d6cfb9fc1f7aba4e02f39bd4b7a83eced346c6e3f73f067bde6fe4"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_C1_v3_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr1.wav",
+     "title": "Meatbass: c2_vl3_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/c2_vl3_rr1.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "706d82ca773408bb6cd6f22466d5d017c1d36a9055f3a6b6af864407b26c5a0d"
+     "sha256": "511d55cfa51626a2c2531278a41484e5316c401928a8fbb741c67c3105a1d7c9"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_G0_v3_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr2.wav",
+     "title": "Meatbass: gb1_vl2_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/gb1_vl2_rr2.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "7f64d7d6f6309ab622cc0e070c6d50274f73d3f483e4067a05647fb89a6f51c8"
+     "sha256": "c2f05b5f11de49fd829086d4c32d9983e569792d9fd0d6a72312c6da1b9b9b18"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_A#0_v3_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A%230_v3_rr2.wav",
+     "title": "Meatbass: eb2_vl3_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/eb2_vl3_rr2.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "47ca23f0950ab1ad7c07fd3d4743d826985cc3b79f997c372ead51ebd538a60b"
+     "sha256": "48d589780d23f89cf56339c8ca26af96a928f98855113bb790adefe339825cf8"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_G#1_v1_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G%231_v1_rr2.wav",
+     "title": "Meatbass: a1_vl2_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/a1_vl2_rr1.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "25ff38b5300151dd040fd4934e67dc668d3d63a66c4733d9971428116d1b08bc"
+     "sha256": "52ad2914e4185cbc60033b5aff2bdb53ed92dc05cbae2e30c7e525f308e83e6b"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_G0_v3_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr1.wav",
+     "title": "Meatbass: c2_vl3_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/c2_vl3_rr2.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "9dc3c010e20999e524a7694abf27c12fb55296f2d9946d70917fa82b1d076136"
+     "sha256": "76dc8c819197c8a98552b2ad3185893e653e03505e7297c3bab716916ff355ed"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_F#0_v3_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_F%230_v3_rr2.wav",
+     "title": "Meatbass: gb2_vl2_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/gb2_vl2_rr1.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "e50e59367b9b6707dbb28f97834e1d9bceabc233c5c86d3a61e8af2f5dedaaf4"
+     "sha256": "46e3f53eb05a580754da495e455340be01b4e30704fbd19f93dfdacc210cadb4"
+    },
+    {
+     "title": "Meatbass: gb1_vl3_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/gb1_vl3_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "da950703d96e1fc8d050b4bd2ca060171d1dfa1e1cd3d068b0fb718364870a2c"
+    },
+    {
+     "title": "Meatbass: eb2_vl2_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/eb2_vl2_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e09836897360ab746bebbcdb7381c5a8c9c6b1813649210fdbb8eb56b262eb40"
+    },
+    {
+     "title": "Meatbass: c2_vl3_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/c2_vl3_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7848820e7cc1158102a634a09ba08285114d1879eb5e329f518eadf2098af738"
+    },
+    {
+     "title": "Meatbass: gb1_vl2_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/gb1_vl2_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c192c5ddc57b3f35d3bb576c06e4b185e103988d66cc19450d9bb5464417733f"
+    },
+    {
+     "title": "Meatbass: eb2_vl3_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/eb2_vl3_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b621aa182dfa9d53833cfe4640d7a4a4512652ace4cd9eba6fd10604cfb7d4ab"
+    },
+    {
+     "title": "Meatbass: a1_vl2_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/a1_vl2_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5334e9841bd2078251baedf4efc4e9d549480641b537f684935f46f2c4a69398"
+    },
+    {
+     "title": "Meatbass: eb2_vl3_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/eb2_vl3_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "29e3214358f270a2a9b3af48a933888b8ccb37fe28329630137125198f76934d"
+    },
+    {
+     "title": "Meatbass: gb1_vl2_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/gb1_vl2_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "73e3d69fef4c757a8df34dabae15ed66dcb724986810843d6069c6926a2e565a"
+    },
+    {
+     "title": "Meatbass: gb1_vl3_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/gb1_vl3_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "bf60279a41eee281ff045b5c11de65fcbde440fee5aaf09867b7803582e490c4"
     }
    ]
   },
@@ -9755,68 +9827,116 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_C1_v1_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C1_v1_rr1.wav",
+     "title": "Meatbass: eb2_vl1_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/eb2_vl1_rr1.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "5591160a867b21ba193d601390c9e1f35ec8d5deb0de686a410d25a98a103b06"
+     "sha256": "2e9e567f1663ca710832008a525cf94b906f92067b8d1f80d6b429c3c898d799"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_A#0_v1_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A%230_v1_rr2.wav",
+     "title": "Meatbass: a1_vl1_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/a1_vl1_rr1.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "a82a509344a7e03e81f937b0daf647d55c3d47ec01867deeb41463d1d39209af"
+     "sha256": "4243184192f711620ae93fb9a941e2fe1ce42b73346ba38ec862b2e3d2ba0bba"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_A#0_v1_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A%230_v1_rr1.wav",
+     "title": "Meatbass: a1_vl1_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/a1_vl1_rr2.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "c172382a1c8db63d1893e909da3c0f7f96a60371dce0cfe712e64fd622066fbe"
+     "sha256": "04e43127463496028d4cb88bbe229e4aab0e5a50cfd88e247d4ad0fe6c0c1a2d"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_G0_v1_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G0_v1_rr2.wav",
+     "title": "Meatbass: gb1_vl1_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/gb1_vl1_rr1.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "805a41b3a153a8601c9308a106c33604030ff7f3c0c944a92b25663a1baa7873"
+     "sha256": "9a4761663e7af3265352334148fcf39727e91666b8e789e69364d7777326144b"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_G0_v1_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G0_v1_rr1.wav",
+     "title": "Meatbass: gb1_vl1_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/gb1_vl1_rr2.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "6c8ed06c816b2aee6443a3df4d8c24dd05d1e6fa72595d47b0e3755cd251e60f"
+     "sha256": "43b610474261d474348b12d136766a24d193eeb56dceb392c6c29d1e1b5908e3"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_C1_v1_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C1_v1_rr2.wav",
+     "title": "Meatbass: eb2_vl1_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/eb2_vl1_rr2.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "d880b29cafc4b537a5097c9b65a7e20d1be15d60efaf7ceb15e20517b6ad455b"
+     "sha256": "cd443cb68c7ab7b0d654286609f68676592b88028a67e66fbf0ab00cf8918c94"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_E1_v1_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E1_v1_rr2.wav",
+     "title": "Meatbass: eb2_vl1_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/eb2_vl1_rr3.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "9b87c1440edb95a70ca997ac83cff0d0e84c176f6269a59f86ce381f339f09ce"
+     "sha256": "3bd764931ae81904eaf50d9c1339c641764cd8b72db521297b581672e2bed2d3"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_E1_v1_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E1_v1_rr1.wav",
+     "title": "Meatbass: c2_vl1_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/c2_vl1_rr1.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "818fd3e7cc5200774333fc5dbb37e021ed0f155918cafe129acc0e90d37f9d49"
+     "sha256": "a1b6c50c17810bddb06476e606a2b0f8a449e5f6252d6807cbe89058a03ee79d"
+    },
+    {
+     "title": "Meatbass: c2_vl1_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/c2_vl1_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e7f825dcf87e4d68847b85a4a00edf364882daf1506d7f7b55afe0b9a5b23077"
+    },
+    {
+     "title": "Meatbass: gb1_vl1_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/gb1_vl1_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4a1ebd0660b3c2f08e8dd6a27d92c1fd0b9458ae1518ed03e021b6697ecfa8fd"
+    },
+    {
+     "title": "Meatbass: gb1_vl1_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/gb1_vl1_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5d9d81b51cf5699ff2a89c9dc9ef9cbe961463cedad879cb55f41b914f3f0129"
+    },
+    {
+     "title": "Meatbass: a1_vl1_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/a1_vl1_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "bb6ebdb377acc3f1b53d5a656b4575a38c23b418d95a488a2a2f01a9480f6404"
+    },
+    {
+     "title": "Meatbass: a1_vl1_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/a1_vl1_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e21f922f150ba5310f0cac29fe141de1f8c7e31daeba16287cf7240d35c764fc"
+    },
+    {
+     "title": "Meatbass: eb2_vl1_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/eb2_vl1_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c78d253b7844c4b237dc16d17cac94dfba69ca40b321400b32b8b08aadbd43d8"
     }
    ]
   },
@@ -10896,60 +11016,132 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_E1_v3_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E1_v3_rr1.wav",
+     "title": "Meatbass: eb2_vl3_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/eb2_vl3_rr1.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "7628daebe4a9f8524d46e6d58eee811f437e73c77eb6c21396152af58a062506"
+     "sha256": "29e3214358f270a2a9b3af48a933888b8ccb37fe28329630137125198f76934d"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_E1_v3_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E1_v3_rr2.wav",
+     "title": "Meatbass: eb2_vl2_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/eb2_vl2_rr2.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "496f50ac55ae948b2a155fd06a9bc430118b9725eb638c1673ae3c389203ae91"
+     "sha256": "d69447945d412d883ee8e8b0b9d3ba0b1eb6f37b06ceeb9cd481bde2b44dcb98"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_A#0_v3_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A%230_v3_rr1.wav",
+     "title": "Meatbass: c2_vl3_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/c2_vl3_rr1.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "ffdcf783332627d78bb09c348ce5bbf64e833d529a1cfd48e05362f27a857c0a"
+     "sha256": "511d55cfa51626a2c2531278a41484e5316c401928a8fbb741c67c3105a1d7c9"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_G0_v3_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr1.wav",
+     "title": "Meatbass: eb2_vl2_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/eb2_vl2_rr3.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "9dc3c010e20999e524a7694abf27c12fb55296f2d9946d70917fa82b1d076136"
+     "sha256": "e09836897360ab746bebbcdb7381c5a8c9c6b1813649210fdbb8eb56b262eb40"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_A#0_v3_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A%230_v3_rr2.wav",
+     "title": "Meatbass: a1_vl2_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/a1_vl2_rr1.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "47ca23f0950ab1ad7c07fd3d4743d826985cc3b79f997c372ead51ebd538a60b"
+     "sha256": "52ad2914e4185cbc60033b5aff2bdb53ed92dc05cbae2e30c7e525f308e83e6b"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_C1_v3_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr1.wav",
+     "title": "Meatbass: a1_vl3_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/a1_vl3_rr1.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "706d82ca773408bb6cd6f22466d5d017c1d36a9055f3a6b6af864407b26c5a0d"
+     "sha256": "060f2fee87767e2a8b2e87cf194cc971634b07be6886a423108b2b84f5c76146"
     },
     {
-     "title": "VSCO 2 Community Edition: BKCtbss_Pizz_C1_v3_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr2.wav",
+     "title": "Meatbass: a1_vl2_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/a1_vl2_rr2.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "242a0638d0571084b3a40da3a21a3f2dd67585e31601babf85f4251b4f67a3d3"
+     "sha256": "5334e9841bd2078251baedf4efc4e9d549480641b537f684935f46f2c4a69398"
+    },
+    {
+     "title": "Meatbass: eb2_vl3_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/eb2_vl3_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b621aa182dfa9d53833cfe4640d7a4a4512652ace4cd9eba6fd10604cfb7d4ab"
+    },
+    {
+     "title": "Meatbass: c2_vl2_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/c2_vl2_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3585d538ae1c10f0eeb402e33841535071192a01e09930b2697703c7149babbd"
+    },
+    {
+     "title": "Meatbass: a1_vl2_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/a1_vl2_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d43aaa881e661808e6a7792208a2a30acaf7218e395a882fbc62170a93c6abe0"
+    },
+    {
+     "title": "Meatbass: c2_vl3_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/c2_vl3_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "76dc8c819197c8a98552b2ad3185893e653e03505e7297c3bab716916ff355ed"
+    },
+    {
+     "title": "Meatbass: c2_vl2_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/c2_vl2_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d664319406c702b3facc8d759fb4933b648f31250a353cff7e9c8858d7080fcb"
+    },
+    {
+     "title": "Meatbass: a1_vl3_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/a1_vl3_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d806d682590ae79e34e874c40aa78807ea8ec0f221e36a1d85d7d18d616e4896"
+    },
+    {
+     "title": "Meatbass: eb2_vl2_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/eb2_vl2_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7af31126e4d6cfb9fc1f7aba4e02f39bd4b7a83eced346c6e3f73f067bde6fe4"
+    },
+    {
+     "title": "Meatbass: c2_vl2_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/c2_vl2_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c92b5db123d7819f673e48a74e82dbd9a0a4d3875cb6e57b9443ef10b9295b74"
+    },
+    {
+     "title": "Meatbass: gb2_vl3_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/gb2_vl3_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "505ed4bfbab9fd7b15746f9997044a2c56c944028bb49498bd544018ab0affb2"
     }
    ]
   },

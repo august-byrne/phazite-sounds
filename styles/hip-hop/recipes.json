@@ -63,11 +63,6 @@
    "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman"}
  },
  "recordings": {
-  "bass guitar F#1": {"take": "clips:dev/266464.wav", "title": "30.wav", "author": "kubriel"},
-  "bass guitar G#1": {"take": "clips:dev/266481.wav", "title": "32.wav", "author": "kubriel"},
-  "bass guitar A1": {"take": "clips:dev/266480.wav", "title": "33.wav", "author": "kubriel"},
-  "bass guitar A#1": {"take": "clips:dev/266479.wav", "title": "34.wav", "author": "kubriel"},
-  "bass guitar C#2": {"take": "clips:dev/266484.wav", "title": "37.wav", "author": "kubriel"},
   "tonewheel organ D3": {"take": "clips:dev/245072.wav", "title": "d3.wav", "author": "hammondman"},
   "tonewheel organ F3": {"take": "clips:dev/245073.wav", "title": "f3.wav", "author": "hammondman"},
   "tonewheel organ G3": {"take": "clips:dev/245077.wav", "title": "g3.wav", "author": "hammondman"},
@@ -172,7 +167,7 @@
  },
  "instruments": {
   "grand piano": {"take": "pianos:Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_{note}_vl{layer}_rr1.wav", "notes": "C2 D2 E2 F#2 G#2 A#2 C3 D3 E3 F#3 G#3 A#3 C4 D4 E4 F#4 G#4 A#4 C5 D5 E5 F#5 G#5 A#5 C6", "loud": 4, "soft": 2, "early": 0.006, "cut": [70, null], "bands": [[2500, 3, "high"]]},
-  "contrabass": {"take": "strings:Solo Contrabass/Pizz/BKCtbss_Pizz_{note}_v{layer}_rr{turn}.wav", "notes": "E0 F#0 G0 A#0 C1 E1 G#1:1 A1:1 C#2:1 E2:1", "octave": 1, "loud": 3, "soft": 1, "turns": [1, 2], "short": true, "early": 0.006, "cut": [32, null]},
+  "upright bass": {"pack": "basses", "file": "Upright Bass.sfz", "velocities": [40, 68, 96]},
   "vibraphone": {"take": "metals:Vibraphone/Soft Mallets/Vibes_soft_{note}_v{layer}_rr1_Main.wav", "notes": "C3 E3 G3 B3 D4 F4 A4 C5 E5", "octave": 1, "loud": 2, "early": 0.006, "cut": [120, null]},
   "muted trumpet": {"take": "brass:Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_{note}_v{layer}_rr1.wav", "notes": "A#2 C3 D#3 G#3 A#3 D4 F4 A4", "octave": 1, "loud": 3, "soft": 1, "early": 0.015, "cut": [220, 6000], "bands": [[600, 6, 0.6], [3000, -12, 0.6]]},
   "flute": {"take": "winds:Flute/susvib/LDFlute_susvib_{note}_v1_1.wav", "notes": "C3 E3 A3 C4 E4 A4 C5 E5 A5 C6", "octave": 1, "loud": 1, "early": 0.022, "cut": [180, null]},
@@ -184,7 +179,6 @@
   "trumpets short": {"take": "brass:Trumpet/stac/Sum_SHTrumpet_stac_{note}_v{layer}_rr{turn}.wav", "notes": "F2 A2 C3 D#3 F3 G3 A#3 D4 F4 A4 C5", "octave": 1, "loud": 3, "turns": [1, 2], "short": true, "cut": [140, null]},
   "trombones short": {"take": "brass:Tenor Trombone/stac/tenortbn_stac_{note}_v{layer}_rr{turn}.wav", "notes": "A#0 F1 A#1 F2 A#2:3 D3 F3", "octave": 1, "loud": 4, "turns": [1, 2], "short": true, "cut": [60, null]},
   "upright piano": {"take": "pianos:Upright Piano, Knight/Sustains/Player_vl{layer}_rr1_{note}.wav", "notes": "F1 G1 A1 B1 C#2 D#2 F2 G2 A2 B2 C#3 D#3 F3 G3 A3 B3 C#4 D#4 F4 G4 A4 B4 C#5 D#5 F5 G5", "octave": 1, "loud": 2, "soft": 1, "cut": [60, null], "bands": [[2500, 3, "high"]]},
-  "bass guitar": {"take": "bass guitar {note}", "notes": "F#1 G#1 A1 A#1 C#2", "loud": 1, "short": true, "early": 0.004, "cut": [34, null], "bands": [[80, 1.5, 1.0], [260, -2, 1.0], [900, 6, 0.7], [2400, 8, "high"]]},
   "tonewheel organ": {"take": "tonewheel organ {note}", "notes": "D3 F3 G3 A3 C4 E4 G4", "loud": 1, "cut": [60, null], "bands": [[2600, 5, "high"]]},
   "nylon strings": {"take": "nylon {note}", "notes": "A4 C5", "loud": 1, "short": true, "cut": [70, null]},
   "harp": {"take": "harps:Concert Harp/KSHarp_{note}_f1.wav", "notes": "E1 G1 B1 D2 F2 A2 E3 G3 B3 D4 F4 A4 C5 E5 G5 B5 D6 F6", "loud": 1, "short": true, "cut": [45, null]},
@@ -528,8 +522,8 @@
    {"noise": 0, "seconds": 0.01, "cut": [1500, 9000], "fall": 0.008, "level": -20}]},
   {"file": "Bass/Bass Hip-Hop Dusty A1", "about": "all the lows of a bass and nothing else", "seconds": 0.9, "fade": 0.2, "drive": 3, "cut": [24, null], "layers": [
    {"play": "dusty bass", "notes": "A1", "seconds": 0.7, "level": 0}]},
-  {"file": "Bass/Bass Hip-Hop Guitar A1", "about": "four strings and a finger", "seconds": 1.6, "fade": 0.3, "squash": 5, "drive": 6, "cut": [24, null], "layers": [
-   {"play": "bass guitar", "notes": "A1", "seconds": 1.4, "release": 0.2, "level": 0}]},
+  {"file": "Bass/Bass Hip-Hop Guitar A1", "about": "five strings and one finger", "seconds": 1.6, "fade": 0.3, "squash": 4, "drive": 5, "cut": [24, null], "layers": [
+   {"play": "band bass", "notes": "A1", "seconds": 1.4, "release": 0.2, "level": 0}]},
   {"file": "Bass/Bass Hip-Hop Keys A1", "about": "the low end of an electric piano", "seconds": 1.3, "fade": 0.3, "drive": 3, "cut": [24, null], "layers": [
    {"play": "mellow electric piano", "notes": "A1", "seconds": 1.0, "level": 0}]},
   {"file": "Bass/Bass Hip-Hop Muted A1", "about": "every note stopped short, for lines with holes in them", "seconds": 0.6, "fade": 0.15, "squash": 3, "drive": 5, "cut": [24, null], "layers": [
@@ -545,8 +539,8 @@
   {"file": "Bass/Bass Hip-Hop Tape A1", "about": "a bass that a tired cassette pulls up and down", "seconds": 1.5, "fade": 0.3, "drive": 8, "cut": [26, 2200], "layers": [
    {"play": "round bass", "notes": "A1", "seconds": 1.2, "wow": [26, 0.9], "level": 0},
    {"noise": 1.5, "seconds": 1.4, "cut": [300, 5000], "level": -34}]},
-  {"file": "Bass/Bass Hip-Hop Upright A1", "about": "a double bass, close enough to hear the hand", "seconds": 1.6, "fade": 0.4, "squash": 4, "drive": 4, "cut": [24, null], "layers": [
-   {"play": "contrabass", "notes": "A1", "seconds": 1.4, "release": 0.25, "bands": [[80, 3, 1.0], [900, 4, 0.8]], "crush": [26000, 12], "level": 0}]},
+  {"file": "Bass/Bass Hip-Hop Upright A1", "about": "a double bass, close enough to hear the hand", "seconds": 1.6, "fade": 0.4, "squash": 3, "drive": 2, "cut": [24, null], "layers": [
+   {"play": "upright bass", "notes": "A1", "seconds": 1.4, "release": 0.25, "crush": [26000, 12], "level": 0}]},
   {"file": "Bass/Bass Hip-Hop West A1", "about": "slow, fat and well polished", "seconds": 1.0, "fade": 0.2, "cut": [24, null], "layers": [
    {"play": "west bass", "notes": "A1", "seconds": 0.8, "level": 0}]},
   {"file": "Bass/Bass Hip-Hop Worm A1", "about": "crawls up to its note", "seconds": 1.1, "fade": 0.2, "drive": 5, "cut": [24, null], "layers": [
@@ -967,8 +961,8 @@
  ],
  "sets": [
   {"name": "Boom Bap", "bpm": 90, "key": "Dm", "bars": 4, "about": "a piano from a flea market, a double bass and somebody practising the flute upstairs", "swing": 0.22, "loose": 0.003, "parts": {
-   "Bass": {"cut": [24, null], "drive": 5, "squash": 5, "voices": [
-    {"notes": "D2:5! -:1 D2:1 F2:1 A1:3 -:1 C2:2 D2:2 | Bb1:5! -:1 Bb1:1 D2:1 F2:3 -:1 E2:2 D2:2 | G1:5! -:1 G1:1 Bb1:1 D2:3 -:1 F2:2 G2:2 | A1:5! -:1 A1:1 C#2:1 E2:3 -:1 G1:2 A1:1 C#2:1 |", "with": [{"play": "contrabass", "hold": 0.95, "release": 0.06, "bands": [[90, 2, 1.0], [900, 3, 0.8]], "crush": [26000, 12], "level": 0}]}]},
+   "Bass": {"cut": [24, null], "drive": 2, "squash": 3, "voices": [
+    {"notes": "D2:5! -:1 D2:1 F2:1 A1:3 -:1 C2:2 D2:2 | Bb1:5! -:1 Bb1:1 D2:1 F2:3 -:1 E2:2 D2:2 | G1:5! -:1 G1:1 Bb1:1 D2:3 -:1 F2:2 G2:2 | A1:5! -:1 A1:1 C#2:1 E2:3 -:1 G1:2 A1:1 C#2:1 |", "with": [{"play": "upright bass", "hold": 0.95, "release": 0.06, "crush": [26000, 12], "level": 0}]}]},
    "Chords": {"drive": 8, "squash": 6, "hall": "room", "wet": -14, "voices": [
     {"notes": "D3+A3+C4+E4+F4:6! A4:2 C4+E4+F4:4! E4:2 D4:2 | Bb2+F3+A3+D4:6! F4:2 A3+C4+D4:4! C4:2 A3:2 | G2+D3+Bb3+C4+F4:6! G4:2 Bb3+D4+F4:4! D4:2 C4:2 | A2+G3+Bb3+C#4+F4:6! E4:2 A3+C#4+G4:4! E4:2 C#4:2 |", "with": [{"play": "grand piano", "hold": 0.98, "release": 0.12, "bands": [[250, -2, 0.9], [2600, 3, 0.8]], "cut": [110, 6500], "crush": [26000, 12], "level": 0}]}]},
    "Melody": {"loose": 0.006, "drive": 4, "voices": [
@@ -982,8 +976,8 @@
    "Melody": {"drive": 5, "squash": 3, "voices": [
     {"notes": "D5:6! Eb5:1 D5:1 C5:4 Bb4:4 | G4:8? -:2 Bb4:2 C5:2 D5:2 | Eb5:6! F5:1 Eb5:1 D5:4 C5:4 | D5:8? F#5:4 A5:4 |", "with": [{"play": "violins", "release": 0.3, "ensemble": true, "hall": "studio", "wet": -9, "crush": [26000, 12], "level": 0}, {"play": "soul strings", "hold": 0.97, "hall": "studio", "wet": -9, "crush": [26000, 12], "level": -6}]}]}}},
   {"name": "Jazz", "bpm": 88, "key": "Fm", "bars": 4, "about": "a club with nine tables, seven of them empty", "swing": 0.3, "parts": {
-   "Bass": {"cut": [24, null], "drive": 3, "squash": 5, "voices": [
-    {"notes": "F2:4! G2:4 Ab2:4 C3:3 B2:1 | Bb2:4! Ab2:4 F2:4 D2:3 E2:1 | Eb2:4! G2:4 Bb2:4 D3:3 Db3:1 | C3:4! Bb2:4 G2:4 E2:3 Gb2:1 |", "with": [{"play": "contrabass", "hold": 0.92, "release": 0.06, "cut": [36, null], "bands": [[900, 4, 0.8]], "level": 0}]}]},
+   "Bass": {"cut": [24, null], "squash": 2, "voices": [
+    {"notes": "F2:4! G2:4 Ab2:4 C3:3 B2:1 | Bb2:4! Ab2:4 F2:4 D2:3 E2:1 | Eb2:4! G2:4 Bb2:4 D3:3 Db3:1 | C3:4! Bb2:4 G2:4 E2:3 Gb2:1 |", "with": [{"play": "upright bass", "hold": 0.92, "release": 0.06, "level": 0}]}]},
    "Chords": {"loose": 0.006, "drive": 3, "squash": 4, "hall": "studio", "wet": -11, "voices": [
     {"notes": "Ab3+C4+Eb4+G4:3! -:3 Ab3+C4+Eb4+G4:2 -:8 | -:2 Ab3+C4+D4+G4:2? -:3 Ab3+C4+D4+G4:3! -:6 | G3+Bb3+D4+F4:3! -:3 G3+Bb3+D4+F4:2 -:8 | -:2 E3+Bb3+Eb4+Ab4:2? -:3 E3+Bb3+Eb4+Ab4:3! -:6 |", "with": [{"play": "grand piano", "hold": 0.95, "release": 0.1, "cut": [90, 8000], "level": 0}]}]},
    "Melody": {"loose": 0.008, "squash": 3, "voices": [
@@ -1040,16 +1034,16 @@
    "Lead": {"drive": 5, "voices": [
     {"notes": "A4:1! -:1 C5:1 D5:1 -:1 E5:1! -:1 D5:1 C5:1! -:1 D5:1 C5:1 A4:2! -:2 | -:2 G4:1! A4:1 C5:1 -:1 D5:1! C5:1 -:1 A4:1 G4:1 -:1 E4:2! -:2 | A4:1! -:1 C5:1 D5:1 -:1 E5:1! -:1 G5:1 F5:1! -:1 E5:1 D5:1 C5:2! -:2 | B4:1! -:1 D5:1 E5:1 -:1 G#5:1! -:1 E5:1 D5:1! -:1 B4:1 G#4:1 E4:2! -:2 |", "with": [{"play": "block lead", "hold": 0.85, "echo": [3, -13, 5], "hall": "studio", "wet": -12, "level": 0}]}]}}},
   {"name": "Trip", "bpm": 80, "key": "C#m", "bars": 4, "about": "a tremolo, a cigarette in an ashtray and a very long corridor", "swing": 0.12, "parts": {
-   "Bass": {"cut": [24, null], "drive": 5, "squash": 4, "voices": [
-    {"notes": "C#2:6! -:2 C#2:2 B1:2 G#1:4 | A1:6! -:2 A1:2 G#1:2 E1:4 | F#1:6! -:2 F#1:2 A1:2 C#2:4 | G#1:6! -:2 G#1:2 C2:2 D#2:4 |", "with": [{"play": "sub bass", "hold": 0.95, "level": 0}, {"play": "contrabass", "hold": 0.95, "release": 0.08, "crush": [26000, 12], "level": -5}]}]},
+   "Bass": {"cut": [24, null], "drive": 3, "squash": 3, "voices": [
+    {"notes": "C#2:6! -:2 C#2:2 B1:2 G#1:4 | A1:6! -:2 A1:2 G#1:2 E1:4 | F#1:6! -:2 F#1:2 A1:2 C#2:4 | G#1:6! -:2 G#1:2 C2:2 D#2:4 |", "with": [{"play": "sub bass", "hold": 0.95, "level": 0}, {"play": "upright bass", "hold": 0.95, "release": 0.08, "crush": [26000, 12], "level": -5}]}]},
    "Chords": {"drive": 5, "squash": 4, "hall": "hall", "wet": -13, "voices": [
     {"notes": "E3+G#3+B3+D#4:10! E3+G#3+B3+D#4:2? -:4 | E3+G#3+A3+C#4:6! -:2 E3+G#3+A3+C#4:6 -:2 | E3+A3+C#4+G#4:10! E3+A3+C#4+G#4:2? -:4 | D#3+F#3+A3+C4:6! -:2 D#3+F#3+A3+C4:6 -:2 |", "with": [{"play": "mellow electric piano", "hold": 0.98, "pulse": [5.33, 9], "drive": 6, "echo": [3, -13, 5], "crush": [26000, 12], "level": 0}]},
     {"notes": "C#3+G#3:16 | A2+E3:16 | F#2+C#3:16 | G#2+D#3:16 |", "with": [{"play": "cellos", "release": 0.4, "cut": [80, 3500], "crush": [26000, 12], "level": -7}]}]},
    "Melody": {"loose": 0.005, "drive": 3, "voices": [
     {"notes": "G#4:4!~ A4:1~ G#4:3 E4:4~ D#4:2 E4:2 | C#4:8! -:4 E4:2~ G#4:2 | A4:4!~ B4:1~ A4:3 G#4:4~ F#4:2 E4:2 | D#4:6! C4:2~ D#4:4 F#4:4 |", "with": [{"play": "spy guitar", "hold": 1.05, "pulse": [6.2, 5], "drive": 6, "echo": [3, -10, 5], "hall": "plate", "wet": -8, "level": 0}]}]}}},
   {"name": "Noir", "bpm": 75, "key": "Bm", "bars": 4, "about": "a detective, a street lamp and a trumpet that has given up", "swing": 0.33, "parts": {
-   "Bass": {"cut": [24, null], "drive": 3, "squash": 5, "hall": "room", "wet": -15, "voices": [
-    {"notes": "B1:4! D2:4 F#2:4 D2:4 | E2:4! G2:4 B2:4 G2:4 | C#2:4! E2:4 G2:4 E2:4 | F#2:4! E2:4 C#2:4 A#1:3 C2:1 |", "with": [{"play": "contrabass", "hold": 0.95, "release": 0.08, "cut": [36, null], "bands": [[900, 3, 0.8]], "level": 0}]}]},
+   "Bass": {"cut": [24, null], "squash": 2, "hall": "room", "wet": -15, "voices": [
+    {"notes": "B1:4! D2:4 F#2:4 D2:4 | E2:4! G2:4 B2:4 G2:4 | C#2:4! E2:4 G2:4 E2:4 | F#2:4! E2:4 C#2:4 A#1:3 C2:1 |", "with": [{"play": "upright bass", "hold": 0.95, "release": 0.08, "level": 0}]}]},
    "Chords": {"hall": "hall", "wet": -10, "loose": 0.008, "drive": 3, "voices": [
     {"notes": "D4+F#4+A#4+C#5:8! -:2 D4+F#4+A#4+C#5:2? D4+F#4+A#4+C#5:4 | -:2 D4+F#4+G4+B4:6! -:2 D4+F#4+G4+B4:6 | B3+E4+G4+C#5:8! -:2 B3+E4+G4+C#5:2? B3+E4+G4+C#5:4 | -:2 A#3+E4+G4+C#5:6! -:2 A#3+E4+G4+C#5:6 |", "with": [{"play": "vibraphone", "hold": 1.1, "release": 0.7, "pulse": [4.2, 4], "level": 0}]},
     {"notes": "B2+F#3:16 | B2+G3:16 | C#3+G3:16 | A#2+F#3:16 |", "with": [{"play": "violas", "release": 0.5, "softly": true, "cut": [90, 5000], "level": -9}]}]},

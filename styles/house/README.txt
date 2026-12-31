@@ -68,23 +68,25 @@ The rest is made from recordings that people have dedicated to the public domain
   - pianos, a marimba, a vibraphone, claps, congas, bongos, shakers, tambourines, triangles, cowbells, claves, a cabasa
     and some of the drums from the Versilian Community Sample Library, by Versilian Studios:
     https://github.com/sgossner/VCSL
-  - strings, a trumpet, trombones, a flute, a double bass and a blow on metal from VSCO 2 Community Edition, by
-    Versilian Studios (Sam Gossner) and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
+  - strings, a trumpet, trombones, a flute and a blow on metal from VSCO 2 Community Edition, by Versilian Studios (Sam
+    Gossner) and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
   - an electric guitar from Black And Green Guitars, by Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood:
     https://github.com/sfzinstruments/karoryfer.black-and-green-guitars
   - strokes on strings that a hand holds still from Shinyguitar, by Drogomir Smolken (Karoryfer Samples):
     https://github.com/sfzinstruments/karoryfer.shinyguitar
   - a bass guitar, fingered and picked, from Black And Blue Basses, by Drogomir Smolken (Karoryfer Samples):
     https://github.com/sfzinstruments/karoryfer.black-and-blue-basses
+  - an upright bass from Meatbass, by Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof:
+    https://github.com/sfzinstruments/karoryfer.meatbass
   - an electric piano by Jeff Learman, from the Discord SFZ GM Bank:
     https://github.com/sfzinstruments/Discord-SFZ-GM-Bank
   - the voices of davidkyoku, maurolupo, slimclic, ProtoSounds, ellenmentor, RandyLG, unfa, druki and jukkis111 and
-    friends, another bass guitar by kubriel, the tonewheel organ of hammondman, the claps of meisterleise, lafashion,
-    jamesabdulrahman and Hard3eat, the fingers of newagesoup, the crowds of BeeProductive and Adam_N, the air horn of
-    guitarguy1985, the noise of records by dayvonjersen, OwlStorm and musicvision31, and most of the kicks, snares, hats
-    and cymbals that aren't synthesized, by minorr, stomachache, pjcohen, shpira, CBeeching, bigjoedrummer, Heigh-hoo,
-    Matias.Reccius, RytmenPinnen, beskhu, Sajmund, crispydinner, waveplay and TechGeekMusic, from FSD50K, a collection
-    of Freesound's sounds by Eduardo Fonseca and others at the Music Technology Group of Universitat Pompeu Fabra:
+    friends, the tonewheel organ of hammondman, the claps of meisterleise, lafashion, jamesabdulrahman and Hard3eat, the
+    fingers of newagesoup, the crowds of BeeProductive and Adam_N, the air horn of guitarguy1985, the noise of records
+    by dayvonjersen, OwlStorm and musicvision31, and most of the kicks, snares, hats and cymbals that aren't
+    synthesized, by minorr, stomachache, pjcohen, shpira, CBeeching, bigjoedrummer, Heigh-hoo, Matias.Reccius,
+    RytmenPinnen, beskhu, Sajmund, crispydinner, waveplay and TechGeekMusic, from FSD50K, a collection of Freesound's
+    sounds by Eduardo Fonseca and others at the Music Technology Group of Universitat Pompeu Fabra:
     https://zenodo.org/records/4060432
     Each clip in FSD50K has a licence of its own, and only clips under CC0 are used here.
 Credit isn't required, but they deserve it.

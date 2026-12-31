@@ -58,8 +58,10 @@ that is dedicated to the public domain under CC0 1.0 as well.
 The rest is made from recordings that people have dedicated to the public domain under CC0:
   - claps, shakers, congas, bongos, toms, agogos, brake drums, a vibraphone and a grand piano from the Versilian
     Community Sample Library, by Versilian Studios: https://github.com/sgossner/VCSL
-  - strings, trumpets, trombones, a flute, a double bass and struck metal from VSCO 2 Community Edition, by Versilian
-    Studios (Sam Gossner) and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
+  - strings, trumpets, trombones, a flute and struck metal from VSCO 2 Community Edition, by Versilian Studios (Sam
+    Gossner) and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
+  - an upright bass from Meatbass, by Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof:
+    https://github.com/sfzinstruments/karoryfer.meatbass
   - an electric piano by Jeff Learman, from the Discord SFZ GM Bank:
     https://github.com/sfzinstruments/Discord-SFZ-GM-Bank
   - the breaks, three kick drums, most of the snares, hats and cymbals, a train, a ventilation system and the needle of
