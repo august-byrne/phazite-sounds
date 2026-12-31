@@ -96,12 +96,13 @@ Dominican kind.
   burst in 32nds, reversed cymbal, one beat of silence before the chorus.
 - **Instruments.** Drum samples from dancehall records and drum machines; 808 or sine bass; plucked and brass-like
   synths; nylon and bachata guitar; timbales, guira, cowbell; strings, harpsichord, flute from samplers; voices.
-- **Form.** Intro (8): pad or guitar with a filtered voice; the tag; last beat silent; Verse 1 (16): dembow with snare
-  A, sub, one chord sound; from bar 9 a second backing and hats; Pre-chorus (8): bass out, kick thins, roll in the last
-  bar; Chorus (16): all drums with snare B, bass, lead hook, doubled voices; Verse 2 (16): drums and bass alone for four
-  bars, then as verse 1; often a second singer; Pre-chorus (8): as before; Chorus (16): as before, timbale rolls on top;
-  Bridge or drop (8): half of it with bass and snare only, old-school dembow loop with gunshots; Chorus (16): ad-libs,
-  both snares layered; Outro (4): drums stop, pad and echo.
+- **Form.** Intro (8): pad or guitar with a filtered voice; the tag; last beat silent; Verse 1 (8): dembow with snare
+  A, sub, one chord sound; hats from bar 5; Pre-chorus (8): bass out, kick thins, roll in the last bar; Chorus (8): all
+  drums with snare B, bass, lead hook, doubled voices; Verse 2 (8): drums and bass alone for four bars, then a second
+  backing; often a second singer; Pre-chorus (8): as before; Chorus (8): as before, timbale rolls on top; Bridge or drop
+  (8): half of it with bass and snare only, old-school dembow loop with gunshots; Chorus (16): ad-libs, both snares
+  layered; Outro (4): drums stop, pad and echo (84 bars in all, as many as
+  ["Despacito"](https://en.wikipedia.org/wiki/Despacito) lasts at 89 BPM).
 
 Dembow, the form everybody knows ([musicradar.com](https://www.musicradar.com/news/reggaeton-tips-bad-bunny);
 [github.com/darosh/pocket-patterns](https://raw.githubusercontent.com/darosh/pocket-patterns/master/data/groups.json);
