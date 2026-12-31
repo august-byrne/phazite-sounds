@@ -1,7 +1,7 @@
 Phazite Dubstep
 ===============
 
-297 free sounds for dubstep, from a dark room with one enormous speaker to the last hour of a festival: heavy snares and
+292 free sounds for dubstep, from a dark room with one enormous speaker to the last hour of a festival: heavy snares and
 quiet hats, wobbles, growls and basses that talk, riddim stabs, deep subs, dub chords, sirens, an air horn, a pull-up,
 the clink and the gliding squares of grime, and fifteen beats from 134 to 150 BPM with music to go with each of them, as
 44.1 kHz FLAC files. They work in Phazite and in any other program that reads FLAC.
@@ -10,11 +10,11 @@ the clink and the gliding squares of grime, and fifteen beats from 134 to 150 BP
 What is in it
 -------------
 
-  Drums     fourteen kicks and twenty snares, from a ghost note to one that fills a hall; claps, hats, rides and
-            crashes; and rims, shakers, toms, congas, a bongo, a frame drum, two woodblocks, a cowbell, a small gong, a
+  Drums     fourteen kicks and nineteen snares, from a ghost note to one that fills a hall; claps, hats, rides and
+            crashes; and rims, shakers, toms, congas, a bongo, a frame drum, a woodblock, a cowbell, a small gong, a
             chain, and the clink and the stomp of grime
-  Bass      39 basses, all of them on F: subs, Reeses, six wobbles, growls, basses that talk, riddim stabs, screeches,
-            tears, machine guns, a foghorn, a laser, the slides and the buzz of grime, and a real bass guitar for the
+  Bass      37 basses, all of them on F: subs, Reeses, six wobbles, growls, basses that talk, riddim stabs, screeches,
+            tears, a machine gun, a foghorn, a laser, the slides and the buzz of grime, and a real bass guitar for the
             dub
   Chords    pads, strings, super saws, a piano and an electric piano; nine stabs, from the off-beat of an organ, a
             guitar or a piano to a whole orchestra; a bell, a pluck and a lead; and a melodica, a zither and a

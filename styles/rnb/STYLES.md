@@ -333,7 +333,7 @@ maracas         ..x...x...x...x. ..x...x...x...x.
 
 In the pack: **Millennium** (98 BPM, Fm), **Virginia** (96 BPM, Gm), **Stutter** (98 BPM, Cm), **Rivalry** (94 BPM, Dm),
 **Bounce** (105 BPM, Am), **Cruise** (104 BPM, F#m); Pluck RnB Silver Harp C, Pluck RnB Harpsichord C, Stab RnB Clavinet
-Cm7, Pluck RnB Electric Sitar Answer 72 BPM Cm, Lead RnB Whistle C, Vocal RnB Mouth Beat.
+Cm7, Pluck RnB Electric Sitar Answer 72 BPM Cm, Lead RnB Whistle C.
 
 - **Swing.** Mostly straight; the kick stutters in 32nds and triplets, hats in double time against a slow snare (many of
   these songs feel both 69 and 138).

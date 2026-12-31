@@ -303,7 +303,7 @@
   {"file": "Drums/Kicks/Kick Trap Deep", "about": "slow to leave, for beats that have no 808 at all", "seconds": 0.62, "fade": 0.2, "drive": 8, "cut": [26, null], "layers": [
    {"thump": [170, 32.7], "bend": 0.05, "seconds": 1.1, "level": 0},
    {"noise": 0.6, "seconds": 0.01, "cut": [3000, 14000], "fall": 0.006, "level": -17}]},
-  {"file": "Drums/Kicks/Kick Trap Dirty", "about": "somebody has stepped on it", "seconds": 0.28, "fade": 0.1, "drive": 11, "cut": [28, 9000], "layers": [
+  {"file": "Drums/Kicks/Kick Trap Dirty", "about": "somebody has stepped on it", "hidden": true, "seconds": 0.28, "fade": 0.1, "drive": 11, "cut": [28, 9000], "layers": [
    {"thump": [260, 52], "bend": 0.024, "seconds": 0.34, "drive": 20, "crush": [16000, 7], "level": 0},
    {"noise": 1, "seconds": 0.12, "cut": [400, 6000], "shape": [[0, 0], [0.12, -26]], "level": -15}]},
   {"file": "Drums/Kicks/Kick Trap Drift", "about": "a kick that was turned up until the needle bent: for a kick on every beat", "seconds": 0.38, "fade": 0.08, "drive": 14, "layers": [
@@ -333,9 +333,6 @@
   {"file": "Drums/Kicks/Kick Trap Short", "about": "a knock and nothing after it", "seconds": 0.12, "fade": 0.045, "drive": 15, "squash": 4, "cut": [26, null], "layers": [
    {"thump": [260, 65.4], "bend": 0.014, "seconds": 0.13, "level": 0},
    {"noise": 0.3, "seconds": 0.006, "cut": [3000, 14000], "fall": 0.006, "level": -9}]},
-  {"file": "Drums/Kicks/Kick Trap Soft", "about": "the small one, on the way to the big one", "loudness": -17, "seconds": 0.18, "fade": 0.07, "drive": 4, "cut": [26, null], "layers": [
-   {"thump": [150, 55], "bend": 0.028, "seconds": 0.2, "level": 0},
-   {"take": "kick soft", "length": 0.1, "fall": 0.06, "cut": [90, 3000], "level": -6}]},
   {"file": "Drums/Snares/Snare Trap Crisp", "about": "thin, bright and very sure of itself", "seconds": 0.2, "fade": 0.08, "drive": 8, "layers": [
    {"take": "snare maple", "pitch": 5, "length": 0.13, "fall": 0.06, "cut": [230, null], "bands": [[3500, 9, "high"]], "squash": 4, "level": 0},
    {"thump": [560, 277], "bend": 0.012, "seconds": 0.12, "level": -5},
@@ -527,8 +524,6 @@
    {"noise": 1, "seconds": 0.03, "cut": [700, 5000], "level": -19}]},
   {"file": "Drums/Percussion/Triangle Trap Short", "about": "struck and held", "loudness": -20, "seconds": 0.14, "fade": 0.06, "drive": 3, "layers": [
    {"take": "metals:Triangles/Triangle1_HitM_v1_rr2_Mid.wav", "side": "left", "length": 0.12, "fall": 0.06, "cut": [1500, null], "level": 0}]},
-  {"file": "Bass/808 Trap Clean C2", "about": "nothing on it, for people who bring their own dirt", "seconds": 2.1, "fade": 0.35, "cut": [24, null], "layers": [
-   {"play": "808", "notes": "C2", "seconds": 1.9, "drive": 1, "level": 0}]},
   {"file": "Bass/808 Trap Deep C1", "about": "an octave lower: you will need a bigger car", "hidden": true, "seconds": 2.3, "fade": 0.4, "drive": 8, "cut": [22, null], "layers": [
    {"play": "dirty 808", "notes": "C1", "seconds": 2.2, "bands": [[62, 3, 1.0]], "level": 0}]},
   {"file": "Bass/808 Trap Dirty C2", "about": "the lowest string of a broken amplifier", "seconds": 1.9, "fade": 0.3, "drive": 7, "cut": [24, null], "layers": [

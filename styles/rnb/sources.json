@@ -22,23 +22,6 @@
    ]
   },
   {
-   "file": "Drums/Kicks/Kick RnB Bare.flac",
-   "licence": "CC0-1.0",
-   "about": "short, dry and tuned: there is nothing for it to hide behind",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Bass kick drum normal.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "captain k man",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/124999.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 124999 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "2012e909cd91f49fc81767b7493bd64c62e9b80b7fbb3206e18399f615b77412"
-    }
-   ]
-  },
-  {
    "file": "Drums/Kicks/Kick RnB Boogie.flac",
    "licence": "CC0-1.0",
    "about": "dead, dry and right on top of the one",
@@ -166,23 +149,6 @@
    ]
   },
   {
-   "file": "Drums/Kicks/Kick RnB Nineties.flac",
-   "licence": "CC0-1.0",
-   "about": "tight, with a tap in front: it has to share the room with a bass",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "bdlight.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "stomachache",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/44856.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 44856 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "6cc1a73531c0d2743fe5cf99fa67bf946ad52f20b96ee123c52393b7cc68737d"
-    }
-   ]
-  },
-  {
    "file": "Drums/Kicks/Kick RnB Quiet Storm.flac",
    "licence": "CC0-1.0",
    "about": "a drum machine with very good manners",
@@ -250,31 +216,6 @@
    ]
   },
   {
-   "file": "Drums/Snares/Snare RnB Bare.flac",
-   "licence": "CC0-1.0",
-   "about": "thin, high and right in front of you",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "4b.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "tvfs",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/151417.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 151417 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "5c6875f9311e1275b09ddb6f311e8e773ba3adf17ab1b4507e2109baca24b92a"
-    },
-    {
-     "title": "Simple 29.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "lafashion",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361730.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 361730 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "b0d7748ecd7c069c5cd012fbbd54f99afd4767b092f66cb97fb0d6a3d5ae5c06"
-    }
-   ]
-  },
-  {
    "file": "Drums/Snares/Snare RnB Boogie.flac",
    "licence": "CC0-1.0",
    "about": "short and fat, in a cupboard full of coats",
@@ -338,31 +279,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 125021 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "c3abd3b03866af3030bd90b7bbf508442929f8504a1e9854c9c9ad3ba5635cd5"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Snares/Snare RnB Drag.flac",
-   "licence": "CC0-1.0",
-   "about": "three soft ones that lean on a loud one",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "open_ghost_1.aif, from FSD50K, a collection of Freesound's sounds",
-     "author": "Heigh-hoo",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/9644.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 9644 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "d77d648b468a84372baa802ab112bc41d6ae69a34aa156c1fe76a8e1fc0bdb34"
-    },
-    {
-     "title": "SNARE Pearl Masters 14''x5'' P.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "minorr",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104243.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 104243 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "6206fa9562b0c5f7133d386681e9fb0c2b726b8ca513f7f2b14f697bb1dfb685"
     }
    ]
   },
@@ -2021,14 +1937,6 @@
    "file": "Bass/Bass RnB Sub C1.flac",
    "licence": "CC0-1.0",
    "about": "the C under all the other Cs",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
-   "file": "Bass/Bass RnB Sub Warm C1.flac",
-   "licence": "CC0-1.0",
-   "about": "the same C with a scarf on: small loudspeakers can hear it too",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -4987,23 +4895,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The page of sound 449825 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
      "sha256": "367a49260d74c060c6663e84832f47e8f1fbff49cf5dd213e3cedcc5f2938115"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal RnB Mouth Beat.flac",
-   "licence": "CC0-1.0",
-   "about": "lips, tongue and teeth: tch, k, pff",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Matt's Beatbox Harmonies Loop (100 bpm), from FSD50K, a collection of Freesound's sounds",
-     "author": "notembug",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/203977.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 203977 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "93d2e1ea3a49c539b1387cc5c8903e04b87eb609051eeb5633a93d5c503ebcba"
     }
    ]
   },

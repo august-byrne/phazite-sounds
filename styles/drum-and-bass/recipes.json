@@ -304,9 +304,6 @@
   {"file": "Drums/Kicks/Kick DnB Dark", "about": "a muffled, driven thud for a late, cold track", "seconds": 0.36, "fade": 0.11, "drive": 12, "cut": [32, 3200], "layers": [
    {"thump": [230, 58.27], "bend": 0.03, "seconds": 0.5, "glide": [[0, 12], [0.006, 0]], "drive": 6, "level": 0},
    {"take": "kick light", "length": 0.16, "fall": 0.1, "cut": [120, null], "bands": [[2000, 8, "high"]], "level": -6}]},
-  {"file": "Drums/Kicks/Kick DnB Dirty", "about": "a kick pushed until its low A is nearly square", "seconds": 0.34, "fade": 0.09, "drive": 12, "cut": [30, 11000], "layers": [
-   {"thump": [290, 55], "bend": 0.026, "seconds": 0.5, "glide": [[0, 24], [0.005, 0]], "drive": 18, "level": 0},
-   {"take": "kick live", "length": 0.12, "fall": 0.07, "cut": [200, null], "bands": [[3000, 10, "high"]], "drive": 12, "level": -8}]},
   {"file": "Drums/Kicks/Kick DnB Dusty", "about": "a real kick on a worn sampler: twelve bits and no more", "seconds": 0.26, "fade": 0.09, "drive": 9, "layers": [
    {"take": "kick light", "pitch": 3, "length": 0.24, "fall": 0.1, "cut": [38, null], "bands": [[90, 5, 1.0], [2600, 9, "high"]], "drive": 8, "crush": [15000, 12], "level": 0},
    {"thump": [170, 73.4], "bend": 0.02, "seconds": 0.24, "crush": [15000, 12], "level": -2}]},
@@ -394,11 +391,6 @@
   {"file": "Drums/Snares/Snare DnB Tight", "about": "a maple snare, cut short", "seconds": 0.17, "fade": 0.06, "drive": 7, "layers": [
    {"take": "snare maple", "pitch": 2, "length": 0.14, "fall": 0.07, "cut": [190, null], "bands": [[3500, 9, "high"]], "squash": 4, "level": 0},
    {"noise": 0, "seconds": 0.07, "cut": [3000, 14000], "shape": [[0, 0], [0.07, -30]], "level": -7}]},
-  {"file": "Drums/Snares/Snare DnB Wide", "about": "a snare and a handful of claps, spread over a plate", "seconds": 0.8, "fade": 0.35, "drive": 6, "layers": [
-   {"take": "snare pearl", "pitch": 2, "length": 0.22, "fall": 0.11, "cut": [200, null], "bands": [[590, -4, 1.6], [4000, 8, "high"]], "level": 0},
-   {"thump": [450, 208], "bend": 0.013, "seconds": 0.16, "level": -4},
-   {"takes": ["metals:Claps/Clap_rr1.wav", "metals:Claps/Clap_rr2.wav", "metals:Claps/Clap_rr5.wav", "metals:Claps/Clap_rr6.wav"], "loose": 0.012, "wide": 0.9, "cut": [600, null], "bands": [[4000, 4, "high"]], "level": -4, "hall": "plate", "wet": -4},
-   {"noise": -0.3, "seconds": 0.24, "cut": [3500, null], "shape": [[0, 0], [0.24, -36]], "level": -6, "hall": "plate", "wet": -6}]},
   {"file": "Drums/Claps/Clap DnB Dusty", "about": "one clap on a worn sampler", "seconds": 0.2, "fade": 0.07, "drive": 6, "layers": [
    {"takes": ["metals:Claps/Clap_rr3.wav", "metals:Claps/Clap_rr4.wav"], "loose": 0.006, "cut": [500, null], "bands": [[2800, 6, "high"]], "drive": 5, "crush": [13000, 11], "level": 0},
    {"noise": 1, "seconds": 0.1, "cut": [900, 6000], "bands": [[1300, 6, 1.3]], "shape": [[0, 0], [0.1, -34]], "crush": [13000, 11], "level": -5}]},

@@ -298,10 +298,6 @@
    {"thump": [1100, 61.74], "bend": 0.015, "seconds": 0.27, "glide": [[0, 10], [0.004, 0]], "level": 0},
    {"thump": [260, 61.74], "bend": 0.02, "seconds": 0.27, "level": -2},
    {"noise": 0, "seconds": 0.012, "cut": [2500, 14000], "fall": 0.009, "level": -9}]},
-  {"file": "Drums/Kicks/Kick Trance Hall", "about": "one kick, by itself, in an empty stadium: the last thing before the breakdown", "seconds": 5.0, "fade": 2.4, "drive": 6, "layers": [
-   {"thump": [420, 49], "bend": 0.03, "seconds": 0.6, "glide": [[0, 24], [0.005, 0]], "level": 0},
-   {"take": "kick layered", "length": 0.16, "fall": 0.09, "cut": [190, null], "bands": [[2500, 8, "high"]], "hall": "cathedral", "wet": 0, "level": -5},
-   {"noise": 0, "seconds": 0.02, "cut": [1500, 12000], "fall": 0.014, "hall": "cathedral", "wet": 3, "level": -8}]},
   {"file": "Drums/Kicks/Kick Trance Hard", "about": "distorted until its low F is nearly a chord", "seconds": 0.34, "fade": 0.07, "drive": 16, "cut": [34, 13000], "layers": [
    {"thump": [600, 43.65], "bend": 0.03, "seconds": 0.42, "glide": [[0, 26], [0.005, 0]], "drive": 24, "cut": [null, 6500], "level": 0},
    {"take": "kick electro", "length": 0.14, "fall": 0.08, "cut": [250, null], "drive": 14, "level": -7},
@@ -452,7 +448,7 @@
    {"noise": -0.3, "seconds": 2.2, "cut": [3000, null], "shape": [[0, 0], [0.3, -7], [2.2, -42]], "width": 1.0, "level": -7}]},
   {"file": "Drums/Cymbals/Crash Trance Bright", "about": "one real cymbal, struck once, left alone", "seconds": 3.1, "fade": 1.6, "layers": [
    {"take": "crash long", "length": 3.0, "fall": 1.9, "cut": [400, null], "bands": [[6000, 3, "high"]], "width": 0.8, "level": 0}]},
-  {"file": "Drums/Cymbals/Crash Trance Dark", "about": "the same, seen through smoke", "seconds": 4.2, "fade": 2.1, "layers": [
+  {"file": "Drums/Cymbals/Crash Trance Dark", "about": "a cymbal, seen through smoke", "seconds": 4.2, "fade": 2.1, "layers": [
    {"take": "crash old", "pitch": -3, "length": 2.6, "fall": 1.6, "cut": [200, 6500], "hall": "cathedral", "wet": -9, "level": 0}]},
   {"file": "Drums/Cymbals/Crash Trance Machine", "about": "the crash that came with the drum machine", "seconds": 1.7, "fade": 0.7, "drive": 3, "layers": [
    {"metal": [317, 465, 540, 631, 822, 1047], "seconds": 1.6, "cut": [4800, null], "shape": [[0, 0], [0.2, -6], [1.6, -44]], "width": 0.6, "level": 0},

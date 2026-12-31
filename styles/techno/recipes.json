@@ -366,7 +366,7 @@
   {"file": "Drums/Percussion/Conga Techno High", "about": "a machine's conga with a real skin on top", "seconds": 0.3, "fade": 0.1, "drive": 5, "layers": [
    {"thump": [520, 392], "bend": 0.01, "seconds": 0.28, "level": 0, "hall": "room", "wet": -13},
    {"take": "skins:Conga/Quinto_HitN_v3_rr1_Sum.wav", "pitch": 2, "length": 0.22, "fall": 0.12, "cut": [500, null], "bands": [[2500, 6, "high"]], "level": -4, "hall": "room", "wet": -11}]},
-  {"file": "Drums/Percussion/Conga Techno Low", "about": "the same, a fifth lower", "seconds": 0.4, "fade": 0.14, "drive": 5, "layers": [
+  {"file": "Drums/Percussion/Conga Techno Low", "about": "a machine's big conga, with a real skin on top", "seconds": 0.4, "fade": 0.14, "drive": 5, "layers": [
    {"thump": [350, 261], "bend": 0.012, "seconds": 0.38, "level": 0, "hall": "room", "wet": -13},
    {"take": "skins:Conga/Tumba_HitN_v4_rr1_Sum.wav", "pitch": 2, "length": 0.28, "fall": 0.15, "cut": [350, null], "bands": [[2500, 7, "high"]], "level": -5, "hall": "room", "wet": -11}]},
   {"file": "Drums/Percussion/Conga Techno Muted", "about": "a hand that stays on the skin", "seconds": 0.13, "fade": 0.05, "drive": 5, "layers": [
@@ -458,7 +458,7 @@
    {"noise": 1.5, "seconds": 0.035, "cut": [400, 5000], "shape": [[0, 0], [0.035, -24]], "level": -12}]},
   {"file": "Bass/Bass Techno Acid A1", "about": "one note of an acid bass: a saw, and a filter that sings as it shuts", "seconds": 0.5, "fade": 0.05, "drive": 8, "cut": [20, null], "layers": [
    {"play": "acid", "notes": "A1", "seconds": 0.42, "level": 0}]},
-  {"file": "Bass/Bass Techno Acid Hard A1", "about": "the same with the filter wide open and too much drive", "seconds": 0.6, "fade": 0.05, "drive": 18, "cut": [32, 9000], "layers": [
+  {"file": "Bass/Bass Techno Acid Hard A1", "about": "a square wave in the acid box, with the filter wide open and too much drive", "seconds": 0.6, "fade": 0.05, "drive": 18, "cut": [32, 9000], "layers": [
    {"play": "acid square", "notes": "A1", "seconds": 0.5, "bands": [[1500, 5, 0.8]], "level": 0}]},
   {"file": "Bass/Bass Techno Deep A1", "about": "a round, plain low note for dub and slow tracks", "seconds": 1.4, "fade": 0.3, "drive": 3, "cut": [20, null], "layers": [
    {"play": "deep bass", "notes": "A1", "seconds": 1.1, "level": 0}]},
@@ -614,15 +614,6 @@
    {"take": "hundred percent", "start": 0.03, "length": 2.05, "fall": 0.08, "cut": [60, null], "rise": 0.004, "bands": [[3500, 3, "high"]], "drive": 4, "squash": 7, "level": 0}]},
   {"file": "Vocals/Vocal Techno Password", "about": "\"Techno!\", in case they ask at the door", "seconds": 1.7, "fade": 0.4, "hall": "bunker", "wet": -14, "layers": [
    {"take": "its name", "start": 0.0, "length": 1.35, "fall": 0.2, "cut": [90, null], "rise": 0.004, "bands": [[3500, 3, "high"]], "drive": 4, "squash": 7, "level": 0}]},
-  {"file": "Vocals/Vocal Techno Robot Acid 1 Bar 126 BPM A", "about": "\"Acid, acid, acid, acid\", from a machine that has been left running since 1988", "bpm": 126, "seconds": 1.90476, "fade": 0.03, "hall": "bunker", "wet": -19, "layers": [
-   {"take": "acid said", "start": 9.05, "length": 0.52, "fall": 0.05, "bands": [[2000, 10, "high"]], "vocoder": "A2 A3", "drive": 2, "squash": 4, "level": 0},
-   {"take": "acid said", "start": 9.05, "length": 0.52, "fall": 0.05, "cut": [1500, null], "squash": 4, "level": -8},
-   {"take": "acid said", "start": 11.98, "length": 0.5, "fall": 0.05, "bands": [[2000, 10, "high"]], "vocoder": "A2 A3", "drive": 2, "squash": 4, "delay": 0.47619, "level": 0},
-   {"take": "acid said", "start": 11.98, "length": 0.5, "fall": 0.05, "cut": [1500, null], "squash": 4, "delay": 0.47619, "level": -8},
-   {"take": "acid said", "start": 9.05, "length": 0.52, "fall": 0.05, "bands": [[2000, 10, "high"]], "vocoder": "A2 A3", "drive": 2, "squash": 4, "delay": 0.95238, "level": 0},
-   {"take": "acid said", "start": 9.05, "length": 0.52, "fall": 0.05, "cut": [1500, null], "squash": 4, "delay": 0.95238, "level": -8},
-   {"take": "acid said", "start": 11.98, "length": 0.5, "fall": 0.05, "bands": [[2000, 10, "high"]], "vocoder": "A2 A3", "drive": 2, "squash": 4, "delay": 1.42857, "level": 0},
-   {"take": "acid said", "start": 11.98, "length": 0.5, "fall": 0.05, "cut": [1500, null], "squash": 4, "delay": 1.42857, "level": -8}]},
   {"file": "Vocals/Vocal Techno Robot Consumers 2 Bars 134 BPM F#m", "about": "\"The era of passive consumers is over\", and the machine that says so is happy about it", "bpm": 134, "seconds": 3.58209, "fade": 0.03, "hall": "bunker", "wet": -15, "layers": [
    {"take": "consumers", "start": 60.94, "length": 3.0, "fall": 0.08, "vocoder": "F#2 C#3 F#3 C#4 F#4", "bands": [[3000, 7, "high"]], "drive": 3, "squash": 6, "level": 0},
    {"take": "consumers", "start": 60.94, "length": 3.0, "fall": 0.08, "cut": [2500, null], "level": -15}]},

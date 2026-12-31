@@ -417,7 +417,7 @@
   {"file": "Drums/Kicks/Kick RnB Ballad", "about": "as big as the second chorus", "seconds": 1.0, "fade": 0.5, "drive": 5, "layers": [
    {"thump": [250, 49], "bend": 0.03, "seconds": 0.6, "glide": [[0, 12], [0.006, 0]], "level": 0},
    {"take": "kick live", "length": 0.28, "fall": 0.16, "cut": [70, null], "bands": [[380, -5, 1.0], [2500, 8, "high"]], "hall": "hall", "wet": -11, "level": -3}]},
-  {"file": "Drums/Kicks/Kick RnB Bare", "about": "short, dry and tuned: there is nothing for it to hide behind", "seconds": 0.24, "fade": 0.08, "drive": 7, "squash": 3, "layers": [
+  {"file": "Drums/Kicks/Kick RnB Bare", "about": "short, dry and tuned: there is nothing for it to hide behind", "hidden": true, "seconds": 0.24, "fade": 0.08, "drive": 7, "squash": 3, "layers": [
    {"thump": [260, 58], "bend": 0.018, "seconds": 0.2, "level": 0},
    {"take": "kick dead", "length": 0.08, "fall": 0.05, "cut": [150, 6000], "level": -5}]},
   {"file": "Drums/Kicks/Kick RnB Boogie", "about": "dead, dry and right on top of the one", "seconds": 0.23, "fade": 0.08, "drive": 8, "loudness": -13, "layers": [
@@ -446,7 +446,7 @@
    {"thump": [480, 65.41], "bend": 0.021, "seconds": 0.28, "glide": [[0, 20], [0.005, 0]], "crush": [27000, 12], "level": 0},
    {"take": "kick live", "length": 0.15, "fall": 0.07, "cut": [120, null], "bands": [[2400, 10, "high"]], "crush": [27000, 12], "hall": "gate", "wet": -9, "level": -4},
    {"noise": 0, "seconds": 0.014, "cut": [2200, 14000], "fall": 0.01, "level": -9}]},
-  {"file": "Drums/Kicks/Kick RnB Nineties", "about": "tight, with a tap in front: it has to share the room with a bass", "seconds": 0.27, "fade": 0.1, "drive": 6, "layers": [
+  {"file": "Drums/Kicks/Kick RnB Nineties", "about": "tight, with a tap in front: it has to share the room with a bass", "hidden": true, "seconds": 0.27, "fade": 0.1, "drive": 6, "layers": [
    {"thump": [330, 65.41], "bend": 0.022, "seconds": 0.3, "glide": [[0, 14], [0.005, 0]], "level": 0},
    {"take": "kick light", "length": 0.13, "fall": 0.07, "cut": [130, null], "bands": [[2600, 8, "high"]], "level": -5},
    {"noise": 0, "seconds": 0.012, "cut": [2500, 13000], "fall": 0.009, "level": -14}]},
@@ -468,7 +468,7 @@
    {"take": "skins:Snare Drum, Modern 1/Snare2_HitSN_v9_rr2_Mid.wav", "hall": "long gate", "wet": 1, "pitch": -2, "bands": [[200, 4, 1.0], [470, -4, 1.2], [3500, 9, "high"]], "level": 0},
    {"noise": 0.4, "seconds": 0.3, "cut": [1000, 12000], "shape": [[0, 0], [0.03, -5], [0.3, -20]], "hall": "long gate", "wet": 0, "level": -2},
    {"thump": [300, 172], "bend": 0.016, "seconds": 0.2, "level": -3}]},
-  {"file": "Drums/Snares/Snare RnB Bare", "about": "thin, high and right in front of you", "seconds": 0.2, "fade": 0.07, "drive": 5, "hall": "booth", "wet": -18, "layers": [
+  {"file": "Drums/Snares/Snare RnB Bare", "about": "thin, high and right in front of you", "hidden": true, "seconds": 0.2, "fade": 0.07, "drive": 5, "hall": "booth", "wet": -18, "layers": [
    {"take": "snare piccolo", "pitch": 2, "length": 0.14, "fall": 0.08, "cut": [260, null], "bands": [[3200, 5, "high"]], "squash": 6, "level": 0},
    {"take": "clap flat", "length": 0.1, "fall": 0.06, "cut": [900, null], "level": -8}]},
   {"file": "Drums/Snares/Snare RnB Boogie", "about": "short and fat, in a cupboard full of coats", "seconds": 0.24, "fade": 0.09, "drive": 7, "hall": "booth", "wet": -13, "layers": [
@@ -479,9 +479,6 @@
   {"file": "Drums/Snares/Snare RnB Cajon", "about": "the crack of the same box, and a brush on a snare behind it", "seconds": 0.32, "fade": 0.15, "drive": 4, "hall": "room", "wet": -13, "layers": [
    {"take": "metals:Cajon/Cajon_hit1_fff_rr1.wav", "pitch": 3, "length": 0.18, "fall": 0.08, "cut": [180, null], "bands": [[1200, 10, "high"]], "squash": 3, "level": 0},
    {"take": "snare brush two", "length": 0.18, "fall": 0.09, "cut": [900, null], "level": -3}]},
-  {"file": "Drums/Snares/Snare RnB Drag", "about": "three soft ones that lean on a loud one", "hall": "studio", "wet": -14, "seconds": 0.55, "fade": 0.24, "drive": 5, "layers": [
-   {"take": "snare touch", "length": 0.05, "fall": 0.028, "cut": [200, null], "times": [[0, -4], [0.045, -2], [0.09, 0]], "level": -7},
-   {"take": "snare pearl", "length": 0.22, "fall": 0.1, "cut": [140, null], "bands": [[200, 3, 1.0], [3500, 5, "high"]], "delay": 0.15, "squash": 4, "level": 0}]},
   {"file": "Drums/Snares/Snare RnB Flam", "about": "two sticks that couldn't agree on when", "hall": "studio", "wet": -13, "seconds": 0.45, "fade": 0.2, "drive": 5, "layers": [
    {"take": "skins:Snare Drum, Modern 3/Snare4_HitSN_v5_rr1_Mid.wav", "pitch": 2, "length": 0.08, "fall": 0.04, "cut": [150, null], "level": -8},
    {"take": "skins:Snare Drum, Modern 3/Snare4_HitSN_v5_rr2_Mid.wav", "pitch": 1, "length": 0.24, "fall": 0.11, "cut": [120, null], "bands": [[185, 3, 1.0], [3000, 5, "high"]], "delay": 0.034, "squash": 4, "level": 0}]},
@@ -731,8 +728,6 @@
    {"take": "bass slide off", "pitch": -4, "length": 3.4, "cut": [32, null], "bands": [[900, 3, 0.8]], "level": 0}]},
   {"file": "Bass/Bass RnB Sub C1", "about": "the C under all the other Cs", "seconds": 1.7, "fade": 0.2, "layers": [
    {"play": "sub", "notes": "C1", "seconds": 1.6, "level": 0}]},
-  {"file": "Bass/Bass RnB Sub Warm C1", "about": "the same C with a scarf on: small loudspeakers can hear it too", "seconds": 1.7, "fade": 0.2, "drive": 7, "layers": [
-   {"play": "warm sub", "notes": "C1", "seconds": 1.6, "level": 0}]},
   {"file": "Bass/Bass RnB Tenth Cm", "about": "two strings at once: the C, and the E flat a tenth above it", "seconds": 1.9, "fade": 0.45, "drive": 2, "cut": [28, 7000], "layers": [
    {"play": "band bass", "notes": "C2 Eb3", "seconds": 1.7, "strum": 0.012, "cut": [34, null], "squash": 4, "drive": 2, "level": 0}]},
   {"file": "Chords/Arp RnB Digital 64 BPM Cm9", "about": "the digital piano under the first verse", "bpm": 64, "seconds": 3.75, "fade": 0.3, "squash": 3, "hall": "plate", "wet": -11, "layers": [
@@ -1031,8 +1026,6 @@
    {"take": "memory", "start": 0.22, "length": 7.7, "fall": 0.6, "cut": [140, null], "bands": [[4000, 4, "high"]], "squash": 5, "level": 0}]},
   {"file": "Vocals/Vocal RnB Misery C#m", "about": "\"Drowning in my misery\": the last word comes down three stairs", "seconds": 6.4, "fade": 0.6, "hall": "plate", "wet": -20, "layers": [
    {"take": "misery", "start": 6.085, "length": 5.8, "rise": 0.01, "fall": 0.9, "cut": [140, null], "bands": [[3200, 5, "high"]], "squash": 5, "level": 0}]},
-  {"file": "Vocals/Vocal RnB Mouth Beat", "about": "lips, tongue and teeth: tch, k, pff", "seconds": 0.7, "fade": 0.15, "squash": 4, "hall": "booth", "wet": -15, "loudness": -20, "layers": [
-   {"take": "harmonies", "start": 5.42, "length": 0.55, "cut": [90, null], "fall": 0.04, "level": 0}]},
   {"file": "Vocals/Vocal RnB Night Radio 2 Bars 74 BPM", "about": "\"Welcome to late night radio. This one's for all you lovers out there\"", "bpm": 74, "seconds": 6.4865, "fade": 0.05, "drive": 2, "hall": "booth", "wet": -20, "layers": [
    {"take": "night radio", "start": 0.26, "length": 6.1, "fall": 0.08, "cut": [80, null], "bands": [[180, 2, 1.0], [5000, 3, "high"]], "squash": 8, "level": 0}]},
   {"file": "Vocals/Vocal RnB Oh Yeah", "about": "two words, and every slow song there is", "seconds": 1.9, "fade": 0.6, "drive": 2, "hall": "plate", "wet": -12, "layers": [

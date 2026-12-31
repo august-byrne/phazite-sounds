@@ -1,7 +1,7 @@
 Phazite Future
 ==============
 
-333 free sounds for future bass, from the kind that fills a field to the kind that fits in a toy box: super-saw chords
+330 free sounds for future bass, from the kind that fills a field to the kind that fits in a toy box: super-saw chords
 that breathe in time, voices cut into pieces, a robot that sings, tuned snares, plucks, music boxes, coins, cameras and
 squeaky toys, and fourteen beats from 90 to 170 BPM with music to go with them, as 44.1 kHz FLAC files. They work in
 Phazite and in any other program that reads FLAC.
@@ -9,11 +9,11 @@ Phazite and in any other program that reads FLAC.
 What is in it
 -------------
 
-  Drums     fourteen kicks; thirteen snares, two of them tuned to notes of E major; claps, hats and cymbals; and 40
+  Drums     thirteen kicks; thirteen snares, two of them tuned to notes of E major; claps, hats and cymbals; and 40
             other things to hit: snaps, rims, shakers, toms, blocks, a cowbell, camera shutters, coins, a cork, a drop
             of water, bells, a rubber duck, the key of a music box, a bed that squeaks, and what lies about in a
             factory: an anvil, a brake drum, a chain and a steel plate
-  Bass      22 basses, all of them on E: subs, 808s, saws, a Reese, a wobble, a growl, one that rings like iron, an
+  Bass      21 basses, all of them on E: a sub, 808s, saws, a Reese, a wobble, a growl, one that rings like iron, an
             electric bass, plucked and slapped, and a double bass
   Chords    super saws, with and without a wobble, pads, a grand piano, an electric piano, a guitar, strummed or cut off
             short, strings, a stab from the toy box and one of real brass, plucks, a clavinet, bells, three arpeggios

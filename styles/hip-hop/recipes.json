@@ -570,8 +570,6 @@
    {"take": "metals:Hi-Hat Cymbal/HiHat_Close_rr2_Mid.wav", "length": 0.05, "fall": 0.03, "delay": 0.15, "cut": [900, null], "level": -11}]},
   {"file": "Drums/Hats/Hat Hip-Hop Pedal", "about": "a foot, on two and four", "loudness": -22, "seconds": 0.13, "fade": 0.055, "drive": 3, "layers": [
    {"take": "metals:Hi-Hat Cymbal/HiHat_Close_rr1_Mid.wav", "length": 0.12, "fall": 0.07, "cut": [320, null], "bands": [[5500, 6, "high"]], "width": 0.5, "level": 0}]},
-  {"file": "Drums/Hats/Hat Hip-Hop Shuffle 1 Bar 90 BPM", "about": "a bar of eighths with small, late sixteenths between them", "seconds": 2.66667, "fade": 0.02, "drive": 3, "layers": [
-   {"takes": ["hat shank"], "length": 0.12, "fall": 0.06, "cut": [450, null], "bands": [[6500, 4, "high"]], "times": [[0.0, 0], [0.33333, -6], [0.54, -13], [0.66667, -1], [1.0, -5], [1.20667, -15], [1.33333, 0], [1.54, -14], [1.66667, -6], [2.0, -1], [2.33333, -5], [2.54, -10]], "crush": [26000, 12], "width": 0.5, "level": 0}]},
   {"file": "Drums/Hats/Hat Hip-Hop Tight", "about": "small, bright and exact", "seconds": 0.06, "fade": 0.025, "drive": 5, "layers": [
    {"take": "hat bone", "pitch": 1, "length": 0.055, "fall": 0.03, "cut": [1500, null], "bands": [[8000, 5, "high"]], "width": 0.5, "level": 0}]},
   {"file": "Drums/Cymbals/Crash Hip-Hop Bright", "about": "a clean one, for the top of the hook", "seconds": 2.4, "fade": 1.2, "drive": 3, "layers": [
@@ -582,7 +580,7 @@
    {"take": "crash trashy", "length": 0.9, "fall": 0.45, "cut": [380, null], "width": 0.6, "crush": [26000, 12], "level": 0}]},
   {"file": "Drums/Cymbals/Ride Hip-Hop Cup", "about": "the stick on the middle of it", "seconds": 0.8, "fade": 0.36, "drive": 4, "squash": 5, "layers": [
    {"take": "ride bell", "pitch": -1, "length": 0.8, "fall": 0.45, "cut": [450, null], "bands": [[900, -3, 1.0]], "width": 0.5, "crush": [26000, 12], "level": 0}]},
-  {"file": "Drums/Cymbals/Ride Hip-Hop Dusty", "about": "the same ride, after thirty years in a damp cellar", "seconds": 0.9, "fade": 0.42, "drive": 5, "cut": [260, 7500], "layers": [
+  {"file": "Drums/Cymbals/Ride Hip-Hop Dusty", "about": "a ride that has spent thirty years in a damp cellar", "seconds": 0.9, "fade": 0.42, "drive": 5, "cut": [260, 7500], "layers": [
    {"take": "ride wash", "pitch": -2, "length": 0.9, "fall": 0.5, "cut": [300, null], "bands": [[2800, 4, 0.8]], "crush": [18000, 10], "level": 0}]},
   {"file": "Drums/Cymbals/Ride Hip-Hop Jazz", "about": "a stick on an old, dark ride", "seconds": 1.4, "fade": 0.65, "drive": 2, "layers": [
    {"take": "ride ping", "pitch": -1, "length": 1.4, "fall": 0.8, "cut": [320, null], "bands": [[3000, 3, 0.8]], "width": 0.5, "hall": "room", "wet": -14, "level": 0}]},
@@ -628,7 +626,7 @@
    {"take": "metals:Vibraslap/Legacy/vibraslap_rr2.wav", "cut": [250, null], "bands": [[2500, 3, "high"]], "crush": [26000, 12], "hall": "room", "wet": -14, "level": 0}]},
   {"file": "Drums/Percussion/Rim Hip-Hop Dry", "about": "a stick across the drum", "loudness": -16, "seconds": 0.12, "fade": 0.05, "drive": 8, "squash": 3, "layers": [
    {"take": "side stick", "length": 0.1, "fall": 0.055, "cut": [300, null], "bands": [[3000, 4, "high"]], "level": 0}]},
-  {"file": "Drums/Percussion/Rim Hip-Hop Dusty", "about": "the same trick, sampled badly on purpose", "loudness": -16, "seconds": 0.18, "fade": 0.08, "drive": 9, "squash": 3, "cut": [200, 7000], "hall": "room", "wet": -14, "layers": [
+  {"file": "Drums/Percussion/Rim Hip-Hop Dusty", "about": "a stick across another drum, sampled badly on purpose", "loudness": -16, "seconds": 0.18, "fade": 0.08, "drive": 9, "squash": 3, "cut": [200, 7000], "hall": "room", "wet": -14, "layers": [
    {"take": "skins:Snare Drum, Modern 3/Snare4_Xstick_v2_rr1_Mid.wav", "pitch": -2, "length": 0.12, "fall": 0.07, "cut": [250, null], "bands": [[2500, 5, "high"]], "crush": [18000, 10], "level": 0}]},
   {"file": "Drums/Percussion/Rim Hip-Hop Machine", "about": "a tick and a tock in the same moment", "seconds": 0.04, "fade": 0.015, "drive": 12, "layers": [
    {"tones": "A6", "partials": [[1, 0], [0.267, -2]], "seconds": 0.03, "shape": [[0, 0], [0.03, -36]], "level": 0},
@@ -666,7 +664,7 @@
    {"take": "metals:Triangles/Triangle1_HitFM_v1_rr1_Mid.wav", "side": "left", "length": 0.6, "fall": 0.36, "cut": [1200, null], "crush": [26000, 12], "level": 0}]},
   {"file": "Drums/Percussion/Woodblock Hip-Hop Small", "about": "a dry knock from the band room", "loudness": -17, "seconds": 0.15, "fade": 0.065, "drive": 5, "squash": 3, "layers": [
    {"take": "metals:Woodblock/wood_click3_vl2.wav", "length": 0.12, "fall": 0.07, "cut": [400, null], "crush": [26000, 12], "level": 0}]},
-  {"file": "Bass/808 Hip-Hop Dirty A1", "about": "the same, with the loudspeaker on its side", "seconds": 1.8, "fade": 0.25, "drive": 8, "cut": [24, null], "layers": [
+  {"file": "Bass/808 Hip-Hop Dirty A1", "about": "an 808 with the loudspeaker on its side", "seconds": 1.8, "fade": 0.25, "drive": 8, "cut": [24, null], "layers": [
    {"play": "dirty 808", "notes": "A1", "seconds": 1.6, "level": 0}]},
   {"file": "Bass/808 Hip-Hop Long A1", "about": "a kick that forgot to stop", "seconds": 2.4, "fade": 0.3, "drive": 4, "cut": [24, null], "layers": [
    {"play": "808", "notes": "A1", "seconds": 2.2, "level": 0},
@@ -792,7 +790,7 @@
   {"file": "Vocals/Vocal Hip-Hop Robot Ahh", "about": "one second of \"ahh\" from the mouth of a machine: the raw stuff of scratching", "seconds": 1.04, "fade": 0.05, "layers": [
    {"play": "robot throat", "notes": "A2 E3 A3", "seconds": 1.0, "vowels": [[0, "a"], [1, "a"]], "bands": [[2600, 8, 0.8]], "phaser": [900.0, 0.3, 2.0, 0.4], "drive": 8, "squash": 6, "rise": 0.01, "fall": 0.06, "level": 0},
    {"take": "ahh", "start": 0.24, "length": 0.84, "stretch": 1.0, "vocoder": "A2 E3 A3", "bands": [[2600, 7, "high"]], "drive": 5, "squash": 5, "rise": 0.01, "fall": 0.06, "level": -5}]},
-  {"file": "Vocals/Vocal Hip-Hop Robot Cue", "about": "two words from the inside of a drum machine: \"Kick it\"", "seconds": 1.05, "fade": 0.12, "drive": 3, "layers": [
+  {"file": "Vocals/Vocal Hip-Hop Robot Cue", "about": "two words from the inside of a drum machine: \"Kick it\"", "hidden": true, "seconds": 1.05, "fade": 0.12, "drive": 3, "layers": [
    {"take": "kick it", "start": 0.93, "length": 0.95, "vocoder": "A2 E3 A3", "fall": 0.08, "bands": [[2600, 5, 0.7]], "drive": 5, "squash": 6, "level": 0},
    {"take": "kick it", "start": 0.93, "length": 0.95, "cut": [2600, null], "fall": 0.08, "level": -10}]},
   {"file": "Vocals/Vocal Hip-Hop Stop And Start", "about": "\"Stop all the hating, stop all the waiting, start the creating\"", "seconds": 4.33, "fade": 0.12, "layers": [

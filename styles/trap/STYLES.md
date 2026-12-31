@@ -386,7 +386,7 @@ rim in echo  ................ x.....x.........
 
 **140 BPM** (130 to 150).
 
-In the pack: **Plugg** (145 BPM, Bb); Pluck Trap Plugg C5, Bell Trap Ice C6, Chord Trap Keys Cm9, 808 Trap Clean C2.
+In the pack: **Plugg** (145 BPM, Bb); Pluck Trap Plugg C5, Bell Trap Ice C6, Chord Trap Keys Cm9, 808 Trap Long C2.
 
 - **Swing.** None written; feels light because so much is left out.
 - **Harmony.** Soft minor chords, two or three in a loop for plugg; R&B chords with 7ths and 9ths for pluggnb (F major 9

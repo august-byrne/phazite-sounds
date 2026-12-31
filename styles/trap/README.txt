@@ -1,7 +1,7 @@
 Phazite Trap
 ============
 
-287 free sounds for trap, from a dark street to the main stage of a festival: hard and quiet drums, 808s, bells, pianos,
+284 free sounds for trap, from a dark street to the main stage of a festival: hard and quiet drums, 808s, bells, pianos,
 strings, a choir, sirens, a rapper on a worn-out cassette, and seventeen beats from 130 to 155 BPM with music to go with
 each of them, as 44.1 kHz FLAC files. They work in Phazite and in any other program that reads FLAC.
 
@@ -9,10 +9,10 @@ each of them, as 44.1 kHz FLAC files. They work in Phazite and in any other prog
 What is in it
 -------------
 
-  Drums     thirteen kicks and eleven snares; claps, twelve hats and crashes; congas, toms, cowbells, rims, snapping
+  Drums     eleven kicks and eleven snares; claps, twelve hats and crashes; congas, toms, cowbells, rims, snapping
             fingers and a kettledrum, hit and rolled; the rim and the maracas of a drum machine; and a lock, a lighter,
             scissors, coins, a camera and a can of spray paint to play as drums
-  Bass      nine 808s, long, short, clean, dirty and made to be bent, a sub and a Reese, all of them on C
+  Bass      eight 808s, long, short, dirty and made to be bent, a sub and a Reese, all of them on C
   Chords    six bells, three plucks, six leads, seven chords and three stabs, all on a C, or in C minor, but for the
             lead that squeals, on an E
   Vocals    six lines of a rapper from a cassette that was copied too often, each a bar or two long; "What?!", "Uh",
@@ -41,7 +41,7 @@ to each loop with notes is a MIDI file of them: drag that in to play them with a
 a note or a chord at the end of its name ("808 Trap Long C2") is tuned to it.
 
 The end of a kick is a low note too. "Short", "Knock" and "Deep" end on a C, "Punch", "Hard", "Round" and "Festival" on
-a G, "Dirty" on a G sharp, "Drill" and "Drift" on an A and "Club" on a B. Tune the kick to your 808 if the two rub.
+a G, "Drill" and "Drift" on an A and "Club" on a B. Tune the kick to your 808 if the two rub.
 
 
 Use them in anything

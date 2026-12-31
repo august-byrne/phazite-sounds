@@ -72,23 +72,6 @@
    ]
   },
   {
-   "file": "Drums/Kicks/Kick House Garage.flac",
-   "licence": "CC0-1.0",
-   "about": "a short, woody kick that leaves room for the bass to talk",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr1_Sum",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr1_Sum.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "7024054e68261d2cca0ee58fdf9d6f23b54370792d04aa2c1ccf41acc090bd2b"
-    }
-   ]
-  },
-  {
    "file": "Drums/Kicks/Kick House Hard.flac",
    "licence": "CC0-1.0",
    "about": "a kick that expects to be played on very large speakers",
@@ -352,23 +335,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 104243 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "6206fa9562b0c5f7133d386681e9fb0c2b726b8ca513f7f2b14f697bb1dfb685"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Snares/Snare House Garage.flac",
-   "licence": "CC0-1.0",
-   "about": "a small, sharp snare that skips",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "snare - Premier Artist Maple - tight 3 eq.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "bigjoedrummer",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/111657.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 111657 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "86020f1d90911af038354be0737d3d824719c6c931c95620c445de959721c8e9"
     }
    ]
   },
@@ -800,7 +766,7 @@
   {
    "file": "Drums/Claps/Clap UKG Wide.flac",
    "licence": "CC0-1.0",
-   "about": "the same hands on both sides of a small room",
+   "about": "hands on both sides of a small room",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -1755,7 +1721,7 @@
   {
    "file": "Bass/Bass House Donk Bright A1.flac",
    "licence": "CC0-1.0",
-   "about": "the same pipe, freshly polished",
+   "about": "a shorter pipe, freshly polished",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -1941,7 +1907,7 @@
   {
    "file": "Bass/Bass UKG Organ Hollow A1.flac",
    "licence": "CC0-1.0",
-   "about": "the same organ with the middle taken out",
+   "about": "an organ that has lost its middle",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -1966,14 +1932,6 @@
    "file": "Bass/Bass UKG Square A1.flac",
    "licence": "CC0-1.0",
    "about": "a hollow square with a sine underneath",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
-   "file": "Bass/Bass UKG Sub A1.flac",
-   "licence": "CC0-1.0",
-   "about": "a sine with a soft front, for the notes that you feel in your coat",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -3233,17 +3191,17 @@
   {
    "file": "Vocals/Vocal House Robot 124 BPM Am7.flac",
    "licence": "CC0-1.0",
-   "about": "\"Let's dance\" again, by a robot that has learned one chord",
+   "about": "\"Dance with me\", from a robot that has learned one chord",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "Taunt 1 (Deep Voice), from Freesound",
-     "author": "elynch0901",
-     "url": "https://freesound.org/s/464481/",
+     "title": "JD Trance Request, from Freesound",
+     "author": "honest_cactus",
+     "url": "https://freesound.org/s/369929/",
      "licence": "CC0-1.0",
-     "licenceEvidence": "The page of sound 464481 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
-     "sha256": "79dbf470ecf1975d178dbdedd078561ad520fe65b6555934c845553970a02bc8"
+     "licenceEvidence": "The page of sound 369929 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "f90596df26cc9b4983e469e3e263c9fd9183ff844c7913b7787f0e94431e1f6b"
     }
    ]
   },
@@ -3414,23 +3372,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The page of sound 555987 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
      "sha256": "b317431f2fa5fc422cfd9c01c40afc68740bc8422cc26d1e84bc2f99e1d9721a"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal UKG Skip 132 BPM Am.flac",
-   "licence": "CC0-1.0",
-   "about": "one syllable, cut up and dealt out again over a bar",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "female_vocal.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "slimclic",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/391293.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 391293 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "7a07c93009e7f365bd20e190e5daa40a500ea3e628953e5cc8aaffbe7722c9af"
     }
    ]
   },

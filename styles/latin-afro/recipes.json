@@ -598,8 +598,6 @@
   {"file": "Drums/Claps/Clap Latin Palmas", "about": "sharp, open palms, as flamenco singers are clapped along", "seconds": 0.4, "fade": 0.2, "drive": 9, "layers": [
    {"takes": ["metals:Claps/SoloClap_vl4.wav", "metals:Claps/SoloClap_vl3.wav"], "pitch": 2, "loose": 0.01, "wide": 0.5, "cut": [500, null], "bands": [[2600, 4, 1.0]], "level": 0, "hall": "patio", "wet": -10},
    {"take": "metals:Claps/Clap_rr2.wav", "pitch": 1, "length": 0.12, "fall": 0.08, "cut": [500, null], "delay": 0.006, "level": -6, "hall": "patio", "wet": -10}]},
-  {"file": "Drums/Claps/Clap Latin Palmas Muted", "about": "the same hands, cupped", "seconds": 0.3, "fade": 0.14, "drive": 11, "layers": [
-   {"takes": ["metals:Claps/SoloClap_vl3.wav", "metals:Claps/SoloClap_vl2.wav"], "pitch": -7, "loose": 0.01, "wide": 0.5, "cut": [160, 3200], "bands": [[620, 5, 1.0]], "level": 0, "hall": "patio", "wet": -13}]},
   {"file": "Drums/Hats/Hat Afro Closed", "about": "a tight hat with a few seeds in it", "seconds": 0.11, "fade": 0.04, "layers": [
    {"take": "metals:Hi-Hat Cymbal/HiHat_HitC_v3_rr2_Mid.wav", "pitch": 3, "length": 0.09, "fall": 0.05, "cut": [1800, null], "bands": [[9000, 3, "high"]], "width": 0.6, "level": 0},
    {"take": "seeds 7", "length": 0.09, "fall": 0.05, "cut": [4000, null], "width": 0.6, "level": -8}]},

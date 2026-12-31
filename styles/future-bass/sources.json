@@ -13,23 +13,6 @@
    "sources": []
   },
   {
-   "file": "Drums/Kicks/Kick Future Bounce.flac",
-   "licence": "CC0-1.0",
-   "about": "lands on its toes and is off again",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Kick - Heavy Electro.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "TechGeekMusic",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/353397.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 353397 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "31e831db07ada7cd82a617a8bbfb8b51593a24ca96c6fa899fdf4103d9c0b588"
-    }
-   ]
-  },
-  {
    "file": "Drums/Kicks/Kick Future Chill.flac",
    "licence": "CC0-1.0",
    "about": "soft in front, round behind and out of the way",
@@ -895,7 +878,7 @@
   {
    "file": "Drums/Cymbals/Crash Future Arcade.flac",
    "licence": "CC0-1.0",
-   "about": "the same crash in five bits, for the end of the level",
+   "about": "a crash in five bits, for the end of the level",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -1664,7 +1647,7 @@
   {
    "file": "Bass/808 Future Hard E1.flac",
    "licence": "CC0-1.0",
-   "about": "the same, through something that it broke",
+   "about": "an 808 that broke something on its way in",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -1828,14 +1811,6 @@
    "file": "Bass/Bass Future Sub E1.flac",
    "licence": "CC0-1.0",
    "about": "the E that you feel in the seat, for four seconds",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
-   "file": "Bass/Bass Future Sub Warm E1.flac",
-   "licence": "CC0-1.0",
-   "about": "a sub with a little sugar on it, for small loudspeakers",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -2854,23 +2829,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 211961 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "c7351729a2b5c4283a63c7bc0f37912f10327f8908074fdc06cbd21edc0ee8bd"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal Future Chops 2 Bars 150 BPM E.flac",
-   "licence": "CC0-1.0",
-   "about": "a singer cut into pieces and put back together as a tune",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "TIME_Vocals.mp3, from FSD50K, a collection of Freesound's sounds",
-     "author": "GrowingUp",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/350184.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 350184 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "402891eb4d9110498846b89e4f27abaff22cc30f6f3bd505c8257878689f8b96"
     }
    ]
   },

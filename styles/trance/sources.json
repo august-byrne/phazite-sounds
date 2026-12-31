@@ -46,23 +46,6 @@
    "sources": []
   },
   {
-   "file": "Drums/Kicks/Kick Trance Hall.flac",
-   "licence": "CC0-1.0",
-   "about": "one kick, by itself, in an empty stadium: the last thing before the breakdown",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Von D - Kick 2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "Von-D",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/387931.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 387931 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "5df6fb8f37fa5d13e2e6971d3de9c3e9e325693515ef1776d3746da3fe6a76c1"
-    }
-   ]
-  },
-  {
    "file": "Drums/Kicks/Kick Trance Hard.flac",
    "licence": "CC0-1.0",
    "about": "distorted until its low F is nearly a chord",
@@ -777,7 +760,7 @@
   {
    "file": "Drums/Cymbals/Crash Trance Dark.flac",
    "licence": "CC0-1.0",
-   "about": "the same, seen through smoke",
+   "about": "a cymbal, seen through smoke",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [

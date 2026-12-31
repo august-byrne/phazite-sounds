@@ -138,6 +138,7 @@
   "voice come on": {"take": "freesound:457974.flac", "row": "split=train&offset=78672", "title": "Me Saying \"C'mon\"", "author": "Fabrizio84"},
   "voice house music": {"take": "freesound:153013.flac", "row": "split=train&offset=450552", "title": "Music House music", "author": "Department64"},
   "voice lets dance": {"take": "freesound:464481.flac", "row": "split=train&offset=14264", "title": "Taunt 1 (Deep Voice)", "author": "elynch0901"},
+  "voice dance with me": {"take": "freesound:369929.flac", "row": "split=train&offset=244338", "title": "JD Trance Request", "author": "honest_cactus"},
   "voice all right": {"take": "freesound:188490.flac", "row": "split=train&offset=145510", "title": "Scream: allright!", "author": "unfa"},
   "voice host": {"take": "freesound:415596.flac", "row": "split=train&offset=369879", "title": "DJ Tools Female Vocals CJ", "author": "chrystal.jean"},
   "voice questions": {"take": "freesound:555987.flac", "row": "split=train&offset=8956", "title": "with all questions inside you", "author": "owstu"},
@@ -380,10 +381,6 @@
   {"file": "Drums/Kicks/Kick House Disco", "about": "a drummer's kick with a blanket in it", "seconds": 0.34, "fade": 0.12, "drive": 6, "layers": [
    {"take": "kick live", "pitch": -1, "length": 0.3, "fall": 0.13, "cut": [40, null], "bands": [[66, 6, 1.1], [330, -5, 1.0], [3000, 8, "high"]], "squash": 5, "hall": "room", "wet": -15, "level": 0},
    {"thump": [130, 55], "bend": 0.03, "seconds": 0.3, "level": -5}]},
-  {"file": "Drums/Kicks/Kick House Garage", "about": "a short, woody kick that leaves room for the bass to talk", "seconds": 0.19, "fade": 0.06, "drive": 9, "layers": [
-   {"thump": [300, 65.41], "bend": 0.018, "seconds": 0.22, "glide": [[0, 18], [0.004, 0]], "level": 0},
-   {"thump": [620, 240], "bend": 0.012, "seconds": 0.09, "level": -7},
-   {"take": "skins:Bass Drum 1/BDrumNew_hit_v7_rr1_Sum.wav", "length": 0.08, "fall": 0.05, "cut": [200, null], "bands": [[3000, 9, "high"]], "level": -8}]},
   {"file": "Drums/Kicks/Kick House Hard", "about": "a kick that expects to be played on very large speakers", "seconds": 0.31, "fade": 0.09, "drive": 14, "layers": [
    {"thump": [520, 51.91], "bend": 0.028, "seconds": 0.5, "glide": [[0, 28], [0.005, 0]], "drive": 10, "level": 0},
    {"thump": [1200, 240], "bend": 0.011, "seconds": 0.08, "level": -7},
@@ -449,10 +446,6 @@
    {"thump": [520, 208], "bend": 0.013, "seconds": 0.16, "level": -3}]},
   {"file": "Drums/Snares/Snare House Disco", "about": "a real snare, tuned low and damped", "seconds": 0.34, "fade": 0.13, "drive": 4, "layers": [
    {"take": "snare pearl", "pitch": -2, "length": 0.26, "fall": 0.11, "cut": [120, null], "bands": [[180, 4, 1.0], [540, -5, 1.5], [4000, 8, "high"]], "squash": 5, "hall": "studio", "wet": -13, "level": 0}]},
-  {"file": "Drums/Snares/Snare House Garage", "about": "a small, sharp snare that skips", "seconds": 0.17, "fade": 0.06, "drive": 8, "layers": [
-   {"thump": [520, 233], "bend": 0.012, "seconds": 0.12, "level": -3},
-   {"take": "snare maple", "pitch": 3, "length": 0.13, "fall": 0.06, "cut": [260, null], "bands": [[3500, 8, "high"]], "squash": 4, "level": 0},
-   {"noise": 0, "seconds": 0.09, "cut": [2500, 13000], "shape": [[0, 0], [0.09, -34]], "level": -6}]},
   {"file": "Drums/Snares/Snare House Lo-Fi", "about": "a snare with more hiss than wire", "seconds": 0.26, "fade": 0.1, "drive": 8, "cut": [120, 7500], "layers": [
    {"take": "snare open", "pitch": -1, "length": 0.2, "fall": 0.1, "cut": [150, null], "bands": [[2600, 8, "high"]], "crush": [12500, 9], "level": 0},
    {"noise": 1, "seconds": 0.2, "cut": [700, 6500], "shape": [[0, 0], [0.2, -30]], "crush": [12500, 9], "level": -6}]},
@@ -517,7 +510,7 @@
    {"takes": ["metals:Claps/Clap_rr1.wav", "metals:Claps/Clap_rr4.wav"], "loose": 0.004, "wide": 0.4, "length": 0.13, "fall": 0.07, "cut": [500, null], "bands": [[1400, 3, 0.9]], "level": 0},
    {"take": "clap small", "length": 0.12, "fall": 0.06, "cut": [500, null], "bands": [[1300, 3, 0.9]], "level": -3},
    {"noise": 0, "seconds": 0.05, "cut": [1500, 9000], "shape": [[0, 0], [0.05, -34]], "level": -18}]},
-  {"file": "Drums/Claps/Clap UKG Wide", "about": "the same hands on both sides of a small room", "seconds": 0.42, "fade": 0.2, "drive": 9, "hall": "room", "wet": -6, "layers": [
+  {"file": "Drums/Claps/Clap UKG Wide", "about": "hands on both sides of a small room", "seconds": 0.42, "fade": 0.2, "drive": 9, "hall": "room", "wet": -6, "layers": [
    {"take": "clap flat", "pan": -0.7, "length": 0.15, "fall": 0.08, "cut": [500, null], "bands": [[3500, 5, "high"]], "level": 0},
    {"take": "clap dry", "pan": 0.7, "pitch": 1, "length": 0.15, "fall": 0.08, "cut": [500, null], "bands": [[3500, 5, "high"]], "delay": 0.007, "level": 0},
    {"take": "clap fat", "length": 0.14, "fall": 0.07, "cut": [600, null], "level": -6}]},
@@ -699,7 +692,7 @@
   {"file": "Bass/Bass House Donk A1", "about": "hit it, and it rings like a pipe", "seconds": 0.4, "fade": 0.06, "cut": [28, null], "drive": 2.0, "layers": [
    {"play": "round sub", "notes": "A1", "seconds": 0.28, "level": -3},
    {"play": "donk", "notes": "A1", "seconds": 0.28, "cut": [90, null], "drive": 3.0, "bands": [[767.0, 2.0, 1.0]], "level": 7.0}]},
-  {"file": "Bass/Bass House Donk Bright A1", "about": "the same pipe, freshly polished", "seconds": 0.4, "fade": 0.06, "cut": [28, null], "drive": 2.0, "layers": [
+  {"file": "Bass/Bass House Donk Bright A1", "about": "a shorter pipe, freshly polished", "seconds": 0.4, "fade": 0.06, "cut": [28, null], "drive": 2.0, "layers": [
    {"play": "round sub", "notes": "A1", "seconds": 0.28, "level": -2},
    {"play": "donk bright", "notes": "A1", "seconds": 0.28, "cut": [90, null], "drive": 4.0, "bands": [[1713.0, 3.0, 1.0]], "fold": 2.22, "level": 7.0}]},
   {"file": "Bass/Bass House Donk Round A1", "about": "a softer mallet", "seconds": 0.34, "fade": 0.06, "cut": [28, null], "drive": 3.0, "layers": [
@@ -752,7 +745,7 @@
   {"file": "Bass/Bass UKG Organ A1", "about": "a short, round organ with its bass pedals down: half of all garage is made of it", "seconds": 0.36, "fade": 0.06, "cut": [28, null], "drive": 4.0, "layers": [
    {"play": "round sub", "notes": "A1", "seconds": 0.24, "level": -2},
    {"play": "organ round", "notes": "A1", "seconds": 0.24, "cut": [70, null], "drive": 2.0, "bands": [[1305.0, 2.0, 1.0]], "level": 4.0}]},
-  {"file": "Bass/Bass UKG Organ Hollow A1", "about": "the same organ with the middle taken out", "seconds": 0.44, "fade": 0.06, "cut": [28, null], "drive": 3.0, "layers": [
+  {"file": "Bass/Bass UKG Organ Hollow A1", "about": "an organ that has lost its middle", "seconds": 0.44, "fade": 0.06, "cut": [28, null], "drive": 3.0, "layers": [
    {"play": "round sub", "notes": "A1", "seconds": 0.32, "level": -2},
    {"play": "organ hollow", "notes": "A1", "seconds": 0.32, "cut": [70, null], "drive": 7.0, "bands": [[1391.0, 2.0, 1.0]], "fold": 1.03, "level": 3.0}]},
   {"file": "Bass/Bass UKG Organ Knock A1", "about": "an organ that knocks before it speaks", "seconds": 0.38, "fade": 0.06, "cut": [28, null], "drive": 1.0, "layers": [
@@ -764,8 +757,6 @@
   {"file": "Bass/Bass UKG Square A1", "about": "a hollow square with a sine underneath", "seconds": 0.42, "fade": 0.06, "cut": [28, null], "drive": 6.0, "layers": [
    {"play": "round sub", "notes": "A1", "seconds": 0.3, "level": -2},
    {"play": "square", "notes": "A1", "seconds": 0.3, "cut": [70, null], "drive": 9.0, "fold": 0.85, "level": 3.0}]},
-  {"file": "Bass/Bass UKG Sub A1", "about": "a sine with a soft front, for the notes that you feel in your coat", "seconds": 0.66, "fade": 0.12, "drive": 3, "cut": [28, null], "layers": [
-   {"play": "round sub", "notes": "A1", "seconds": 0.55, "level": 0}]},
   {"file": "Bass/Bass UKG Warp A1", "about": "up, over and back down in one note: speed garage in half a second", "seconds": 0.58, "fade": 0.06, "cut": [28, null], "drive": 4.0, "layers": [
    {"play": "round sub", "notes": "A1", "seconds": 0.46, "level": -2},
    {"play": "warp", "notes": "A1", "seconds": 0.46, "cut": [80, null], "drive": 6.0, "bands": [[669.0, 5.0, 1.0]], "open": [[0, 611.0], [0.184, 3696.0], [0.45, 611.0]], "sharp": 3.3, "fold": 1.23, "dense": 6.0, "level": 5.0}]},
@@ -874,8 +865,8 @@
    {"play": "voice", "notes": "A3", "seconds": 2.2, "release": 0.5, "level": 0}]},
   {"file": "Vocals/Vocal House Ready", "about": "a man with a microphone asks a room if it is ready", "seconds": 1.9, "fade": 0.7, "drive": 4, "hall": "club", "wet": -9, "layers": [
    {"take": "ready", "start": 0.0, "length": 1.2, "fall": 0.2, "cut": [160, null], "bands": [[500, -3, 0.8], [3000, 4, "high"]], "squash": 6, "drive": 5, "level": 0}]},
-  {"file": "Vocals/Vocal House Robot 124 BPM Am7", "about": "\"Let's dance\" again, by a robot that has learned one chord", "bpm": 124, "seconds": 3.0, "fade": 0.9, "layers": [
-   {"take": "voice lets dance", "start": 0.95, "length": 1.28, "fall": 0.1, "squash": 8, "vocoder": "A2 E3 G3 C4", "bands": [[3000, 4, "high"]], "drive": 3, "level": 0, "chorus": [0.7, 3], "echo": [6, -11, 5], "hall": "plate", "wet": -13}]},
+  {"file": "Vocals/Vocal House Robot 124 BPM Am7", "about": "\"Dance with me\", from a robot that has learned one chord", "bpm": 124, "seconds": 3.0, "fade": 0.9, "layers": [
+   {"take": "voice dance with me", "start": 8.37, "length": 0.86, "fall": 0.08, "squash": 8, "vocoder": "A2 E3 G3 C4", "bands": [[3000, 4, "high"]], "drive": 3, "level": 0, "chorus": [0.7, 3], "echo": [6, -11, 5], "hall": "plate", "wet": -13}]},
   {"file": "Vocals/Vocal House Yeah", "about": "seven people agree", "seconds": 1.6, "fade": 0.7, "squash": 4, "drive": 3, "layers": [
    {"take": "shout yeah", "cut": [160, null], "bands": [[3500, 3, "high"]], "hall": "club", "wet": -9, "level": 0}]},
   {"file": "Vocals/Vocal UKG All Right", "about": "the MC likes what he hears: \"All right!\"", "seconds": 1.3, "fade": 0.25, "layers": [
@@ -896,7 +887,7 @@
    {"take": "ooh aha", "start": 0.24, "length": 1.5, "pitch": -2, "rise": 0.02, "fall": 0.3, "cut": [150, null], "bands": [[3000, 5, "high"]], "squash": 3, "level": 0}]},
   {"file": "Vocals/Vocal UKG Questions 2 Bars 132 BPM Am", "about": "a sung line, \"With all questions inside you\", five semitones up: half of all garage was sung by somebody on the wrong speed", "bpm": 132, "seconds": 3.63636, "fade": 0.15, "layers": [
    {"take": "voice questions", "start": 0.72, "length": 3.5, "fall": 0.15, "pitch": 5, "cut": [200, null], "bands": [[3500, 3, "high"]], "drive": 3, "squash": 7, "level": 0, "hall": "plate", "wet": -11, "echo": [6, -13, 5]}]},
-  {"file": "Vocals/Vocal UKG Skip 132 BPM Am", "about": "one syllable, cut up and dealt out again over a bar", "bpm": 132, "seconds": 2.81818, "fade": 0.8, "drive": 5, "squash": 4, "hall": "plate", "wet": -11, "layers": [
+  {"file": "Vocals/Vocal UKG Skip 132 BPM Am", "about": "one syllable, cut up and dealt out again over a bar", "hidden": true, "bpm": 132, "seconds": 2.81818, "fade": 0.8, "drive": 5, "squash": 4, "hall": "plate", "wet": -11, "layers": [
    {"play": "chopped voice", "notes": "A4", "seconds": 0.18182, "release": 0.02, "delay": 0.0, "echo": [3, -13, 4], "level": 0},
    {"play": "chopped voice", "notes": "A4", "seconds": 0.09091, "release": 0.02, "delay": 0.37727, "echo": [3, -13, 4], "level": -2},
    {"play": "chopped voice", "notes": "G4", "seconds": 0.18182, "release": 0.02, "delay": 0.60455, "echo": [3, -13, 4], "level": 0},

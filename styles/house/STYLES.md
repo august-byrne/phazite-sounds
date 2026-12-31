@@ -1067,7 +1067,7 @@ soft snare  .......g.g......
 
 **132 BPM** (128 to 136).
 
-In the pack: **Two-Step** (131 BPM, Am), **Shuffle** (132 BPM, Bm); Vocal UKG Skip 132 BPM Am, Vocal UKG Questions 2
+In the pack: **Two-Step** (131 BPM, Am), **Shuffle** (132 BPM, Bm); Vocal UKG Chop A4, Vocal UKG Questions 2
 Bars 132 BPM Am, Bass UKG Donk A1, Stab UKG Keys Am9, Stab UKG Strings Am7, Woodblock UKG High, Fx UKG Tires.
 
 - **Swing.** 62-69 %. In Attack's pirate-radio beat steps 10 and 16 come a third of a 16th late (66.7 %).
@@ -1298,7 +1298,7 @@ open hat            ..X...X...X...X.
 
 **135 BPM** (130 to 140).
 
-In the pack: **Basement** (133 BPM, Em), **Shuffle** (132 BPM, Bm); Bass UKG Sub A1, Stab UKG Sampled Am9, Fx UKG
+In the pack: **Basement** (133 BPM, Em), **Shuffle** (132 BPM, Bm); Bass House Sub A1, Stab UKG Sampled Am9, Fx UKG
 Lighter, Vocal UKG Yeah Fast.
 
 - **Swing.** 56-62 % for most; 66.7 % in the speed-garage revival; steps between two hats stay straight.

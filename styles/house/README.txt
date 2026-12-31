@@ -1,7 +1,7 @@
 Phazite House
 =============
 
-410 free sounds for house music, from a deep room at two in the morning to the main stage of a festival, and for its
+406 free sounds for house music, from a deep room at two in the morning to the main stage of a festival, and for its
 relatives: UK garage, bass house, G-house and UK bass. Kicks, claps and hats, organ basses, warped, dirty and metallic
 ones, piano chords, stabs, strings, shouts, sung and spoken lines, and twenty-nine beats from 110 to 150 BPM, each with
 music to go with it, as 44.1 kHz FLAC files. They work in Phazite and in any other program that reads FLAC.
@@ -10,20 +10,19 @@ music to go with it, as 44.1 kHz FLAC files. They work in Phazite and in any oth
 What is in it
 -------------
 
-  Drums     eighteen kicks, eleven snares and thirteen claps, from a drum machine's to ten people's; hats that shuffle,
+  Drums     seventeen kicks, ten snares and thirteen claps, from a drum machine's to ten people's; hats that shuffle,
             rides and crashes; congas, bongos, shakers, tambourines, triangles, a cowbell, woodblocks, side sticks, a
             bottle, snapping fingers, and toms of a band and of a drum machine
-  Bass      39 basses, all of them on A: subs, the short organ basses of house and garage, the warped basses of speed
+  Bass      38 basses, all of them on A: subs, the short organ basses of house and garage, the warped basses of speed
             garage, a square one and a Reese, an acid bass, a bass guitar and a double bass; and for bass house the
             "donk", which rings like a pipe, and basses that are dirty, hollow, folded, steel or rude; the 808 of
             G-house, which slides onto its note, and the donk of Liverpool
   Chords    pianos, organs, electric pianos, strings, a guitar, a marimba, a vibraphone, a super saw and a pad; and
             sixteen stabs, among them a hoover, a saxophone, and some with the sevenths and ninths of garage; all in A
             minor but the F that leads back to it
-  Vocals    long and short notes of singers, a choir made of them, and shouts; what garage does to a voice: chopped up,
-            pitched up and dealt out again over a bar; the "ay!", the "oi!", the "come on!" and the sung line that
-            garage can't do without; a deep voice that says what this is, a radio host and a robot; and for G-house a
-            rapper, four semitones down
+  Vocals    long and short notes of singers, a choir made of them, and shouts; what garage does to a voice: cut off
+            short and pitched up; the "ay!", the "oi!", the "come on!" and the sung line that garage can't do without; a
+            deep voice that says what this is, a radio host and a robot; and for G-house a rapper, four semitones down
   FX        risers, downlifters, sweeps, impacts, a laser and two crowds; sirens, an air horn, a whistle, a drop in the
             sub, a gunshot, a lighter, a car that leaves in a hurry, and a record that is pulled back to its first beat
   Textures  pads, an organ that has forgotten how to stop, a field full of people, the dust of a record and a radio that
@@ -48,12 +47,12 @@ A loop's name says its tempo, and its key if it has notes: "House Deep Bass 122 
 tempo. Next to each loop with notes is a MIDI file of them: drag that in to play them with an instrument of your own.
 A sound with a note or a chord at the end of its name ("Bass House Organ A1") is tuned to it.
 
-A single sound with a tempo in its name keeps to it: "Vocal UKG Skip 132 BPM Am" is cut up on the 16ths of 132 BPM, and
-"Riser House Dirty 4 Bars 126 BPM" climbs for four bars of 126.
+A single sound with a tempo in its name keeps to it: "Vocal UKG Questions 2 Bars 132 BPM Am" lasts two bars of 132 BPM,
+and "Riser House Dirty 4 Bars 126 BPM" climbs for four bars of 126.
 
 The end of a kick is a low note too. "Punch", "Soft", "Bump" and "Speed" end on an A, "Classic", "Big" and "Hard" on a G
-sharp, "Deep", "Tech" and "Dirty" on a G, "Warm" on an F sharp, "Round" on an F, "Knock" on a C sharp, "Garage" on a C,
-"Tight" and "Jack" on an A sharp. Tune the kick to your bass if the two rub.
+sharp, "Deep", "Tech" and "Dirty" on a G, "Warm" on an F sharp, "Round" on an F, "Knock" on a C sharp, "Tight" and
+"Jack" on an A sharp. Tune the kick to your bass if the two rub.
 
 
 Use them in anything
@@ -95,9 +94,9 @@ The rest is made from recordings that people have dedicated to the public domain
     Sajmund, crispydinner, waveplay and TechGeekMusic, from FSD50K, a collection of Freesound's sounds by Eduardo
     Fonseca and others at the Music Technology Group of Universitat Pompeu Fabra: https://zenodo.org/records/4060432
     Each clip in FSD50K has a licence of its own, and only clips under CC0 are used here.
-  - the spoken and the sung lines, the shouts of UK garage, the gunshot, the lighter and the tires, by thirteen of
+  - the spoken and the sung lines, the shouts of UK garage, the gunshot, the lighter and the tires, by fourteen of
     Freesound's authors (befreezz, SVProducties, Sami_Kullström, Fabrizio84, unfa, owstu, Department64, elynch0901,
-    chrystal.jean, Plaedo, johanwestling, zmobie and audible-edge): https://freesound.org
+    chrystal.jean, Plaedo, johanwestling, zmobie, audible-edge and honest_cactus): https://freesound.org
   - the soft strokes of the snare in some of the beats from Phazite Drum Kits, whose README names the drummers and the
     people who recorded them
 Credit isn't required, but they deserve it.

@@ -681,23 +681,6 @@
    ]
   },
   {
-   "file": "Drums/Snares/Snare Dubstep Tight.flac",
-   "licence": "CC0-1.0",
-   "about": "dry and gone",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "snare - Premier Artist Maple - tight 3 eq.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "bigjoedrummer",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/111657.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 111657 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "86020f1d90911af038354be0737d3d824719c6c931c95620c445de959721c8e9"
-    }
-   ]
-  },
-  {
    "file": "Drums/Snares/Snare Dubstep Top.flac",
    "licence": "CC0-1.0",
    "about": "only wires and air, to lay over another snare",
@@ -1311,23 +1294,6 @@
    ]
   },
   {
-   "file": "Drums/Percussion/Block Dubstep Temple.flac",
-   "licence": "CC0-1.0",
-   "about": "a small round block, struck in an empty temple",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: wood_click_f_rr1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_f_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "86b690a393ad62d65dc6832948adb0cc164fe22f544a8065809f000c65d615fc"
-    }
-   ]
-  },
-  {
    "file": "Drums/Percussion/Bongo Dubstep Echo 140 BPM.flac",
    "licence": "CC0-1.0",
    "about": "two notes and a wet wall",
@@ -1803,14 +1769,6 @@
    "sources": []
   },
   {
-   "file": "Bass/Bass Dubstep Machine Gun Triplets 150 BPM F1.flac",
-   "licence": "CC0-1.0",
-   "about": "twelve shots in the time of eight: take cover",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
    "file": "Bass/Bass Dubstep Purple F1.flac",
    "licence": "CC0-1.0",
    "about": "slides up into its note from below, in a very good mood",
@@ -1899,14 +1857,6 @@
    "sources": []
   },
   {
-   "file": "Bass/Bass Dubstep Sub Warm F1.flac",
-   "licence": "CC0-1.0",
-   "about": "the same F with edges, so that a phone can hear it too",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
    "file": "Bass/Bass Dubstep Talk F1.flac",
    "licence": "CC0-1.0",
    "about": "says something, twice, and means it",
@@ -1925,7 +1875,7 @@
   {
    "file": "Bass/Bass Dubstep Tear Deep F1.flac",
    "licence": "CC0-1.0",
-   "about": "the same, two floors down",
+   "about": "something tears two floors down",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -2681,26 +2631,9 @@
    ]
   },
   {
-   "file": "Vocals/Vocal Dubstep Chop F.flac",
-   "licence": "CC0-1.0",
-   "about": "a sliver of a voice, cut off before it can finish",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "voc2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "ProtoSounds",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383849.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383849 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "e65ef4ab178ce8e550c3542046b5db0243ab9c8ca6cc83d5cbd33b315852dca3"
-    }
-   ]
-  },
-  {
    "file": "Vocals/Vocal Dubstep Chop High F.flac",
    "licence": "CC0-1.0",
-   "about": "the same, an octave up, on tiptoe",
+   "about": "one syllable, up on tiptoe",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [

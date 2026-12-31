@@ -1,7 +1,7 @@
 Phazite Techno
 ==============
 
-240 free sounds for techno: kicks, claps and machine hats, steel and steam, rumbles and acid lines, dub chords and rave
+239 free sounds for techno: kicks, claps and machine hats, steel and steam, rumbles and acid lines, dub chords and rave
 stabs, a few words to say in the dark, and eighteen beats with music to go with them, from 122 to 150 BPM, as 44.1 kHz
 FLAC files. They work in Phazite and in any other program that reads FLAC.
 
@@ -16,9 +16,8 @@ What is in it
   Chords    stabs for dub, Detroit, rave and warehouse techno, and those that rave was built on: a hoover, an orchestra,
             a choir with brass, a piano, and something between an organ and a harpsichord; five leads, a pluck and a
             bell on A; an organ, struck steel, keys, strings and a pad, in A minor
-  Vocals    "acid", said, whispered, and from a robot on every beat; "Attention!", "One hundred percent", "Techno!" and
-            a whisper; a bar of counting in German; and four lines for the moment before the kick comes back, one of
-            them the robot's
+  Vocals    "acid", said and whispered; "Attention!", "One hundred percent", "Techno!" and a whisper; a bar of counting
+            in German; and four lines for the moment before the kick comes back, one of them a robot's
   FX        risers, downlifters, sweeps, impacts, one of them made by three hundred people who jump, sirens, steam, a
             servo motor and a power cut
   Textures  drones, a conveyor belt, a rusty crank, the air of an empty hall and the last groove of a record, which run
@@ -72,8 +71,8 @@ The others are made from recordings that people have dedicated to the public dom
   - what is said and whispered, and the people who jump, by eight more of Freesound's authors (myfreemickey, Audeption,
     Tedski, AlexMiller2000, gis_sweden, .Andre_Onate, Plaedo and Freesound itself, which recorded the jump in Barcelona
     in 2006): https://freesound.org
-  - the drums of "Breakbeat" and the quiet strokes of "Rave" from Phazite Drum Kits, whose README names the drummer and
-    the people who recorded them
+  - the drums of "Breakbeat" and the quiet strokes of "Rave", by Karoryfer Samples, from Phazite Drum Kits, whose README
+    names the drummer and the people who recorded them
 Credit isn't required, but they deserve it.
 
 sources.json says how each sound was made. It links to every recording at the version it was taken from, and says

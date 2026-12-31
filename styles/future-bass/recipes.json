@@ -348,7 +348,7 @@
   {"file": "Drums/Kicks/Kick Future Arcade", "about": "a kick for a machine that can only count to fifteen", "seconds": 0.2, "fade": 0.05, "drive": 8, "cut": [40, 12000], "layers": [
    {"thump": [560, 73.42], "bend": 0.03, "seconds": 0.24, "crush": [14700, 4], "level": 0},
    {"noise": 0, "seconds": 0.018, "cut": [1500, null], "crush": [7350, 3], "fall": 0.014, "level": -9}]},
-  {"file": "Drums/Kicks/Kick Future Bounce", "about": "lands on its toes and is off again", "seconds": 0.25, "fade": 0.075, "drive": 7, "layers": [
+  {"file": "Drums/Kicks/Kick Future Bounce", "about": "lands on its toes and is off again", "hidden": true, "seconds": 0.25, "fade": 0.075, "drive": 7, "layers": [
    {"thump": [520, 43.65], "bend": 0.024, "seconds": 0.32, "glide": [[0, 22], [0.005, 0]], "level": 0},
    {"take": "kick electro", "length": 0.12, "fall": 0.07, "cut": [180, null], "bands": [[2500, 7, "high"]], "level": -7},
    {"noise": 0, "seconds": 0.012, "cut": [2500, 14000], "fall": 0.009, "level": -12}]},
@@ -509,7 +509,7 @@
   {"file": "Drums/Cymbals/China Future Short", "about": "rude, and gone", "seconds": 0.4, "fade": 0.17, "drive": 7, "layers": [
    {"take": "crash choked", "pitch": -2, "length": 0.35, "fall": 0.2, "cut": [500, null], "bands": [[5000, 4, "high"]], "width": 0.7, "level": 0},
    {"metal": [411, 587, 743, 1013, 1289, 1619], "seconds": 0.3, "cut": [3000, null], "shape": [[0, 0], [0.3, -34]], "width": 0.6, "level": -8}]},
-  {"file": "Drums/Cymbals/Crash Future Arcade", "about": "the same crash in five bits, for the end of the level", "seconds": 1.25, "fade": 0.5, "drive": 4, "loudness": -17, "layers": [
+  {"file": "Drums/Cymbals/Crash Future Arcade", "about": "a crash in five bits, for the end of the level", "seconds": 1.25, "fade": 0.5, "drive": 4, "loudness": -17, "layers": [
    {"take": "crash fast", "length": 1.2, "fall": 0.75, "cut": [600, null], "crush": [11025, 5], "level": 0},
    {"noise": 0, "seconds": 1.1, "cut": [2500, null], "crush": [11025, 3], "shape": [[0, 0], [0.2, -7], [1.1, -38]], "level": -6}]},
   {"file": "Drums/Cymbals/Crash Future Big", "about": "two cymbals, and a cloud of noise that takes its time to leave", "hall": "hall", "wet": -15, "seconds": 3.6, "fade": 1.8, "drive": 6, "layers": [
@@ -608,7 +608,7 @@
    {"thump": [120, 420], "bend": 0.09, "seconds": 0.2, "level": 0}]},
   {"file": "Drums/Percussion/Triangle Future Short", "about": "a triangle and the hand that stops it", "seconds": 0.24, "fade": 0.1, "loudness": -20, "layers": [
    {"take": "metals:Triangles/Triangle1_Hit_v2_rr1_Mid.wav", "length": 0.22, "fall": 0.12, "cut": [1500, null], "width": 0.4, "level": 0}]},
-  {"file": "Bass/808 Future Hard E1", "about": "the same, through something that it broke", "seconds": 1.7, "fade": 0.25, "drive": 8, "cut": [26, null], "layers": [
+  {"file": "Bass/808 Future Hard E1", "about": "an 808 that broke something on its way in", "seconds": 1.7, "fade": 0.25, "drive": 8, "cut": [26, null], "layers": [
    {"play": "hard 808", "notes": "E1", "seconds": 1.6, "level": 0},
    {"noise": 0, "seconds": 0.012, "cut": [2500, 14000], "fall": 0.009, "level": -16}]},
   {"file": "Bass/808 Future Long E1", "about": "a kick that forgot to stop", "seconds": 2.5, "fade": 0.4, "drive": 5, "cut": [24, null], "layers": [
@@ -657,8 +657,6 @@
    {"take": "slapped bass A#1 1", "pitch": -6.23, "fall": 0.1, "squash": 4, "cut": [34, null], "level": 0}]},
   {"file": "Bass/Bass Future Sub E1", "about": "the E that you feel in the seat, for four seconds", "seconds": 4.1, "fade": 0.4, "layers": [
    {"play": "clean sub", "notes": "E1", "seconds": 4.0, "level": 0}]},
-  {"file": "Bass/Bass Future Sub Warm E1", "about": "a sub with a little sugar on it, for small loudspeakers", "seconds": 1.5, "fade": 0.16, "drive": 6, "layers": [
-   {"play": "warm sub", "notes": "E1", "seconds": 1.4, "level": 0}]},
   {"file": "Bass/Bass Future Talk E1", "about": "says something with four vowels in it", "seconds": 1.0, "fade": 0.1, "drive": 9, "cut": [28, null], "layers": [
    {"play": "clean sub", "notes": "E1", "seconds": 0.9, "level": -3},
    {"play": "talker", "notes": "E1", "seconds": 0.9, "cut": [90, null], "vowels": [[0, "o"], [0.18, "a"], [0.4, "e"], [0.62, "o"], [0.9, "u"]], "level": 3}]},
@@ -826,17 +824,6 @@
    {"take": "small F#3", "pitch": 10.03, "rise": 0.003, "fall": 0.05, "cut": [180, null], "bands": [[4500, 3, "high"]], "squash": 3, "level": 0}]},
   {"file": "Vocals/Vocal Future Chop Yodel E", "about": "up an octave and home again, in one breath", "hall": "plate", "wet": -12, "seconds": 1.9, "fade": 0.9, "drive": 2, "layers": [
    {"take": "yodel", "start": 0.1, "length": 1.02, "pitch": -4.42, "rise": 0.01, "fall": 0.2, "cut": [200, null], "bands": [[3500, 5, "high"]], "squash": 3, "level": 0}]},
-  {"file": "Vocals/Vocal Future Chops 2 Bars 150 BPM E", "about": "a singer cut into pieces and put back together as a tune", "bpm": 150, "seconds": 4.0, "fade": 0.8, "drive": 3, "squash": 3, "layers": [
-   {"play": "chop voice", "notes": "B4", "seconds": 0.26, "delay": 0.0, "echo": [3, -16, 4], "hall": "plate", "wet": -17, "level": 0},
-   {"play": "chop voice", "notes": "G#4", "seconds": 0.2, "delay": 0.3, "echo": [3, -16, 4], "hall": "plate", "wet": -17, "level": -3},
-   {"play": "chop voice", "notes": "E4", "seconds": 0.2, "delay": 0.5, "echo": [3, -16, 4], "hall": "plate", "wet": -17, "level": -2},
-   {"play": "chop voice", "notes": "B4", "seconds": 0.26, "delay": 0.8, "echo": [3, -16, 4], "hall": "plate", "wet": -17, "level": 0},
-   {"play": "chop voice", "notes": "C#5", "seconds": 0.18, "delay": 1.1, "echo": [3, -16, 4], "hall": "plate", "wet": -17, "level": -2},
-   {"play": "chop voice", "notes": "E5", "seconds": 0.26, "delay": 1.3, "echo": [3, -16, 4], "hall": "plate", "wet": -17, "level": 0},
-   {"play": "chop voice", "notes": "D#5", "seconds": 0.26, "delay": 1.6, "echo": [3, -16, 4], "hall": "plate", "wet": -17, "level": -1},
-   {"play": "chop voice", "notes": "B4", "seconds": 0.2, "delay": 1.9, "echo": [3, -16, 4], "hall": "plate", "wet": -17, "level": -3},
-   {"play": "chop voice", "notes": "G#4", "seconds": 0.2, "delay": 2.1, "echo": [3, -16, 4], "hall": "plate", "wet": -17, "level": -2},
-   {"play": "chop voice", "notes": "E4", "seconds": 0.34, "delay": 2.4, "echo": [3, -16, 4], "hall": "plate", "wet": -17, "level": 0}]},
   {"file": "Vocals/Vocal Future Go High", "about": "two words from somebody who has had too much sugar", "seconds": 1.2, "fade": 0.6, "drive": 2, "layers": [
    {"take": "go", "pitch": 5, "cut": [200, null], "squash": 3, "hall": "plate", "wet": -15, "level": 0}]},
   {"file": "Vocals/Vocal Future Hook 4 Bars 150 BPM E", "about": "a line of a song, sung twice: the words are yours to make out", "bpm": 150, "seconds": 7.4, "fade": 0.9, "drive": 2, "layers": [

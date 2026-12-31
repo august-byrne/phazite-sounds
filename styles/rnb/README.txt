@@ -1,7 +1,7 @@
 Phazite RnB
 ===========
 
-427 free sounds for R&B, neo-soul and gospel, from the slow jam to the roller disco and the front row of the church:
+421 free sounds for R&B, neo-soul and gospel, from the slow jam to the roller disco and the front row of the church:
 electric pianos, organs, guitars, harps and strings, basses with fingers on them, snaps, claps, chimes, singers, rain on
 the window, and 23 beats from 50 to 160 BPM with music to go with them, as 44.1 kHz FLAC files. They work in Phazite and
 in any other program that reads FLAC.
@@ -9,18 +9,17 @@ in any other program that reads FLAC.
 What is in it
 -------------
 
-  Drums     fifteen kicks; seventeen snares; claps, hats and cymbals; and 43 other things to hit: finger snaps, rims,
+  Drums     thirteen kicks; fifteen snares; claps, hats and cymbals; and 43 other things to hit: finger snaps, rims,
             shakers, tambourines, congas, bongos, cowbells, triangles, toms, a cajon, a cabasa, finger cymbals, a drum
             machine's claves and maracas, a tongue, ice, a lighter and two champagne glasses
-  Bass      21 basses, all of them on C: 808s, subs, synth basses, a double bass, a fretless bass, and an electric bass
+  Bass      20 basses, all of them on C: 808s, a sub, synth basses, a double bass, a fretless bass, and an electric bass
             played with fingers, a pick, a thumb and a palm on its strings
   Chords    an electric piano, a digital one, a grand piano, an organ, guitars, an electric sitar, strings with bows and
             with fingers, horns, an orchestra hit, a wah pedal, pads, plucks, harps, bells, two arpeggios and eleven
             leads, among them a saxophone, a flute, a trumpet with a mute and a synthesizer that talks, on C or on
             chords that go with C minor
   Vocals    a run, harmonies, choirs, chords of stacked voices, four sung lines with a broken heart, hums, chops,
-            shouts, one of them a chord, a mouth that plays the drums, a whisper, a sigh, a breath and the host of a
-            late-night radio show
+            shouts, one of them a chord, a whisper, a sigh, a breath and the host of a late-night radio show
   FX        chimes, harps, risers and downlifters, impacts, a needle on a record, a telephone, a lighter, champagne,
             ice, high heels and a congregation
   Textures  rain, a city at night, a fire, the empty groove of a record, a cassette and a chord, which run on without a

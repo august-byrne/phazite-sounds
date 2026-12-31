@@ -1043,23 +1043,6 @@
    ]
   },
   {
-   "file": "Drums/Hats/Hat Hip-Hop Shuffle 1 Bar 90 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "a bar of eighths with small, late sixteenths between them",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "HHAT Paiste 302+ 14'' FF.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "minorr",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104222.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 104222 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "2231ad917158a9fddb1a20b44c9f16650e1a2e6edfb6856a038ebcd7bc4fd048"
-    }
-   ]
-  },
-  {
    "file": "Drums/Hats/Hat Hip-Hop Tight.flac",
    "licence": "CC0-1.0",
    "about": "small, bright and exact",
@@ -1147,7 +1130,7 @@
   {
    "file": "Drums/Cymbals/Ride Hip-Hop Dusty.flac",
    "licence": "CC0-1.0",
-   "about": "the same ride, after thirty years in a damp cellar",
+   "about": "a ride that has spent thirty years in a damp cellar",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -1476,7 +1459,7 @@
   {
    "file": "Drums/Percussion/Rim Hip-Hop Dusty.flac",
    "licence": "CC0-1.0",
-   "about": "the same trick, sampled badly on purpose",
+   "about": "a stick across another drum, sampled badly on purpose",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -1744,7 +1727,7 @@
   {
    "file": "Bass/808 Hip-Hop Dirty A1.flac",
    "licence": "CC0-1.0",
-   "about": "the same, with the loudspeaker on its side",
+   "about": "an 808 with the loudspeaker on its side",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -3379,23 +3362,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The page of sound 536862 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
      "sha256": "6dfb7d6af5d35a3d3c3b09109ba38f627ddd64c60fce71446bedb25fd966733d"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal Hip-Hop Robot Cue.flac",
-   "licence": "CC0-1.0",
-   "about": "two words from the inside of a drum machine: \"Kick it\"",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "\"Kick It!\" DJ Vocal Samples (Young Adult Male), from Freesound",
-     "author": "EathanMarkson",
-     "url": "https://freesound.org/s/400630/",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The page of sound 400630 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
-     "sha256": "86516a79743327b92ddb61b824a564ad7d36e282ffb52b77d7e5cbf07ce230bc"
     }
    ]
   },

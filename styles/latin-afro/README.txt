@@ -1,7 +1,7 @@
 Phazite Latin and Afro
 ======================
 
-383 free sounds for Latin and African dance music: hand drums, bells, shakers and scrapers, kicks, basses, chords,
+382 free sounds for Latin and African dance music: hand drums, bells, shakers and scrapers, kicks, basses, chords,
 voices, and loops with their notes, as 44.1 kHz FLAC files. They work in Phazite and in any other program that reads
 FLAC.
 

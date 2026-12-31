@@ -47,14 +47,6 @@
    "sources": []
   },
   {
-   "file": "Drums/Kicks/Kick Trap Dirty.flac",
-   "licence": "CC0-1.0",
-   "about": "somebody has stepped on it",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
    "file": "Drums/Kicks/Kick Trap Drift.flac",
    "licence": "CC0-1.0",
    "about": "a kick that was turned up until the needle bent: for a kick on every beat",
@@ -144,23 +136,6 @@
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
-  },
-  {
-   "file": "Drums/Kicks/Kick Trap Soft.flac",
-   "licence": "CC0-1.0",
-   "about": "the small one, on the way to the big one",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Bass kick drum normal.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "captain k man",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/124999.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 124999 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "2012e909cd91f49fc81767b7493bd64c62e9b80b7fbb3206e18399f615b77412"
-    }
-   ]
   },
   {
    "file": "Drums/Snares/Snare Trap Crisp.flac",
@@ -1384,14 +1359,6 @@
      "sha256": "260790ef70630f0b05f63f845a775011b020aadb3389c5ca68c9f6cf58f69bfc"
     }
    ]
-  },
-  {
-   "file": "Bass/808 Trap Clean C2.flac",
-   "licence": "CC0-1.0",
-   "about": "nothing on it, for people who bring their own dirt",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
   },
   {
    "file": "Bass/808 Trap Dirty C2.flac",

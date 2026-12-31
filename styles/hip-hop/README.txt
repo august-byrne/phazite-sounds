@@ -1,7 +1,7 @@
 Phazite Hip-Hop
 ===============
 
-349 free sounds for hip-hop, from a dusty cellar to a block party: loud and quiet drums, basses, an electric piano,
+347 free sounds for hip-hop, from a dusty cellar to a block party: loud and quiet drums, basses, an electric piano,
 horns, strings, a turntable, an MC, the famous breaks played anew, and thirty-three beats in all from 72 to 127 BPM,
 sixteen of them with music to go with them, as 44.1 kHz FLAC files. They work in Phazite and in any other program that
 reads FLAC.
@@ -22,9 +22,8 @@ What is in it
             with a tremble, in C sharp minor; and single notes of a thin, high lead from the west coast, a haunted one,
             a flute on tape and a xylophone
   Vocals    eight lines of an MC and four of a DJ, whose words are in their descriptions in sources.json; "Kick it",
-            "Yo", "Whoo" and three shouts of a crew; a robot that says "ahh" and "Kick it", to scratch with, and one
-            that sings "Power to the people"; long and short notes of two singers, a choir made of them, and somebody
-            who hums
+            "Yo", "Whoo" and three shouts of a crew; a robot that says "ahh", to scratch with, and one that sings "Power
+            to the people"; long and short notes of two singers, a choir made of them, and somebody who hums
   FX        ten scratches, from the baby to the crab, and two phrases of them; a needle, a radio between two stations,
             an air horn, a saxophone that squeals, horns that fall off their chairs, a spray can, a whistle, a zap,
             impacts, a riser, a siren and a street full of people

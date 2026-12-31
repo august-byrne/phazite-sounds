@@ -1,7 +1,7 @@
 Phazite DnB
 ===========
 
-275 free sounds for drum and bass, from jungle to neurofunk: kicks, snares, breaks that drummers really played, Reeses
+273 free sounds for drum and bass, from jungle to neurofunk: kicks, snares, breaks that drummers really played, Reeses
 and growls, a hoover, stabs, shouts and spoken lines, a siren and a rewind, and twenty-five beats, thirteen of them with
 music to go with them, from 160 to 175 BPM, as 44.1 kHz FLAC files. They work in Phazite and in any other program that
 reads FLAC.
@@ -10,7 +10,7 @@ reads FLAC.
 What is in it
 -------------
 
-  Drums     twelve kicks and eighteen snares, from a ghost note to a backbeat that fills a hall; claps, hats, rides and
+  Drums     eleven kicks and seventeen snares, from a ghost note to a backbeat that fills a hall; claps, hats, rides and
             crashes, nearly all of them real; toms, congas, bongos, agogos, shakers and rimshots
   Bass      24 basses, all of them on A: subs, four Reeses, growls, horns, wobbles, a donk, a bass that runs backwards,
             and a plucked double bass
@@ -40,8 +40,8 @@ A loop's name says its tempo, and its key if it has notes: "DnB Neuro Bass 174 B
 tempo. Next to each loop with notes is a MIDI file of them: drag that in to play them with an instrument of your own. A
 sound with a note or a chord at the end of its name ("Bass DnB Reese Classic A1") is tuned to it.
 
-The end of a kick is a low note too. "Boom", "Clean" and "Dirty" end on an A, "Dark" on an A sharp, "Heavy" and
-"Knock" on a G, "Punch" on a C, "Steel" on a D. Tune the kick to your bass if the two rub.
+The end of a kick is a low note too. "Boom" and "Clean" end on an A, "Dark" on an A sharp, "Heavy" and "Knock" on a G,
+"Punch" on a C, "Steel" on a D. Tune the kick to your bass if the two rub.
 
 
 Use them in anything

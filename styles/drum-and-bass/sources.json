@@ -47,23 +47,6 @@
    ]
   },
   {
-   "file": "Drums/Kicks/Kick DnB Dirty.flac",
-   "licence": "CC0-1.0",
-   "about": "a kick pushed until its low A is nearly square",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Kick.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "RytmenPinnen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/102037.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 102037 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "e566e7cd273c41dbd19fc53e1146ee103fc6519660dc479928b287c1d87f257d"
-    }
-   ]
-  },
-  {
    "file": "Drums/Kicks/Kick DnB Dusty.flac",
    "licence": "CC0-1.0",
    "about": "a real kick on a worn sampler: twelve bits and no more",
@@ -491,55 +474,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 111657 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "86020f1d90911af038354be0737d3d824719c6c931c95620c445de959721c8e9"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Snares/Snare DnB Wide.flac",
-   "licence": "CC0-1.0",
-   "about": "a snare and a handful of claps, spread over a plate",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "SNARE Pearl Masters 14''x5'' P.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "minorr",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104243.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 104243 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "6206fa9562b0c5f7133d386681e9fb0c2b726b8ca513f7f2b14f697bb1dfb685"
-    },
-    {
-     "title": "Versilian Community Sample Library: Clap_rr1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "4c9f3fe4a34733b9be6ed9ce5e5aad48b19c1029ae9c6dd1b96294a847539e3f"
-    },
-    {
-     "title": "Versilian Community Sample Library: Clap_rr2",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "5ae64e838b76d0658cc541f07c3c7dcfd4b08815a915f32843a8279bf2c33b9a"
-    },
-    {
-     "title": "Versilian Community Sample Library: Clap_rr5",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr5.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "7117311949d6640fb0d016bfe780fe3351924c49f48e876433893f4287f692ba"
-    },
-    {
-     "title": "Versilian Community Sample Library: Clap_rr6",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr6.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "b48d77c53e31f251b4304cf68daec2a85260becd1a93b81010b93adb7cdcfb46"
     }
    ]
   },

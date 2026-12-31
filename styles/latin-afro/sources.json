@@ -499,31 +499,6 @@
    ]
   },
   {
-   "file": "Drums/Claps/Clap Latin Palmas Muted.flac",
-   "licence": "CC0-1.0",
-   "about": "the same hands, cupped",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: SoloClap_vl3",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/SoloClap_vl3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "03dc4fa78deabcbfa0972accf45e538b25b69526e69fad6a81b48ca508caeb63"
-    },
-    {
-     "title": "Versilian Community Sample Library: SoloClap_vl2",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/SoloClap_vl2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "f8afd95a16e8846f1c0c831c15482af65765107cab267fa262a218a10b0297db"
-    }
-   ]
-  },
-  {
    "file": "Drums/Hats/Hat Afro Closed.flac",
    "licence": "CC0-1.0",
    "about": "a tight hat with a few seeds in it",

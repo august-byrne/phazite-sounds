@@ -1,7 +1,7 @@
 Phazite Trance
 ==============
 
-308 free sounds for trance, from the first long breakdown to sunrise: kicks and rolling basses that fit between each
+307 free sounds for trance, from the first long breakdown to sunrise: kicks and rolling basses that fit between each
 other, super saws, gated chords, plucks, voices, acid, risers, didgeridoos and tablas, and seventeen beats from 128 to
 150 BPM with music to go with them, as 44.1 kHz FLAC files. They work in Phazite and in any other program that reads
 FLAC.
@@ -10,7 +10,7 @@ FLAC.
 What is in it
 -------------
 
-  Drums     fourteen kicks, from a psytrance click to the one that hits a whole field; snares, claps, hats, rides and
+  Drums     thirteen kicks, from a psytrance click to the one that hits a whole field; snares, claps, hats, rides and
             crashes; and congas, a bongo, tablas, toms, shakers, a triangle, a tambourine and an anvil
   Bass      eighteen basses, all of them on G: offbeat, rolling, psytrance, goa, acid and reverse basses, a sub, a
             Reese, a bass guitar, and cellos with a double bass
@@ -46,9 +46,9 @@ A single sound with a tempo in its name keeps to it: "Chord Trance Gate 138 BPM 
 are its echoes. The basses called "Triple" are the three sixteenths that follow a kick: put them one sixteenth after
 it.
 
-The end of a kick is a low note too. "Anthem", "Orchestral", "Tail", "Hall" and "Low" end on a G, "Uplifting", "Acid"
-and "Sunrise" on an A, "Progressive" and "Psy" on an F sharp, "Tech" on an A sharp, "Goa" on a B, "Hard" on an F,
-"Dream" on a G sharp. Tune the kick to your bass if the two rub.
+The end of a kick is a low note too. "Anthem", "Orchestral", "Tail" and "Low" end on a G, "Uplifting", "Acid" and
+"Sunrise" on an A, "Progressive" and "Psy" on an F sharp, "Tech" on an A sharp, "Goa" on a B, "Hard" on an F, "Dream" on
+a G sharp. Tune the kick to your bass if the two rub.
 
 
 Use them in anything

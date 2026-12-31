@@ -615,7 +615,7 @@
   {
    "file": "Drums/Percussion/Conga Techno Low.flac",
    "licence": "CC0-1.0",
-   "about": "the same, a fifth lower",
+   "about": "a machine's big conga, with a real skin on top",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -1107,7 +1107,7 @@
   {
    "file": "Bass/Bass Techno Acid Hard A1.flac",
    "licence": "CC0-1.0",
-   "about": "the same with the filter wide open and too much drive",
+   "about": "a square wave in the acid box, with the filter wide open and too much drive",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -2011,23 +2011,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The page of sound 633989 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
      "sha256": "8e7cc241a72073b974c2c3774874cbf91bd0f72fb1f9e62367fb036707093ca7"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal Techno Robot Acid 1 Bar 126 BPM A.flac",
-   "licence": "CC0-1.0",
-   "about": "\"Acid, acid, acid, acid\", from a machine that has been left running since 1988",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "acid, from Freesound",
-     "author": "myfreemickey",
-     "url": "https://freesound.org/s/197905/",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The page of sound 197905 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
-     "sha256": "fb52a58d5822ff5fafc55e73669f1ce16f643bb7c4ace117a6a1e4ea7094ae27"
     }
    ]
   },

@@ -491,7 +491,7 @@
    {"take": "oddities:metal_hit10.wav", "pitch": 5, "length": 0.24, "fall": 0.15, "cut": [900, null], "hall": "bunker", "wet": -9, "level": -5},
    {"thump": [540, 207.65], "bend": 0.013, "seconds": 0.2, "level": 0},
    {"noise": 0, "seconds": 0.12, "cut": [3000, 15000], "shape": [[0, 0], [0.12, -34]], "level": -6}]},
-  {"file": "Drums/Snares/Snare Dubstep Tight", "about": "dry and gone", "seconds": 0.16, "fade": 0.06, "drive": 8, "layers": [
+  {"file": "Drums/Snares/Snare Dubstep Tight", "about": "dry and gone", "hidden": true, "seconds": 0.16, "fade": 0.06, "drive": 8, "layers": [
    {"take": "snare maple", "pitch": 1, "length": 0.13, "fall": 0.06, "cut": [190, null], "bands": [[3500, 9, "high"]], "squash": 4, "level": 0},
    {"thump": [450, 207.65], "bend": 0.013, "seconds": 0.14, "level": -3},
    {"noise": 0, "seconds": 0.07, "cut": [3000, 14000], "shape": [[0, 0], [0.07, -30]], "level": -8}]},
@@ -579,7 +579,7 @@
    {"take": "splash", "length": 0.45, "fall": 0.28, "cut": [500, null], "echo": [3, -6, 4], "hall": "spring", "wet": -9, "level": 0}]},
   {"file": "Drums/Percussion/Block Dubstep Deep", "about": "a hollow block, tuned down to a knock", "seconds": 0.22, "fade": 0.1, "drive": 5, "loudness": -17, "layers": [
    {"take": "metals:Woodblock/wood_click_f_rr1.wav", "pitch": -6, "length": 0.13, "fall": 0.075, "cut": [250, null], "hall": "room", "wet": -12, "level": 0}]},
-  {"file": "Drums/Percussion/Block Dubstep Temple", "about": "a small round block, struck in an empty temple", "seconds": 0.9, "fade": 0.4, "layers": [
+  {"file": "Drums/Percussion/Block Dubstep Temple", "about": "a small round block, struck in an empty temple", "hidden": true, "seconds": 0.9, "fade": 0.4, "layers": [
    {"take": "metals:Woodblock/wood_click_f_rr1.wav", "pitch": -2, "length": 0.16, "fall": 0.1, "bands": [[900, 5, 1.2]], "hall": "hall", "wet": -11, "level": 0}]},
   {"file": "Drums/Percussion/Bongo Dubstep Echo 140 BPM", "about": "two notes and a wet wall", "bpm": 140, "seconds": 2.6, "fade": 1.1, "drive": 4, "layers": [
    {"take": "skins:Bongos/BongoH_Hit1_v2_rr1_Mid.wav", "length": 0.2, "fall": 0.11, "cut": [180, 6500], "times": [[0, 0], [0.32143, -3]], "echo": [3, -7, 4], "hall": "spring", "wet": -8, "level": 0}]},
@@ -680,11 +680,6 @@
    {"play": "machine gun", "notes": "F1", "seconds": 0.09, "times": [[0.0, 0], [0.3, 0], [0.6, 0]], "cut": [110, null], "fold": 2.4, "drive": 12.0, "dense": 14.0, "bands": [[300, 2.0, 0.8], [2500, 5.0, "high"]], "level": 4},
    {"play": "machine gun", "notes": "F1", "seconds": 0.09, "times": [[0.1, -3], [0.4, -3], [0.7, -3]], "cut": [110, null], "fold": 4.6, "drive": 12.0, "dense": 14.0, "bands": [[300, 2.0, 0.8], [2500, 5.0, "high"]], "level": 4},
    {"play": "machine gun", "notes": "F2", "seconds": 0.09, "times": [[0.2, -3], [0.5, -3]], "cut": [110, null], "fold": 3.2, "drive": 12.0, "dense": 14.0, "bands": [[300, 2.0, 0.8], [2500, 5.0, "high"]], "level": 4}]},
-  {"file": "Bass/Bass Dubstep Machine Gun Triplets 150 BPM F1", "about": "twelve shots in the time of eight: take cover", "bpm": 150, "seconds": 0.8, "fade": 0.03, "drive": 6.0, "squash": 3, "cut": [28, 13000], "layers": [
-   {"play": "clean sub", "notes": "F1", "seconds": 0.13, "times": [[0.0, 0]], "level": -1},
-   {"play": "machine gun", "notes": "F1", "seconds": 0.09, "times": [[0.0, 0], [0.2, 0], [0.4, 0], [0.6, 0]], "cut": [110, null], "fold": 2.4, "drive": 12.0, "dense": 14.0, "bands": [[300, 2.0, 0.8], [2500, 5.0, "high"]], "level": 4},
-   {"play": "machine gun", "notes": "F1", "seconds": 0.09, "times": [[0.06667, -3], [0.26667, -3], [0.46667, -3], [0.66667, -3]], "cut": [110, null], "fold": 4.6, "drive": 12.0, "dense": 14.0, "bands": [[300, 2.0, 0.8], [2500, 5.0, "high"]], "level": 4},
-   {"play": "machine gun", "notes": "F2", "seconds": 0.09, "times": [[0.13333, -3], [0.33333, -3], [0.53333, -3], [0.73333, -3]], "cut": [110, null], "fold": 3.2, "drive": 12.0, "dense": 14.0, "bands": [[300, 2.0, 0.8], [2500, 5.0, "high"]], "level": 4}]},
   {"file": "Bass/Bass Dubstep Purple F1", "about": "slides up into its note from below, in a very good mood", "seconds": 1.05, "fade": 0.14, "drive": 4, "cut": [28, 10000], "layers": [
    {"play": "clean sub", "notes": "F1", "seconds": 0.9, "level": -1},
    {"play": "purple bass", "notes": "F2", "seconds": 0.9, "cut": [90, null], "drive": 6, "chorus": [0.6, 3], "bands": [[1600, 4, "high"]], "level": 4}]},
@@ -716,15 +711,13 @@
    {"play": "clean sub", "notes": "F1", "seconds": 4.0, "level": 0}]},
   {"file": "Bass/Bass Dubstep Sub Slide F1", "about": "starts an octave up and slides down to its note", "seconds": 1.6, "fade": 0.2, "layers": [
    {"play": "clean sub", "notes": "F2", "seconds": 2.2, "glide": [[0, 0], [0.2, 0], [0.46, -12]], "level": 0}]},
-  {"file": "Bass/Bass Dubstep Sub Warm F1", "about": "the same F with edges, so that a phone can hear it too", "seconds": 1.35, "fade": 0.18, "layers": [
-   {"play": "warm sub", "notes": "F1", "seconds": 1.2, "drive": 13, "level": 0}]},
   {"file": "Bass/Bass Dubstep Talk F1", "about": "says something, twice, and means it", "seconds": 0.86, "fade": 0.05, "drive": 3.0, "cut": [28, 11219.0], "bands": [[2000, 7.0, "high"]], "layers": [
    {"play": "clean sub", "notes": "F1", "seconds": 0.83, "level": -1},
    {"play": "talker", "notes": "F1", "seconds": 0.83, "cut": [120, null], "talk": [[0, 2, "i", "e"]], "phaser": [751.0, 1.99, 3.36, 0.38], "drive": 4.0, "dense": 18.0, "bands": [[300, -1.0, 0.8], [1500, 1.0, "high"]], "chorus": [0.4, 2], "level": 8.0}]},
   {"file": "Bass/Bass Dubstep Talk Rude F1", "about": "what it says is not for children", "seconds": 0.86, "fade": 0.05, "drive": 7.0, "cut": [28, 9102.0], "bands": [[2000, 4.0, "high"]], "layers": [
    {"play": "clean sub", "notes": "F1", "seconds": 0.83, "level": -1},
    {"play": "rude talker", "notes": "F1", "seconds": 0.83, "cut": [120, null], "vowels": [[0.0, "i"], [0.286, "o"], [0.571, "e"], [0.857, "i"]], "fold": 3.34, "drive": 9.0, "dense": 12.0, "bands": [[300, -2.0, 0.8], [1500, 2.0, "high"]], "level": 6.0}]},
-  {"file": "Bass/Bass Dubstep Tear Deep F1", "about": "the same, two floors down", "seconds": 0.8, "fade": 0.05, "drive": 7.0, "cut": [28, 12955.0], "bands": [[2000, 0.0, "high"]], "layers": [
+  {"file": "Bass/Bass Dubstep Tear Deep F1", "about": "something tears two floors down", "seconds": 0.8, "fade": 0.05, "drive": 7.0, "cut": [28, 12955.0], "bands": [[2000, 0.0, "high"]], "layers": [
    {"play": "clean sub", "notes": "F1", "seconds": 0.77, "level": -1},
    {"play": "deep tearer", "notes": "F1", "seconds": 0.77, "cut": [90, null], "wobble": [[0, 2, 8490.0, 342.0]], "sharp": 1.62, "drive": 17.0, "dense": 13.0, "bands": [[300, 2.0, 0.8], [3000, 2.0, "high"]], "level": 7.0}]},
   {"file": "Bass/Bass Dubstep Tear F1", "about": "noise with a note somewhere inside", "seconds": 0.8, "fade": 0.05, "drive": 6.0, "cut": [28, 11221.0], "bands": [[2000, 4.0, "high"]], "layers": [
@@ -820,9 +813,7 @@
    {"take": "rap movement", "start": 33.97, "length": 1.3, "fall": 0.06, "cut": [150, null], "bands": [[2600, 4, 0.8]], "drive": 5, "squash": 9, "level": 0, "hall": "room", "wet": -15}]},
   {"file": "Vocals/Vocal Dubstep Choir Fm", "about": "one voice, five times, holding a chord", "seconds": 4.4, "fade": 1.4, "layers": [
    {"play": "voice", "notes": "F3 Ab3 C4 F4 Ab4", "seconds": 2.8, "release": 0.6, "ensemble": true, "hall": "hall", "wet": -7, "level": 0}]},
-  {"file": "Vocals/Vocal Dubstep Chop F", "about": "a sliver of a voice, cut off before it can finish", "seconds": 0.27, "fade": 0.07, "layers": [
-   {"take": "sung words", "start": 0.0, "length": 0.17, "pitch": 5, "fall": 0.025, "cut": [180, null], "bands": [[2500, 6, "high"]], "drive": 4, "hall": "room", "wet": -14, "level": 0}]},
-  {"file": "Vocals/Vocal Dubstep Chop High F", "about": "the same, an octave up, on tiptoe", "seconds": 0.6, "fade": 0.3, "layers": [
+  {"file": "Vocals/Vocal Dubstep Chop High F", "about": "one syllable, up on tiptoe", "seconds": 0.6, "fade": 0.3, "layers": [
    {"play": "voice", "notes": "F4", "seconds": 0.24, "release": 0.03, "pitch": 12, "bands": [[3000, 4, "high"]], "drive": 3, "hall": "plate", "wet": -11, "level": 0}]},
   {"file": "Vocals/Vocal Dubstep Drop It", "about": "what somebody has to shout, one beat before it does", "seconds": 0.95, "fade": 0.12, "drive": 4, "layers": [
    {"take": "drop it", "cut": [170, null], "bands": [[330, -3, 0.9], [2500, 3, "high"]], "fall": 0.12, "squash": 4, "hall": "studio", "wet": -14, "level": 0}]},

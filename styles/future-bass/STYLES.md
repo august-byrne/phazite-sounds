@@ -15,8 +15,8 @@ in kawaii, four on the floor in bounce, dark and slow in wave and midtempo, funk
 **150 BPM** (140 to 160).
 
 In the pack: **Festival** (150 BPM, E), **Trap** (148 BPM, F#m); Chord Future Super Saw Emaj9, Chord Future Wobble 150
-BPM Emaj9, Vocal Future Chops 2 Bars 150 BPM E, Vocal Future Hook 4 Bars 150 BPM E, 808 Future Slide E1, Riser Future
-Super Saw 4 Bars 150 BPM E.
+BPM Emaj9, Vocal Future Chop Short E, Vocal Future Chop Round E, Vocal Future Hook 4 Bars 150 BPM E, 808 Future Slide
+E1, Riser Future Super Saw 4 Bars 150 BPM E.
 
 - **Swing.** None on the grid; the movement comes from the chords' LFO and from ducking. A few hats at 52-55 %.
 - **Harmony.** Major more often than minor, always with 7ths and 9ths: Imaj7 - V - vi7 - IVmaj7, IVmaj7 - V - iii7 -
