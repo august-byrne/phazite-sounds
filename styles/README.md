@@ -6,7 +6,7 @@ A folder holds what makes a pack and says where it comes from, and no sounds: `r
 
 | Pack | Folder | Sounds | State |
 |---|---|---|---|
-| Phazite Cinematic | `styles/cinematic` | 103 | Made, not released |
+| Phazite Cinematic | `styles/cinematic` | 276 | Made, not released |
 | Phazite Retrowave | `styles/retrowave` | 189 | Made, not released |
 | Phazite Latin and Afro | `styles/latin-afro` | 383 | Made, not released |
 | Phazite Techno | `styles/techno` | 240 | Made, not released |
