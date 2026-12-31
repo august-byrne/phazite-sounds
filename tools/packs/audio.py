@@ -312,6 +312,35 @@ def _formed(sound, where):
     return shaped(sound, level)
 
 
+def vocoded(voice, notes, random, bands=20, size=1024):
+    """What a voice says, on MIDI notes: sawtooths, and noise for its consonants, as loud as the voice is in each of so many
+    bands of its frequencies at each moment."""
+    hop, window = size // 4, np.sqrt(np.hanning(size + 1)[:-1])
+    length, seconds = len(voice), len(voice) / RATE + 2 * size / RATE
+    hertz = np.fft.rfftfreq(size, 1 / RATE)
+    middles = np.geomspace(110.0, 11000.0, bands)
+    place = np.clip(np.interp(np.log(np.maximum(hertz, 1.0)), np.log(middles), np.arange(bands)), 0, bands - 1)
+    share = np.maximum(0.0, 1.0 - np.abs(place[:, None] - np.arange(bands)))  # How much of each frequency is in each band
+
+    def parts(wave):
+        padded = np.pad(wave, (size, 2 * size))[: length + 3 * size]
+        return np.fft.rfft(np.lib.stride_tricks.sliding_window_view(padded, size)[::hop] * window, axis=1)
+
+    said = np.abs(parts(voice.mean(axis=1))) ** 2
+    hiss = said[:, hertz > 3500.0].sum(axis=1) / (said.sum(axis=1) + 1e-12)
+    hiss = np.clip((hiss - 0.25) / 0.35, 0.0, 1.0)[:, None]
+    level = np.sqrt(said @ share)
+    tone, breath, result = saws(seconds, notes, 3, 9.0, random), noise(seconds, 0.0, random), np.zeros((length + 3 * size, 2))
+    tone, breath = tone / np.sqrt((tone**2).mean()), breath / np.sqrt((breath**2).mean())
+    for side in (0, 1):
+        own = parts(tone[:, side]) * (1.0 - hiss) + parts(breath[:, side]) * hiss
+        even = level / np.sqrt((np.abs(own) ** 2) @ share + 1e-9)  # A carrier's own bands are made as loud as each other first
+        own = np.fft.irfft(own * (even @ share.T) * np.clip(hertz / 80.0 - 1.0, 0.0, 1.0), size, axis=1) * window
+        for start, part in zip(range(0, len(result) - size + 1, hop), own):
+            result[start : start + size, side] += part / 2.0
+    return result[size : size + length]
+
+
 def wobbled(sound, swings, beat, sharp=0.8):
     """The sound through a low-pass that swings in time with the music, whose beats last `beat` seconds. `swings` holds
     [beat, times a beat, hertz, hertz], ...: from that beat on it goes from the one frequency to the other and back, so many

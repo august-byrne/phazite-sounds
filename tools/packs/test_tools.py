@@ -181,6 +181,25 @@ class Sounds(unittest.TestCase):
         self.assertGreater(level(0.0, 2100, 2500), level(0.0, 950, 1250) + 6)
         self.assertGreater(level(2.0, 950, 1250), level(2.0, 2900, 3300) + 6)
 
+    def test_a_vocoder_says_the_words_on_other_notes(self):
+        random = audio.seeded("a robot")
+        voice = audio.spoken(audio.saws(3.0, [recipes.midi("G3")], 1, 0, random), [[0, "i"], [1, "i"], [1.01, "a"]])
+        voice[audio.samples(2.0) :] = 0.0
+        hiss = audio.cut(audio.noise(0.5, 0, random), 5000, order=4) * 0.3
+        voice[audio.samples(2.0) : audio.samples(2.5)] = hiss
+        said = audio.vocoded(voice, [recipes.midi("A2")], random)
+        self.assertEqual(len(said), len(voice))
+        power = np.abs(np.fft.rfft(said[:RATE].mean(axis=1) * np.hanning(RATE)))  # One bin a hertz
+        near = lambda hertz: power[round(hertz) - 4 : round(hertz) + 5].max()
+        for times in (3, 4, 5, 7):
+            self.assertGreater(near(110 * times), 8 * near(110 * times + 55))  # On A2, and nothing between its partials
+        level = lambda sound, start, low, high, length=0.8: audio.decibels(np.sqrt((audio.cut(sound, low, high, order=4)[audio.samples(start) :][: audio.samples(length)] ** 2).mean()))
+        for start in (0.1, 1.1):
+            for low, high in ((250, 600), (950, 1250), (2100, 2500), (2900, 3300)):  # The mouth is the same: each vowel's highs are as loud beside its lows
+                self.assertAlmostEqual(level(said, start, low, high) - level(said, start, 150, 6000), level(voice, start, low, high) - level(voice, start, 150, 6000), delta=3.5)
+        self.assertGreater(level(said, 2.1, 5000, 9000, 0.3), level(said, 2.1, 300, 900, 0.3) + 20)  # An "s" stays an "s"
+        self.assertLess(audio.decibels(np.abs(said[audio.samples(2.6) :]).max()), audio.decibels(np.abs(said).max()) - 50)
+
     def test_a_wobble_opens_and_closes_in_time(self):
         wobbled = audio.wobbled(audio.noise(3.0, 0, audio.seeded("a wobble")), [[0, 2, 200, 6000], [2, 0, 200, 6000], [4, 1, 200, 6000]], 0.5)
         highs = ndimage.uniform_filter1d((audio.cut(wobbled, 2000, order=4) ** 2).mean(axis=1), audio.samples(0.02))
@@ -777,6 +796,7 @@ class Packs(unittest.TestCase):
         self.refused(lambda pack: pack["beats"][4]["lines"][1].update(duck=[6, 2]), "its kick")
         self.refused(lambda pack: pack["breaks"]["late"].update(stretch=2), "stretch")
         self.refused(lambda pack: pack["sounds"][0]["layers"][0].update(vowels=[[0, "y"]]), "vowels")
+        self.refused(lambda pack: pack["sounds"][0]["layers"][0].update(vocoder="A2 H3"), "vocoder")
         for swings in ([], [[0, 1, 200]], [[0, -1, 200, 900]], [[0, 1, 0, 900]], [[4, 1, 200, 900], [2, 1, 200, 900]], [[0, 1, "a", "o"]], [[0, 1, 200, 900, -6]], [[0, 1, 200, 900, 6, 6]]):
             self.refused(lambda pack: pack["sounds"][0]["layers"][0].update(wobble=swings), "wobble")
         self.refused(lambda pack: pack["sounds"][0]["layers"][0].update(talk=[[0, 1, "a", 900]]), "talk")

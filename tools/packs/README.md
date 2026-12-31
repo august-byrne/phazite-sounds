@@ -83,6 +83,7 @@ What is done to a layer, in this order:
 | `bands` | `[[hertz, level, width], ...]`: an equaliser. The width is a Q, or `"low"` or `"high"` for a shelf. |
 | `open`, `thin` | A curve of hertz: a low-pass or a high-pass that moves. `sharp` is its resonance (0.8). |
 | `wobble` | `[[beat, times a beat, hertz, hertz], ...]`: a low-pass that swings in time with the music. From that beat on it goes from the one frequency to the other and back, so many times a beat, or stays at the first if that is 0. A fifth number makes it so many decibels quieter at the lower one of the two, as if it breathed. `sharp` is its resonance too. |
+| `vocoder` | Makes a robot of a voice, or a choir: what it says is spoken on these notes (`"A2 E3 A3"`), and its own pitch is gone. |
 | `vowels` | `[[seconds, "a"], ...]`: makes it speak, moving from each of `i`, `e`, `a`, `o` and `u` to the next. What is below 100 Hz stays as it is. |
 | `talk` | `[[beat, times a beat, "o", "a"], ...]`: makes it speak in time with the music, between two vowels, as `wobble` swings between two frequencies. |
 | `phaser` | `[hertz, octaves, times a second, sharp]`: four notches that wander so many octaves around a frequency. The nearer `sharp` is to 1, the more only what is between them is left. The lows stay here too. |

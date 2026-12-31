@@ -25,13 +25,14 @@ VOWELS = "a list of seconds and vowels, each i, e, a, o or u"
 WOBBLES = "a list of beats in order, each with how many swings a beat has from then on, 2 frequencies, and how much quieter the lower one is if it is"
 TALKS = "a list of beats in order, each with how many swings a beat has from then on, and 2 vowels, each i, e, a, o or u"
 GATE = "a mark for every 16th: X, x, o, . or, but not first, -"
+CHORD = "notes with spaces between them, as in A2 E3 A3"
 
 # What is read of a recording. Then what is done to it, or to a made sound, and where it is put, in the order in which it is done.
 READ = {"start": NUMBER, "length": NUMBER, "side": SIDE}
 TONE = {
     "pitch": NUMBER, "beside": NUMBER, "stretch": NUMBER, "grains": TWO, "reverse": FLAG,
     "scratch": PAIRS, "glide": PAIRS, "wow": TWO, "cut": NUMBERS, "bands": "bands", "open": PAIRS, "thin": PAIRS, "wobble": WOBBLES, "sharp": NUMBER,
-    "vowels": VOWELS, "talk": TALKS, "phaser": FOUR, "fold": NUMBER, "drive": NUMBER, "dense": NUMBER, "squash": NUMBER, "crush": TWO, "shape": PAIRS, "pulse": NUMBERS, "gate": GATE, "rise": NUMBER, "fall": NUMBER,
+    "vocoder": CHORD, "vowels": VOWELS, "talk": TALKS, "phaser": FOUR, "fold": NUMBER, "drive": NUMBER, "dense": NUMBER, "squash": NUMBER, "crush": TWO, "shape": PAIRS, "pulse": NUMBERS, "gate": GATE, "rise": NUMBER, "fall": NUMBER,
 }
 PLACE = {"ensemble": FLAG, "chorus": TWO, "echo": THREE, "width": NUMBER, "pan": NUMBER, "hall": TEXT, "wet": NUMBER,
          "level": NUMBER, "delay": NUMBER}
@@ -110,6 +111,7 @@ def _right(value, kind):
         WOBBLES: lambda: swings(value, lambda v: number(v) and v > 0, (4, 5)),
         TALKS: lambda: swings(value, vowel),
         GATE: lambda: isinstance(value, str) and re.fullmatch("[Xxo.][Xxo.-]*", pattern_of(value)) is not None,
+        CHORD: lambda: isinstance(value, str) and re.fullmatch(r"[A-G][#b]?-?\d( +[A-G][#b]?-?\d)*", value) is not None,
         TEXTS: lambda: isinstance(value, list) and value != [] and all(isinstance(v, str) and v.strip() for v in value),
         TABLE: lambda: isinstance(value, dict),
         TABLES: lambda: isinstance(value, list) and all(isinstance(v, dict) for v in value),

@@ -333,6 +333,8 @@ class Renderer:
         beat = recipes.STEPS * self.step
         if "wobble" in table:
             sound = audio.wobbled(sound, table["wobble"], beat, table.get("sharp", 0.8))
+        if "vocoder" in table:
+            sound = audio.vocoded(sound, [recipes.midi(name) for name in table["vocoder"].split()], random)
         if "vowels" in table:
             sound = audio.spoken(sound, table["vowels"])
         if "talk" in table:
