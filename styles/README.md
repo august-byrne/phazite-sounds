@@ -19,7 +19,7 @@ A folder holds what makes a pack and says where it comes from, and no sounds: `r
 | Phazite Dubstep | `styles/dubstep` | 297 | Made, not released |
 | Phazite Trance | `styles/trance` | 308 | Made, not released |
 | Phazite Future | `styles/future-bass` | 333 | Made, not released |
-| Phazite RnB | `styles/rnb` | 322 | Made, not released |
+| Phazite RnB | `styles/rnb` | 427 | Made, not released |
 
 Phazite House holds its relatives too: UK garage, bass house, G-house and UK bass.
 
