@@ -1,7 +1,7 @@
 Phazite House
 =============
 
-386 free sounds for house music, from a deep room at two in the morning to the main stage of a festival, and for two of
+351 free sounds for house music, from a deep room at two in the morning to the main stage of a festival, and for two of
 its relatives: UK garage and bass house. Kicks, claps and hats, organ basses, warped, dirty and metallic ones, piano
 chords, stabs, strings, chopped voices, and twenty-three beats from 110 to 138 BPM, each with music to go with it, as
 44.1 kHz FLAC files. They work in Phazite and in any other program that reads FLAC.
@@ -10,19 +10,19 @@ chords, stabs, strings, chopped voices, and twenty-three beats from 110 to 138 B
 What is in it
 -------------
 
-  Drums     nineteen kicks, thirteen snares and thirteen claps, from a drum machine's to ten people's; hats that
-            shuffle, rides and crashes; congas, bongos, shakers, tambourines, triangles, cowbells, woodblocks, side
-            sticks, a bottle and snapping fingers
-  Bass      thirty-nine basses, all of them on A: subs, the short organ basses of house and garage, the warped basses of
-            speed garage, a square one and a Reese, an acid bass, a bass guitar and a double bass; and for bass house
-            the "donk", which rings like a pipe, and basses that are dirty, hollow, folded, steel or rude
-  Chords    pianos, organs, electric pianos, strings, a guitar, a marimba, a vibraphone, a super saw and pads; and
+  Drums     eighteen kicks, eleven snares and thirteen claps, from a drum machine's to ten people's; hats that shuffle,
+            rides and crashes; congas, bongos, shakers, tambourines, triangles, a cowbell, woodblocks, side sticks, a
+            bottle and snapping fingers
+  Bass      37 basses, all of them on A: subs, the short organ basses of house and garage, the warped basses of speed
+            garage, a square one and a Reese, an acid bass, a bass guitar and a double bass; and for bass house the
+            "donk", which rings like a pipe, and basses that are dirty, hollow, folded, steel or rude
+  Chords    pianos, organs, electric pianos, strings, a guitar, a marimba, a vibraphone, a super saw and a pad; and
             fourteen stabs, some of them with the sevenths and ninths of garage; all in A minor but the F that leads
             back to it
   Vocals    long and short notes of singers, a choir made of them, and shouts; and what garage does to a voice: chopped
-            up, pitched up, stretched, stuttered and dealt out again over a bar
-  FX        risers, downlifters, sweeps, impacts, reverses, stutters, a laser and two crowds; sirens, an air horn, a
-            whistle, a drop in the sub and a record that is pulled back to its first beat
+            up, pitched up and dealt out again over a bar
+  FX        risers, downlifters, sweeps, impacts, a laser and two crowds; sirens, an air horn, a whistle, a drop in the
+            sub and a record that is pulled back to its first beat
   Textures  pads, an organ that has forgotten how to stop, a field full of people, the dust of a record and a radio that
             can't quite hold its station, which run on without a seam when you loop them
   Loops     twenty-three drum beats, each with a version without its low drums and a fill; and twenty-three pieces of
@@ -65,8 +65,8 @@ machine, synthesizer or preset was recorded for them, and nothing was sampled fr
 were written for Phazite. All of that is dedicated to the public domain under CC0 1.0 as well.
 
 The rest is made from recordings that people have dedicated to the public domain under CC0:
-  - pianos, a marimba, a vibraphone, claps, congas, bongos, shakers, tambourines, triangles, cowbells, claves, a cabasa
-    and some of the drums from the Versilian Community Sample Library, by Versilian Studios:
+  - pianos, a marimba, a vibraphone, claps, congas, bongos, shakers, tambourines, triangles, cowbells, claves, a
+    woodblock, a cabasa and some of the drums from the Versilian Community Sample Library, by Versilian Studios:
     https://github.com/sgossner/VCSL
   - strings, a trumpet, trombones, a flute and a blow on metal from VSCO 2 Community Edition, by Versilian Studios (Sam
     Gossner) and Ivy Audio (Simon Dalzell): https://github.com/sgossner/VSCO-2-CE
@@ -80,14 +80,13 @@ The rest is made from recordings that people have dedicated to the public domain
     https://github.com/sfzinstruments/karoryfer.meatbass
   - an electric piano by Jeff Learman, from the Discord SFZ GM Bank:
     https://github.com/sfzinstruments/Discord-SFZ-GM-Bank
-  - the voices of davidkyoku, maurolupo, slimclic, ProtoSounds, ellenmentor, RandyLG, unfa, druki and jukkis111 and
-    friends, the tonewheel organ of hammondman, the claps of meisterleise, lafashion, jamesabdulrahman and Hard3eat, the
-    fingers of newagesoup, the crowds of BeeProductive and Adam_N, the air horn of guitarguy1985, the noise of records
-    by dayvonjersen, OwlStorm and musicvision31, and most of the kicks, snares, hats and cymbals that aren't
-    synthesized, by minorr, stomachache, pjcohen, shpira, CBeeching, bigjoedrummer, Heigh-hoo, Matias.Reccius,
-    RytmenPinnen, beskhu, Sajmund, crispydinner, waveplay and TechGeekMusic, from FSD50K, a collection of Freesound's
-    sounds by Eduardo Fonseca and others at the Music Technology Group of Universitat Pompeu Fabra:
-    https://zenodo.org/records/4060432
+  - the voices of davidkyoku, maurolupo, slimclic, ellenmentor, RandyLG, unfa, druki and jukkis111 and friends, the
+    tonewheel organ of hammondman, the claps of meisterleise, lafashion, jamesabdulrahman and Hard3eat, the fingers of
+    newagesoup, the crowds of BeeProductive and Adam_N, the air horn of guitarguy1985, the noise of records by
+    dayvonjersen, OwlStorm and musicvision31, and most of the kicks, snares, hats and cymbals that aren't synthesized,
+    by minorr, stomachache, pjcohen, shpira, CBeeching, bigjoedrummer, Heigh-hoo, Matias.Reccius, RytmenPinnen, beskhu,
+    Sajmund, crispydinner, waveplay and TechGeekMusic, from FSD50K, a collection of Freesound's sounds by Eduardo
+    Fonseca and others at the Music Technology Group of Universitat Pompeu Fabra: https://zenodo.org/records/4060432
     Each clip in FSD50K has a licence of its own, and only clips under CC0 are used here.
 Credit isn't required, but they deserve it.
 

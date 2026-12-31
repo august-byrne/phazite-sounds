@@ -198,23 +198,6 @@
    "sources": []
   },
   {
-   "file": "Drums/Kicks/Kick Dubstep Top.flac",
-   "licence": "CC0-1.0",
-   "about": "only the front of a kick, to lay over another one",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Kick - Heavy Electro.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "TechGeekMusic",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/353397.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 353397 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "31e831db07ada7cd82a617a8bbfb8b51593a24ca96c6fa899fdf4103d9c0b588"
-    }
-   ]
-  },
-  {
    "file": "Drums/Kicks/Kick Dubstep Tribal.flac",
    "licence": "CC0-1.0",
    "about": "a drum as wide as a door, struck with the whole arm",
@@ -278,39 +261,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 104243 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "6206fa9562b0c5f7133d386681e9fb0c2b726b8ca513f7f2b14f697bb1dfb685"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Snares/Snare Dubstep Build 2 Bars 140 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "two bars uphill",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "SNARE Pearl Masters 14''x5'' P.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "minorr",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104243.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 104243 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "6206fa9562b0c5f7133d386681e9fb0c2b726b8ca513f7f2b14f697bb1dfb685"
-    },
-    {
-     "title": "Simple 33.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "lafashion",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361736.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 361736 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "c2383431d7c15262c6455a28bb3117b483fbe046137a77914eba294101f52fcf"
-    },
-    {
-     "title": "Clap 4, from FSD50K, a collection of Freesound's sounds",
-     "author": "Hard3eat",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/266766.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 266766 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "fd959df342a7c362e07706023abb588ed0ed23b0277a2a1a0ecf3105ca0b1104"
     }
    ]
   },
@@ -689,23 +639,6 @@
    ]
   },
   {
-   "file": "Drums/Snares/Snare Dubstep Low.flac",
-   "licence": "CC0-1.0",
-   "about": "only the body, to put under a thin one",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "snareC07.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "Matias.Reccius",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/45078.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 45078 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "55af8a1468e8bd14bc3083479061256a2feeefe4046289066930cc56808c91df"
-    }
-   ]
-  },
-  {
    "file": "Drums/Snares/Snare Dubstep Punch.flac",
    "licence": "CC0-1.0",
    "about": "more fist than stick",
@@ -719,31 +652,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 209829 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "32b9ea494b0a81ae846e4ba9a9c26133e66c6afad0c38a7cf64b48610090454e"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Snares/Snare Dubstep Roll 1 Bar 140 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "eighths, sixteenths, and then no way back",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Dub_Snare_Pro_9.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "JonnyRuss",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/209829.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 209829 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "32b9ea494b0a81ae846e4ba9a9c26133e66c6afad0c38a7cf64b48610090454e"
-    },
-    {
-     "title": "open_ghost_1.aif, from FSD50K, a collection of Freesound's sounds",
-     "author": "Heigh-hoo",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/9644.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 9644 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "d77d648b468a84372baa802ab112bc41d6ae69a34aa156c1fe76a8e1fc0bdb34"
     }
    ]
   },
@@ -1537,43 +1445,9 @@
    "sources": []
   },
   {
-   "file": "Drums/Percussion/Rim Dubstep Deep.flac",
-   "licence": "CC0-1.0",
-   "about": "a stick that lands on wood and stays there",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "sidestick.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "stomachache",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/44863.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 44863 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "2b7c08d43aeb0b0e0ecea5ec89656cb9363c323a4749d10c7b397195164a680a"
-    }
-   ]
-  },
-  {
    "file": "Drums/Percussion/Rim Dubstep Dry.flac",
    "licence": "CC0-1.0",
    "about": "a stick across the drum, close enough to touch",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "sidestick.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "stomachache",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/44863.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 44863 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "2b7c08d43aeb0b0e0ecea5ec89656cb9363c323a4749d10c7b397195164a680a"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Percussion/Rim Dubstep Echo 140 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "three sixteenths later, and again, and again",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -1757,14 +1631,6 @@
    ]
   },
   {
-   "file": "Bass/Bass Dubstep Dungeon F1.flac",
-   "licence": "CC0-1.0",
-   "about": "a growl behind a very thick door",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
    "file": "Bass/Bass Dubstep Foghorn F1.flac",
    "licence": "CC0-1.0",
    "about": "something enormous in the harbor would like to come in",
@@ -1862,14 +1728,6 @@
    "sources": []
   },
   {
-   "file": "Bass/Bass Dubstep Reese Dark F1.flac",
-   "licence": "CC0-1.0",
-   "about": "the filter nearly shut, and something moving behind it",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
    "file": "Bass/Bass Dubstep Reese F1.flac",
    "licence": "CC0-1.0",
    "about": "two saws a little out of tune, with a sine underneath",
@@ -1910,14 +1768,6 @@
    "sources": []
   },
   {
-   "file": "Bass/Bass Dubstep Riddim Triplets 145 BPM F1.flac",
-   "licence": "CC0-1.0",
-   "about": "a bar of one stab in triplets, three against two, on and on",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
    "file": "Bass/Bass Dubstep Screech F1.flac",
    "licence": "CC0-1.0",
    "about": "a scream that leans on the note",
@@ -1944,15 +1794,7 @@
   {
    "file": "Bass/Bass Dubstep Sub F1.flac",
    "licence": "CC0-1.0",
-   "about": "a clean, low F, and nothing on top of it",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
-   "file": "Bass/Bass Dubstep Sub Long F1.flac",
-   "licence": "CC0-1.0",
-   "about": "the same for four seconds",
+   "about": "a clean, low F, and nothing on top of it, for four seconds",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -2009,14 +1851,6 @@
    "file": "Bass/Bass Dubstep Tear Long F1.flac",
    "licence": "CC0-1.0",
    "about": "a sheet of steel, torn slowly",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
-   "file": "Bass/Bass Dubstep Wobble Dirty 140 BPM F1.flac",
-   "licence": "CC0-1.0",
-   "about": "twice a beat, folded over until it spits",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -2723,23 +2557,6 @@
    ]
   },
   {
-   "file": "Vocals/Vocal Dubstep Drop It Low.flac",
-   "licence": "CC0-1.0",
-   "about": "the same order from something much bigger",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Drop it!, from FSD50K, a collection of Freesound's sounds",
-     "author": "Kodack",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/256659.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 256659 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "bf27f6d0ddd74e75f52b17dada72205bacd4cd4d05bd8119d477bb1c2ba4ff76"
-    }
-   ]
-  },
-  {
    "file": "Vocals/Vocal Dubstep Garage 140 BPM F.flac",
    "licence": "CC0-1.0",
    "about": "three sung words, cut up and put back in a better order",
@@ -2802,23 +2619,6 @@
    "file": "Vocals/Vocal Dubstep Yeah.flac",
    "licence": "CC0-1.0",
    "about": "one short, dry yeah",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Yeah 2, from FSD50K, a collection of Freesound's sounds",
-     "author": "unfa",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/155892.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 155892 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "66f514ad792fc4666868226b810699b6cb2871818f8788a1442dfb3730d494db"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal Dubstep Yeah Echo 140 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "the same yeah, on its way down a long tunnel",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -2964,43 +2764,9 @@
    "sources": []
   },
   {
-   "file": "FX/Glitch Dubstep Stutter 1 Bar 140 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "a riddim stab that gets stuck, faster and faster",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "snare - Premier Artist Maple - tight 3 eq.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "bigjoedrummer",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/111657.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 111657 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "86020f1d90911af038354be0737d3d824719c6c931c95620c445de959721c8e9"
-    }
-   ]
-  },
-  {
    "file": "FX/Horn Dubstep Air.flac",
    "licence": "CC0-1.0",
    "about": "a real air horn: one press, and everybody looks",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "airhorn-short.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "guitarguy1985",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/68999.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 68999 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "785d120176b260e6ab712fbe78801b3bfe217876d89f628d7c1053b2f1ee6658"
-    }
-   ]
-  },
-  {
-   "file": "FX/Horn Dubstep Air Triple.flac",
-   "licence": "CC0-1.0",
-   "about": "the same horn, twice short and once long",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -3205,88 +2971,6 @@
    ]
   },
   {
-   "file": "FX/Reverse Dubstep Backbeat.flac",
-   "licence": "CC0-1.0",
-   "about": "the big snare's hall, backwards: put its end on the third beat",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "snareshowerdeepfar.WAV, from FSD50K, a collection of Freesound's sounds",
-     "author": "stomachache",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/136648.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 136648 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "f25967e32f0b6e37878ddc2ad8a15bd5d98b04648889b6664489e24a1ed31db4"
-    },
-    {
-     "title": "Dub_Snare_Pro_9.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "JonnyRuss",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/209829.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 209829 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "32b9ea494b0a81ae846e4ba9a9c26133e66c6afad0c38a7cf64b48610090454e"
-    },
-    {
-     "title": "Handclap-08-ten.aif, from FSD50K, a collection of Freesound's sounds",
-     "author": "meisterleise",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377783.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 377783 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "d1001221867aa97605ad8ce5c4abad6eaad84c187608ec71424e067b88f2a292"
-    },
-    {
-     "title": "Handclap-04-four.aif, from FSD50K, a collection of Freesound's sounds",
-     "author": "meisterleise",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377781.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 377781 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "1786ac89da50c5118a4955f4fe9ce92d5a2d93fd1f17bcc1718122bbef3cfb66"
-    }
-   ]
-  },
-  {
-   "file": "FX/Reverse Dubstep Crash.flac",
-   "licence": "CC0-1.0",
-   "about": "a crash that arrives instead of leaving",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "crash2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "stomachache",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/29776.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 29776 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "66b3119f57d183f3451d8e7bee78a74e4dd628b60a8d95dc10bb199da40ff1b2"
-    },
-    {
-     "title": "CRASH Zildian A Custom 16'' centr FF.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "minorr",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104218.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 104218 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "c44d64a0706ee689930b16a3489c47a59ee2d5d2480a171e98c216acafd38114"
-    }
-   ]
-  },
-  {
-   "file": "FX/Reverse Dubstep Growl.flac",
-   "licence": "CC0-1.0",
-   "about": "an animal, breathing in",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
-   "file": "FX/Reverse Dubstep Swell Fm.flac",
-   "licence": "CC0-1.0",
-   "about": "a wide chord and its hall, backwards",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
    "file": "FX/Rewind Dubstep Pull Up.flac",
    "licence": "CC0-1.0",
    "about": "they want it again: a hand on the record, all the way back to the start",
@@ -3467,48 +3151,6 @@
    "sources": []
   },
   {
-   "file": "FX/Turntable Dubstep Backspin.flac",
-   "licence": "CC0-1.0",
-   "about": "a finger, a label and half a turn",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Hihat4 4m.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "RytmenPinnen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/101901.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 101901 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "e1e10fb099a1c66d078fcc8e62e085d5b2e6f5d337cfc2c7626d561b1e070dfa"
-    },
-    {
-     "title": "Record Scratch #1, from FSD50K, a collection of Freesound's sounds",
-     "author": "musicvision31",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/431774.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 431774 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "8ea907b911768183d48f1f6fbf60fb340d4789396db8455c3334c2767bcba1ac"
-    }
-   ]
-  },
-  {
-   "file": "FX/Turntable Dubstep Power Cut.flac",
-   "licence": "CC0-1.0",
-   "about": "the wobble is playing, and somebody trips over the plug",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Hihat3 4m.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "RytmenPinnen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/101900.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 101900 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "9d62009ceef18d96f92677d29e4fc46656f2e796ce8ce78b9525bc37ab89452f"
-    }
-   ]
-  },
-  {
    "file": "FX/Whoosh Dubstep Fast.flac",
    "licence": "CC0-1.0",
    "about": "past one ear and out of the other",
@@ -3539,47 +3181,6 @@
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
-  },
-  {
-   "file": "Textures/Dubstep Party Downstairs 140 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "the club under the floor, for eight beats, for ever",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "bdlight.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "stomachache",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/44856.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 44856 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "6cc1a73531c0d2743fe5cf99fa67bf946ad52f20b96ee123c52393b7cc68737d"
-    },
-    {
-     "title": "sidestick.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "stomachache",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/44863.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 44863 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "2b7c08d43aeb0b0e0ecea5ec89656cb9363c323a4749d10c7b397195164a680a"
-    },
-    {
-     "title": "snareC07.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "Matias.Reccius",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/45078.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 45078 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "55af8a1468e8bd14bc3083479061256a2feeefe4046289066930cc56808c91df"
-    },
-    {
-     "title": "open_ghost_1.aif, from FSD50K, a collection of Freesound's sounds",
-     "author": "Heigh-hoo",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/9644.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 9644 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "d77d648b468a84372baa802ab112bc41d6ae69a34aa156c1fe76a8e1fc0bdb34"
-    }
-   ]
   },
   {
    "file": "Textures/Dubstep Plate Crackle.flac",

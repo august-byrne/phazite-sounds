@@ -1,21 +1,21 @@
 Phazite DnB
 ===========
 
-262 free sounds for drum and bass, from jungle to neurofunk: kicks, snares, breaks that drummers really played, Reeses
-and growls, stabs, sirens and rewinds, and twenty-one beats, twelve of them with music to go with them, from 160 to
+245 free sounds for drum and bass, from jungle to neurofunk: kicks, snares, breaks that drummers really played, Reeses
+and growls, stabs, a siren and a rewind, and twenty-one beats, twelve of them with music to go with them, from 160 to
 175 BPM, as 44.1 kHz FLAC files. They work in Phazite and in any other program that reads FLAC.
 
 
 What is in it
 -------------
 
-  Drums     thirteen kicks and twenty-one snares, from a ghost note to a backbeat that fills a hall; claps, hats, rides
-            and crashes, nearly all of them real; toms, congas, bongos, agogos, shakers and rimshots
-  Bass      26 basses, all of them on A: subs, six Reeses, growls, horns, wobbles, a donk, and a plucked double bass
+  Drums     twelve kicks and eighteen snares, from a ghost note to a backbeat that fills a hall; claps, hats, rides and
+            crashes, nearly all of them real; toms, congas, bongos, agogos, shakers and rimshots
+  Bass      23 basses, all of them on A: subs, four Reeses, growls, horns, wobbles, a donk, and a plucked double bass
   Chords    pads, strings, a piano, an electric piano, a vibraphone and a super saw; and seven stabs, from a dub chord
             to a whole orchestra; all in A minor
-  FX        risers, downlifters, sweeps, impacts, reverses, an air horn, a dub siren, a pull-up, and a turntable that
-            stops
+  FX        risers, downlifters, sweeps, impacts, an air horn, a dub siren, a pull-up, and a ventilation shaft that is
+            switched off
   Textures  drones, pads, an underground train, a ventilation shaft and the dust of a record, which run on without a
             seam when you loop them
   Loops     twenty-one drum beats, each with a version without its low drums and a fill; and twelve pieces of music,
@@ -30,8 +30,8 @@ the ghost notes come forward. Cut them up: every beat of them starts exactly on 
 is the drummer's own. The versions called "Light" leave the lows to a kick and a sub of your own.
 
 A loop's name says its tempo, and its key if it has notes: "DnB Neuro Bass 174 BPM Fm". It lasts whole bars at that
-tempo. Next to each loop with notes is a MIDI file of them: drag that in to play them with an instrument of your own.
-A sound with a note or a chord at the end of its name ("Bass DnB Reese Dark A1") is tuned to it.
+tempo. Next to each loop with notes is a MIDI file of them: drag that in to play them with an instrument of your own. A
+sound with a note or a chord at the end of its name ("Bass DnB Reese Classic A1") is tuned to it.
 
 The end of a kick is a low note too. "Boom", "Clean" and "Dirty" end on an A, "Dark" on an A sharp, "Heavy" and
 "Knock" on a G, "Punch" on a C, "Steel" on a D. Tune the kick to your bass if the two rub.

@@ -294,13 +294,6 @@
   {"file": "Drums/Kicks/Kick DnB Tight", "about": "a short tap on E, gone before the next sixteenth", "seconds": 0.15, "fade": 0.045, "drive": 8, "layers": [
    {"thump": [390, 82.41], "bend": 0.016, "seconds": 0.2, "glide": [[0, 20], [0.004, 0]], "level": 0},
    {"noise": 0.5, "seconds": 0.01, "cut": [2500, 12000], "fall": 0.008, "level": -12}]},
-  {"file": "Drums/Kicks/Kick DnB Top", "about": "only the front of a kick, to lay over another one", "loudness": -20, "seconds": 0.09, "fade": 0.04, "drive": 7, "cut": [300, null], "layers": [
-   {"thump": [1100, 220], "bend": 0.01, "seconds": 0.09, "level": 0},
-   {"take": "kick live", "length": 0.06, "fall": 0.04, "cut": [900, null], "bands": [[3500, 6, "high"]], "level": -2},
-   {"noise": 0, "seconds": 0.012, "cut": [3000, 14000], "fall": 0.009, "level": -4}]},
-  {"file": "Drums/Snares/Snare DnB Body", "about": "only the low punch of a snare, to put under a thin one", "loudness": -17, "seconds": 0.2, "fade": 0.07, "drive": 7, "cut": [null, 1600], "layers": [
-   {"thump": [480, 196], "bend": 0.013, "seconds": 0.24, "level": 0},
-   {"take": "snare tuned", "length": 0.14, "fall": 0.08, "cut": [140, 1100], "level": -7}]},
   {"file": "Drums/Snares/Snare DnB Clean", "about": "a low punch, a real snare and a bright top: the backbeat of most tracks", "seconds": 0.36, "fade": 0.13, "drive": 7, "layers": [
    {"thump": [440, 196], "bend": 0.014, "seconds": 0.18, "level": -2},
    {"take": "snare pearl", "pitch": 1, "length": 0.24, "fall": 0.12, "cut": [230, null], "bands": [[560, -5, 1.4], [3800, 9, "high"]], "level": 0, "hall": "studio", "wet": -14},
@@ -354,14 +347,11 @@
    {"take": "oddities:metal_hit10.wav", "pitch": 7, "length": 0.22, "fall": 0.14, "cut": [900, null], "level": -5, "hall": "room", "wet": -11},
    {"thump": [560, 220], "bend": 0.012, "seconds": 0.18, "level": -1},
    {"noise": 0, "seconds": 0.12, "cut": [3000, 15000], "shape": [[0, 0], [0.12, -34]], "level": -5}]},
-  {"file": "Drums/Snares/Snare DnB Stretched", "about": "a snare that an old sampler makes five times as long, grain by grain", "seconds": 0.72, "fade": 0.2, "drive": 5, "layers": [
+  {"file": "Drums/Snares/Snare DnB Stretched", "about": "a snare that an old sampler makes five times as long, grain by grain", "hidden": true, "seconds": 0.72, "fade": 0.2, "drive": 5, "layers": [
    {"take": "snare attic", "pitch": 3, "length": 0.15, "cut": [200, null], "bands": [[4000, 7, "high"]], "drive": 6, "grains": [0.024, 5], "crush": [22050, 12], "shape": [[0, 0], [0.7, -16]], "level": 0, "hall": "room", "wet": -14}]},
   {"file": "Drums/Snares/Snare DnB Tight", "about": "a maple snare, cut short", "seconds": 0.17, "fade": 0.06, "drive": 7, "layers": [
    {"take": "snare maple", "pitch": 2, "length": 0.14, "fall": 0.07, "cut": [190, null], "bands": [[3500, 9, "high"]], "squash": 4, "level": 0},
    {"noise": 0, "seconds": 0.07, "cut": [3000, 14000], "shape": [[0, 0], [0.07, -30]], "level": -7}]},
-  {"file": "Drums/Snares/Snare DnB Top", "about": "only wires and air, to lay over another snare", "loudness": -19, "seconds": 0.28, "fade": 0.1, "drive": 4, "cut": [1800, null], "layers": [
-   {"take": "snare pearl", "pitch": 4, "length": 0.2, "fall": 0.1, "cut": [1800, null], "bands": [[6000, 6, "high"]], "level": 0},
-   {"noise": -0.5, "seconds": 0.24, "cut": [4500, null], "shape": [[0, 0], [0.24, -38]], "width": 0.8, "level": -2}]},
   {"file": "Drums/Snares/Snare DnB Wide", "about": "a snare and a handful of claps, spread over a plate", "seconds": 0.8, "fade": 0.35, "drive": 6, "layers": [
    {"take": "snare pearl", "pitch": 2, "length": 0.22, "fall": 0.11, "cut": [200, null], "bands": [[590, -4, 1.6], [4000, 8, "high"]], "level": 0},
    {"thump": [450, 208], "bend": 0.013, "seconds": 0.16, "level": -4},
@@ -385,7 +375,7 @@
    {"metal": [2417, 3209, 4211, 5333], "seconds": 0.03, "cut": [8000, null], "shape": [[0, 0], [0.03, -36]], "width": 0.5, "level": -6}]},
   {"file": "Drums/Hats/Hat DnB Closed", "about": "a real hat, tightly closed", "seconds": 0.13, "fade": 0.05, "drive": 3, "layers": [
    {"take": "hat shank", "length": 0.12, "fall": 0.06, "cut": [450, null], "bands": [[7000, 4, "high"]], "level": 0, "width": 0.6}]},
-  {"file": "Drums/Hats/Hat DnB Crushed", "about": "a hat that an old sampler has chewed", "seconds": 0.1, "fade": 0.04, "drive": 8, "cut": [1800, null], "layers": [
+  {"file": "Drums/Hats/Hat DnB Crushed", "about": "a hat that an old sampler has chewed", "hidden": true, "seconds": 0.1, "fade": 0.04, "drive": 8, "cut": [1800, null], "layers": [
    {"take": "hat edge", "pitch": -3, "length": 0.1, "fall": 0.05, "cut": [1500, null], "bands": [[4000, 6, "high"]], "drive": 6, "crush": [11000, 8], "level": 0}]},
   {"file": "Drums/Hats/Hat DnB Dusty", "about": "a soft, dull hat, as breaks have them", "loudness": -22, "seconds": 0.11, "fade": 0.05, "drive": 4, "layers": [
    {"take": "hat bow", "pitch": 2, "length": 0.1, "fall": 0.05, "cut": [500, 9500], "bands": [[5000, 5, 0.8]], "crush": [20000, 12], "level": 0}]},
@@ -429,7 +419,7 @@
   {"file": "Drums/Cymbals/Ride DnB Cup", "about": "the bell of a ride, clear above everything", "seconds": 1.4, "fade": 0.8, "drive": 2, "layers": [
    {"take": "metals:Suspended Cymbal 2/susCymb2_hit_bell_f1.wav", "pitch": 2, "length": 1.4, "fall": 0.8, "cut": [450, null], "bands": [[5000, 5, "high"]], "level": 0, "width": 0.7},
    {"take": "ride ping", "length": 0.3, "fall": 0.25, "cut": [2500, null], "level": -9, "width": 0.5}]},
-  {"file": "Drums/Cymbals/Ride DnB Dirty", "about": "a crushed ride without lows, for eighths under a hard beat", "seconds": 0.42, "fade": 0.16, "drive": 13, "cut": [2400, 15000], "layers": [
+  {"file": "Drums/Cymbals/Ride DnB Dirty", "about": "a crushed ride without lows, for eighths under a hard beat", "hidden": true, "seconds": 0.42, "fade": 0.16, "drive": 13, "cut": [2400, 15000], "layers": [
    {"take": "ride wash", "length": 0.42, "fall": 0.18, "cut": [1500, null], "bands": [[6000, 6, "high"]], "crush": [22050, 9], "level": 0, "width": 0.6},
    {"metal": [523, 779, 951, 1187, 1423, 1871], "seconds": 0.3, "cut": [6000, null], "shape": [[0, 0], [0.3, -30]], "level": -8, "width": 0.5}]},
   {"file": "Drums/Cymbals/Ride DnB Ping", "about": "a clear stick on a thin ride", "seconds": 0.95, "fade": 0.5, "drive": 2, "layers": [
@@ -439,7 +429,7 @@
   {"file": "Drums/Cymbals/Splash DnB Quick", "about": "a splash cymbal, gone in a moment", "seconds": 1.3, "fade": 0.7, "drive": 2, "layers": [
    {"take": "splash", "length": 1.25, "fall": 0.7, "cut": [350, null], "bands": [[7000, 4, "high"]], "level": 0, "width": 0.7}]},
   {"file": "Drums/Percussion/Agogo DnB High", "about": "the high bell of a samba agogo, clipped for speed", "seconds": 0.28, "fade": 0.12, "drive": 4, "layers": [
-   {"take": "metals:Agogo Bells/Agogo_Low_v2_rr1_Mid.wav", "side": "left", "pitch": 5, "length": 0.26, "fall": 0.13, "cut": [500, null], "level": 0, "hall": "room", "wet": -15}]},
+   {"take": "metals:Agogo Bells/Agogo_High_v3_rr1_Mid.wav", "length": 0.26, "fall": 0.13, "cut": [500, null], "level": 0, "hall": "room", "wet": -15}]},
   {"file": "Drums/Percussion/Agogo DnB Low", "about": "the low bell of the same agogo", "seconds": 0.32, "fade": 0.14, "drive": 4, "layers": [
    {"take": "metals:Agogo Bells/Agogo_Low_v2_rr1_Mid.wav", "side": "left", "length": 0.3, "fall": 0.14, "cut": [400, null], "level": 0, "hall": "room", "wet": -15}]},
   {"file": "Drums/Percussion/Bongo DnB High", "about": "a small bongo, pitched up for speed", "seconds": 0.22, "fade": 0.1, "drive": 5, "layers": [
@@ -471,8 +461,6 @@
   {"file": "Drums/Percussion/Rim DnB Deep", "about": "a low, round tock for sparse beats", "seconds": 0.2, "fade": 0.09, "drive": 5, "layers": [
    {"thump": [620, 415], "bend": 0.007, "seconds": 0.13, "level": 0, "hall": "studio", "wet": -11},
    {"take": "side stick", "pitch": -3, "length": 0.12, "fall": 0.07, "cut": [250, null], "level": -4, "hall": "studio", "wet": -11}]},
-  {"file": "Drums/Percussion/Rim DnB Echo", "about": "a rimshot that answers itself in the dark", "seconds": 2.6, "fade": 1.2, "layers": [
-   {"take": "snare rimshot", "length": 0.12, "fall": 0.06, "cut": [350, 6000], "drive": 6, "level": 0, "echo": [2, -6, 3.5], "hall": "cave", "wet": -8}]},
   {"file": "Drums/Percussion/Rim DnB Shot", "about": "a dry rimshot, short and woody", "seconds": 0.15, "fade": 0.06, "drive": 6, "layers": [
    {"take": "snare rimshot", "pitch": 1, "length": 0.14, "fall": 0.07, "cut": [250, null], "bands": [[4000, 4, "high"]], "level": 0, "hall": "room", "wet": -13}]},
   {"file": "Drums/Percussion/Rim DnB Stick", "about": "a stick laid across the snare", "seconds": 0.17, "fade": 0.07, "drive": 5, "layers": [
@@ -528,18 +516,12 @@
   {"file": "Bass/Bass DnB Reese Classic A1", "about": "two saws a little out of tune, dark, with a sine underneath: the sound that made the style", "seconds": 2.9, "fade": 0.25, "drive": 4, "cut": [26, null], "layers": [
    {"play": "clean sub", "notes": "A1", "seconds": 2.62, "level": -1},
    {"play": "reese", "notes": "A1", "seconds": 2.62, "cut": [90, null], "level": 3, "chorus": [0.36, 3]}]},
-  {"file": "Bass/Bass DnB Reese Dark A1", "about": "the same with the filter nearly shut and something moving behind it", "seconds": 2.9, "fade": 0.25, "drive": 6, "cut": [26, 5000], "layers": [
-   {"play": "clean sub", "notes": "A1", "seconds": 2.62, "level": 0},
-   {"play": "thick reese", "notes": "A1", "seconds": 2.62, "cut": [85, null], "open": [[0, 260], [0.7, 520], [1.4, 240], [2.1, 640], [2.8, 260]], "sharp": 2.2, "drive": 6, "level": 3, "chorus": [0.29, 3]}]},
   {"file": "Bass/Bass DnB Reese Dirty A1", "about": "pushed through everything on the desk, twice", "seconds": 2.9, "fade": 0.25, "drive": 6, "cut": [28, 9000], "bands": [[2200, 4, "high"]], "layers": [
    {"play": "clean sub", "notes": "A1", "seconds": 2.62, "level": -1},
    {"play": "driven reese", "notes": "A1", "seconds": 2.62, "cut": [120, null], "bands": [[260, 3, 0.9], [1700, 4, 0.8], [3000, 5, "high"]], "drive": 10, "crush": [24000, 9], "level": 4, "width": 1.2, "chorus": [0.5, 2]}]},
   {"file": "Bass/Bass DnB Reese Moving A1", "about": "opens for a bar, closes for a bar", "seconds": 2.9, "fade": 0.2, "drive": 5, "cut": [26, 10000], "bands": [[1500, 4, "high"]], "layers": [
    {"play": "clean sub", "notes": "A1", "seconds": 2.65, "level": -1},
    {"play": "thick reese", "notes": "A1", "seconds": 2.65, "cut": [100, null], "open": [[0, 220], [1.38, 3600], [2.76, 220]], "sharp": 1.8, "drive": 6, "level": 4, "chorus": [0.36, 3], "bands": [[2500, 4, "high"]]}]},
-  {"file": "Bass/Bass DnB Reese Phased A1", "about": "a driven Reese with a notch that wanders through it", "seconds": 2.9, "fade": 0.25, "drive": 4, "cut": [28, 10000], "bands": [[1700, 4, "high"]], "layers": [
-   {"play": "clean sub", "notes": "A1", "seconds": 2.62, "level": -1},
-   {"play": "driven reese", "notes": "A1", "seconds": 2.62, "cut": [120, null], "phaser": [1100, 1.8, 0.3625, 0.6], "drive": 5, "level": 4, "bands": [[2000, 6, "high"]]}]},
   {"file": "Bass/Bass DnB Reese Wide A1", "about": "five saws from side to side, for the end of the night", "seconds": 2.9, "fade": 0.3, "drive": 3, "cut": [26, null], "layers": [
    {"play": "clean sub", "notes": "A1", "seconds": 2.6, "level": 0},
    {"play": "wide reese", "notes": "A1", "seconds": 2.6, "cut": [110, null], "level": 4, "chorus": [0.45, 4], "width": 1.3, "bands": [[1800, 4, "high"]]}]},
@@ -548,9 +530,7 @@
   {"file": "Bass/Bass DnB Screech A1", "about": "a filter that screams on its way up, with the sub far below it", "seconds": 0.75, "fade": 0.1, "drive": 4, "cut": [28, 11000], "layers": [
    {"play": "clean sub", "notes": "A1", "seconds": 0.58, "level": -1},
    {"play": "screecher", "notes": "A2", "seconds": 0.58, "cut": [160, null], "drive": 5, "level": 2, "chorus": [0.8, 2], "hall": "room", "wet": -16}]},
-  {"file": "Bass/Bass DnB Sub A1", "about": "a clean, low A", "seconds": 1.3, "fade": 0.15, "layers": [
-   {"play": "clean sub", "notes": "A1", "seconds": 1.2, "level": 0}]},
-  {"file": "Bass/Bass DnB Sub Long A1", "about": "the same for four seconds", "seconds": 4.1, "fade": 0.4, "layers": [
+  {"file": "Bass/Bass DnB Sub A1", "about": "a clean, low A, for four seconds", "seconds": 4.1, "fade": 0.4, "layers": [
    {"play": "clean sub", "notes": "A1", "seconds": 4.0, "level": 0}]},
   {"file": "Bass/Bass DnB Sub Slide A1", "about": "starts a fifth higher and slides down to its note", "seconds": 1.5, "fade": 0.2, "layers": [
    {"play": "clean sub", "notes": "E2", "seconds": 2.0, "glide": [[0, 0], [0.24, 0], [0.42, -7]], "level": 0}]},
@@ -616,10 +596,6 @@
   {"file": "FX/Fall DnB Growl", "about": "a growl that loses its footing at the end of a phrase", "seconds": 1.35, "fade": 0.4, "drive": 5, "cut": [28, null], "layers": [
    {"play": "growl", "notes": "A2", "seconds": 1.5, "glide": [[0, 0], [0.1, 0], [0.72, -31]], "cut": [45, null], "vowels": [[0, "e"], [0.2, "a"], [0.5, "o"], [0.8, "u"]], "drive": 9, "shape": [[0, 0], [0.6, -3], [0.85, -40]], "level": 0, "hall": "studio", "wet": -9},
    {"play": "clean sub", "notes": "A2", "seconds": 1.5, "glide": [[0, 0], [0.1, 0], [0.72, -26]], "shape": [[0, -3], [0.6, -3], [0.85, -40]], "level": -2}]},
-  {"file": "FX/Glitch DnB Stutter 1 Bar 174 BPM", "about": "one hit that gets stuck, over and over, faster and faster", "seconds": 1.37931, "fade": 0.02, "drive": 5, "layers": [
-   {"play": "steel stab", "notes": "A3 C4 E4", "seconds": 0.05, "times": [[0.0, -3], [0.17241, -3], [0.34483, -3], [0.51724, -3], [0.68966, -2], [0.77586, -2], [0.86207, -2], [0.94828, -2], [1.03448, -1], [1.07759, -1], [1.12069, -1], [1.16379, -1], [1.2069, -1], [1.25, -1], [1.2931, -1], [1.33621, -1]], "level": 0, "crush": [14000, 8], "pan": -0.15, "hall": "room", "wet": -12},
-   {"take": "Drums/Percussion/Perc DnB Zap", "times": [[0.08621, -6], [0.25862, -6], [0.43103, -6], [0.60345, -6], [0.73276, -5], [0.81897, -5], [0.90517, -5], [0.99138, -5]], "level": -3, "pan": 0.35},
-   {"take": "Drums/Snares/Snare DnB Tight", "length": 0.05, "times": [[1.03448, -14.0], [1.07759, -12.2], [1.12069, -10.4], [1.16379, -8.6], [1.2069, -6.8], [1.25, -5.0], [1.2931, -3.2], [1.33621, -1.4]], "level": 0}]},
   {"file": "FX/Impact DnB Deep", "about": "one low hit and a very large room", "seconds": 3.8, "fade": 1.6, "drive": 6, "layers": [
    {"thump": [190, 34], "bend": 0.1, "seconds": 3.4, "level": 2},
    {"take": "Drums/Snares/Snare DnB Halftime", "pitch": -5, "level": -4, "hall": "cave", "wet": 1},
@@ -635,12 +611,6 @@
    {"noise": 0.5, "seconds": 0.09, "cut": [250, null], "shape": [[0, 0], [0.09, -12]], "level": 0, "hall": "gate", "wet": 4}]},
   {"file": "FX/Power Down DnB Fans", "about": "someone switches off the ventilation, and the whole building breathes out", "seconds": 5.6, "fade": 2.4, "layers": [
    {"take": "ventilation", "start": 6.2, "length": 9.5, "pitch": 5, "rise": 0.25, "cut": [45, null], "bands": [[2500, 4, "high"]], "drive": 5, "level": 0, "chorus": [0.2, 5]}]},
-  {"file": "FX/Reverse DnB Crash", "about": "a crash that comes instead of going", "seconds": 2.75862, "fade": 1.0, "backwards": true, "layers": [
-   {"take": "Drums/Cymbals/Crash DnB Long", "level": 0, "hall": "hall", "wet": -8}]},
-  {"file": "FX/Reverse DnB Room", "about": "a snare's room, backwards: put its end on the backbeat", "seconds": 1.37931, "fade": 0.5, "backwards": true, "drive": 5, "squash": 4, "layers": [
-   {"take": "Drums/Snares/Snare DnB Wide", "level": -2, "hall": "hall", "wet": 11}]},
-  {"file": "FX/Reverse DnB Swell Am", "about": "a wide chord and its hall, backwards", "seconds": 2.75862, "fade": 1.2, "backwards": true, "drive": 3, "squash": 3, "layers": [
-   {"play": "super saw", "notes": "A2 E3 A3 C4 E4 B4", "seconds": 0.3, "cut": [120, 3500], "level": 0, "hall": "cave", "wet": 10}]},
   {"file": "FX/Rewind DnB Pull Up", "about": "the crowd wants it again: the needle goes back to the start", "seconds": 2.0, "fade": 0.3, "drive": 4, "squash": 3, "layers": [
    {"take": "needle one", "start": 0.62, "length": 0.52, "cut": [90, null], "level": -4, "hall": "room", "wet": -15},
    {"take": "basement break", "start": 0.0, "length": 7.0, "reverse": true, "glide": [[0, 5], [0.12, 19], [0.5, 30], [0.95, 37]], "cut": [150, null], "bands": [[3000, 5, "high"]], "drive": 9, "shape": [[0, -5], [0.3, 0], [0.85, 0], [0.95, -10]], "delay": 0.4, "level": 0, "hall": "room", "wet": -14},
@@ -652,24 +622,15 @@
   {"file": "FX/Riser DnB Detuned 2 Bars 174 BPM", "about": "a Reese that climbs two octaves and opens its mouth", "seconds": 2.75862, "fade": 0.012, "drive": 4, "layers": [
    {"play": "thick reese", "notes": "A1 A2", "seconds": 6.5, "glide": [[0, 0], [1.38, 7], [2.7586, 24]], "cut": [70, null], "open": [[0, 260], [1.38, 1500], [2.7586, 11000]], "sharp": 1.8, "drive": 8, "shape": [[0, -14], [1.38, -5], [2.7586, 0]], "level": 0, "chorus": [0.6, 3], "hall": "plate", "wet": -14},
    {"noise": 0, "seconds": 2.8, "cut": [900, null], "open": [[0, 1200], [2.7586, 15000]], "shape": [[0, -34], [2.7586, -2]], "level": -8}]},
-  {"file": "FX/Riser DnB Roll 2 Bars 174 BPM", "about": "a snare roll that gets faster, higher and louder", "seconds": 2.75862, "fade": 0.01, "drive": 4, "layers": [
-   {"take": "Drums/Snares/Snare DnB Tight", "pitch": -3, "times": [[0.0, -15.0], [0.17241, -14.07143], [0.34483, -13.14286], [0.51724, -12.21429], [0.68966, -11.28571], [0.86207, -10.35714], [1.03448, -9.42857], [1.2069, -8.5]], "level": 0, "hall": "plate", "wet": -13},
-   {"take": "Drums/Snares/Snare DnB Tight", "pitch": 0, "times": [[1.37931, -8.0], [1.46552, -7.5], [1.55172, -7.0], [1.63793, -6.5], [1.72414, -6.0], [1.81034, -5.5], [1.89655, -5.0], [1.98276, -4.5]], "level": 0, "hall": "plate", "wet": -13},
-   {"take": "Drums/Snares/Snare DnB Tight", "pitch": 4, "times": [[2.06897, -4.0], [2.11207, -3.73333], [2.15517, -3.46667], [2.19828, -3.2], [2.24138, -2.93333], [2.28448, -2.66667], [2.32759, -2.4], [2.37069, -2.13333], [2.41379, -1.86667], [2.4569, -1.6], [2.5, -1.33333], [2.5431, -1.06667], [2.58621, -0.8], [2.62931, -0.53333], [2.67241, -0.26667], [2.71552, 0.0]], "level": 0, "hall": "plate", "wet": -13},
-   {"noise": 0, "seconds": 2.76, "cut": [500, null], "open": [[0, 900], [2.7586, 14000]], "shape": [[0, -26], [2.7586, 0]], "level": -10}]},
   {"file": "FX/Siren DnB Dub", "about": "the siren box of a sound system, and its tape echo", "seconds": 5.2, "fade": 1.8, "drive": 3, "layers": [
    {"play": "siren", "notes": "A4", "seconds": 1.9, "glide": [[0, 0], [1.1, 0], [1.7, -14]], "shape": [[0, 0], [1.5, 0], [1.75, -40]], "level": 0, "echo": [2.5, -5, 3.2], "hall": "cave", "wet": -12}]},
   {"file": "FX/Sweep DnB Down 1 Bar 174 BPM", "about": "a bar of noise, shutting", "seconds": 1.37931, "fade": 0.3, "layers": [
    {"noise": 0, "seconds": 1.4, "cut": [150, null], "open": [[0, 15000], [1.36, 240]], "sharp": 3.0, "shape": [[0, 0], [1.36, -14]], "level": 0, "chorus": [0.5, 6], "hall": "studio", "wet": -12}]},
   {"file": "FX/Sweep DnB Up 1 Bar 174 BPM", "about": "a bar of noise, opening", "seconds": 1.37931, "fade": 0.012, "layers": [
    {"noise": 0, "seconds": 1.4, "cut": [150, null], "open": [[0, 240], [1.36, 15000]], "sharp": 3.0, "shape": [[0, -16], [1.36, 0]], "level": 0, "chorus": [0.5, 6], "hall": "studio", "wet": -12}]},
-  {"file": "FX/Turntable DnB Stop", "about": "a break is playing, and somebody pulls the plug of the turntable", "seconds": 1.95, "fade": 0.35, "layers": [
-   {"take": "crate break", "length": 3.2, "pitch": 4, "cut": [45, null], "bands": [[100, -3, 0.9], [2800, 9, "high"]], "drive": 14, "squash": 5, "glide": [[0, 0], [0.35, 0], [0.9, -9], [1.5, -30], [1.75, -48]], "shape": [[0, 0], [1.2, 0], [1.75, -30]], "level": 0, "hall": "room", "wet": -16}]},
   {"file": "FX/Whoosh DnB Fast", "about": "something small goes past, very fast", "seconds": 0.95, "fade": 0.3, "drive": 3, "layers": [
    {"noise": 1, "seconds": 0.62, "cut": [200, null], "open": [[0, 500], [0.24, 9000], [0.6, 300]], "sharp": 2.6, "shape": [[0, -30], [0.24, 0], [0.6, -34]], "pan": -0.35, "level": 0},
    {"noise": 1, "seconds": 0.62, "cut": [200, null], "open": [[0, 400], [0.3, 7000], [0.6, 260]], "sharp": 2.6, "shape": [[0, -36], [0.3, 0], [0.6, -30]], "pan": 0.35, "level": 0, "hall": "studio", "wet": -9}]},
-  {"file": "Textures/DnB Drum Wash", "about": "a break smeared out until only its breath is left", "loop": 15, "cross": 5, "layers": [
-   {"take": "basement break", "start": 0.0, "length": 7.3, "stretch": 21, "cut": [120, 9000], "bands": [[400, -4, 0.8], [3500, 6, "high"]], "level": 0, "hall": "cave", "wet": -6}]},
   {"file": "Textures/DnB Drone Deep A", "about": "a low A with something breathing around it", "loop": 16, "cross": 5, "layers": [
    {"tones": "A1", "partials": [[1, 0], [2, -8], [3, -15]], "beat": 0.13, "seconds": 22, "level": -3},
    {"tones": "A1", "partials": [[1, 0], [2, -14]], "seconds": 22, "level": -3},

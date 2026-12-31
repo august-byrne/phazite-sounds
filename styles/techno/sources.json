@@ -128,23 +128,6 @@
    "sources": []
   },
   {
-   "file": "Drums/Kicks/Kick Techno Top.flac",
-   "licence": "CC0-1.0",
-   "about": "only the front of a kick, to lay over another one",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr1_Sum",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr1_Sum.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "7024054e68261d2cca0ee58fdf9d6f23b54370792d04aa2c1ccf41acc090bd2b"
-    }
-   ]
-  },
-  {
    "file": "Drums/Kicks/Kick Techno Warehouse.flac",
    "licence": "CC0-1.0",
    "about": "a big kick in an empty hall",
@@ -346,14 +329,6 @@
    ]
   },
   {
-   "file": "Drums/Claps/Clap Techno Warehouse.flac",
-   "licence": "CC0-1.0",
-   "about": "one clap in an empty hall",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
    "file": "Drums/Claps/Clap Techno Wide.flac",
    "licence": "CC0-1.0",
    "about": "hands on every side of a bright plate",
@@ -426,14 +401,6 @@
      "sha256": "98325d2327a7165b12840951de3fd2297e59fcdd0a6a58176a5cb4a3ed1f2958"
     }
    ]
-  },
-  {
-   "file": "Drums/Hats/Hat Techno Half Open.flac",
-   "licence": "CC0-1.0",
-   "about": "a hat that is not quite closed",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
   },
   {
    "file": "Drums/Hats/Hat Techno Hard.flac",
@@ -509,14 +476,6 @@
      "sha256": "b65ca06ea4f8b5209fc8d98912094be1212911f21e01bd949cc9960db049d37c"
     }
    ]
-  },
-  {
-   "file": "Drums/Hats/Hat Techno Tight.flac",
-   "licence": "CC0-1.0",
-   "about": "a tick of a hat, for sixteenths that don't stop",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
   },
   {
    "file": "Drums/Cymbals/Crash Techno Bright.flac",
@@ -1178,14 +1137,6 @@
    "sources": []
   },
   {
-   "file": "Bass/Bass Techno Hard A1.flac",
-   "licence": "CC0-1.0",
-   "about": "a short, clipped bass for the offbeat",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
    "file": "Bass/Bass Techno Machine A1.flac",
    "licence": "CC0-1.0",
    "about": "a motor with a loose bolt",
@@ -1269,14 +1220,6 @@
    "file": "Chords/Stab Techno Dub Am.flac",
    "licence": "CC0-1.0",
    "about": "a dark minor seventh, ready for your own echo",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
-   "file": "Chords/Stab Techno Dub Echo Am.flac",
-   "licence": "CC0-1.0",
-   "about": "the same stab, and the echoes that follow it down a tunnel",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -1388,45 +1331,12 @@
    "sources": []
   },
   {
-   "file": "FX/Reverse Techno Hall.flac",
-   "licence": "CC0-1.0",
-   "about": "an empty hall, backwards: put its end on the first beat",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
-   "file": "FX/Reverse Techno Swell Am.flac",
-   "licence": "CC0-1.0",
-   "about": "the dub stab and its hall, backwards",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
    "file": "FX/Riser Techno Long 4 Bars 130 BPM.flac",
    "licence": "CC0-1.0",
    "about": "four bars of noise and saws that climb an octave",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
-  },
-  {
-   "file": "FX/Riser Techno Roll 2 Bars 130 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "a snare roll that gets faster and higher",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: Snare4_HitSN_v5_rr2_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_HitSN_v5_rr2_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "866666951d39c38052d73e9d8cff693a75c1e6498770a15cfbd391699c1dfc59"
-    }
-   ]
   },
   {
    "file": "FX/Riser Techno Siren 4 Bars 140 BPM.flac",
@@ -1558,23 +1468,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "9a12504e08f0464e3a423280e93767bf0d300e7cb31134d6b37a4307b19b9305"
-    }
-   ]
-  },
-  {
-   "file": "Textures/Techno Party Through a Wall 128 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "the kick and the bass get through the wall, and little else",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
     }
    ]
   },

@@ -57,6 +57,7 @@
   "pluck": {"in_step": true, "waves": [["saw", 0, -5, 0], ["pulse", 0, 6, -2]], "voices": 2, "spread": 8, "wide": 0.7, "adsr": [0.002, 0.5, 0.0, 0.12], "filter": [750, 1.3, 0.6], "sweep": [2.7, 0.001, 0.22, 0.0, 0.1], "touch": 1.2, "cut": [120, null]},
   "arp": {"in_step": true, "waves": [["pulse", 0, 0, 0], ["saw", 0, 6, -5]], "voices": 2, "spread": 6, "wide": 0.7, "duty": [0.3, 0.12, 0.4], "adsr": [0.002, 0.22, 0.25, 0.07], "filter": [1400, 1.4, 0.5], "sweep": [1.6, 0.001, 0.16, 0.0, 0.08], "touch": 1.5, "cut": [200, null]},
   "chip": {"waves": [["pulse", 0, 0, 0]], "duty": [0.25, 0, 0], "drift": 0, "adsr": [0.001, 0.15, 0.6, 0.03], "vibrato": [12, 6, 0.2], "cut": [180, 11000]},
+  "hard stab": {"in_step": true, "waves": [["pulse", 0, -7, 0], ["pulse", 12, 6, -5], ["saw", 0, 8, -4], ["pulse", -12, 0, -9]], "voices": 2, "spread": 7, "wide": 0.8, "duty": [0.22, 0, 0], "drift": 2, "adsr": [0.001, 0.13, 0.12, 0.04], "filter": [900, 2.2, 0.5], "sweep": [3.0, 0.001, 0.09, 0.0, 0.05], "touch": 1.2, "drive": 6, "cut": [110, null]},
   "lead": {"in_step": true, "waves": [["saw", 0, -8, 0], ["saw", 0, 8, 0], ["pulse", -12, 0, -7]], "voices": 2, "spread": 4, "wide": 0.45, "drift": 3, "adsr": [0.008, 0.4, 0.85, 0.16], "filter": [2300, 1.2, 0.5], "sweep": [1.2, 0.01, 0.5, 0.45, 0.2], "vibrato": [15, 5.4, 0.3], "slide": 0.05, "touch": 1.0, "drive": 3, "cut": [170, null]},
   "soft lead": {"in_step": true, "waves": [["triangle", 0, 0, 0], ["saw", 0, 5, -5], ["sine", 12, 0, -14]], "voices": 2, "spread": 5, "wide": 0.4, "drift": 3, "adsr": [0.03, 0.5, 0.85, 0.25], "filter": [3000, 0.9, 0.5], "sweep": [0.7, 0.05, 0.6, 0.3, 0.3], "vibrato": [13, 5.0, 0.35], "slide": 0.08, "cut": [180, null]},
   "mean lead": {"in_step": true, "waves": [["saw", 0, -10, 0], ["saw", 0, 10, 0], ["pulse", -12, 0, -3]], "voices": 2, "spread": 4, "wide": 0.45, "drift": 3, "adsr": [0.005, 0.3, 0.9, 0.1], "filter": [1500, 1.9, 0.5], "sweep": [1.8, 0.005, 0.3, 0.4, 0.1], "vibrato": [18, 5.8, 0.35], "slide": 0.04, "drive": 9, "cut": [150, 8000]},
@@ -118,9 +119,6 @@
    {"take": "skins:Snare Drum, Modern 1/Snare2_HitSN_v9_rr2_Mid.wav", "pitch": -4, "bands": [[400, -4, 1.0], [3500, 11, "high"]], "level": -2, "hall": "longest gate", "wet": 1},
    {"noise": 1, "seconds": 0.2, "cut": [900, 11000], "shape": [[0, 0], [0.02, -5], [0.2, -24]], "level": 1, "hall": "longest gate", "wet": 0},
    {"thump": [230, 142], "bend": 0.02, "seconds": 0.3, "level": -2}]},
-  {"file": "Drums/Snares/Snare Retrowave Reverse", "about": "a snare in an empty stadium, played backwards into the next beat", "seconds": 0.75, "fade": 0.3, "backwards": true, "layers": [
-   {"take": "skins:Snare Drum, Modern 2/Snare3M_HitSN_v5_rr2_Mid.wav", "pitch": -3, "bands": [[400, -4, 1.0], [3000, 13, "high"]], "level": 0, "hall": "arena", "wet": 5},
-   {"noise": 1, "seconds": 0.25, "cut": [900, 12000], "shape": [[0, 0], [0.25, -28]], "level": 0, "hall": "arena", "wet": 5}]},
   {"file": "Drums/Snares/Snare Retrowave Tight", "about": "a dry, dampened snare", "seconds": 0.22, "fade": 0.06, "drive": 3, "layers": [
    {"take": "skins:Snare Drum, Modern 3/Snare4_HitSN_v5_rr1_Mid.wav", "length": 0.2, "fall": 0.1, "bands": [[4000, 9, "high"]], "level": 0},
    {"noise": 0, "seconds": 0.13, "cut": [2000, 12000], "shape": [[0, 0], [0.13, -34]], "level": -4},
@@ -143,10 +141,10 @@
   {"file": "Drums/Hats/Hat Retrowave Closed", "about": "a drum machine's closed hat", "seconds": 0.09, "fade": 0.03, "layers": [
    {"metal": [317, 465, 529, 684, 791, 1013], "width": 0.5, "seconds": 0.09, "cut": [6800, null], "shape": [[0, 0], [0.09, -44]], "level": 0},
    {"noise": -1, "seconds": 0.06, "rise": 0.0004, "width": 0.5, "cut": [8000, null], "shape": [[0, 0], [0.06, -40]], "level": -5}]},
-  {"file": "Drums/Hats/Hat Retrowave Closed Soft", "about": "the closed hat, darker and shorter", "seconds": 0.06, "fade": 0.02, "layers": [
+  {"file": "Drums/Hats/Hat Retrowave Closed Soft", "about": "the closed hat, darker and shorter", "hidden": true, "seconds": 0.06, "fade": 0.02, "layers": [
    {"metal": [317, 465, 529, 684, 791, 1013], "width": 0.5, "seconds": 0.06, "cut": [5000, 11000], "shape": [[0, 0], [0.06, -40]], "level": 0},
    {"noise": 0, "seconds": 0.05, "cut": [6000, 13000], "shape": [[0, 0], [0.05, -40]], "level": -6}]},
-  {"file": "Drums/Hats/Hat Retrowave Half Open", "about": "the same hat, not quite closed", "seconds": 0.26, "fade": 0.08, "layers": [
+  {"file": "Drums/Hats/Hat Retrowave Half Open", "about": "the same hat, not quite closed", "hidden": true, "seconds": 0.26, "fade": 0.08, "layers": [
    {"metal": [317, 465, 529, 684, 791, 1013], "width": 0.5, "seconds": 0.26, "cut": [6500, null], "shape": [[0, 0], [0.26, -40]], "level": 0},
    {"noise": -1, "seconds": 0.2, "cut": [8000, null], "shape": [[0, 0], [0.2, -40]], "level": -7}]},
   {"file": "Drums/Hats/Hat Retrowave Open", "about": "a drum machine's open hat", "seconds": 0.55, "fade": 0.12, "layers": [
@@ -163,9 +161,6 @@
   {"file": "Drums/Cymbals/Cymbal Retrowave Crash Gated", "about": "a crash that the mixing desk cuts off short", "seconds": 0.6, "fade": 0.06, "layers": [
    {"take": "metals:Clash Cymbals 2/cymbal_crash2_fff1.wav", "length": 0.58, "fall": 0.04, "cut": [300, null], "bands": [[6000, 5, "high"]], "level": 0},
    {"noise": -1, "seconds": 0.58, "cut": [4500, null], "shape": [[0, 0], [0.1, -7], [0.58, -12]], "fall": 0.04, "level": -5}]},
-  {"file": "Drums/Cymbals/Cymbal Retrowave Reverse", "about": "a crash backwards, for one bar at 100 BPM", "seconds": 2.4, "fade": 1.8, "backwards": true, "layers": [
-   {"take": "metals:Suspended Cymbal 2/susCymb2_hit_f1.wav", "length": 2.4, "cut": [400, null], "bands": [[6000, 6, "high"]], "level": 0, "hall": "plate", "wet": -6},
-   {"noise": -1, "seconds": 2.2, "cut": [4500, null], "shape": [[0, 0], [2.2, -38]], "level": -5}]},
   {"file": "Drums/Cymbals/Cymbal Retrowave Ride", "about": "a glassy ride made of pulses", "seconds": 1.6, "fade": 0.8, "layers": [
    {"metal": [523, 779, 951, 1187, 1423, 1871], "seconds": 1.6, "cut": [3500, null], "shape": [[0, 0], [0.03, -7], [1.6, -38]], "level": 0, "chorus": [0.4, 2]},
    {"noise": -1, "seconds": 0.04, "cut": [6000, null], "fall": 0.035, "level": -8}]},
@@ -259,8 +254,8 @@
    {"play": "night pad", "notes": "A2 E3 A3 C4 E4 B4", "seconds": 4.5, "chorus": [0.4, 5], "hall": "night", "wet": -7}]},
   {"file": "Chords/Chord Retrowave Pluck Am", "about": "a plucked chord and its echoes, from side to side", "seconds": 3.0, "fade": 1.0, "layers": [
    {"play": "pluck", "notes": "A3 C4 E4 A4", "seconds": 0.4, "echo": [3, -7, 4.5], "hall": "plate", "wet": -9}]},
-  {"file": "Chords/Chord Retrowave Stab Am", "about": "a short, hard chord", "seconds": 0.45, "fade": 0.05, "drive": 3, "layers": [
-   {"play": "brass", "notes": "A2 E3 A3 C4 E4 A4", "seconds": 0.14, "chorus": [0.8, 3], "hall": "gate", "wet": -5}]},
+  {"file": "Chords/Chord Retrowave Stab Am", "about": "a hollow, hard chord that is over before you can name it", "seconds": 0.45, "fade": 0.05, "drive": 3, "layers": [
+   {"play": "hard stab", "notes": "A2 E3 A3 C4 E4 A4", "seconds": 0.16, "chorus": [0.8, 3], "hall": "gate", "wet": -5}]},
   {"file": "Chords/Chord Retrowave Strings Am", "about": "the thin, sweet strings of an ensemble machine", "seconds": 4.5, "fade": 1.6, "layers": [
    {"play": "string machine", "notes": "A3 E4 A4 C5 E5", "seconds": 2.8, "ensemble": true, "hall": "night", "wet": -9}]},
   {"file": "FX/Downlifter Retrowave Long", "about": "hiss and saws falling for two bars, into a wide room", "seconds": 6.5, "fade": 3, "layers": [
@@ -283,11 +278,6 @@
    {"play": "long laser", "notes": "A2", "seconds": 0.75, "echo": [1.5, -6, 4], "hall": "plate", "wet": -10}]},
   {"file": "FX/Laser Retrowave Quick", "about": "three quick shots", "seconds": 0.75, "fade": 0.2, "layers": [
    {"play": "laser", "notes": "A3", "seconds": 0.16, "times": [[0, 0], [0.12, -2], [0.24, -4]], "hall": "plate", "wet": -12}]},
-  {"file": "FX/Reverse Retrowave Cymbal", "about": "a crash backwards that stops dead on the next downbeat, for two bars at 100 BPM", "seconds": 4.8, "fade": 3.6, "backwards": true, "layers": [
-   {"take": "metals:Suspended Cymbal 1/susCymb1_hit_fff1.wav", "length": 4.8, "cut": [400, null], "bands": [[6000, 6, "high"]], "level": 0, "chorus": [0.4, 4], "hall": "arena", "wet": -5}]},
-  {"file": "FX/Reverse Retrowave Swell Am", "about": "a brass chord in a stadium, played backwards", "seconds": 3.4, "fade": 1.8, "backwards": true, "layers": [
-   {"play": "brass", "notes": "A2 E3 A3 C4 E4", "seconds": 0.5, "chorus": [0.6, 4], "level": 0, "hall": "arena", "wet": 3},
-   {"play": "crystal", "notes": "A4 E5", "seconds": 0.5, "level": -7, "hall": "arena", "wet": 5}]},
   {"file": "FX/Riser Retrowave Long 4 Bars 100 BPM", "about": "saws climbing an octave through an opening filter, for four bars at 100 BPM", "seconds": 9.6, "fade": 0.02, "layers": [
    {"saws": "A2 E3 A3 E4", "voices": 5, "spread": 16, "seconds": 15.5, "glide": [[0, 0], [2, 0.3], [9.6, 12]], "open": [[0, 180], [5, 900], [9.6, 9000]], "sharp": 1.3, "shape": [[0, -26], [5, -9], [9.6, 0]], "level": 0, "chorus": [0.4, 4], "hall": "plate", "wet": -10},
    {"noise": 0, "seconds": 9.6, "cut": [300, null], "open": [[0, 400], [5, 2500], [9.6, 15000]], "shape": [[0, -34], [5, -12], [9.6, 0]], "level": -5, "hall": "plate", "wet": -9}]},
@@ -305,9 +295,6 @@
    {"noise": 0, "seconds": 2.4, "cut": [150, null], "open": [[0, 15000], [2.4, 250]], "sharp": 2.2, "shape": [[0, 0], [2.4, -14]], "level": 0, "chorus": [0.4, 6], "hall": "plate", "wet": -12}]},
   {"file": "FX/Sweep Retrowave Up 1 Bar 100 BPM", "about": "a filter opening on hiss, for one bar at 100 BPM", "seconds": 2.4, "fade": 0.015, "layers": [
    {"noise": 0, "seconds": 2.4, "cut": [150, null], "open": [[0, 250], [2.4, 15000]], "sharp": 2.2, "shape": [[0, -16], [2.4, 0]], "level": 0, "chorus": [0.4, 6], "hall": "plate", "wet": -12}]},
-  {"file": "FX/Tape Stop Retrowave Am", "about": "a chord whose tape is stopped by hand", "seconds": 1.7, "fade": 0.05, "layers": [
-   {"play": "brass", "notes": "A2 E3 A3 C4 E4 A4", "seconds": 1.6, "chorus": [0.6, 3], "width": 0.7, "level": 0, "glide": [[0, 0], [0.45, 0], [0.95, -9], [1.35, -26], [1.6, -55]], "shape": [[0, 0], [1.35, 0], [1.65, -50]]},
-   {"play": "octave bass", "notes": "A1", "seconds": 1.6, "level": -3, "glide": [[0, 0], [0.45, 0], [0.95, -9], [1.35, -26], [1.6, -55]], "shape": [[0, 0], [1.3, 0], [1.6, -50]]}]},
   {"file": "FX/Whoosh Retrowave Passing Car", "about": "a fast car goes by in the night, from left to right", "seconds": 4.2, "fade": 1.6, "layers": [
    {"noise": 1.5, "seconds": 7, "cut": [120, null], "bands": [[900, 6, 0.8]], "glide": [[0, 2], [1.75, 1.4], [2.25, -1.6], [4.2, -2.4]], "open": [[0, 500], [1.95, 6500], [4.2, 450]], "shape": [[0, -32], [1.2, -13], [1.9, 0], [2.2, -5], [3, -16], [4.2, -36]], "pan": -0.7, "level": 1, "hall": "plate", "wet": -14},
    {"noise": 1.5, "seconds": 7, "cut": [120, null], "bands": [[900, 6, 0.8]], "glide": [[0, 2], [1.75, 1.4], [2.25, -1.6], [4.2, -2.4]], "open": [[0, 450], [2.05, 6500], [4.2, 500]], "shape": [[0, -40], [1.2, -20], [1.8, -5], [2.1, 0], [3, -13], [4.2, -32]], "pan": 0.7, "level": 1, "hall": "plate", "wet": -14},

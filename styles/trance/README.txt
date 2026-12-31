@@ -1,7 +1,7 @@
 Phazite Trance
 ==============
 
-293 free sounds for trance, from the first long breakdown to sunrise: kicks and rolling basses that fit between each
+271 free sounds for trance, from the first long breakdown to sunrise: kicks and rolling basses that fit between each
 other, super saws, gated chords, plucks, voices, acid, risers, didgeridoos and tablas, and twelve beats from 128 to
 150 BPM with music to go with each of them, as 44.1 kHz FLAC files. They work in Phazite and in any other program that
 reads FLAC.
@@ -10,17 +10,16 @@ reads FLAC.
 What is in it
 -------------
 
-  Drums     fifteen kicks, from a psytrance click to the one that hits a whole field; snares, with four rolls among
-            them; claps, hats, rides and crashes; and congas, a bongo, tablas, toms, shakers, a triangle, a tambourine
-            and an anvil
-  Bass      24 basses, all of them on G: offbeat, rolling, psytrance, goa, acid and reverse basses, subs, Reeses, a
-            bass guitar, and cellos with a double bass
+  Drums     fourteen kicks, from a psytrance click to the one that hits a whole field; snares, claps, hats, rides and
+            crashes; and congas, a bongo, tablas, toms, shakers, a triangle, a tambourine and an anvil
+  Bass      eighteen basses, all of them on G: offbeat, rolling, psytrance, goa, acid and reverse basses, a sub, a
+            Reese, a bass guitar, and cellos with a double bass
   Chords    super saws, pads and strings, some of them through a gate; a grand piano, a nylon-string guitar, stabs,
             plucks, bells, an arpeggio and seven leads; most of them on G or in G minor
   Vocals    long notes, choirs, voices through a gate, a chop, an Indian scale, throat singing, a breath and "let's
             go"
-  FX        risers from one bar to eight, downlifters, impacts, reverses, squelches, zaps, a real theremin, a harp, a
-            mark tree, fireworks, a didgeridoo and a crowd
+  FX        risers from one bar to eight, downlifters, impacts, squelches, zaps, a real theremin, a harp, a mark tree,
+            fireworks, a didgeridoo and a crowd
   Textures  pads and drones, voices far away, a didgeridoo, singing bowls, a concert crowd, a beach and a night in the
             south of India, which run on without a seam when you loop them
   Loops     twelve drum beats, each with a version without its low drums and a fill; and twelve pieces of music, each

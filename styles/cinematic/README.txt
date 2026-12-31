@@ -1,7 +1,7 @@
 Phazite Cinematic
 =================
 
-107 free sounds for film, trailer and game music, played by an orchestra and its percussion: big drums, brass
+103 free sounds for film, trailer and game music, played by an orchestra and its percussion: big drums, brass
 hits, risers, drones and loops, as 44.1 kHz FLAC files. They work in Phazite and in any other program that reads
 FLAC.
 
@@ -12,7 +12,7 @@ What is in it
   Drums     kicks, snares, claps, hats, cymbals and percussion: concert bass drums, log drums, timpani, war toms
   Bass      low brass, strings, organ and synthesized basses, all of them on D
   Chords    strings, brass, harp and organ, in D minor and the chords around it
-  FX        braams, impacts, risers, whooshes, reverses, a downlifter and a stinger
+  FX        a braam, impacts, risers, whooshes, a downlifter and a stinger
   Textures  drones that run on without a seam when you loop them
   Loops     six drum beats, each with a version without its low drums and a fill; and four pieces of music, each
             with its bass, its chords and its melody as loops that fit together

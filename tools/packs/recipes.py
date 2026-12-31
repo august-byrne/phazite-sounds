@@ -49,7 +49,7 @@ WHOLE_SOUND = {  # What is done to a whole sound, once its layers are mixed
     "drive": NUMBER, "squash": NUMBER, "cut": NUMBERS, "bands": "bands", "hall": TEXT, "wet": NUMBER, "width": NUMBER,
     "backwards": FLAG, "seconds": NUMBER, "fade": NUMBER, "loop": NUMBER, "cross": NUMBER, "apart": NUMBERS, "loudness": NUMBER,
 }
-SOUND = {"file": TEXT, "about": TEXT, "bpm": WHOLE, "layers": TABLES, **WHOLE_SOUND}
+SOUND = {"file": TEXT, "about": TEXT, "bpm": WHOLE, "hidden": FLAG, "layers": TABLES, **WHOLE_SOUND}
 GROUP = {"word": TEXT, "name": TEXT, "bpm": WHOLE, "bars": WHOLE, "steps": WHOLE, "swing": NUMBER,
          "feel": NUMBERS, "loose": NUMBER, "about": TEXT}
 BEAT = {**GROUP, "lines": TABLES, "fill": TABLES, **WHOLE_SOUND}
@@ -360,14 +360,15 @@ class Pack:
                 raise Mistake(f"synths: {name}: its \"filter\" is {sharp} sharp, and takes " + ("0 to 1" if table.get("mono") else "more than 0"))
         self.own = {sound["file"]: dict(sound, kind="sound") for sound in self.data["sounds"] if "file" in sound}  # What a kit or a layer may play besides recordings
         self._look_at_places()
-        self.sounds = self._one_shots() + self._beats() + self._sets()
-        names = [sound["file"].lower() for sound in self.sounds]
+        every = self._one_shots() + self._beats() + self._sets()
+        names = [sound["file"].lower() for sound in every]
         for name in names:
             if names.count(name) > 1:
                 raise Mistake(f"{name}: two sounds have this name")
-        for sound in self.sounds:
+        for sound in every:
             if sound["file"].rpartition("/")[0] not in self.pack["folders"]:
                 raise Mistake(f"{sound['file']}: its folder isn't among the pack's \"folders\"")
+        self.sounds = [sound for sound in every if not sound.get("hidden")]  # What the pack holds
 
     # What the recipes hold --------------------------------------------------------------------------------------------
 
@@ -483,6 +484,11 @@ class Pack:
                 self._look_at_layer(layer, f"{where}: layer {number}")
         for file in self.own:
             self._look_at_own(file)
+        played = {take for kit in self.kits.values() for strength in ("hard", "medium", "soft") for take in kit.get(strength, [])}
+        played.update(take for sound in self.data["sounds"] for layer in sound["layers"] for take in taken(layer))
+        for sound in self.data["sounds"]:
+            if sound.get("hidden") and sound["file"] not in played:
+                raise Mistake(f"{sound['file']}: it is \"hidden\", and nothing plays it")
         return [dict(sound, kind="sound") for sound in self.data["sounds"]]
 
     def _beats(self):

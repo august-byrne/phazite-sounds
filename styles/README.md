@@ -6,20 +6,20 @@ A folder holds what makes a pack and says where it comes from, and no sounds: `r
 
 | Pack | Folder | Sounds | State |
 |---|---|---|---|
-| Phazite Cinematic | `styles/cinematic` | 107 | Made, not released |
-| Phazite Retrowave | `styles/retrowave` | 128 | Made, not released |
-| Phazite Latin and Afro | `styles/latin-afro` | 208 | Made, not released |
-| Phazite Techno | `styles/techno` | 196 | Made, not released |
-| Phazite DnB | `styles/drum-and-bass` | 262 | Made, not released |
+| Phazite Cinematic | `styles/cinematic` | 103 | Made, not released |
+| Phazite Retrowave | `styles/retrowave` | 121 | Made, not released |
+| Phazite Latin and Afro | `styles/latin-afro` | 202 | Made, not released |
+| Phazite Techno | `styles/techno` | 186 | Made, not released |
+| Phazite DnB | `styles/drum-and-bass` | 245 | Made, not released |
 | Phazite Textures | `shared/textures` | 156 | Made, not released |
-| Phazite House | `styles/house` | 386 | Made, not released |
-| Phazite Hip-Hop | `styles/hip-hop` | 256 | Made, not released |
-| Phazite Trap | `styles/trap` | 269 | Made, not released |
-| Phazite Live Band | `styles/live-band` | 310 | Made, not released |
-| Phazite Dubstep | `styles/dubstep` | 285 | Made, not released |
-| Phazite Trance | `styles/trance` | 293 | Made, not released |
-| Phazite Future | `styles/future-bass` | 341 | Made, not released |
-| Phazite RnB | `styles/rnb` | 363 | Made, not released |
+| Phazite House | `styles/house` | 351 | Made, not released |
+| Phazite Hip-Hop | `styles/hip-hop` | 238 | Made, not released |
+| Phazite Trap | `styles/trap` | 236 | Made, not released |
+| Phazite Live Band | `styles/live-band` | 300 | Made, not released |
+| Phazite Dubstep | `styles/dubstep` | 263 | Made, not released |
+| Phazite Trance | `styles/trance` | 271 | Made, not released |
+| Phazite Future | `styles/future-bass` | 297 | Made, not released |
+| Phazite RnB | `styles/rnb` | 322 | Made, not released |
 
 Phazite House holds two of its relatives too: UK garage and bass house.
 
@@ -33,13 +33,15 @@ Every style has the same folders, so that people find a sound in the same place 
 | `Bass` | Bass notes to play in a sampler |
 | `Chords` | Chords and stabs |
 | `Vocals` | Voices: held notes, short ones, choirs and shouts |
-| `FX` | Risers, impacts, whooshes, reverses |
+| `FX` | Risers, impacts, whooshes, sirens |
 | `Textures` | Drones and noises that loop without a seam |
 | `Loops/Drums`, `Bass`, `Chords`, `Melody` | Loops of whole bars. Bass, chords and melody have a MIDI file each. An arpeggio and a synth's lead go with the melodies. |
 
 Phazite Textures has its own: `Textures/` for sounds that run on (`Weather`, `Water`, `Nature`, `Places`, `Machines`), and `Foley/` for short ones (`Steps`, `Doors`, `Desk`, `Kitchen`, `Clothes`, `Workshop`).
 
 A style's beats come as three loops: all of the beat, a light one without its low drums, and a fill. Its music comes in sets whose bass, chords and melody fit together. A beat and a set with the same name go together too.
+
+No sound of a pack is only another of its sounds cut, repeated, reversed, pitched or put through an effect: whoever has the pack can do that. What stays is a sound with a recording or a synth of its own, several struck at once as one new hit, and the few that a style is known for, such as the wobbles of dubstep.
 
 ## Names
 

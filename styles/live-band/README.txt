@@ -1,7 +1,7 @@
 Phazite Live Band
 =================
 
-310 free sounds for band music, from rock, punk and metal to funk, soul, reggae, blues, swing, country and folk: a drum
+300 free sounds for band music, from rock, punk and metal to funk, soul, reggae, blues, swing, country and folk: a drum
 kit for every style, basses, loud and quiet guitars, pianos, organs, horns, strings and voices, and fourteen beats from
 70 to 176 BPM, each with music to go with it, as 44.1 kHz FLAC files. They work in Phazite and in any other program that
 reads FLAC.
@@ -13,16 +13,16 @@ What is in it
   Drums     fourteen kicks and twenty-four snares, loud, quiet and with brushes, a flam, a drag and two rolls among
             them; claps; eighteen hats; rides, crashes and splashes; seven toms, congas, a cajon, cowbells, tambourines,
             shakers, side sticks, snapping fingers and stomping boots
-  Bass      fifteen basses, all of them on A but for one low E: a bass guitar that is fingered, picked, muted, slapped,
-            popped, driven and played without frets; a double bass that is plucked, slapped and bowed; and a tuba
+  Bass      twelve basses, all of them on A but for one low E: a bass guitar that is fingered, picked, muted, slapped,
+            popped and played without frets; a double bass that is plucked, slapped and bowed; and a tuba
   Chords    forty-two chords: loud guitars, muted ones and off-beats, acoustic guitars, a ukulele, clean electric
             guitars, pianos, organs, an accordion, a vibraphone, horns and strings; eleven notes of solo instruments,
             from a slide guitar to a fiddle, a clarinet and a harmonica; and three stabs
   Vocals    an ooh, an aah, a laa, a chord of three voices, and three shouts
-  FX        two count-ins, pick scrapes, squeaking strings, slides, feedback, an amplifier that is switched on, a drum
-            kit that falls over, horns that drop, endings, reverses, risers and four audiences
-  Textures  the hum of an amplifier, an empty stage, a band behind a wall, mallets on cymbals, and an organ and strings
-            that hold on, which run on without a seam when you loop them
+  FX        pick scrapes, squeaking strings, slides, feedback, an amplifier that is switched on, a string that is tuned,
+            a drum kit that falls over, horns that drop, endings, risers and four audiences
+  Textures  the hum of an amplifier, an empty stage, mallets on cymbals, and an organ and strings that hold on, which
+            run on without a seam when you loop them
   Loops     fourteen drum beats, each with a version without its low drums and a fill; and fourteen pieces of music,
             each with its bass, its chords and one or two tunes as loops
 

@@ -453,39 +453,6 @@
    ]
   },
   {
-   "file": "Drums/Claps/Clap Cinematic Cathedral.flac",
-   "licence": "CC0-1.0",
-   "about": "a few hands in a very large space",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: SoloClap_vl4",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/SoloClap_vl4.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "6611570b169578e3f6be2c253c4148420396e4f8ec1ef3fc3c2df158484ce769"
-    },
-    {
-     "title": "Versilian Community Sample Library: Clap_rr6",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr6.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "b48d77c53e31f251b4304cf68daec2a85260becd1a93b81010b93adb7cdcfb46"
-    },
-    {
-     "title": "Versilian Community Sample Library: Clap_rr2",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "5ae64e838b76d0658cc541f07c3c7dcfd4b08815a915f32843a8279bf2c33b9a"
-    }
-   ]
-  },
-  {
    "file": "Drums/Hats/Hat Cinematic Brush.flac",
    "licence": "CC0-1.0",
    "about": "a light sweep, as a brush over a cymbal",
@@ -555,7 +522,7 @@
   {
    "file": "Drums/Hats/Hat Cinematic Tock.flac",
    "licence": "CC0-1.0",
-   "about": "the clock's other tick, a little lower",
+   "about": "the clock's other tick: another stroke on the wood, and a lower one",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -568,12 +535,12 @@
      "sha256": "98325d2327a7165b12840951de3fd2297e59fcdd0a6a58176a5cb4a3ed1f2958"
     },
     {
-     "title": "Versilian Community Sample Library: wood_click3_vl2",
+     "title": "Versilian Community Sample Library: wood_click_f_rr1",
      "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click3_vl2.wav",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_f_rr1.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "eb93ee3fa02d66588a48b34d8b686638dd4e90433c8c75f2397a3dbc35c61d10"
+     "sha256": "86b690a393ad62d65dc6832948adb0cc164fe22f544a8065809f000c65d615fc"
     }
    ]
   },
@@ -2743,122 +2710,9 @@
    ]
   },
   {
-   "file": "FX/Braam Cinematic Long D1.flac",
+   "file": "FX/Braam Cinematic D1.flac",
    "licence": "CC0-1.0",
    "about": "the low brass blast of film trailers, held and let die in a cathedral",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "VSCO 2 Community Edition: tenortbn_sus_C#1_v2_1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/sus/tenortbn_sus_C%231_v2_1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "b957256f8057fef478fb8d713dd284ad9a1aa57f720ef9f18a4e0d1d59bbe65e"
-    },
-    {
-     "title": "VSCO 2 Community Edition: tenortbn_sus_D#1_v3_1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/sus/tenortbn_sus_D%231_v3_1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "dd2e358d7994ae2b3fce9ccdc902f53f22393294d6b0408821a2a916f3c42d3a"
-    },
-    {
-     "title": "VSCO 2 Community Edition: tenortbn_sus_F1_v3_1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/sus/tenortbn_sus_F1_v3_1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "7993b96b4a0643f413332cd1321ce992c31a883343a992511d343b9b6ff979b6"
-    },
-    {
-     "title": "VSCO 2 Community Edition: tenortbn_sus_A#1_v3_1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/sus/tenortbn_sus_A%231_v3_1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "9385dcf9b1a1b32db2d29b696d051fe8fe00aac9bfbd81270ff3570c57970d39"
-    },
-    {
-     "title": "VSCO 2 Community Edition: tenortbn_sus_D2_v3_1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/sus/tenortbn_sus_D2_v3_1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "aad670ae4e1c97487c000c7e8b47f90486d1b835e6244de4ddad18e06b70465b"
-    },
-    {
-     "title": "VSCO 2 Community Edition: tenortbn_sus_F2_v3_1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/sus/tenortbn_sus_F2_v3_1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "675abd9954c0bb01bd6049cb7f5dcf908f627c673668ac9393226a09ba0fad2a"
-    },
-    {
-     "title": "VSCO 2 Community Edition: Tuba3_sus_A#0_v3_rr1_Mid",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tuba/sus/Tuba3_sus_A%230_v3_rr1_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "13617e024fcfc70d3b93430909d96e2a2c551505eb8c0a94b0de63b2612bc74d"
-    },
-    {
-     "title": "VSCO 2 Community Edition: Tuba3_sus_D#1_v3_rr1_Mid",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tuba/sus/Tuba3_sus_D%231_v3_rr1_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "c267f4e366f2521b4a00b3e99de648441928fa84998f882d31aa80be30f4a360"
-    },
-    {
-     "title": "VSCO 2 Community Edition: Tuba3_sus_F1_v3_rr1_Mid",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tuba/sus/Tuba3_sus_F1_v3_rr1_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "f1e7a7834d7e1bc906cad605507d83876b52becc707cb0d77ef3dbd629ffe4cf"
-    },
-    {
-     "title": "VSCO 2 Community Edition: MOHorn_sus_D2_v4_1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/F%20Horn/sus/MOHorn_sus_D2_v4_1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "0acdf87ea416c52dd5178a62279f03b2014f32c98a6a2ea517a481c7365cf292"
-    },
-    {
-     "title": "VSCO 2 Community Edition: MOHorn_sus_F2_v3_1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/F%20Horn/sus/MOHorn_sus_F2_v3_1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "87351ffabbfb953553edb38d0f53c5f2a3f95a9085024461346ea977afb296bc"
-    },
-    {
-     "title": "VSCO 2 Community Edition: MOHorn_sus_A2_v3_1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/F%20Horn/sus/MOHorn_sus_A2_v3_1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "7ca89d390ac4f9d680d8052a0df0adac9051d844f6fca9154f29cc7aa8b4095a"
-    },
-    {
-     "title": "VSCO 2 Community Edition: MOHorn_sus_C3_v4_1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/F%20Horn/sus/MOHorn_sus_C3_v4_1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "e8668437838648d4cb6a0fd9e7b207de399bfb87ab1e0e025b5d14e3175aff7d"
-    }
-   ]
-  },
-  {
-   "file": "FX/Braam Cinematic Short D1.flac",
-   "licence": "CC0-1.0",
-   "about": "the same blast, cut short",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -3104,128 +2958,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "8d2fda0698ab4d7cbc36f92eba501d64c9776a292219012d515ed927dd576b20"
-    }
-   ]
-  },
-  {
-   "file": "FX/Reverse Cinematic Cymbal.flac",
-   "licence": "CC0-1.0",
-   "about": "clash cymbals played backwards, into the next downbeat",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: cymbal_crash2_fff1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Clash%20Cymbals%202/cymbal_crash2_fff1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "54e030aaee7201d6b6e42f74ba6a7a699b24c3075869d28baa097332f1b4e0ba"
-    }
-   ]
-  },
-  {
-   "file": "FX/Reverse Cinematic Strings Dm.flac",
-   "licence": "CC0-1.0",
-   "about": "a short string chord in a cathedral, played backwards: it swells and stops dead",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "VSCO 2 Community Edition: VlnEns_Spic_D3_v2_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_D3_v2_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "36105c7bc208181a10b41a468aab1e8ca4f31a9eae43834dd90d8d533a48e650"
-    },
-    {
-     "title": "VSCO 2 Community Edition: VlnEns_Spic_B2_v2_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_B2_v2_rr2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "a67bd97acd98c3e22c70b1ec2ff9090ab4355ddc76bae87dcdf1a4adf1c2208f"
-    },
-    {
-     "title": "VSCO 2 Community Edition: VlnEns_Spic_F#3_v2_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_F%233_v2_rr2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "c310364866ff7e0c15a442bf23ba2d4b2bc874682d35a44817d1b00d19e215a7"
-    },
-    {
-     "title": "VSCO 2 Community Edition: VlnEns_Spic_A3_v2_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_A3_v2_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "ce5d025e7c2ac71e220a3f6487c5a2ce431a150e808c93276570f19536568a5e"
-    },
-    {
-     "title": "VSCO 2 Community Edition: VlnEns_Spic_C4_v2_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_C4_v2_rr2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "a6dbe1a0118aceb93665afb4d8bf1fab249d0842c75801745bf9d3526bddcf73"
-    },
-    {
-     "title": "VSCO 2 Community Edition: VlnEns_Spic_E4_v2_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_E4_v2_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "db063e7e21abb2d3271d0e96068601fbb48a91f2f0bfde8dea773ce1a6bacfb0"
-    },
-    {
-     "title": "VSCO 2 Community Edition: spic_C1_v2_RR1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Cello%20Section/spic/spic_C1_v2_RR1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "92de035cdbfab6e41f94115b2c23716a9e93554a4c23c1cc4b946f7492d9c927"
-    },
-    {
-     "title": "VSCO 2 Community Edition: spic_E1_v2_RR2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Cello%20Section/spic/spic_E1_v2_RR2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "3ef89c9e64a719046cc77dd06af6cda941d0dace8556e24d6bf3ae12fc00a735"
-    },
-    {
-     "title": "VSCO 2 Community Edition: spic_G1_v2_RR2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Cello%20Section/spic/spic_G1_v2_RR2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "cfdd4fae88dd559359ef65836663cf8d324f2f1f4bd81e2bc6f4e751251244c5"
-    },
-    {
-     "title": "VSCO 2 Community Edition: spic_B1_v2_RR1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Cello%20Section/spic/spic_B1_v2_RR1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "3883a65c6d301bf6f61b21d5ec6e27f9740ba219b5b022a9e5f3a67c62aeaa2a"
-    },
-    {
-     "title": "VSCO 2 Community Edition: spic_D2_v2_RR1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Cello%20Section/spic/spic_D2_v2_RR1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "c647723304b5f4b2d3af02739017e38bc4e85244c15355ebd6f8443c1445b5ab"
-    },
-    {
-     "title": "VSCO 2 Community Edition: spic_B1_v2_RR2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Cello%20Section/spic/spic_B1_v2_RR2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "d59af5e67b221405d69294434f72b2e3523cbf88f378bc888136839a5f4eff7a"
     }
    ]
   },

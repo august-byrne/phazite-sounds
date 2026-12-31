@@ -130,7 +130,6 @@
   "yeah shout": {"take": "clips:dev/343957.wav", "title": "YEAOH!.wav", "author": "Reitanna"},
   "go": {"take": "clips:dev/241581.wav", "title": "let's go!.wav", "author": "Reitanna"},
   "woo": {"take": "clips:dev/333420.wav", "title": "Woo 3.wav", "author": "jayfrosting"},
-  "woo high": {"take": "clips:dev/333421.wav", "title": "Woo 2.wav", "author": "jayfrosting"},
   "breath in": {"take": "clips:dev/219176.wav", "title": "female_inhale_through_nose.MP3", "author": "psnflute1984"},
   "voice C3": {"take": "clips:dev/156554.wav", "title": "Singing one note II", "author": "davidkyoku"},
   "voice C4": {"take": "clips:dev/156553.wav", "title": "Singing one note", "author": "davidkyoku"},
@@ -139,7 +138,6 @@
   "chop F#4": {"take": "clips:dev/350184.wav", "title": "TIME_Vocals.mp3", "author": "GrowingUp", "start": 2.7, "length": 0.35},
   "round F#4": {"take": "clips:dev/350184.wav", "title": "TIME_Vocals.mp3", "author": "GrowingUp", "start": 2.16, "length": 0.36},
   "open F#4": {"take": "clips:eval/331130.wav", "title": "Sisters voices.wav", "author": "maurolupo", "start": 0.03, "length": 0.62},
-  "scat C4": {"take": "clips:dev/349995.wav", "title": "BAHDUMDUM_Vocals.mp3", "author": "GrowingUp", "start": 0.01, "length": 0.74},
   "small F#3": {"take": "clips:dev/350035.wav", "title": "WAIT_Vocals.mp3", "author": "GrowingUp", "start": 2.75, "length": 0.55},
   "ooh F#4": {"take": "clips:eval/211629.wav", "title": "Uuuhh", "author": "maurolupo", "start": 0.1, "length": 5.0},
   "rocket": {"take": "clips:dev/404434.wav", "title": "Bottle_Rocket_3.wav", "author": "Duesenbert"},
@@ -346,10 +344,6 @@
    {"thump": [260, 55], "bend": 0.03, "seconds": 0.4, "glide": [[0, 12], [0.006, 0]], "level": 0},
    {"take": "kick soft", "length": 0.16, "fall": 0.1, "cut": [90, null], "level": -5},
    {"noise": 1, "seconds": 0.3, "cut": [500, 7000], "level": -30}]},
-  {"file": "Drums/Kicks/Kick Future Top", "about": "only the click, to put on a kick that has none", "loudness": -20, "seconds": 0.07, "fade": 0.03, "drive": 5, "layers": [
-   {"thump": [2700, 320], "bend": 0.007, "seconds": 0.06, "level": 0},
-   {"noise": 0, "seconds": 0.009, "cut": [3500, 15000], "fall": 0.007, "level": -4},
-   {"take": "kick electro", "length": 0.04, "fall": 0.025, "cut": [1200, null], "level": -3}]},
   {"file": "Drums/Kicks/Kick Future Trap", "about": "a sharp front and a low G behind it", "seconds": 0.55, "fade": 0.24, "drive": 8, "layers": [
    {"thump": [460, 49], "bend": 0.026, "seconds": 0.75, "glide": [[0, 22], [0.005, 0]], "level": 0},
    {"take": "kick layered", "length": 0.1, "fall": 0.06, "cut": [220, null], "bands": [[3000, 7, "high"]], "level": -8},
@@ -380,7 +374,7 @@
    {"take": "side stick", "length": 0.07, "fall": 0.04, "cut": [400, null], "level": -9}]},
   {"file": "Drums/Snares/Snare Future Ghost", "about": "the one you only miss when it isn't there", "loudness": -21, "seconds": 0.09, "fade": 0.035, "layers": [
    {"take": "snare ghost", "pitch": 3, "length": 0.08, "fall": 0.045, "cut": [280, null], "bands": [[3800, 8, "high"]], "level": 0}]},
-  {"file": "Drums/Snares/Snare Future Glitch", "about": "half a snare, repeated until it makes sense", "seconds": 0.17, "fade": 0.045, "drive": 8, "layers": [
+  {"file": "Drums/Snares/Snare Future Glitch", "about": "half a snare, repeated until it makes sense", "hidden": true, "seconds": 0.17, "fade": 0.045, "drive": 8, "layers": [
    {"take": "snare maple", "pitch": 4, "length": 0.028, "fall": 0.01, "cut": [300, null], "crush": [16000, 6], "times": [[0, 0], [0.03, -3], [0.06, -5], [0.09, -8], [0.12, -12]], "level": 0},
    {"noise": 0, "seconds": 0.1, "cut": [4000, null], "crush": [12000, 4], "shape": [[0, 0], [0.1, -26]], "level": -7},
    {"thump": [700, 246.94], "bend": 0.012, "seconds": 0.1, "level": -4}]},
@@ -394,33 +388,6 @@
    {"take": "snare neuro bright", "pitch": -2, "length": 0.22, "fall": 0.12, "cut": [170, null], "level": -1},
    {"take": "clap hard", "length": 0.14, "fall": 0.07, "cut": [500, null], "drive": 8, "level": -6},
    {"noise": 0, "seconds": 0.36, "cut": [1500, 14000], "shape": [[0, 0], [0.08, -6], [0.36, -36]], "hall": "bunker", "wet": -7, "level": -5}]},
-  {"file": "Drums/Snares/Snare Future Roll 1 Bar 150 BPM", "about": "sixteenths, then thirty-seconds: hold on to something", "seconds": 1.6, "fade": 0.02, "bpm": 150, "drive": 5, "layers": [
-   {"take": "Drums/Snares/Snare Future Trap", "length": 0.11, "fall": 0.05, "times": [[0.0, -14.0], [0.1, -12.86], [0.2, -11.71], [0.3, -10.57], [0.4, -9.43], [0.5, -8.29], [0.6, -7.14], [0.7, -6.0], [0.8, -6.0], [0.85, -5.6], [0.9, -5.2], [0.95, -4.8], [1.0, -4.4], [1.05, -4.0], [1.1, -3.6], [1.15, -3.2], [1.2, -2.8], [1.25, -2.4], [1.3, -2.0], [1.35, -1.6], [1.4, -1.2], [1.45, -0.8], [1.5, -0.4], [1.55, 0.0]], "level": 0},
-   {"take": "Drums/Claps/Clap Future Tight", "times": [[0.0, -16.0], [0.1, -14.86], [0.2, -13.71], [0.3, -12.57], [0.4, -11.43], [0.5, -10.29], [0.6, -9.14], [0.7, -8.0], [0.8, -8.0], [0.85, -7.53], [0.9, -7.07], [0.95, -6.6], [1.0, -6.13], [1.05, -5.67], [1.1, -5.2], [1.15, -4.73], [1.2, -4.27], [1.25, -3.8], [1.3, -3.33], [1.35, -2.87], [1.4, -2.4], [1.45, -1.93], [1.5, -1.47], [1.55, -1.0]], "level": -5}]},
-  {"file": "Drums/Snares/Snare Future Roll 2 Bars 150 BPM", "about": "eighths, sixteenths, and a filter that opens like a curtain", "seconds": 3.2, "fade": 0.02, "bpm": 150, "drive": 5, "layers": [
-   {"take": "Drums/Snares/Snare Future Festival", "length": 0.18, "fall": 0.08, "times": [[0.0, -9.0], [0.2, -8.29], [0.4, -7.57], [0.6, -6.86], [0.8, -6.14], [1.0, -5.43], [1.2, -4.71], [1.4, -4.0]], "cut": [null, 4000], "level": 0},
-   {"take": "Drums/Snares/Snare Future Festival", "length": 0.1, "fall": 0.045, "times": [[1.6, -4.0], [1.7, -3.71], [1.8, -3.43], [1.9, -3.14], [2.0, -2.86], [2.1, -2.57], [2.2, -2.29], [2.3, -2.0], [2.4, -3.0], [2.45, -2.8], [2.5, -2.6], [2.55, -2.4], [2.6, -2.2], [2.65, -2.0], [2.7, -1.8], [2.75, -1.6], [2.8, -1.4], [2.85, -1.2], [2.9, -1.0], [2.95, -0.8], [3.0, -0.6], [3.05, -0.4], [3.1, -0.2], [3.15, 0.0]], "level": 0},
-   {"noise": 0, "seconds": 3.22, "cut": [900, null], "open": [[0, 1200], [3.2, 15000]], "shape": [[0, -26], [3.2, 0]], "level": -13}]},
-  {"file": "Drums/Snares/Snare Future Roll Climb 1 Bar 150 BPM", "about": "sixteen snares, each a little higher than the last", "seconds": 1.6, "fade": 0.02, "bpm": 150, "drive": 5, "layers": [
-   {"take": "Drums/Snares/Snare Future Tuned E", "pitch": 0.0, "length": 0.1, "fall": 0.045, "delay": 0.0, "level": -10.0},
-   {"take": "Drums/Snares/Snare Future Tuned E", "pitch": 0.8, "length": 0.1, "fall": 0.045, "delay": 0.1, "level": -9.33333},
-   {"take": "Drums/Snares/Snare Future Tuned E", "pitch": 1.6, "length": 0.1, "fall": 0.045, "delay": 0.2, "level": -8.66667},
-   {"take": "Drums/Snares/Snare Future Tuned E", "pitch": 2.4, "length": 0.1, "fall": 0.045, "delay": 0.3, "level": -8.0},
-   {"take": "Drums/Snares/Snare Future Tuned E", "pitch": 3.2, "length": 0.1, "fall": 0.045, "delay": 0.4, "level": -7.33333},
-   {"take": "Drums/Snares/Snare Future Tuned E", "pitch": 4.0, "length": 0.1, "fall": 0.045, "delay": 0.5, "level": -6.66667},
-   {"take": "Drums/Snares/Snare Future Tuned E", "pitch": 4.8, "length": 0.1, "fall": 0.045, "delay": 0.6, "level": -6.0},
-   {"take": "Drums/Snares/Snare Future Tuned E", "pitch": 5.6, "length": 0.1, "fall": 0.045, "delay": 0.7, "level": -5.33333},
-   {"take": "Drums/Snares/Snare Future Tuned E", "pitch": 6.4, "length": 0.1, "fall": 0.045, "delay": 0.8, "level": -4.66667},
-   {"take": "Drums/Snares/Snare Future Tuned E", "pitch": 7.2, "length": 0.1, "fall": 0.045, "delay": 0.9, "level": -4.0},
-   {"take": "Drums/Snares/Snare Future Tuned E", "pitch": 8.0, "length": 0.1, "fall": 0.045, "delay": 1.0, "level": -3.33333},
-   {"take": "Drums/Snares/Snare Future Tuned E", "pitch": 8.8, "length": 0.1, "fall": 0.045, "delay": 1.1, "level": -2.66667},
-   {"take": "Drums/Snares/Snare Future Tuned E", "pitch": 9.6, "length": 0.1, "fall": 0.045, "delay": 1.2, "level": -2.0},
-   {"take": "Drums/Snares/Snare Future Tuned E", "pitch": 10.4, "length": 0.1, "fall": 0.045, "delay": 1.3, "level": -1.33333},
-   {"take": "Drums/Snares/Snare Future Tuned E", "pitch": 11.2, "length": 0.1, "fall": 0.045, "delay": 1.4, "level": -0.66667},
-   {"take": "Drums/Snares/Snare Future Tuned E", "pitch": 12.0, "length": 0.1, "fall": 0.045, "delay": 1.5, "level": 0.0}]},
-  {"file": "Drums/Snares/Snare Future Roll Triplets 150 BPM", "about": "a bar of threes that trips over its own feet and lands standing", "seconds": 1.6, "fade": 0.02, "bpm": 150, "drive": 5, "layers": [
-   {"take": "Drums/Snares/Snare Future Kawaii", "times": [[0.0, -12.0], [0.13333, -10.88], [0.26667, -9.75], [0.4, -8.62], [0.53333, -7.5], [0.66667, -6.38], [0.8, -5.25], [0.93333, -4.12], [1.06667, -3.0], [1.2, -3.0], [1.26667, -2.4], [1.33333, -1.8], [1.4, -1.2], [1.46667, -0.6], [1.53333, 0.0]], "level": 0},
-   {"take": "Drums/Snares/Snare Future Trap", "length": 0.1, "fall": 0.045, "times": [[0.0, -14.0], [0.13333, -12.62], [0.26667, -11.25], [0.4, -9.88], [0.53333, -8.5], [0.66667, -7.12], [0.8, -5.75], [0.93333, -4.38], [1.06667, -3.0], [1.2, -3.0], [1.26667, -2.4], [1.33333, -1.8], [1.4, -1.2], [1.46667, -0.6], [1.53333, 0.0]], "level": -5}]},
   {"file": "Drums/Snares/Snare Future Swing", "about": "a shuffle with its collar up", "hall": "studio", "wet": -15, "seconds": 0.42, "fade": 0.2, "drive": 6, "layers": [
    {"take": "snare open", "pitch": 1, "length": 0.2, "fall": 0.11, "cut": [180, null], "bands": [[3800, 6, "high"]], "squash": 4, "level": 0},
    {"take": "clap flat", "length": 0.1, "fall": 0.05, "cut": [700, null], "level": -6},
@@ -448,15 +415,13 @@
   {"file": "Drums/Claps/Clap Future Fingers", "about": "fingers and palms on the same beat", "hall": "room", "wet": -14, "seconds": 0.3, "fade": 0.13, "drive": 10, "layers": [
    {"takes": ["snap one", "snap three"], "loose": 0.004, "wide": 0.7, "length": 0.11, "fall": 0.06, "cut": [700, null], "level": 0},
    {"take": "clap synth", "length": 0.12, "fall": 0.06, "cut": [700, null], "bands": [[5000, 4, "high"]], "level": -3}]},
-  {"file": "Drums/Claps/Clap Future Hall", "about": "one clap and three seconds of ceiling", "seconds": 3.4, "fade": 1.9, "drive": 3, "layers": [
+  {"file": "Drums/Claps/Clap Future Hall", "about": "one clap and three seconds of ceiling", "hidden": true, "seconds": 3.4, "fade": 1.9, "drive": 3, "layers": [
    {"takes": ["claps four", "claps ten"], "loose": 0.01, "wide": 0.9, "length": 0.22, "fall": 0.11, "cut": [300, 10000], "hall": "cathedral", "wet": -6, "level": 0}]},
   {"file": "Drums/Claps/Clap Future Layered", "about": "two rooms, one machine and one pair of dry hands", "seconds": 0.24, "fade": 0.09, "drive": 8, "layers": [
    {"take": "clap dry", "length": 0.1, "fall": 0.05, "cut": [600, null], "bands": [[3500, 4, "high"]], "level": 0},
    {"takes": ["metals:Claps/Clap_rr1.wav", "metals:Claps/Clap_rr4.wav"], "loose": 0.006, "wide": 0.7, "cut": [500, null], "level": -2},
    {"noise": 0.5, "seconds": 0.02, "cut": [900, 11000], "bands": [[1300, 7, 1.3]], "shape": [[0, 0], [0.02, -22]], "times": [[0, -3], [0.0105, -2], [0.021, -1]], "level": -3},
    {"noise": 0.5, "seconds": 0.16, "cut": [900, 11000], "bands": [[1300, 7, 1.3]], "shape": [[0, 0], [0.16, -42]], "delay": 0.0315, "level": -3}]},
-  {"file": "Drums/Claps/Clap Future Reverse 1 Beat 150 BPM", "about": "a clap on its way in, to put before another one", "seconds": 0.4, "fade": 0.26, "backwards": true, "bpm": 150, "drive": 4, "layers": [
-   {"takes": ["claps ten", "claps six"], "loose": 0.008, "wide": 0.9, "length": 0.24, "fall": 0.12, "cut": [500, null], "hall": "plate", "wet": 8, "level": 0}]},
   {"file": "Drums/Claps/Clap Future Small", "about": "two very small hands", "seconds": 0.1, "fade": 0.04, "drive": 6, "layers": [
    {"take": "clap small", "pitch": 3, "length": 0.08, "fall": 0.04, "cut": [900, null], "bands": [[5000, 4, "high"]], "level": 0},
    {"take": "metals:Claps/Clap_rr6.wav", "pitch": 4, "length": 0.07, "fall": 0.035, "cut": [900, null], "level": -4}]},
@@ -493,29 +458,6 @@
    {"take": "hat half open", "pitch": 3, "length": 0.12, "fall": 0.06, "cut": [2600, null], "bands": [[8000, 5, "high"]], "width": 0.6, "level": 0}]},
   {"file": "Drums/Hats/Hat Future Real", "about": "a good hat in a small room", "hall": "bedroom", "wet": -16, "seconds": 0.18, "fade": 0.07, "drive": 2, "layers": [
    {"take": "hat gretsch", "length": 0.13, "fall": 0.07, "cut": [600, null], "bands": [[7000, 4, "high"]], "width": 0.6, "level": 0}]},
-  {"file": "Drums/Hats/Hat Future Roll 1 Beat 150 BPM", "about": "eight thirty-seconds that lean into the next beat", "loudness": -22, "seconds": 0.4, "fade": 0.02, "bpm": 150, "layers": [
-   {"take": "Drums/Hats/Hat Future Closed", "times": [[0.0, -8], [0.05, -12], [0.1, -6], [0.15, -10], [0.2, -4], [0.25, -7], [0.3, -2], [0.35, 0]], "level": 0}]},
-  {"file": "Drums/Hats/Hat Future Roll Climb 2 Beats 150 BPM", "about": "a roll that gets faster and higher until it turns into a tone", "loudness": -22, "seconds": 0.8, "fade": 0.02, "bpm": 150, "layers": [
-   {"take": "Drums/Hats/Hat Future Closed", "pitch": 0.0, "delay": 0.0, "level": -8.0},
-   {"take": "Drums/Hats/Hat Future Closed", "pitch": 0.6, "delay": 0.1, "level": -7.52941},
-   {"take": "Drums/Hats/Hat Future Closed", "pitch": 1.2, "delay": 0.2, "level": -7.05882},
-   {"take": "Drums/Hats/Hat Future Closed", "pitch": 1.8, "delay": 0.3, "level": -6.58824},
-   {"take": "Drums/Hats/Hat Future Closed", "pitch": 2.4, "delay": 0.4, "level": -6.11765},
-   {"take": "Drums/Hats/Hat Future Closed", "pitch": 3.0, "delay": 0.45, "level": -5.64706},
-   {"take": "Drums/Hats/Hat Future Closed", "pitch": 3.6, "delay": 0.5, "level": -5.17647},
-   {"take": "Drums/Hats/Hat Future Closed", "pitch": 4.2, "delay": 0.55, "level": -4.70588},
-   {"take": "Drums/Hats/Hat Future Closed", "pitch": 4.8, "delay": 0.6, "level": -4.23529},
-   {"take": "Drums/Hats/Hat Future Closed", "pitch": 5.4, "delay": 0.62, "level": -3.76471},
-   {"take": "Drums/Hats/Hat Future Closed", "pitch": 6.0, "delay": 0.64, "level": -3.29412},
-   {"take": "Drums/Hats/Hat Future Closed", "pitch": 6.6, "delay": 0.66, "level": -2.82353},
-   {"take": "Drums/Hats/Hat Future Closed", "pitch": 7.2, "delay": 0.68, "level": -2.35294},
-   {"take": "Drums/Hats/Hat Future Closed", "pitch": 7.8, "delay": 0.7, "level": -1.88235},
-   {"take": "Drums/Hats/Hat Future Closed", "pitch": 8.4, "delay": 0.72, "level": -1.41176},
-   {"take": "Drums/Hats/Hat Future Closed", "pitch": 9.0, "delay": 0.74, "level": -0.94118},
-   {"take": "Drums/Hats/Hat Future Closed", "pitch": 9.6, "delay": 0.76, "level": -0.47059},
-   {"take": "Drums/Hats/Hat Future Closed", "pitch": 10.2, "delay": 0.78, "level": 0.0}]},
-  {"file": "Drums/Hats/Hat Future Roll Triplets 1 Beat 150 BPM", "about": "twelve in a beat, the way trap taught everybody", "loudness": -22, "seconds": 0.4, "fade": 0.02, "bpm": 150, "layers": [
-   {"take": "Drums/Hats/Hat Future Closed", "times": [[0.0, -3], [0.03333, -10], [0.06667, -8], [0.1, -5], [0.13333, -10], [0.16667, -7], [0.2, -4], [0.23333, -8], [0.26667, -5], [0.3, -3], [0.33333, -5], [0.36667, 0]], "level": 0}]},
   {"file": "Drums/Hats/Hat Future Tick", "about": "a grain of sugar on a glass table", "loudness": -23, "seconds": 0.024, "fade": 0.008, "drive": 4, "layers": [
    {"noise": -1.5, "seconds": 0.018, "cut": [9500, null], "shape": [[0, 0], [0.018, -36]], "width": 0.5, "level": 0},
    {"metal": [2311, 3187, 4021], "seconds": 0.012, "cut": [7500, null], "shape": [[0, 0], [0.012, -30]], "width": 0.3, "level": -6}]},
@@ -593,8 +535,6 @@
    {"take": "metals:Shaker, Large/LShaker_Shake1D_rr2_Mid.wav", "length": 0.17, "fall": 0.09, "cut": [2000, null], "bands": [[8000, 3, "high"]], "width": 0.5, "level": 0}]},
   {"file": "Drums/Percussion/Shaker Future Short", "about": "seeds, forward", "seconds": 0.09, "fade": 0.035, "loudness": -20, "layers": [
    {"take": "metals:Shaker, Small/Mid_ShakerHighFaster_Down_rr1.wav", "length": 0.08, "fall": 0.045, "cut": [2500, null], "bands": [[8000, 3, "high"]], "width": 0.5, "level": 0}]},
-  {"file": "Drums/Percussion/Snap Future Echo 150 BPM", "about": "a snap, and the dotted eighths that come after it", "seconds": 2.6, "fade": 1.2, "bpm": 150, "drive": 7, "loudness": -19, "layers": [
-   {"take": "snap three", "length": 0.12, "fall": 0.06, "cut": [700, null], "bands": [[4000, 4, "high"]], "echo": [3, -6, 4], "hall": "plate", "wet": -12, "level": 0}]},
   {"file": "Drums/Percussion/Snap Future One", "about": "one finger, close by", "seconds": 0.14, "fade": 0.06, "drive": 10, "loudness": -19, "layers": [
    {"take": "snap two", "length": 0.12, "fall": 0.065, "cut": [500, null], "bands": [[4000, 4, "high"]], "level": 0}]},
   {"file": "Drums/Percussion/Snap Future Wide", "about": "four people who agree", "seconds": 0.7, "fade": 0.4, "drive": 4, "loudness": -17, "layers": [
@@ -653,12 +593,7 @@
   {"file": "Bass/Bass Future Saw E1", "about": "the bottom half of the wall of saws", "seconds": 1.35, "fade": 0.2, "drive": 5, "cut": [26, null], "layers": [
    {"play": "clean sub", "notes": "E1", "seconds": 1.1, "level": -1},
    {"play": "wide saw bass", "notes": "E1 E2", "seconds": 1.1, "level": 2}]},
-  {"file": "Bass/Bass Future Saw Short E1", "about": "a sixteenth of it", "seconds": 0.22, "fade": 0.05, "drive": 6, "cut": [26, null], "layers": [
-   {"play": "clean sub", "notes": "E1", "seconds": 0.13, "level": -1},
-   {"play": "wide saw bass", "notes": "E1 E2", "seconds": 0.13, "level": 2}]},
-  {"file": "Bass/Bass Future Sub E1", "about": "the E that you feel in the seat", "seconds": 1.5, "fade": 0.16, "layers": [
-   {"play": "clean sub", "notes": "E1", "seconds": 1.4, "level": 0}]},
-  {"file": "Bass/Bass Future Sub Long E1", "about": "the same, for four whole seconds", "seconds": 4.1, "fade": 0.4, "layers": [
+  {"file": "Bass/Bass Future Sub E1", "about": "the E that you feel in the seat, for four seconds", "seconds": 4.1, "fade": 0.4, "layers": [
    {"play": "clean sub", "notes": "E1", "seconds": 4.0, "level": 0}]},
   {"file": "Bass/Bass Future Sub Warm E1", "about": "a sub with a little sugar on it, for small loudspeakers", "seconds": 1.5, "fade": 0.16, "drive": 6, "layers": [
    {"play": "warm sub", "notes": "E1", "seconds": 1.4, "level": 0}]},
@@ -671,9 +606,6 @@
   {"file": "Bass/Bass Future Wobble 150 BPM E1", "about": "breathes in on every eighth, with the chords", "bpm": 150, "seconds": 1.6, "fade": 0.03, "drive": 6, "cut": [26, null], "layers": [
    {"play": "clean sub", "notes": "E1", "seconds": 1.6, "shape": [[0.0, -7], [0.1, 0], [0.19, -7], [0.2, -7], [0.3, 0], [0.39, -7], [0.4, -7], [0.5, 0], [0.59, -7], [0.6, -7], [0.7, 0], [0.79, -7], [0.8, -7], [0.9, 0], [0.99, -7], [1.0, -7], [1.1, 0], [1.19, -7], [1.2, -7], [1.3, 0], [1.39, -7], [1.4, -7], [1.5, 0], [1.59, -7]], "level": -1},
    {"play": "swing bass", "notes": "E1 E2", "seconds": 1.62, "cut": [90, null], "wobble": [[0, 2, 280, 6500, 7]], "sharp": 1.3, "level": 2}]},
-  {"file": "Bass/Bass Future Wobble Triplets 150 BPM E1", "about": "the same breath, three to a beat", "bpm": 150, "seconds": 1.6, "fade": 0.03, "drive": 6, "cut": [26, null], "layers": [
-   {"play": "clean sub", "notes": "E1", "seconds": 1.6, "level": -2},
-   {"play": "swing bass", "notes": "E1 E2", "seconds": 1.62, "cut": [90, null], "wobble": [[0, 3, 260, 7500, 8]], "sharp": 1.5, "level": 2}]},
   {"file": "Chords/Arp Future Arcade 1 Bar 170 BPM E", "about": "level one, first screen, no enemies yet", "bpm": 170, "seconds": 1.41176, "fade": 0.02, "drive": 2, "layers": [
    {"play": "game lead", "notes": "E4", "seconds": 0.06, "delay": 0.0, "level": 0},
    {"play": "game lead", "notes": "G#4", "seconds": 0.06, "delay": 0.08824, "level": -4},
@@ -765,26 +697,16 @@
    {"play": "super saw", "notes": "E2 B2 E3 G#3 B3 D#4 F#4 B4", "seconds": 1.7, "hall": "plate", "wet": -14, "level": 0}]},
   {"file": "Chords/Chord Future Super Saw G#m7", "about": "the one in between", "seconds": 2.4, "fade": 0.7, "drive": 4, "layers": [
    {"play": "super saw", "notes": "G#2 D#3 G#3 B3 D#4 F#4 B4", "seconds": 1.7, "hall": "plate", "wet": -14, "level": 0}]},
-  {"file": "Chords/Chord Future Swell 1 Bar 150 BPM Emaj9", "about": "starts behind a door and ends in front of your face", "bpm": 150, "seconds": 1.6, "fade": 0.02, "drive": 5, "layers": [
-   {"play": "super saw", "notes": "E2 B2 E3 G#3 B3 D#4 F#4 B4", "seconds": 1.65, "open": [[0, 260], [0.96, 1800], [1.6, 14000]], "shape": [[0, -22], [0.96, -7], [1.6, 0]], "hall": "plate", "wet": -14, "level": 0}]},
   {"file": "Chords/Chord Future Tape Emaj9", "about": "recorded in a bedroom, on a machine with a flat battery", "seconds": 3.0, "fade": 0.9, "drive": 6, "layers": [
    {"play": "soft chord", "notes": "E2 B2 G#3 B3 D#4 F#4", "seconds": 2.4, "wow": [22, 1.1], "cut": [130, 4200], "level": 0},
    {"noise": 1, "seconds": 3.0, "cut": [700, 7000], "width": 0.8, "level": -27}]},
   {"file": "Chords/Chord Future Wobble 150 BPM Emaj9", "about": "the sound that the style is known by: a chord that breathes twice a beat", "bpm": 150, "seconds": 1.6, "fade": 0.02, "drive": 5, "layers": [
    {"play": "super saw", "notes": "E2 B2 E3 G#3 B3 D#4 F#4 B4", "seconds": 1.65, "wobble": [[0, 2, 420, 12000, 11]], "sharp": 0.9, "hall": "plate", "wet": -14, "level": 0}]},
-  {"file": "Chords/Chord Future Wobble Climb 150 BPM B", "about": "once a beat, then twice, four, six and eight times, and then the drop", "bpm": 150, "seconds": 1.6, "fade": 0.02, "drive": 5, "layers": [
-   {"play": "super saw", "notes": "B2 F#3 B3 D#4 F#4 B4 D#5", "seconds": 1.65, "wobble": [[0, 1, 350, 7000, 10], [1, 2, 380, 9000, 10], [2, 4, 420, 12000, 9], [3, 6, 480, 14000, 8], [3.5, 8, 520, 15000, 7]], "sharp": 0.9, "hall": "plate", "wet": -14, "level": 0}]},
-  {"file": "Chords/Chord Future Wobble Fast 150 BPM C#m9", "about": "the same chord's nervous sister: four times a beat", "bpm": 150, "seconds": 1.6, "fade": 0.02, "drive": 5, "layers": [
-   {"play": "super saw", "notes": "C#3 G#3 B3 E4 G#4 D#5 C#2", "seconds": 1.65, "wobble": [[0, 4, 480, 12000, 9]], "sharp": 0.9, "hall": "plate", "wet": -14, "level": 0}]},
-  {"file": "Chords/Chord Future Wobble Triplets 150 BPM Amaj9", "about": "three to a beat: it limps, beautifully", "bpm": 150, "seconds": 1.6, "fade": 0.02, "drive": 5, "layers": [
-   {"play": "super saw", "notes": "A2 E3 A3 C#4 E4 G#4 B4", "seconds": 1.65, "wobble": [[0, 3, 430, 12000, 10]], "sharp": 0.9, "hall": "plate", "wet": -14, "level": 0}]},
   {"file": "Chords/Lead Future Arcade E", "about": "the hero gets a melody", "seconds": 1.0, "fade": 0.03, "drive": 3, "layers": [
    {"play": "game lead", "notes": "E5", "seconds": 0.9, "level": 0},
    {"play": "game lead", "notes": "E5", "seconds": 0.9, "beside": 9, "delay": 0.03, "level": -9}]},
   {"file": "Chords/Lead Future Drop E", "about": "the one on top of the wall", "seconds": 1.8, "fade": 0.8, "drive": 4, "layers": [
    {"play": "drop lead", "notes": "E5", "seconds": 1.0, "echo": [3, -12, 4], "hall": "plate", "wet": -12, "level": 0}]},
-  {"file": "Chords/Lead Future Fall E", "about": "holds on, lets go, and doesn't look down", "seconds": 1.9, "fade": 0.7, "drive": 4, "layers": [
-   {"play": "drop lead", "notes": "E5", "seconds": 1.4, "glide": [[0, 0], [0.45, 0], [1.2, -19]], "shape": [[0, 0], [0.9, -3], [1.3, -20]], "echo": [3, -12, 4], "hall": "plate", "wet": -12, "level": 0}]},
   {"file": "Chords/Lead Future Ocarina E", "about": "a real ocarina, small enough for a pocket", "seconds": 2.6, "fade": 1.1, "loudness": -18, "layers": [
    {"play": "ocarina", "notes": "E6", "seconds": 1.4, "release": 0.12, "echo": [3, -13, 4], "hall": "hall", "wet": -10, "level": 0}]},
   {"file": "Chords/Lead Future Slide E", "about": "starts a fifth too low and slides up to where it should have been", "seconds": 2.0, "fade": 0.8, "drive": 4, "layers": [
@@ -795,8 +717,6 @@
    {"play": "talking lead", "notes": "E4", "seconds": 1.2, "vowels": [[0, "o"], [0.12, "a"], [0.4, "i"], [0.7, "a"], [1.1, "u"]], "echo": [3, -13, 4], "hall": "plate", "wet": -12, "level": 0}]},
   {"file": "Chords/Lead Future Whistle E", "about": "somebody walking home, two streets away", "seconds": 2.5, "fade": 1.1, "layers": [
    {"play": "whistle lead", "notes": "E5", "seconds": 1.3, "echo": [3, -12, 4], "hall": "hall", "wet": -10, "level": 0}]},
-  {"file": "Chords/Pluck Future Arcade E", "about": "one coin, one note", "seconds": 0.11, "fade": 0.015, "drive": 2, "layers": [
-   {"play": "game lead", "notes": "E5", "seconds": 0.09, "level": 0}]},
   {"file": "Chords/Pluck Future Bright E", "about": "for the arpeggio at the back of the drop", "seconds": 0.6, "fade": 0.3, "squash": 5, "drive": 6, "loudness": -17, "layers": [
    {"play": "bright pluck", "notes": "E4", "seconds": 0.16, "hall": "plate", "wet": -12, "level": 0}]},
   {"file": "Chords/Pluck Future Guitar E", "about": "one string of a nylon guitar, close enough to hear the nail", "seconds": 1.7, "fade": 0.7, "squash": 3, "layers": [
@@ -815,12 +735,6 @@
    {"play": "water pluck", "notes": "E5", "seconds": 0.2, "hall": "studio", "wet": -11, "level": 0}]},
   {"file": "Chords/Pluck Future Xylophone E", "about": "a real xylophone: teeth, basically", "seconds": 0.9, "fade": 0.4, "layers": [
    {"play": "xylophone", "notes": "E5", "seconds": 0.7, "hall": "studio", "wet": -14, "level": 0}]},
-  {"file": "Chords/Stab Future Glitch Emaj9", "about": "the same chord, seven times in half a second", "seconds": 0.46, "fade": 0.03, "drive": 5, "layers": [
-   {"play": "super saw", "notes": "E2 B2 E3 G#3 B3 D#4 F#4 B4", "seconds": 0.035, "times": [[0.0, -0.0], [0.062, -1.3], [0.124, -2.6], [0.186, -3.9], [0.248, -5.2], [0.31, -6.5], [0.372, -7.8]], "crush": [24000, 10], "level": 0}]},
-  {"file": "Chords/Stab Future Super Saw C#m9", "about": "the other flash", "seconds": 0.62, "fade": 0.3, "drive": 5, "layers": [
-   {"play": "super saw", "notes": "C#3 G#3 B3 E4 G#4 D#5 C#2", "seconds": 0.13, "hall": "plate", "wet": -11, "level": 0}]},
-  {"file": "Chords/Stab Future Super Saw Emaj9", "about": "the wall of saws, for as long as a camera flash", "seconds": 0.62, "fade": 0.3, "drive": 5, "layers": [
-   {"play": "super saw", "notes": "E2 B2 E3 G#3 B3 D#4 F#4 B4", "seconds": 0.13, "hall": "plate", "wet": -11, "level": 0}]},
   {"file": "Chords/Stab Future Toy Emaj9", "about": "a kalimba, a glockenspiel and a piano, all trying to be first", "hall": "studio", "wet": -12, "seconds": 1.1, "fade": 0.5, "squash": 3, "layers": [
    {"play": "kalimba", "notes": "G#4 B4 D#5", "seconds": 0.6, "level": 0},
    {"play": "glockenspiel", "notes": "E6 B6", "seconds": 0.6, "level": -8},
@@ -835,22 +749,10 @@
   {"file": "Vocals/Vocal Future Choir Emaj9", "about": "one singer in three parts, and the same three parts a fifth higher", "seconds": 5.4, "fade": 2.2, "layers": [
    {"take": "choir triad", "start": 0.28, "length": 3.3, "beside": 7, "rise": 0.05, "fall": 0.9, "cut": [210, null], "bands": [[4500, 5, "high"]], "hall": "cathedral", "wet": -10, "level": 0},
    {"play": "voice", "notes": "E3", "seconds": 3.0, "release": 0.7, "cut": [110, null], "hall": "hall", "wet": -10, "level": -6}]},
-  {"file": "Vocals/Vocal Future Chop Echo 150 BPM E", "about": "one syllable and everything the room does with it", "bpm": 150, "seconds": 3.0, "fade": 1.3, "drive": 3, "layers": [
-   {"take": "chop F#4", "pitch": 9.89, "rise": 0.003, "fall": 0.05, "cut": [180, null], "bands": [[4500, 3, "high"]], "squash": 3, "echo": [3, -5, 3.5], "hall": "hall", "wet": -10, "level": 0}]},
-  {"file": "Vocals/Vocal Future Chop Fall E", "about": "says it, means it and drops it", "hall": "plate", "wet": -12, "seconds": 1.3, "fade": 0.55, "drive": 3, "layers": [
-   {"take": "open F#4", "pitch": -2.01, "rise": 0.003, "fall": 0.12, "cut": [180, null], "bands": [[4500, 3, "high"]], "squash": 3, "glide": [[0, 0], [0.2, 0], [0.6, -9]], "level": 0}]},
-  {"file": "Vocals/Vocal Future Chop Low E", "about": "the same syllable an octave down, close to where it was sung", "hall": "plate", "wet": -14, "seconds": 0.8, "fade": 0.4, "drive": 3, "layers": [
-   {"take": "chop F#4", "pitch": -2.11, "rise": 0.003, "fall": 0.05, "cut": [180, null], "bands": [[4500, 3, "high"]], "squash": 3, "level": 0}]},
-  {"file": "Vocals/Vocal Future Chop Open E", "about": "two sisters on one open vowel", "hall": "plate", "wet": -12, "seconds": 1.2, "fade": 0.6, "drive": 2, "layers": [
-   {"take": "open F#4", "pitch": -2.01, "rise": 0.003, "fall": 0.1, "cut": [180, null], "bands": [[4500, 3, "high"]], "squash": 3, "level": 0}]},
   {"file": "Vocals/Vocal Future Chop Round E", "about": "another syllable from the same singer, rounder", "hall": "plate", "wet": -14, "seconds": 0.8, "fade": 0.4, "drive": 3, "layers": [
    {"take": "round F#4", "pitch": -2.26, "rise": 0.003, "fall": 0.05, "cut": [180, null], "bands": [[4500, 3, "high"]], "squash": 3, "level": 0}]},
-  {"file": "Vocals/Vocal Future Chop Scat E", "about": "three syllables that mean nothing and everything", "hall": "plate", "wet": -14, "seconds": 1.1, "fade": 0.5, "drive": 4, "layers": [
-   {"take": "scat C4", "pitch": 3.65, "rise": 0.003, "fall": 0.05, "cut": [150, null], "bands": [[4500, 3, "high"]], "squash": 3, "level": 0}]},
   {"file": "Vocals/Vocal Future Chop Short E", "about": "one syllable, cut out of a song with small scissors", "hall": "plate", "wet": -13, "seconds": 0.7, "fade": 0.4, "drive": 3, "layers": [
    {"take": "chop F#4", "pitch": 9.89, "rise": 0.003, "fall": 0.05, "cut": [180, null], "bands": [[4500, 3, "high"]], "squash": 3, "level": 0}]},
-  {"file": "Vocals/Vocal Future Chop Slide E", "about": "starts on the B below and arrives on time", "hall": "plate", "wet": -12, "seconds": 1.2, "fade": 0.55, "drive": 3, "layers": [
-   {"take": "open F#4", "pitch": -2.01, "rise": 0.003, "fall": 0.1, "cut": [180, null], "bands": [[4500, 3, "high"]], "squash": 3, "glide": [[0, -5], [0.06, -5], [0.16, 0], [1.0, 0]], "level": 0}]},
   {"file": "Vocals/Vocal Future Chop Small E", "about": "a grown singer, ten semitones up: helium, but polite about it", "hall": "plate", "wet": -13, "seconds": 0.85, "fade": 0.45, "drive": 3, "layers": [
    {"take": "small F#3", "pitch": 10.03, "rise": 0.003, "fall": 0.05, "cut": [180, null], "bands": [[4500, 3, "high"]], "squash": 3, "level": 0}]},
   {"file": "Vocals/Vocal Future Chop Yodel E", "about": "up an octave and home again, in one breath", "hall": "plate", "wet": -12, "seconds": 1.9, "fade": 0.9, "drive": 2, "layers": [
@@ -870,52 +772,21 @@
    {"take": "go", "pitch": 5, "cut": [200, null], "squash": 3, "hall": "plate", "wet": -15, "level": 0}]},
   {"file": "Vocals/Vocal Future Hook 4 Bars 150 BPM E", "about": "a line of a song, sung twice: the words are yours to make out", "bpm": 150, "seconds": 7.4, "fade": 0.9, "drive": 2, "layers": [
    {"take": "hook", "pitch": -2, "grains": [0.05, 0.8909], "cut": [110, null], "bands": [[3500, 3, "high"]], "squash": 5, "echo": [3, -16, 4], "hall": "plate", "wet": -14, "level": 0}]},
-  {"file": "Vocals/Vocal Future Hook High 4 Bars 150 BPM E", "about": "the same line from somebody much smaller", "bpm": 150, "seconds": 7.4, "fade": 0.9, "drive": 2, "layers": [
-   {"take": "hook", "pitch": 10, "grains": [0.032, 1.7818], "cut": [230, null], "bands": [[3500, 4, "high"]], "squash": 5, "echo": [3, -14, 4], "hall": "plate", "wet": -12, "level": 0}]},
   {"file": "Vocals/Vocal Future Ooh E", "about": "one note, held at arm's length", "seconds": 4.0, "fade": 1.6, "layers": [
    {"take": "uuh", "start": 0.1, "length": 2.6, "pitch": -1.81, "rise": 0.05, "fall": 0.6, "cut": [200, null], "bands": [[2500, 9, "high"]], "ensemble": true, "hall": "hall", "wet": -9, "level": 0}]},
   {"file": "Vocals/Vocal Future Rise E", "about": "a long \"hey\" that starts below the note and climbs up to it", "seconds": 4.2, "fade": 1.5, "drive": 2, "layers": [
    {"take": "hey rise", "start": 0.68, "length": 2.7, "pitch": -1.16, "rise": 0.04, "fall": 0.6, "cut": [180, null], "bands": [[4000, 3, "high"]], "squash": 4, "echo": [3, -14, 4], "hall": "hall", "wet": -10, "level": 0}]},
   {"file": "Vocals/Vocal Future Scat 4 Bars 150 BPM E", "about": "no words at all, and you know exactly what is meant", "bpm": 150, "seconds": 7.0, "fade": 0.6, "drive": 3, "layers": [
    {"take": "scat", "pitch": 3.95, "cut": [150, null], "bands": [[4500, 3, "high"]], "squash": 6, "hall": "plate", "wet": -18, "level": 0}]},
-  {"file": "Vocals/Vocal Future Stutter 2 Beats 150 BPM E", "about": "the start of a word, eight times, on the way to the next beat", "bpm": 150, "seconds": 0.8, "fade": 0.02, "drive": 4, "layers": [
-   {"take": "scat C4", "length": 0.085, "pitch": 3.65, "rise": 0.002, "fall": 0.02, "cut": [180, null], "bands": [[4500, 3, "high"]], "times": [[0.0, -6.0], [0.1, -5.2], [0.2, -4.5], [0.3, -3.8], [0.4, -3.0], [0.5, -2.2], [0.6, -1.5], [0.7, -0.8]], "level": 0}]},
-  {"file": "Vocals/Vocal Future Stutter Climb 1 Bar 150 BPM E", "about": "the same letter climbing the stairs, two octaves of them, and out through the roof", "hall": "plate", "wet": -16, "bpm": 150, "seconds": 1.6, "fade": 0.03, "drive": 4, "layers": [
-   {"take": "chop F#4", "length": 0.12, "pitch": -2.11, "rise": 0.002, "fall": 0.025, "cut": [180, null], "bands": [[4500, 3, "high"]], "delay": 0.0, "level": -6.0},
-   {"take": "chop F#4", "length": 0.12, "pitch": -2.11, "rise": 0.002, "fall": 0.025, "cut": [180, null], "bands": [[4500, 3, "high"]], "delay": 0.1, "level": -5.6},
-   {"take": "chop F#4", "length": 0.12, "pitch": -0.10999999999999988, "rise": 0.002, "fall": 0.025, "cut": [180, null], "bands": [[4500, 3, "high"]], "delay": 0.2, "level": -5.2},
-   {"take": "chop F#4", "length": 0.12, "pitch": 1.8900000000000001, "rise": 0.002, "fall": 0.025, "cut": [180, null], "bands": [[4500, 3, "high"]], "delay": 0.3, "level": -4.8},
-   {"take": "chop F#4", "length": 0.12, "pitch": 4.890000000000001, "rise": 0.002, "fall": 0.025, "cut": [180, null], "bands": [[4500, 3, "high"]], "delay": 0.4, "level": -4.4},
-   {"take": "chop F#4", "length": 0.12, "pitch": 4.890000000000001, "rise": 0.002, "fall": 0.025, "cut": [180, null], "bands": [[4500, 3, "high"]], "delay": 0.5, "level": -4.0},
-   {"take": "chop F#4", "length": 0.12, "pitch": 6.890000000000001, "rise": 0.002, "fall": 0.025, "cut": [180, null], "bands": [[4500, 3, "high"]], "delay": 0.6, "level": -3.6},
-   {"take": "chop F#4", "length": 0.12, "pitch": 9.89, "rise": 0.002, "fall": 0.025, "cut": [180, null], "bands": [[4500, 3, "high"]], "delay": 0.7, "level": -3.2},
-   {"take": "chop F#4", "length": 0.12, "pitch": 9.89, "rise": 0.002, "fall": 0.025, "cut": [180, null], "bands": [[4500, 3, "high"]], "delay": 0.8, "level": -2.8},
-   {"take": "chop F#4", "length": 0.12, "pitch": 11.89, "rise": 0.002, "fall": 0.025, "cut": [180, null], "bands": [[4500, 3, "high"]], "delay": 0.9, "level": -2.4},
-   {"take": "chop F#4", "length": 0.12, "pitch": 13.89, "rise": 0.002, "fall": 0.025, "cut": [180, null], "bands": [[4500, 3, "high"]], "delay": 1.0, "level": -2.0},
-   {"take": "chop F#4", "length": 0.12, "pitch": 13.89, "rise": 0.002, "fall": 0.025, "cut": [180, null], "bands": [[4500, 3, "high"]], "delay": 1.1, "level": -1.6},
-   {"take": "chop F#4", "length": 0.12, "pitch": 16.89, "rise": 0.002, "fall": 0.025, "cut": [180, null], "bands": [[4500, 3, "high"]], "delay": 1.2, "level": -1.2},
-   {"take": "chop F#4", "length": 0.12, "pitch": 16.89, "rise": 0.002, "fall": 0.025, "cut": [180, null], "bands": [[4500, 3, "high"]], "delay": 1.3, "level": -0.8},
-   {"take": "chop F#4", "length": 0.12, "pitch": 18.89, "rise": 0.002, "fall": 0.025, "cut": [180, null], "bands": [[4500, 3, "high"]], "delay": 1.4, "level": -0.4},
-   {"take": "chop F#4", "length": 0.12, "pitch": 21.89, "rise": 0.002, "fall": 0.025, "cut": [180, null], "bands": [[4500, 3, "high"]], "delay": 1.5, "level": 0.0}]},
-  {"file": "Vocals/Vocal Future Swell 1 Bar 150 BPM E", "about": "a chord of voices that opens its mouth over four beats", "bpm": 150, "seconds": 1.6, "fade": 0.02, "drive": 3, "layers": [
-   {"take": "choir triad", "start": 0.28, "length": 1.9, "cut": [210, null], "bands": [[4500, 5, "high"]], "open": [[0, 350], [1.12, 2200], [1.6, 14000]], "shape": [[0, -24], [1.12, -7], [1.6, 0]], "hall": "hall", "wet": -12, "level": 0},
-   {"play": "voice", "notes": "E3 B3", "seconds": 1.7, "cut": [120, null], "shape": [[0, -24], [1.6, 0]], "level": -4}]},
-  {"file": "Vocals/Vocal Future Wobble 150 BPM Emaj9", "about": "people who have learned to breathe like a synthesizer", "bpm": 150, "seconds": 1.6, "fade": 0.03, "drive": 4, "layers": [
-   {"take": "choir triad", "start": 0.28, "length": 1.7, "beside": 7, "cut": [210, null], "bands": [[4500, 5, "high"]], "wobble": [[0, 2, 450, 14000, 10]], "sharp": 0.9, "hall": "plate", "wet": -14, "level": 0},
-   {"play": "voice", "notes": "E3 B3", "seconds": 1.7, "cut": [120, null], "wobble": [[0, 2, 350, 9000, 10]], "sharp": 0.9, "level": -3}]},
   {"file": "Vocals/Vocal Future Woo", "about": "a small audience: the front row, left", "seconds": 1.8, "fade": 0.9, "layers": [
    {"take": "woo", "start": 0.45, "length": 0.5, "fall": 0.15, "cut": [250, null], "hall": "hall", "wet": -10, "level": 0}]},
-  {"file": "Vocals/Vocal Future Woo Crowd", "about": "and the front row, all of it", "seconds": 2.4, "fade": 1.2, "squash": 4, "layers": [
-   {"take": "woo", "start": 0.45, "length": 0.5, "fall": 0.12, "cut": [250, null], "pan": -0.5, "hall": "hall", "wet": -7, "level": 0},
-   {"take": "woo high", "start": 0.45, "length": 0.5, "pitch": -4, "fall": 0.12, "cut": [250, null], "pan": 0.5, "delay": 0.13, "hall": "hall", "wet": -7, "level": -2},
-   {"take": "woo", "start": 1.65, "length": 0.55, "pitch": -3, "fall": 0.12, "cut": [250, null], "delay": 0.29, "hall": "hall", "wet": -6, "level": -3}]},
   {"file": "Vocals/Vocal Future Yeah", "about": "said once, by somebody who has nothing to add", "seconds": 1.4, "fade": 0.7, "drive": 4, "layers": [
    {"take": "yeah", "cut": [130, null], "bands": [[3500, 4, "high"]], "squash": 4, "echo": [3, -13, 4], "hall": "studio", "wet": -13, "level": 0}]},
   {"file": "Vocals/Vocal Future Yeah High", "about": "somebody else, on tiptoe", "seconds": 1.3, "fade": 0.7, "drive": 4, "layers": [
    {"take": "yeah shout", "pitch": 5, "cut": [220, null], "bands": [[3500, 3, "high"]], "squash": 4, "hall": "plate", "wet": -12, "level": 0}]},
   {"file": "FX/Chimes Future Random", "about": "a row of small brass bars and no plan", "seconds": 5.0, "fade": 2.2, "loudness": -20, "layers": [
    {"take": "metals:Mark Trees/Legacy/windchimes_random.wav", "length": 4.5, "fall": 2.0, "cut": [1200, null], "hall": "hall", "wet": -11, "level": 0}]},
-  {"file": "FX/Downlifter Future 1 Bar 150 BPM", "about": "the same, folded small", "bpm": 150, "seconds": 1.8, "fade": 0.5, "layers": [
+  {"file": "FX/Downlifter Future 1 Bar 150 BPM", "about": "white noise that falls shut within a bar", "bpm": 150, "seconds": 1.8, "fade": 0.5, "layers": [
    {"noise": 0, "seconds": 1.9, "cut": [180, null], "open": [[0, 15000], [1.6, 350]], "sharp": 2.6, "shape": [[0, 0], [1.6, -16]], "chorus": [0.5, 6], "hall": "studio", "wet": -11, "level": 0}]},
   {"file": "FX/Downlifter Future Long", "about": "the wall of saws and all of its dust, coming down", "seconds": 5.0, "fade": 1.8, "drive": 3, "layers": [
    {"noise": 0, "seconds": 4.6, "cut": [180, null], "open": [[0, 16000], [2.8, 900], [4.6, 240]], "sharp": 1.8, "shape": [[0, 0], [2.9, -11], [4.6, -36]], "phaser": [1200, 2.6, 0.12, 0.4], "chorus": [0.4, 5], "hall": "cathedral", "wet": -9, "level": 0},
@@ -931,9 +802,6 @@
   {"file": "FX/Fall Future Power Down", "about": "somebody has tripped over the cable", "hall": "plate", "wet": -14, "seconds": 1.8, "fade": 0.5, "drive": 5, "layers": [
    {"play": "zipper", "notes": "E5", "seconds": 2.2, "glide": [[0, 0], [0.1, 0], [1.5, -40]], "shape": [[0, 0], [1.2, -3], [1.6, -34]], "level": 0},
    {"noise": 1, "seconds": 1.5, "cut": [200, null], "open": [[0, 9000], [1.5, 200]], "shape": [[0, 0], [1.5, -26]], "level": -12}]},
-  {"file": "FX/Fall Future Tape Stop Emaj9", "about": "a finger on the reel: the whole song sinks into the floor", "seconds": 1.2, "fade": 0.12, "drive": 5, "cut": [30, null], "layers": [
-   {"play": "super saw", "notes": "E2 B2 E3 G#3 B3 D#4 F#4", "seconds": 2.4, "glide": [[0, 0], [0.12, 0], [0.5, -7], [0.85, -20], [1.15, -44]], "open": [[0, 9000], [1.1, 900]], "shape": [[0, 0], [0.9, -2], [1.2, -26]], "level": 0},
-   {"take": "Drums/Kicks/Kick Future Festival", "level": -3}]},
   {"file": "FX/Fx Future Balloon", "about": "the party has started, or ended", "seconds": 1.5, "fade": 0.8, "drive": 10, "squash": 5, "loudness": -17, "layers": [
    {"take": "balloon", "start": 0.545, "length": 0.4, "fall": 0.2, "cut": [90, null], "hall": "hall", "wet": -12, "level": 0}]},
   {"file": "FX/Fx Future Cuckoo", "about": "a real cuckoo in a real clock: it is two, and nobody is ready", "seconds": 2.5, "fade": 0.6, "loudness": -18, "layers": [
@@ -988,12 +856,6 @@
    {"thump": [900, 200], "bend": 0.01, "seconds": 0.03, "delay": 0.0, "level": -2},
    {"thump": [3000, 700], "bend": 0.01, "seconds": 0.03, "delay": 0.20833, "level": -3},
    {"thump": [500, 900], "bend": 0.01, "seconds": 0.03, "delay": 0.27778, "level": -4}]},
-  {"file": "FX/Glitch Future Skip 1 Bar 150 BPM Emaj9", "about": "a disc with a fingerprint on it", "bpm": 150, "seconds": 1.6, "fade": 0.02, "drive": 4, "layers": [
-   {"play": "electric piano", "notes": "E3 G#3 B3 D#4", "seconds": 0.07, "times": [[0.0, -2], [0.15, -4], [0.3, -2], [0.45, -4], [0.6, -2], [0.75, -4], [0.9, -2], [1.05, -4], [1.2, -2], [1.35, -4]], "cut": [110, null], "level": 0},
-   {"thump": [2600, 2000], "bend": 0.004, "seconds": 0.008, "times": [[0.0, 0], [0.15, 0], [0.3, 0], [0.45, 0], [0.6, 0], [0.75, 0], [0.9, 0], [1.05, 0], [1.2, 0], [1.35, 0], [1.5, 0]], "level": -6}]},
-  {"file": "FX/Glitch Future Stutter 1 Bar 150 BPM Emaj9", "about": "a chord that gets stuck: eighths, sixteenths, and then a tone", "bpm": 150, "seconds": 1.6, "fade": 0.02, "drive": 5, "cut": [60, null], "layers": [
-   {"play": "super saw", "notes": "E3 G#3 B3 D#4 F#4", "seconds": 0.045, "times": [[0.0, -3], [0.2, -3], [0.4, -3], [0.6, -3], [0.8, -2], [0.9, -2], [1.0, -2], [1.1, -2], [1.2, -1], [1.25, -1], [1.3, -1], [1.35, -1], [1.4, -1], [1.45, -1], [1.5, -1], [1.55, -1]], "crush": [20000, 10], "level": 0},
-   {"take": "Drums/Snares/Snare Future Tuned E", "length": 0.045, "times": [[1.2, -14.0], [1.25, -12.2], [1.3, -10.4], [1.35, -8.6], [1.4, -6.8], [1.45, -5.0], [1.5, -3.2], [1.55, -1.4]], "level": -3}]},
   {"file": "FX/Glitch Future Tape", "about": "the tape has been eaten; the machine is sorry", "seconds": 1.3, "fade": 0.1, "drive": 7, "layers": [
    {"play": "soft chord", "notes": "E3 G#3 B3 D#4", "seconds": 2.2, "wow": [160, 5.0], "glide": [[0, 0], [0.3, -3], [0.5, 1], [0.8, -6], [1.0, 2], [1.3, -14]], "crush": [18000, 9], "cut": [150, 6000], "level": 0},
    {"noise": 1, "seconds": 1.4, "cut": [900, 8000], "pulse": [17, 14], "level": -14}]},
@@ -1021,14 +883,6 @@
    {"play": "laser", "notes": "E6", "seconds": 0.16, "cut": [300, null], "level": 0}]},
   {"file": "FX/Noise Future Offbeat 1 Bar 150 BPM", "about": "white noise that ducks under every beat, for a bar", "bpm": 150, "seconds": 1.6, "fade": 0.012, "loudness": -19, "layers": [
    {"noise": 0, "seconds": 1.6, "cut": [2500, null], "shape": [[0.0, -30], [0.03, -30], [0.22, -2], [0.388, 0], [0.4, -30], [0.43, -30], [0.62, -2], [0.788, 0], [0.8, -30], [0.83, -30], [1.02, -2], [1.188, 0], [1.2, -30], [1.23, -30], [1.42, -2], [1.588, 0]], "width": 1.0, "level": 0}]},
-  {"file": "FX/Reverse Future Breath 1 Bar 150 BPM E", "about": "a voice and its echo, breathed in", "bpm": 150, "seconds": 1.6, "fade": 0.8, "backwards": true, "squash": 3, "layers": [
-   {"play": "voice", "notes": "E4 B4", "seconds": 0.3, "release": 0.1, "cut": [200, null], "bands": [[4000, 5, "high"]], "hall": "cathedral", "wet": 10, "level": 0}]},
-  {"file": "FX/Reverse Future Crash 1 Bar 150 BPM", "about": "a crash that arrives instead of leaving", "bpm": 150, "seconds": 1.6, "fade": 0.8, "backwards": true, "layers": [
-   {"take": "Drums/Cymbals/Crash Future Big", "hall": "hall", "wet": -8, "level": 0}]},
-  {"file": "FX/Reverse Future Swell 1 Bar 150 BPM Emaj9", "about": "one chord and its cathedral, backwards: end it on the first beat", "bpm": 150, "seconds": 1.6, "fade": 0.8, "backwards": true, "drive": 3, "squash": 3, "layers": [
-   {"play": "super saw", "notes": "E2 B2 E3 G#3 B3 D#4 F#4", "seconds": 0.25, "cut": [140, 6000], "hall": "cathedral", "wet": 10, "level": 0}]},
-  {"file": "FX/Reverse Future Toy 1 Bar 150 BPM E", "about": "a glockenspiel, seen from behind", "bpm": 150, "seconds": 1.6, "fade": 0.7, "backwards": true, "loudness": -18, "layers": [
-   {"play": "glockenspiel", "notes": "E6 G#6 B6", "seconds": 1.4, "strum": 0.04, "hall": "hall", "wet": 2, "level": 0}]},
   {"file": "FX/Riser Future Arcade 2 Bars 150 BPM E", "about": "the machine has found the turbo button", "bpm": 150, "seconds": 3.2, "fade": 0.012, "drive": 3, "layers": [
    {"play": "game lead", "notes": "E4", "seconds": 0.07, "delay": 0.0, "level": 0},
    {"play": "game lead", "notes": "G#4", "seconds": 0.07, "delay": 0.1, "level": 0},
@@ -1071,9 +925,6 @@
   {"file": "FX/Riser Future Pitch 2 Bars 150 BPM E", "about": "one note that climbs two octaves and takes you along", "bpm": 150, "seconds": 3.2, "fade": 0.012, "drive": 5, "layers": [
    {"play": "drop lead", "notes": "E3 E4", "seconds": 9.2, "glide": [[0, 0], [1.6, 7], [3.2, 24]], "shape": [[0, -12], [3.2, 0]], "gate": "X-x-X-x-X-x-X-x-X-x-X-x-XxXxXxXx", "hall": "plate", "wet": -13, "level": 0},
    {"take": "Drums/Snares/Snare Future Tuned E", "length": 0.1, "fall": 0.04, "times": [[0.0, -16.0], [0.2, -14.0], [0.4, -12.0], [0.6, -10.0], [1.6, -9.0], [1.7, -8.43], [1.8, -7.86], [1.9, -7.29], [2.0, -6.71], [2.1, -6.14], [2.2, -5.57], [2.3, -5.0], [2.4, -5.0], [2.45, -4.67], [2.5, -4.33], [2.55, -4.0], [2.6, -3.67], [2.65, -3.33], [2.7, -3.0], [2.75, -2.67], [2.8, -2.33], [2.85, -2.0], [2.9, -1.67], [2.95, -1.33], [3.0, -1.0], [3.05, -0.67], [3.1, -0.33], [3.15, 0.0]], "level": -6}]},
-  {"file": "FX/Riser Future Shutters 1 Bar 150 BPM", "about": "a red carpet, and somebody famous getting out of a car", "bpm": 150, "seconds": 1.6, "fade": 0.015, "drive": 5, "layers": [
-   {"take": "Drums/Percussion/Perc Future Shutter Tight", "times": [[0.0, -10.0], [0.2, -8.67], [0.4, -7.33], [0.6, -6.0], [0.8, -5.0], [0.9, -4.33], [1.0, -3.67], [1.1, -3.0], [1.2, -2.0], [1.25, -1.71], [1.3, -1.43], [1.35, -1.14], [1.4, -0.86], [1.45, -0.57], [1.5, -0.29], [1.55, 0.0]], "level": 0},
-   {"noise": 0, "seconds": 1.63, "cut": [1500, null], "shape": [[0, -30], [1.6, 0]], "level": -13}]},
   {"file": "FX/Riser Future Super Saw 4 Bars 150 BPM E", "about": "a wall of saws behind a door, pulsing faster and faster", "bpm": 150, "seconds": 6.4, "fade": 0.012, "drive": 4, "layers": [
    {"saws": "E2 B2 E3 G#3 B3 F#4", "voices": 7, "spread": 24, "seconds": 8.5, "wobble": [[0, 1, 240, 900, 6], [4, 2, 300, 1800, 6], [8, 4, 420, 5000, 6], [12, 8, 700, 14000, 6]], "sharp": 1.0, "shape": [[0, -16], [6.4, 0]], "level": 0, "hall": "hall", "wet": -13},
    {"noise": 0, "seconds": 6.45, "cut": [600, null], "open": [[0, 900], [6.4, 15000]], "shape": [[0, -30], [6.4, 0]], "level": -11}]},

@@ -599,14 +599,6 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "Versilian Community Sample Library: Agogo_Low_v2_rr1_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Agogo%20Bells/Agogo_Low_v2_rr1_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "36fb0e28c0ba39336082902d299a5b2d20b9f5f0cb448cb64e4b13837b896eea"
-    },
-    {
      "title": "Versilian Community Sample Library: Agogo_High_v3_rr1_Mid",
      "author": "Versilian Studios",
      "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Agogo%20Bells/Agogo_High_v3_rr1_Mid.wav",
@@ -619,7 +611,7 @@
   {
    "file": "Drums/Percussion/Agogo Latin Low.flac",
    "licence": "CC0-1.0",
-   "about": "the low bell of the same agogo, a fourth below",
+   "about": "the low bell of the same agogo",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -985,12 +977,12 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "Versilian Community Sample Library: Cowbell2_Normal_v3_rr1_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Cowbells/Cowbell2_Normal_v3_rr1_Mid.wav",
+     "title": "MEDIUM COWBELL OF GOD 037.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Suicidity",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/91005.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "2eb531d20d6272824f8d012b1221093c13b15de237e2e8f611eaa70830abb4ee"
+     "licenceEvidence": "The licence of clip 91005 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "fae9728dcd4eec7c69495052c0491c50449eb44dff129c1e0c3d556f14e66d30"
     }
    ]
   },
@@ -1036,12 +1028,12 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "Versilian Community Sample Library: Cowbell1_Hit_v4_rr1_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Cowbells/Cowbell1_Hit_v4_rr1_Mid.wav",
+     "title": "Dirty Tony Cowbell Mx 034.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Suicidity",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/91172.wav",
      "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "e32a7a646bddfbc63595de9f64e3e435999c932ebadf0fe98759e754096002a0"
+     "licenceEvidence": "The licence of clip 91172 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "a14475dbd817f39dab3b244af3c57dd2c89b9807a34978e7c8bf82a06515e010"
     }
    ]
   },
@@ -1075,39 +1067,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 422315 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "1265c746a6f7661f2b6f6ffafa392bd7309d9212f65bf792e8947828355c009c"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Percussion/Djembe Afro Roll.flac",
-   "licence": "CC0-1.0",
-   "about": "two hands rolling on the edge of a djembe, up to a slap",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "43.flac, from FSD50K, a collection of Freesound's sounds",
-     "author": "soneproject",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/422332.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 422332 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "0145d0ed12b95e7e24c41cea1edbfdb84dfeda681c6d3596f24e2092de5f930e"
-    },
-    {
-     "title": "42.flac, from FSD50K, a collection of Freesound's sounds",
-     "author": "soneproject",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/422333.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 422333 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "f0cdefa035f4648bfe02a53e6b9166773547808489140ea64e95b675076d6bc5"
-    },
-    {
-     "title": "9.flac, from FSD50K, a collection of Freesound's sounds",
-     "author": "soneproject",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/422343.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 422343 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "e5ff17c19c54d4ad6fa22d126e97e285de2470ad27e86b5084ddd42dd4b6de8b"
     }
    ]
   },
@@ -1904,31 +1863,6 @@
    ]
   },
   {
-   "file": "Drums/Percussion/Timbale Latin Roll.flac",
-   "licence": "CC0-1.0",
-   "about": "a short roll from rim to rim that leads into the next part",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Metal Timbale right open 008.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "Suicidity",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/90504.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 90504 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "ff43d4d71998d1f4517b7d03b797031a0412c85f8ec3bd59593523307771a3ab"
-    },
-    {
-     "title": "Versilian Community Sample Library: Snare4_rimshot_v4_rr2_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_rimshot_v4_rr2_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "7de02ea9bca7a7ada39f9bb43e6536ad64261befc5814664a09d284546a1a6fd"
-    }
-   ]
-  },
-  {
    "file": "Drums/Percussion/Timbale Latin Shell.flac",
    "licence": "CC0-1.0",
    "about": "a stick on the metal side of a timbale",
@@ -2055,14 +1989,6 @@
    "sources": []
   },
   {
-   "file": "Bass/Bass Afro Log Drum Slide A1.flac",
-   "licence": "CC0-1.0",
-   "about": "the same bass, sliding down into its note",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
    "file": "Bass/Bass Afro Sub A1.flac",
    "licence": "CC0-1.0",
    "about": "a soft, deep note with hardly an edge",
@@ -2124,23 +2050,6 @@
    "file": "Bass/Bass Latin Upright A1.flac",
    "licence": "CC0-1.0",
    "about": "a double bass, plucked",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Meatbass: a1_vl3_rr1.wav",
-     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
-     "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/a1_vl3_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "060f2fee87767e2a8b2e87cf194cc971634b07be6886a423108b2b84f5c76146"
-    }
-   ]
-  },
-  {
-   "file": "Bass/Bass Latin Upright Slide A1.flac",
-   "licence": "CC0-1.0",
-   "about": "the same double bass, sliding up into its note",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -2725,31 +2634,6 @@
    "sources": []
   },
   {
-   "file": "FX/Echo Drum Afro.flac",
-   "licence": "CC0-1.0",
-   "about": "one slap and one tone of a djembe, thrown into an echo that fades into the distance",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "9.flac, from FSD50K, a collection of Freesound's sounds",
-     "author": "soneproject",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/422343.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 422343 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "e5ff17c19c54d4ad6fa22d126e97e285de2470ad27e86b5084ddd42dd4b6de8b"
-    },
-    {
-     "title": "43.flac, from FSD50K, a collection of Freesound's sounds",
-     "author": "soneproject",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/422332.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 422332 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "0145d0ed12b95e7e24c41cea1edbfdb84dfeda681c6d3596f24e2092de5f930e"
-    }
-   ]
-  },
-  {
    "file": "FX/Impact Afro Drums.flac",
    "licence": "CC0-1.0",
    "about": "every drum in the valley on one beat",
@@ -2928,31 +2812,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "f2e9d865f13b6755f9d4325407f68b772e6f5975378d3a7a2d3ea5b711361511"
-    }
-   ]
-  },
-  {
-   "file": "FX/Whistle Latin Call.flac",
-   "licence": "CC0-1.0",
-   "about": "a samba director's whistle: get ready, now",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: Main_BallWhistle_Short-001",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Ball%20Whistle/Main_BallWhistle_Short-001.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "d96cf1504f09d12443a3ab3d94c0e8485d22f2447438f8d2aaa6e887087af8bb"
-    },
-    {
-     "title": "Versilian Community Sample Library: Main_BallWhistle_Long-001",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Edge-blown%20Aerophones/Ball%20Whistle/Main_BallWhistle_Long-001.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "4155f8bf5ca8794708678decfa2b97ec70da757f1a214145ee5f312715ffdbf1"
     }
    ]
   },
@@ -4247,6 +4106,14 @@
      "sha256": "04954891896d00559d4b59ef468d9f1f51a5c42cb23de6f08af8e8eaaf764a8a"
     },
     {
+     "title": "MEDIUM COWBELL OF GOD 037.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Suicidity",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/91005.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 91005 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "fae9728dcd4eec7c69495052c0491c50449eb44dff129c1e0c3d556f14e66d30"
+    },
+    {
      "title": "Versilian Community Sample Library: Cowbell2_Normal_v3_rr1_Mid",
      "author": "Versilian Studios",
      "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Cowbells/Cowbell2_Normal_v3_rr1_Mid.wav",
@@ -4432,6 +4299,14 @@
      "sha256": "04954891896d00559d4b59ef468d9f1f51a5c42cb23de6f08af8e8eaaf764a8a"
     },
     {
+     "title": "MEDIUM COWBELL OF GOD 037.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Suicidity",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/91005.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 91005 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "fae9728dcd4eec7c69495052c0491c50449eb44dff129c1e0c3d556f14e66d30"
+    },
+    {
      "title": "Versilian Community Sample Library: Cowbell2_Normal_v3_rr1_Mid",
      "author": "Versilian Studios",
      "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Cowbells/Cowbell2_Normal_v3_rr1_Mid.wav",
@@ -4495,6 +4370,14 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "04954891896d00559d4b59ef468d9f1f51a5c42cb23de6f08af8e8eaaf764a8a"
+    },
+    {
+     "title": "MEDIUM COWBELL OF GOD 037.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Suicidity",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/91005.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 91005 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "fae9728dcd4eec7c69495052c0491c50449eb44dff129c1e0c3d556f14e66d30"
     },
     {
      "title": "Versilian Community Sample Library: Cowbell2_Normal_v3_rr1_Mid",
@@ -5245,20 +5128,20 @@
      "sha256": "e13d6fb8f9bd089f134957c8532aafaa789fba8fbfe8bf829d224e0fa3c9d29e"
     },
     {
-     "title": "Versilian Community Sample Library: Agogo_Low_v2_rr1_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Agogo%20Bells/Agogo_Low_v2_rr1_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "36fb0e28c0ba39336082902d299a5b2d20b9f5f0cb448cb64e4b13837b896eea"
-    },
-    {
      "title": "Versilian Community Sample Library: Agogo_High_v3_rr1_Mid",
      "author": "Versilian Studios",
      "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Agogo%20Bells/Agogo_High_v3_rr1_Mid.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "c7f0d2b70c6cee34beea62d7566227da2687ca5c87d72d1245f444fbe2c76b43"
+    },
+    {
+     "title": "Versilian Community Sample Library: Agogo_Low_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Agogo%20Bells/Agogo_Low_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "36fb0e28c0ba39336082902d299a5b2d20b9f5f0cb448cb64e4b13837b896eea"
     },
     {
      "title": "Versilian Community Sample Library: HDrumS_Hit_v3_rr1_Sum",
@@ -5414,20 +5297,20 @@
      "sha256": "e13d6fb8f9bd089f134957c8532aafaa789fba8fbfe8bf829d224e0fa3c9d29e"
     },
     {
-     "title": "Versilian Community Sample Library: Agogo_Low_v2_rr1_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Agogo%20Bells/Agogo_Low_v2_rr1_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "36fb0e28c0ba39336082902d299a5b2d20b9f5f0cb448cb64e4b13837b896eea"
-    },
-    {
      "title": "Versilian Community Sample Library: Agogo_High_v3_rr1_Mid",
      "author": "Versilian Studios",
      "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Agogo%20Bells/Agogo_High_v3_rr1_Mid.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "c7f0d2b70c6cee34beea62d7566227da2687ca5c87d72d1245f444fbe2c76b43"
+    },
+    {
+     "title": "Versilian Community Sample Library: Agogo_Low_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Agogo%20Bells/Agogo_Low_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "36fb0e28c0ba39336082902d299a5b2d20b9f5f0cb448cb64e4b13837b896eea"
     },
     {
      "title": "Versilian Community Sample Library: HDrumS_Hit_v3_rr1_Sum",
@@ -5615,20 +5498,20 @@
      "sha256": "e13d6fb8f9bd089f134957c8532aafaa789fba8fbfe8bf829d224e0fa3c9d29e"
     },
     {
-     "title": "Versilian Community Sample Library: Agogo_Low_v2_rr1_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Agogo%20Bells/Agogo_Low_v2_rr1_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "36fb0e28c0ba39336082902d299a5b2d20b9f5f0cb448cb64e4b13837b896eea"
-    },
-    {
      "title": "Versilian Community Sample Library: Agogo_High_v3_rr1_Mid",
      "author": "Versilian Studios",
      "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Agogo%20Bells/Agogo_High_v3_rr1_Mid.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "c7f0d2b70c6cee34beea62d7566227da2687ca5c87d72d1245f444fbe2c76b43"
+    },
+    {
+     "title": "Versilian Community Sample Library: Agogo_Low_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Agogo%20Bells/Agogo_Low_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "36fb0e28c0ba39336082902d299a5b2d20b9f5f0cb448cb64e4b13837b896eea"
     },
     {
      "title": "Versilian Community Sample Library: Main_BallWhistle_Short-001",
@@ -6051,20 +5934,20 @@
      "sha256": "72830eafed387f4b4b5904d4d6f1da23e13b48986fa1bc09d7c5771eafbb3a1a"
     },
     {
-     "title": "Versilian Community Sample Library: Agogo_Low_v2_rr1_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Agogo%20Bells/Agogo_Low_v2_rr1_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "36fb0e28c0ba39336082902d299a5b2d20b9f5f0cb448cb64e4b13837b896eea"
-    },
-    {
      "title": "Versilian Community Sample Library: Agogo_High_v3_rr1_Mid",
      "author": "Versilian Studios",
      "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Agogo%20Bells/Agogo_High_v3_rr1_Mid.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "c7f0d2b70c6cee34beea62d7566227da2687ca5c87d72d1245f444fbe2c76b43"
+    },
+    {
+     "title": "Versilian Community Sample Library: Agogo_Low_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Agogo%20Bells/Agogo_Low_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "36fb0e28c0ba39336082902d299a5b2d20b9f5f0cb448cb64e4b13837b896eea"
     }
    ]
   },
@@ -6140,20 +6023,20 @@
      "sha256": "72830eafed387f4b4b5904d4d6f1da23e13b48986fa1bc09d7c5771eafbb3a1a"
     },
     {
-     "title": "Versilian Community Sample Library: Agogo_Low_v2_rr1_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Agogo%20Bells/Agogo_Low_v2_rr1_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "36fb0e28c0ba39336082902d299a5b2d20b9f5f0cb448cb64e4b13837b896eea"
-    },
-    {
      "title": "Versilian Community Sample Library: Agogo_High_v3_rr1_Mid",
      "author": "Versilian Studios",
      "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Agogo%20Bells/Agogo_High_v3_rr1_Mid.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "c7f0d2b70c6cee34beea62d7566227da2687ca5c87d72d1245f444fbe2c76b43"
+    },
+    {
+     "title": "Versilian Community Sample Library: Agogo_Low_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Agogo%20Bells/Agogo_Low_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "36fb0e28c0ba39336082902d299a5b2d20b9f5f0cb448cb64e4b13837b896eea"
     }
    ]
   },

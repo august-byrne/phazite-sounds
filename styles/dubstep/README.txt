@@ -1,7 +1,7 @@
 Phazite Dubstep
 ===============
 
-285 free sounds for dubstep, from a dark room with one enormous speaker to the last hour of a festival: heavy snares
+263 free sounds for dubstep, from a dark room with one enormous speaker to the last hour of a festival: heavy snares
 and quiet hats, wobbles, growls and basses that talk, riddim stabs, deep subs, dub chords, sirens, an air horn, a
 pull-up, and thirteen beats from 134 to 150 BPM with music to go with each of them, as 44.1 kHz FLAC files. They work
 in Phazite and in any other program that reads FLAC.
@@ -10,17 +10,16 @@ in Phazite and in any other program that reads FLAC.
 What is in it
 -------------
 
-  Drums     fifteen kicks and 23 snares, from a ghost note to one that fills a hall, a roll and a build-up among them;
-            claps, hats, rides and crashes; and rims, shakers, toms, congas, a frame drum, a woodblock, a cowbell and
-            chains
-  Bass      38 basses, all of them on F: subs, Reeses, seven wobbles, growls, basses that talk, riddim stabs,
-            screeches, tears, a foghorn, a laser, and a real bass guitar for the dub
+  Drums     fourteen kicks and twenty snares, from a ghost note to one that fills a hall; claps, hats, rides and
+            crashes; and rims, shakers, toms, congas, a bongo, a frame drum, a woodblock, a cowbell and a chain
+  Bass      33 basses, all of them on F: subs, Reeses, six wobbles, growls, basses that talk, riddim stabs, screeches,
+            tears, a foghorn, a laser, and a real bass guitar for the dub
   Chords    pads, strings, super saws, a piano and an electric piano; nine stabs, from the off-beat of an organ, a
             guitar or a piano to a whole orchestra; and a bell, a pluck and a lead; nearly all in F minor
   Vocals    "drop it", "yeah", a crew that shouts, somebody who hums, chopped voices, a choir and a beast
-  FX        an air horn, a foghorn, dub sirens, drops, risers, sweeps, impacts, reverses, a stutter, a pull-up, a
-            backspin, a needle, and a crowd that wants to hear it again
-  Textures  drones, pads, a train in a tunnel, a transformer in an alley, the dust of a record and a party downstairs,
+  FX        an air horn, a foghorn, dub sirens, drops, risers, sweeps, impacts, a pull-up, a needle, and a crowd that
+            wants to hear it again
+  Textures  drones, pads, voices far away, a train in a tunnel, a transformer in an alley and the dust of a record,
             which run on without a seam when you loop them
   Loops     thirteen drum beats, each with a version without its low drums and a fill; and thirteen pieces of music,
             each with its bass, its chords and one or two tunes as loops

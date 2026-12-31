@@ -144,7 +144,6 @@
  "synths": {
   "clean sub": {"in_step": true, "waves": [["sine", 0, 0, 0], ["sine", 12, 0, -24], ["sine", 19, 0, -30]], "drift": 0, "adsr": [0.006, 0.1, 1.0, 0.03], "slide": 0.09},
   "reese": {"in_step": true, "waves": [["saw", 0, -14, 0], ["saw", 0, 14, 0]], "drift": 0, "adsr": [0.006, 0.4, 0.95, 0.05], "filter": [1500, 0.9, 0.4], "slide": 0.07},
-  "thick reese": {"in_step": true, "waves": [["saw", 0, -19, 0], ["saw", 0, 0, -3], ["saw", 0, 18, 0], ["pulse", -12, 4, -6]], "drift": 0, "adsr": [0.006, 0.4, 0.95, 0.05], "filter": [2600, 0.9, 0.4], "slide": 0.07},
   "acid": {"mono": true, "in_step": true, "waves": [["saw", 0, 0, 0]], "drift": 0, "adsr": [0.003, 1.2, 0.35, 0.012], "filter": [480, 0.92, 0.35], "sweep": [2.7, 0.003, 0.17, 0.0, 0.05], "touch": 2.2, "slide": 0.07, "drive": 8, "cut": [34, null]},
   "progressive bass": {"in_step": true, "waves": [["saw", 0, 0, 0], ["saw", 0, 9, -4], ["pulse", 0, -4, -6], ["sine", 0, 0, -1]], "drift": 1, "adsr": [0.003, 0.18, 0.45, 0.05], "filter": [760, 1.5, 0.5], "sweep": [1.9, 0.002, 0.13, 0.15, 0.05], "touch": 0.9, "drive": 6, "cut": [32, null]},
   "organ bass": {"in_step": true, "waves": [["sine", 0, 0, 0], ["sine", 12, 0, -5], ["sine", 19, 0, -9], ["sine", 24, 0, -14], ["sine", 31, 0, -19]], "drift": 0, "fm": [[1, 1.1, 0.05, 0.12], [3, 1.2, 0.018, 0]], "adsr": [0.0015, 0.17, 0.28, 0.05], "drive": 6, "cut": [34, null]},
@@ -307,7 +306,7 @@
    {"take": "kick electro", "length": 0.15, "fall": 0.08, "cut": [180, null], "drive": 9, "level": -6},
    {"thump": [1500, 280], "bend": 0.009, "seconds": 0.07, "level": -8},
    {"noise": 0, "seconds": 0.012, "cut": [2500, 15000], "fall": 0.009, "level": -10}]},
-  {"file": "Drums/Kicks/Kick Trance Top", "about": "only the click, to put on a kick that has none", "loudness": -20, "seconds": 0.07, "fade": 0.03, "drive": 7, "cut": [350, null], "layers": [
+  {"file": "Drums/Kicks/Kick Trance Top", "about": "only the click, to put on a kick that has none", "hidden": true, "loudness": -20, "seconds": 0.07, "fade": 0.03, "drive": 7, "cut": [350, null], "layers": [
    {"thump": [2600, 300], "bend": 0.007, "seconds": 0.06, "level": 0},
    {"noise": 0, "seconds": 0.009, "cut": [3500, 15000], "fall": 0.007, "level": -4},
    {"take": "kick electro", "length": 0.04, "fall": 0.025, "cut": [1200, null], "level": -3}]},
@@ -353,22 +352,6 @@
    {"noise": 0.2, "seconds": 0.2, "cut": [1400, 13500], "shape": [[0, 0], [0.04, -7], [0.2, -38]], "level": 0}]},
   {"file": "Drums/Snares/Snare Trance Marching", "about": "the rudiment that turns a breakdown into a coronation", "seconds": 1.6, "fade": 0.8, "drive": 4, "layers": [
    {"take": "skins:Legacy Snares/drum3_marching/snare3_fff_rr1.wav", "length": 0.35, "fall": 0.18, "cut": [230, null], "bands": [[3500, 5, "high"]], "hall": "hall", "wet": -7, "level": 0}]},
-  {"file": "Drums/Snares/Snare Trance Roll 1 Bar 138 BPM", "about": "sixteen sixteenths, each a little louder than the last", "seconds": 1.73913, "fade": 0.012, "drive": 4, "hall": "studio", "wet": -13, "layers": [
-   {"take": "Drums/Snares/Snare Trance Machine", "length": 0.1, "fall": 0.05, "times": [[0.0, -15.0], [0.1087, -14.0], [0.21739, -13.0], [0.32609, -12.0], [0.43478, -11.0], [0.54348, -10.0], [0.65217, -9.0], [0.76087, -8.0], [0.86957, -7.0], [0.97826, -6.0], [1.08696, -5.0], [1.19565, -4.0], [1.30435, -3.0], [1.41304, -2.0], [1.52174, -1.0], [1.63043, 0.0]], "level": 0},
-   {"take": "Drums/Snares/Snare Trance Tight", "times": [[0.0, -20.0], [0.1087, -18.67], [0.21739, -17.33], [0.32609, -16.0], [0.43478, -14.67], [0.54348, -13.33], [0.65217, -12.0], [0.76087, -10.67], [0.86957, -9.33], [0.97826, -8.0], [1.08696, -6.67], [1.19565, -5.33], [1.30435, -4.0], [1.41304, -2.67], [1.52174, -1.33], [1.63043, 0.0]], "level": -6}]},
-  {"file": "Drums/Snares/Snare Trance Roll 2 Bars 138 BPM", "about": "eighths, sixteenths, thirty-seconds: everybody knows what comes next", "seconds": 3.47826, "fade": 0.012, "drive": 4, "hall": "studio", "wet": -13, "layers": [
-   {"take": "Drums/Snares/Snare Trance Machine", "length": 0.13, "fall": 0.06, "times": [[0.0, -13.0], [0.21739, -12.14], [0.43478, -11.29], [0.65217, -10.43], [0.86957, -9.57], [1.08696, -8.71], [1.30435, -7.86], [1.52174, -7.0], [1.73913, -7.0], [1.84783, -6.57], [1.95652, -6.14], [2.06522, -5.71], [2.17391, -5.29], [2.28261, -4.86], [2.3913, -4.43], [2.5, -4.0], [2.6087, -5.0], [2.66304, -4.67], [2.71739, -4.33], [2.77174, -4.0], [2.82609, -3.67], [2.88043, -3.33], [2.93478, -3.0], [2.98913, -2.67], [3.04348, -2.33], [3.09783, -2.0], [3.15217, -1.67], [3.20652, -1.33], [3.26087, -1.0], [3.31522, -0.67], [3.36957, -0.33], [3.42391, 0.0]], "level": 0},
-   {"take": "Drums/Claps/Clap Trance Tight", "times": [[0.0, -14.0], [0.21739, -13.07], [0.43478, -12.13], [0.65217, -11.2], [0.86957, -10.27], [1.08696, -9.33], [1.30435, -8.4], [1.52174, -7.47], [1.73913, -6.53], [1.95652, -5.6], [2.17391, -4.67], [2.3913, -3.73], [2.6087, -2.8], [2.82609, -1.87], [3.04348, -0.93], [3.26087, 0.0]], "level": -7}]},
-  {"file": "Drums/Snares/Snare Trance Roll 4 Bars 138 BPM", "about": "the long one: quarters, eighths, sixteenths, and a filter that opens all the way", "seconds": 6.95652, "fade": 0.012, "drive": 4, "hall": "studio", "wet": -12, "layers": [
-   {"take": "Drums/Snares/Snare Trance Crisp", "length": 0.16, "fall": 0.07, "cut": [null, 1700], "times": [[0.0, -3.0], [0.43478, -2.0], [0.86957, -1.0], [1.30435, 0.0]], "level": -9},
-   {"take": "Drums/Snares/Snare Trance Crisp", "length": 0.16, "fall": 0.07, "cut": [null, 3200], "times": [[1.73913, -3.0], [1.95652, -2.57], [2.17391, -2.14], [2.3913, -1.71], [2.6087, -1.29], [2.82609, -0.86], [3.04348, -0.43], [3.26087, 0.0]], "level": -6},
-   {"take": "Drums/Snares/Snare Trance Crisp", "length": 0.14, "fall": 0.06, "cut": [null, 6500], "times": [[3.47826, -4.0], [3.58696, -3.73], [3.69565, -3.47], [3.80435, -3.2], [3.91304, -2.93], [4.02174, -2.67], [4.13043, -2.4], [4.23913, -2.13], [4.34783, -1.87], [4.45652, -1.6], [4.56522, -1.33], [4.67391, -1.07], [4.78261, -0.8], [4.8913, -0.53], [5.0, -0.27], [5.1087, 0.0]], "level": -3},
-   {"take": "Drums/Snares/Snare Trance Crisp", "length": 0.12, "fall": 0.05, "times": [[5.21739, -4.0], [5.32609, -3.71], [5.43478, -3.43], [5.54348, -3.14], [5.65217, -2.86], [5.76087, -2.57], [5.86957, -2.29], [5.97826, -2.0], [6.08696, -4.0], [6.1413, -3.73], [6.19565, -3.47], [6.25, -3.2], [6.30435, -2.93], [6.3587, -2.67], [6.41304, -2.4], [6.46739, -2.13], [6.52174, -1.87], [6.57609, -1.6], [6.63043, -1.33], [6.68478, -1.07], [6.73913, -0.8], [6.79348, -0.53], [6.84783, -0.27], [6.90217, 0.0]], "level": 0},
-   {"take": "Drums/Claps/Clap Trance Wide", "length": 0.2, "fall": 0.1, "times": [[0.0, -10.0], [0.43478, -9.33], [0.86957, -8.67], [1.30435, -8.0], [1.73913, -7.33], [2.17391, -6.67], [2.6087, -6.0], [3.04348, -5.33], [3.47826, -4.67], [3.91304, -4.0], [4.34783, -3.33], [4.78261, -2.67], [5.21739, -2.0], [5.65217, -1.33], [6.08696, -0.67], [6.52174, 0.0]], "level": -10},
-   {"noise": 0, "seconds": 6.95652, "open": [[0, 500], [6.86957, 13000]], "cut": [300, null], "shape": [[0, -24], [6.86957, 0]], "width": 0.9, "level": -14}]},
-  {"file": "Drums/Snares/Snare Trance Roll Triplets 138 BPM", "about": "a bar of threes, to trip up the last four beats", "seconds": 1.73913, "fade": 0.012, "drive": 4, "hall": "studio", "wet": -13, "layers": [
-   {"take": "Drums/Snares/Snare Trance Machine", "length": 0.12, "fall": 0.05, "times": [[0.0, -12.0], [0.14493, -10.91], [0.28986, -9.82], [0.43478, -8.73], [0.57971, -7.64], [0.72464, -6.55], [0.86957, -5.45], [1.01449, -4.36], [1.15942, -3.27], [1.30435, -2.18], [1.44928, -1.09], [1.5942, 0.0]], "level": 0},
-   {"take": "Drums/Snares/Snare Trance Marching", "length": 0.12, "fall": 0.06, "times": [[0.0, -14.0], [0.14493, -12.73], [0.28986, -11.45], [0.43478, -10.18], [0.57971, -8.91], [0.72464, -7.64], [0.86957, -6.36], [1.01449, -5.09], [1.15942, -3.82], [1.30435, -2.55], [1.44928, -1.27], [1.5942, 0.0]], "level": -8}]},
   {"file": "Drums/Snares/Snare Trance Tight", "about": "gone before you have finished hearing it", "seconds": 0.12, "fade": 0.04, "drive": 8, "layers": [
    {"take": "snare maple", "pitch": 3, "length": 0.1, "fall": 0.05, "cut": [260, null], "bands": [[3500, 9, "high"]], "squash": 4, "level": -1},
    {"thump": [460, 220], "bend": 0.011, "seconds": 0.1, "level": -8},
@@ -384,8 +367,6 @@
   {"file": "Drums/Claps/Clap Trance Classic", "about": "the one on two and four since 1983", "seconds": 0.36, "fade": 0.13, "drive": 4, "layers": [
    {"noise": 0.6, "seconds": 0.02, "cut": [850, 10500], "bands": [[1250, 7, 1.3]], "shape": [[0, 0], [0.02, -22]], "times": [[0, -3], [0.0105, -2], [0.021, -1]], "width": 0.5, "hall": "room", "wet": -12, "level": 0},
    {"noise": 0.6, "seconds": 0.26, "cut": [850, 10500], "bands": [[1250, 7, 1.3]], "shape": [[0, 0], [0.26, -42]], "delay": 0.0315, "width": 0.5, "hall": "room", "wet": -12, "level": 0}]},
-  {"file": "Drums/Claps/Clap Trance Hall", "about": "the clap that ends the first half", "seconds": 3.8, "fade": 2.1, "drive": 3, "layers": [
-   {"takes": ["claps ten", "claps four"], "loose": 0.01, "wide": 0.9, "length": 0.24, "fall": 0.12, "cut": [300, 9000], "hall": "cathedral", "wet": -6, "level": 0}]},
   {"file": "Drums/Claps/Clap Trance Hard", "about": "a clap that has been in a fight", "seconds": 0.3, "fade": 0.1, "drive": 14, "cut": [380, null], "layers": [
    {"noise": 0.3, "seconds": 0.02, "cut": [800, 12000], "bands": [[1450, 7, 1.3]], "shape": [[0, 0], [0.02, -22]], "times": [[0, -3], [0.0105, -2], [0.021, -1]], "drive": 8, "level": 0},
    {"noise": 0.3, "seconds": 0.24, "cut": [800, 12000], "bands": [[1450, 7, 1.3]], "shape": [[0, 0], [0.24, -42]], "delay": 0.0315, "drive": 8, "level": 0},
@@ -395,8 +376,6 @@
    {"take": "snare pearl", "pitch": 2, "length": 0.16, "fall": 0.08, "cut": [320, null], "bands": [[4000, 7, "high"]], "level": -4},
    {"noise": 0.5, "seconds": 0.02, "cut": [900, 11000], "bands": [[1300, 7, 1.3]], "shape": [[0, 0], [0.02, -22]], "times": [[0, -3], [0.0105, -2], [0.021, -1]], "width": 0.5, "level": -3},
    {"noise": 0.5, "seconds": 0.2, "cut": [900, 11000], "bands": [[1300, 7, 1.3]], "shape": [[0, 0], [0.2, -42]], "delay": 0.0315, "width": 0.5, "level": -3}]},
-  {"file": "Drums/Claps/Clap Trance Reverse 1 Beat 138 BPM", "about": "a clap that is sucked in, to put before another one", "seconds": 0.43478, "fade": 0.3, "backwards": true, "drive": 3, "squash": 3, "layers": [
-   {"takes": ["claps ten", "claps six"], "loose": 0.008, "wide": 0.9, "length": 0.24, "fall": 0.12, "cut": [500, null], "hall": "plate", "wet": 8, "level": 0}]},
   {"file": "Drums/Claps/Clap Trance Tight", "about": "one hand on the other, once", "seconds": 0.11, "fade": 0.04, "drive": 8, "layers": [
    {"take": "clap dry", "length": 0.09, "fall": 0.045, "cut": [600, null], "bands": [[3500, 5, "high"]], "level": 0},
    {"noise": 0.5, "seconds": 0.02, "cut": [1000, 11000], "bands": [[1400, 7, 1.3]], "shape": [[0, 0], [0.02, -22]], "times": [[0, -3], [0.0105, -2], [0.021, -1]], "level": -4},
@@ -436,8 +415,6 @@
    {"take": "hat edge", "pitch": 4, "length": 0.045, "fall": 0.025, "cut": [4000, null], "width": 0.4, "level": -3}]},
   {"file": "Drums/Hats/Hat Trance Real", "about": "a good hat in a good room, half a turn from shut", "seconds": 0.17, "fade": 0.06, "drive": 2, "layers": [
    {"take": "hat gretsch", "length": 0.16, "fall": 0.09, "cut": [500, null], "bands": [[7000, 4, "high"]], "width": 0.6, "level": 0}]},
-  {"file": "Drums/Hats/Hat Trance Roll 1 Beat 138 BPM", "about": "eight thirty-seconds, leaning forward", "loudness": -22, "seconds": 0.43478, "fade": 0.03, "layers": [
-   {"take": "Drums/Hats/Hat Trance Closed", "times": [[0.0, -9], [0.05435, -13], [0.1087, -7], [0.16304, -11], [0.21739, -5], [0.27174, -8], [0.32609, -2], [0.38043, 0]], "level": 0}]},
   {"file": "Drums/Hats/Hat Trance Tick", "about": "a grain of sand on a loudspeaker", "loudness": -23, "seconds": 0.026, "fade": 0.01, "layers": [
    {"noise": -1.5, "seconds": 0.02, "cut": [9000, null], "shape": [[0, 0], [0.02, -36]], "width": 0.5, "level": 0},
    {"metal": [2311, 3187, 4021], "seconds": 0.014, "cut": [7000, null], "shape": [[0, 0], [0.014, -30]], "width": 0.3, "level": -7}]},
@@ -540,13 +517,6 @@
   {"file": "Bass/Bass Trance Offbeat G1", "about": "the note between the kicks, without which nobody jumps", "seconds": 0.24, "fade": 0.03, "drive": 4, "cut": [28, null], "layers": [
    {"play": "offbeat bass", "notes": "G1", "seconds": 0.19, "level": 0},
    {"play": "clean sub", "notes": "G1", "seconds": 0.19, "level": -16}]},
-  {"file": "Bass/Bass Trance Offbeat Octave G1", "about": "two notes an octave apart, like an open hat and its shadow", "seconds": 0.24, "fade": 0.03, "drive": 4, "cut": [28, null], "layers": [
-   {"play": "offbeat bass", "notes": "G1", "seconds": 0.1, "level": 0},
-   {"play": "offbeat bass", "notes": "G2", "seconds": 0.09, "delay": 0.1087, "level": -2},
-   {"play": "clean sub", "notes": "G1", "seconds": 0.1, "level": -16}]},
-  {"file": "Bass/Bass Trance Offbeat Soft G1", "about": "for the first hour, when people still talk", "seconds": 0.28, "fade": 0.06, "drive": 3, "cut": [28, null], "layers": [
-   {"play": "dream bass", "notes": "G1", "seconds": 0.2, "cut": [null, 1800], "level": 0},
-   {"play": "clean sub", "notes": "G1", "seconds": 0.2, "level": -15}]},
   {"file": "Bass/Bass Trance Offbeat Wide G1", "about": "the same note with its elbows out", "seconds": 0.27, "fade": 0.04, "drive": 5, "cut": [28, null], "layers": [
    {"play": "wide offbeat bass", "notes": "G1 G2", "seconds": 0.2, "chorus": [0.5, 2], "level": 0},
    {"play": "clean sub", "notes": "G1", "seconds": 0.2, "level": -9}]},
@@ -564,11 +534,6 @@
   {"file": "Bass/Bass Trance Psy Steel G1", "about": "struck, not plucked, on something that isn't of this planet", "seconds": 0.115, "fade": 0.02, "drive": 5, "cut": [28, null], "layers": [
    {"play": "metal psy bass", "notes": "G1", "seconds": 0.085, "level": 0},
    {"play": "clean sub", "notes": "G1", "seconds": 0.085, "level": -12}]},
-  {"file": "Bass/Bass Trance Psy Triple 144 BPM G1", "about": "three of them, to fit between two kicks: start it one sixteenth late", "bpm": 144, "seconds": 0.3125, "fade": 0.018, "drive": 5, "cut": [28, null], "layers": [
-   {"play": "psy bass", "notes": "G1", "seconds": 0.08, "times": [[0, 0], [0.10417, -1], [0.20833, 0]], "level": 0}]},
-  {"file": "Bass/Bass Trance Reese Dark G1", "about": "the same two behind a heavy curtain, which moves", "seconds": 2.9, "fade": 0.25, "drive": 6, "cut": [26, 5000], "layers": [
-   {"play": "clean sub", "notes": "G1", "seconds": 2.6, "level": 0},
-   {"play": "thick reese", "notes": "G1", "seconds": 2.6, "cut": [85, null], "open": [[0, 240], [0.7, 520], [1.4, 230], [2.1, 680], [2.8, 240]], "sharp": 2.0, "drive": 7, "chorus": [0.29, 3], "level": 3}]},
   {"file": "Bass/Bass Trance Reese G1", "about": "two saws that drift apart and meet again", "seconds": 2.9, "fade": 0.25, "drive": 4, "cut": [26, null], "layers": [
    {"play": "clean sub", "notes": "G1", "seconds": 2.6, "level": -1},
    {"play": "reese", "notes": "G1", "seconds": 2.6, "cut": [90, null], "bands": [[900, 4, "high"]], "drive": 5, "chorus": [0.36, 3], "level": 4}]},
@@ -577,11 +542,7 @@
    {"play": "clean sub", "notes": "G1", "seconds": 0.288, "shape": [[0, -26], [0.1, -6], [0.2, 0]], "level": -18}]},
   {"file": "Bass/Bass Trance Rolling G1", "about": "one sixteenth of a line that never stops", "seconds": 0.12, "fade": 0.02, "drive": 4, "cut": [28, null], "layers": [
    {"play": "rolling bass", "notes": "G1", "seconds": 0.085, "level": 0}]},
-  {"file": "Bass/Bass Trance Rolling Triple 138 BPM G1", "about": "the three sixteenths that follow every kick: start it one sixteenth late", "bpm": 138, "seconds": 0.32609, "fade": 0.02, "drive": 4, "cut": [28, null], "layers": [
-   {"play": "rolling bass", "notes": "G1", "seconds": 0.085, "times": [[0, 0], [0.1087, -1.5], [0.21739, -0.5]], "level": 0}]},
-  {"file": "Bass/Bass Trance Sub G1", "about": "a low G with nothing on it", "seconds": 1.3, "fade": 0.15, "layers": [
-   {"play": "clean sub", "notes": "G1", "seconds": 1.2, "level": 0}]},
-  {"file": "Bass/Bass Trance Sub Long G1", "about": "the same, for as long as the breakdown lasts, or four seconds", "seconds": 4.1, "fade": 0.4, "layers": [
+  {"file": "Bass/Bass Trance Sub G1", "about": "a low G with nothing on it, for as long as the breakdown lasts, or four seconds", "seconds": 4.1, "fade": 0.4, "layers": [
    {"play": "clean sub", "notes": "G1", "seconds": 4.0, "level": 0}]},
   {"file": "Bass/Bass Trance Tech G1", "about": "a saw through an overloaded desk", "seconds": 0.18, "fade": 0.03, "drive": 8, "cut": [28, null], "layers": [
    {"play": "tech bass", "notes": "G1", "seconds": 0.13, "level": 0},
@@ -623,8 +584,6 @@
   {"file": "Chords/Chord Trance Pad Gm", "about": "the first thirty-two bars, before anybody has moved", "seconds": 5.6, "fade": 1.9, "layers": [
    {"play": "air pad", "notes": "G3 Bb3 D4 G4", "seconds": 3.6, "chorus": [0.3, 4], "hall": "cathedral", "wet": -9, "level": 0},
    {"play": "warm pad", "notes": "G2 D3", "seconds": 3.6, "level": -5}]},
-  {"file": "Chords/Chord Trance Piano Echo 138 BPM Gm", "about": "the same piano, played short, with its echoes still on their way", "bpm": 138, "seconds": 4.6, "fade": 1.8, "squash": 3, "layers": [
-   {"play": "grand piano", "notes": "G3 Bb3 D4 G4 D5", "seconds": 0.24, "release": 0.12, "cut": [140, null], "bands": [[260, -3, 0.9], [2600, 4, 0.8], [6500, 5, "high"]], "echo": [3, -4, 3.2], "hall": "hall", "wet": -9, "level": 0}]},
   {"file": "Chords/Chord Trance Piano Gm", "about": "a real grand piano in a very large, very empty church", "seconds": 5.6, "fade": 2.4, "squash": 2, "layers": [
    {"play": "grand piano", "notes": "G2 D3 G3 Bb3 D4 G4", "seconds": 2.8, "cut": [110, null], "bands": [[260, -2, 0.9], [5000, 3, "high"]], "hall": "cathedral", "wet": -10, "level": 0}]},
   {"file": "Chords/Chord Trance Strings Gm", "about": "cellos, violas and violins, with the lights down", "seconds": 5.4, "fade": 2.0, "layers": [
@@ -654,8 +613,6 @@
    {"play": "vacuum", "notes": "G3", "seconds": 1.2, "chorus": [0.9, 4], "drive": 7, "hall": "plate", "wet": -13, "level": 0}]},
   {"file": "Chords/Pluck Trance Bright G", "about": "the note that everything else in the breakdown is made of", "seconds": 0.7, "fade": 0.35, "layers": [
    {"play": "trance pluck", "notes": "G4", "seconds": 0.18, "hall": "plate", "wet": -10, "level": 0}]},
-  {"file": "Chords/Pluck Trance Echo 138 BPM G", "about": "one pluck, dotted eighths behind it, all the way to the back wall", "bpm": 138, "seconds": 4.6, "fade": 1.7, "layers": [
-   {"play": "trance pluck", "notes": "G4", "seconds": 0.16, "echo": [3, -2.5, 2.6], "hall": "hall", "wet": -10, "level": 0}]},
   {"file": "Chords/Pluck Trance Harp G", "about": "a real harp, two octaves of one note", "seconds": 3.4, "fade": 1.5, "layers": [
    {"play": "harp", "notes": "G3 G4", "seconds": 2.2, "strum": 0.02, "hall": "hall", "wet": -9, "level": 0}]},
   {"file": "Chords/Pluck Trance Ice G", "about": "a fingernail on the rim of something expensive", "seconds": 2.0, "fade": 1.0, "loudness": -18, "layers": [
@@ -674,8 +631,6 @@
    {"take": "skins:Bass Drum 1/BDrumNew_hit_v7_rr1_Sum.wav", "length": 0.8, "fall": 0.5, "level": -5}]},
   {"file": "Chords/Stab Trance Rave Gm", "about": "one hand on a sampler's keyboard, four in the morning", "seconds": 0.6, "fade": 0.25, "drive": 5, "layers": [
    {"play": "rave", "notes": "G3 Bb3 D4 G4", "seconds": 0.2, "crush": [24000, 12], "hall": "plate", "wet": -12, "level": 0}]},
-  {"file": "Chords/Stab Trance Super Saw Gm", "about": "the same seven saws, let go at once", "seconds": 0.75, "fade": 0.35, "drive": 4, "layers": [
-   {"play": "super saw", "notes": "G2 D3 G3 Bb3 D4 G4 Bb4", "seconds": 0.17, "hall": "plate", "wet": -10, "level": 0}]},
   {"file": "Chords/Stab Trance Tech G", "about": "one note and its fifth, both in a bad temper", "seconds": 0.32, "fade": 0.12, "drive": 9, "layers": [
    {"play": "tech stab", "notes": "G2 G3", "seconds": 0.15, "hall": "room", "wet": -12, "level": 0}]},
   {"file": "Chords/Stab Trance Vacuum Gm", "about": "the household appliance that conquered the raves", "seconds": 1.15, "fade": 0.3, "drive": 5, "cut": [80, null], "layers": [
@@ -697,9 +652,7 @@
   {"file": "Vocals/Vocal Trance Climb 2 Bars 138 BPM G", "about": "a voice that climbs an octave and never takes a breath", "bpm": 138, "seconds": 3.47826, "fade": 0.015, "drive": 3, "layers": [
    {"play": "voice", "notes": "G3 D4 G4", "seconds": 7.27826, "cut": [190, null], "bands": [[4500, 6, "high"]], "ensemble": true, "glide": [[0, 0], [1.73913, 4], [3.47826, 12]], "shape": [[0, -22], [2.78261, -4], [3.47826, 0]], "hall": "hall", "wet": -10, "level": 0},
    {"noise": 0, "seconds": 3.50826, "cut": [800, null], "open": [[0, 1500], [3.47826, 15000]], "shape": [[0, -30], [3.47826, 0]], "level": -12}]},
-  {"file": "Vocals/Vocal Trance Gate 138 BPM G", "about": "a voice let in and shut out, sixteen times a bar", "bpm": 138, "seconds": 2.53913, "fade": 0.7, "drive": 2, "layers": [
-   {"play": "voice", "notes": "G4", "seconds": 1.73913, "release": 0.05, "cut": [190, null], "bands": [[4500, 4, "high"]], "gate": "X-xX-.xXX-xX-.xx", "echo": [3, -14, 4], "hall": "hall", "wet": -14, "level": 0}]},
-  {"file": "Vocals/Vocal Trance Gate Breathing 138 BPM Gm", "about": "a chord of voices through the same gate, which now holds every other door open", "bpm": 138, "seconds": 2.63913, "fade": 0.8, "drive": 3, "layers": [
+  {"file": "Vocals/Vocal Trance Gate Breathing 138 BPM Gm", "about": "a chord of voices behind a gate that opens and shuts in sixteenths, and holds every other door open", "bpm": 138, "seconds": 2.63913, "fade": 0.8, "drive": 3, "layers": [
    {"play": "voice", "notes": "G3 Bb3 D4 G4", "seconds": 1.73913, "release": 0.05, "cut": [190, null], "bands": [[4500, 6, "high"]], "gate": "X-xxX-.xX-xxX.xx", "hall": "hall", "wet": -12, "level": 0}]},
   {"file": "Vocals/Vocal Trance Ghost", "about": "sung to nobody, in a house with no doors", "seconds": 9.0, "fade": 2.6, "layers": [
    {"take": "ghost song", "length": 6.9, "pitch": -0.7, "fall": 1.6, "cut": [180, null], "bands": [[3000, 5, "high"]], "hall": "cathedral", "wet": -5, "level": 0}]},
@@ -741,9 +694,6 @@
    {"play": "alien", "notes": "G5", "seconds": 0.07, "delay": 0.72917, "pan": 0.0, "level": -4}]},
   {"file": "FX/Fx Trance Ricochet", "about": "a metal ball that has found the stairs", "seconds": 2.6, "fade": 1.0, "drive": 3, "layers": [
    {"play": "psy blip", "notes": "G5", "seconds": 0.05, "times": [[0, 0.0], [0.21, -0.9], [0.3822, -1.8], [0.5234, -2.7], [0.63919, -3.6], [0.73414, -4.5], [0.81199, -5.4], [0.87583, -6.3], [0.92818, -7.2], [0.97111, -8.1], [1.00631, -9.0], [1.03517, -9.9], [1.05884, -10.8], [1.07825, -11.7], [1.09417, -12.6], [1.10722, -13.5], [1.11792, -14.4], [1.12669, -15.3]], "hall": "hall", "wet": -9, "level": 0}]},
-  {"file": "FX/Glitch Trance Stutter 1 Bar 138 BPM Gm", "about": "a chord that gets stuck, faster and faster, until the kick frees it", "bpm": 138, "seconds": 1.73913, "fade": 0.02, "drive": 5, "cut": [60, null], "layers": [
-   {"play": "super saw", "notes": "G3 Bb3 D4 G4", "seconds": 0.05, "times": [[0.0, -3], [0.21739, -3], [0.43478, -3], [0.65217, -3], [0.86957, -2], [0.97826, -2], [1.08696, -2], [1.19565, -2], [1.30435, -1], [1.3587, -1], [1.41304, -1], [1.46739, -1], [1.52174, -1], [1.57609, -1], [1.63043, -1], [1.68478, -1]], "crush": [20000, 10], "level": 0},
-   {"take": "Drums/Snares/Snare Trance Tight", "length": 0.05, "times": [[1.30435, -14.0], [1.3587, -12.2], [1.41304, -10.4], [1.46739, -8.6], [1.52174, -6.8], [1.57609, -5.0], [1.63043, -3.2], [1.68478, -1.4]], "level": -2}]},
   {"file": "FX/Harp Trance Down Gm", "about": "and back again, into the pad", "seconds": 4.4, "fade": 2.0, "layers": [
    {"play": "harp", "notes": "G5 F5 Eb5 D5 C5 Bb4 A4 G4 F4 Eb4 D4 C4 Bb3 A3 G3 F3 Eb3 D3 C3 Bb2 A2 G2", "seconds": 1.2, "strum": 0.045, "hall": "hall", "wet": -8, "level": 0}]},
   {"file": "FX/Harp Trance Up Gm", "about": "a real harp, three octaves, one arm", "seconds": 4.0, "fade": 1.9, "layers": [
@@ -768,12 +718,6 @@
    {"play": "laser", "notes": "G4", "seconds": 0.22, "cut": [180, 9500], "echo": [3, -4, 3], "hall": "hall", "wet": -13, "level": 0}]},
   {"file": "FX/Noise Trance Offbeat 1 Bar 138 BPM", "about": "white noise that ducks under every kick, for a bar", "bpm": 138, "seconds": 1.73913, "fade": 0.012, "loudness": -19, "layers": [
    {"noise": 0, "seconds": 1.73913, "cut": [2500, null], "shape": [[0.0, -30], [0.03, -30], [0.25, -2], [0.42278, 0], [0.43478, -30], [0.46478, -30], [0.68478, -2], [0.85757, 0], [0.86957, -30], [0.89957, -30], [1.11957, -2], [1.29235, 0], [1.30435, -30], [1.33435, -30], [1.55435, -2], [1.72713, 0]], "width": 1.0, "level": 0}]},
-  {"file": "FX/Reverse Trance Breath 1 Bar 138 BPM G", "about": "a voice and its echo, breathed in", "bpm": 138, "seconds": 1.73913, "fade": 0.8, "backwards": true, "squash": 3, "layers": [
-   {"play": "voice", "notes": "G4 D5", "seconds": 0.3, "release": 0.1, "cut": [200, null], "bands": [[4000, 5, "high"]], "hall": "cathedral", "wet": 10, "level": 0}]},
-  {"file": "FX/Reverse Trance Crash 1 Bar 138 BPM", "about": "a crash that arrives instead of leaving", "bpm": 138, "seconds": 1.73913, "fade": 0.9, "backwards": true, "layers": [
-   {"take": "Drums/Cymbals/Crash Trance Big", "hall": "hall", "wet": -8, "level": 0}]},
-  {"file": "FX/Reverse Trance Swell 2 Bars 138 BPM Gm", "about": "a chord and its cathedral, backwards: end it on the first beat", "bpm": 138, "seconds": 3.47826, "fade": 1.6, "backwards": true, "drive": 3, "squash": 3, "layers": [
-   {"play": "super saw", "notes": "G2 D3 G3 Bb3 D4 A4", "seconds": 0.3, "cut": [140, 5000], "hall": "cathedral", "wet": 10, "level": 0}]},
   {"file": "FX/Riser Trance Acid 2 Bars 138 BPM G", "about": "the small silver box, with both hands on the cutoff", "bpm": 138, "seconds": 3.47826, "fade": 0.012, "drive": 8, "cut": [50, 13000], "layers": [
    {"play": "acid", "notes": "G2", "seconds": 0.09, "times": [[0.0, -2.0], [0.1087, -1.94], [0.21739, -1.87], [0.32609, -1.81], [0.43478, -1.74], [0.54348, -1.68], [0.65217, -1.61], [0.76087, -1.55], [0.86957, -1.48], [0.97826, -1.42], [1.08696, -1.35], [1.19565, -1.29], [1.30435, -1.23], [1.41304, -1.16], [1.52174, -1.1], [1.63043, -1.03], [1.73913, -0.97], [1.84783, -0.9], [1.95652, -0.84], [2.06522, -0.77], [2.17391, -0.71], [2.28261, -0.65], [2.3913, -0.58], [2.5, -0.52], [2.6087, -0.45], [2.71739, -0.39], [2.82609, -0.32], [2.93478, -0.26], [3.04348, -0.19], [3.15217, -0.13], [3.26087, -0.06], [3.36957, 0.0]], "cut": [70, null], "drive": 9, "level": 0},
    {"play": "squelch", "notes": "G3", "seconds": 6.47826, "glide": [[0, 0], [3.47826, 12]], "open": [[0, 500], [3.47826, 12000]], "sharp": 2.6, "gate": "Xxxx", "shape": [[0, -14], [3.47826, 0]], "hall": "studio", "wet": -13, "level": -3}]},

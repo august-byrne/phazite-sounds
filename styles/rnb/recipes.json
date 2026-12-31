@@ -394,13 +394,6 @@
   {"file": "Drums/Kicks/Kick RnB Slow Jam", "about": "round, warm and in no hurry at all", "seconds": 0.52, "fade": 0.22, "drive": 4, "layers": [
    {"thump": [190, 49], "bend": 0.034, "seconds": 0.72, "glide": [[0, 8], [0.008, 0]], "level": 0},
    {"take": "kick soft", "length": 0.2, "fall": 0.12, "cut": [80, 4500], "bands": [[350, -5, 1.0]], "level": -7}]},
-  {"file": "Drums/Kicks/Kick RnB Tape", "about": "a kick that has been recorded over something else, twice", "seconds": 0.3, "fade": 0.12, "drive": 9, "cut": [34, 6500], "layers": [
-   {"take": "kick soft", "pitch": -2, "length": 0.24, "fall": 0.12, "cut": [45, 5000], "bands": [[80, 4, 1.0]], "squash": 6, "crush": [24000, 12], "level": 0},
-   {"thump": [140, 55], "bend": 0.03, "seconds": 0.28, "level": -4},
-   {"noise": 1, "seconds": 0.25, "cut": [500, 6000], "level": -32}]},
-  {"file": "Drums/Kicks/Kick RnB Top", "about": "the beater and nothing behind it", "seconds": 0.07, "fade": 0.03, "drive": 6, "loudness": -18, "layers": [
-   {"take": "kick light", "length": 0.05, "fall": 0.028, "cut": [500, null], "bands": [[3000, 8, "high"]], "level": 0},
-   {"noise": 0, "seconds": 0.012, "cut": [2000, 14000], "fall": 0.009, "level": -8}]},
   {"file": "Drums/Kicks/Kick RnB Trap Soul", "about": "a short word up front and a low G that stays for the night", "seconds": 0.66, "fade": 0.3, "drive": 7, "layers": [
    {"thump": [400, 49], "bend": 0.028, "seconds": 0.85, "glide": [[0, 18], [0.006, 0]], "level": 0},
    {"take": "kick light", "length": 0.08, "fall": 0.045, "cut": [250, null], "level": -12},
@@ -428,7 +421,7 @@
   {"file": "Drums/Snares/Snare RnB Gospel", "about": "a real snare, wide open, for the last chorus and the one after that", "hall": "church", "wet": -12, "seconds": 0.8, "fade": 0.42, "drive": 4, "layers": [
    {"take": "skins:Snare Drum, Modern 1/Snare2_HitSN_v9_rr1_Mid.wav", "length": 0.4, "fall": 0.2, "cut": [120, null], "bands": [[205, 3, 1.2], [620, -4, 1.5], [3500, 7, "high"]], "squash": 4, "level": 0},
    {"take": "snare open", "length": 0.35, "fall": 0.2, "cut": [250, null], "level": -7}]},
-  {"file": "Drums/Snares/Snare RnB Midnight", "about": "one stroke in an underground garage", "hall": "garage", "wet": -5, "seconds": 1.6, "fade": 0.9, "drive": 6, "layers": [
+  {"file": "Drums/Snares/Snare RnB Midnight", "about": "one stroke in an underground garage", "hidden": true, "hall": "garage", "wet": -5, "seconds": 1.6, "fade": 0.9, "drive": 6, "layers": [
    {"take": "snare muffled", "pitch": -1, "length": 0.26, "fall": 0.12, "cut": [140, 8000], "bands": [[200, 1, 1.0], [2500, 6, "high"]], "squash": 5, "level": 0},
    {"take": "clap flat", "length": 0.14, "fall": 0.07, "cut": [600, null], "level": -5}]},
   {"file": "Drums/Snares/Snare RnB Millennium", "about": "thin, high and very sure of itself", "seconds": 0.17, "fade": 0.07, "drive": 8, "layers": [
@@ -450,11 +443,6 @@
   {"file": "Drums/Snares/Snare RnB Quiet Storm", "about": "a machine that says \"psh\"", "hall": "plate", "wet": -12, "seconds": 0.8, "fade": 0.45, "drive": 4, "layers": [
    {"thump": [340, 185], "bend": 0.015, "seconds": 0.16, "level": -2},
    {"noise": 0, "seconds": 0.24, "cut": [1400, 11000], "shape": [[0, 0], [0.03, -5], [0.24, -34]], "level": 0}]},
-  {"file": "Drums/Snares/Snare RnB Roll 1 Bar 66 BPM", "about": "a bar of thirty-seconds that begins as a whisper", "seconds": 3.63636, "fade": 0.02, "bpm": 66, "loudness": -16, "drive": 5, "layers": [
-   {"take": "Drums/Snares/Snare RnB Ghost", "times": [[0.0, -15.0], [0.11364, -19.87749], [0.22727, -17.67668], [0.34091, -19.42963], [0.45455, -14.14676], [0.56818, -18.83388], [0.68182, -16.49479], [0.79545, -18.13224], [0.90909, -12.7483], [1.02273, -17.34463], [1.13636, -14.92259], [1.25, -16.48331], [1.36364, -11.02773], [1.47727, -15.5567], [1.59091, -13.07094], [1.70455, -14.57109], [1.81818, -9.05772], [1.93182, -13.53135], [2.04545, -10.99245], [2.15909, -12.44142], [2.27273, -6.87868], [2.38636, -11.30455], [2.5, -8.71939], [2.61364, -10.12348], [2.72727, -4.51712], [2.84091, -8.90056], [2.95455, -6.27406], [3.06818, -7.63785], [3.18182, -1.99213], [3.29545, -6.33713], [3.40909, -3.67302], [3.52273, -5.0]], "bands": [[2500, 4, "high"]], "level": 0},
-   {"take": "Drums/Snares/Snare RnB Neo Soul", "length": 0.1, "fall": 0.045, "times": [[0.0, -26.0], [0.11364, -29.57797], [0.22727, -29.03044], [0.34091, -28.42281], [0.45455, -23.77253], [0.56818, -27.08859], [0.68182, -26.37656], [0.79545, -25.6403], [0.90909, -20.88262], [1.02273, -24.10573], [1.13636, -23.31134], [1.25, -22.50088], [1.36364, -17.67553], [1.47727, -20.83629], [1.59091, -19.98403], [1.70455, -19.1195], [1.81818, -14.24336], [1.93182, -17.35619], [2.04545, -16.45851], [2.15909, -15.55081], [2.27273, -10.63349], [2.38636, -13.70695], [2.5, -12.77154], [2.61364, -11.82758], [2.72727, -6.87538], [2.84091, -9.91521], [2.95455, -8.94732], [3.06818, -7.97196], [3.18182, -2.98935], [3.29545, -5.99969], [3.40909, -5.00318], [3.52273, -4.0]], "level": -4}]},
-  {"file": "Drums/Snares/Snare RnB Roll Triplets 1 Beat 94 BPM", "about": "six in a beat, each a little closer", "seconds": 0.6383, "fade": 0.02, "bpm": 94, "drive": 5, "layers": [
-   {"take": "Drums/Snares/Snare RnB Nineties", "length": 0.09, "fall": 0.04, "times": [[0.0, -9], [0.10638, -7], [0.21277, -6], [0.31915, -4], [0.42553, -2], [0.53191, 0]], "level": 0}]},
   {"file": "Drums/Snares/Snare RnB Slow Jam", "about": "a soft stick and a second and a half of plate", "hall": "plate", "wet": -9, "seconds": 1.2, "fade": 0.7, "drive": 4, "layers": [
    {"take": "snare maple", "pitch": -2, "length": 0.28, "fall": 0.15, "cut": [130, null], "bands": [[190, 1, 1.0], [520, -4, 1.2], [3000, 8, "high"]], "squash": 5, "level": 0},
    {"take": "finger one", "length": 0.1, "fall": 0.05, "cut": [700, null], "level": -8}]},
@@ -477,8 +465,6 @@
    {"noise": 0, "seconds": 0.012, "cut": [800, 14000], "fall": 0.007, "times": [[0, -3], [0.01, -1.5], [0.02, 0]], "level": 0},
    {"noise": 0, "seconds": 0.18, "cut": [800, 14000], "bands": [[1250, 5, 0.8]], "shape": [[0, 0], [0.054, -9], [0.18, -36]], "delay": 0.03, "level": -1},
    {"take": "clap hard", "length": 0.12, "fall": 0.06, "cut": [600, null], "hall": "gate", "wet": -3, "level": -3}]},
-  {"file": "Drums/Claps/Clap RnB Reverse 1 Beat 78 BPM", "about": "a clap that has been waiting behind the door", "drive": 5, "seconds": 0.76923, "fade": 0.01, "backwards": true, "bpm": 78, "layers": [
-   {"take": "Drums/Claps/Clap RnB Church", "level": 0}]},
   {"file": "Drums/Claps/Clap RnB Slow", "about": "hands that arrive one after the other", "hall": "plate", "wet": -12, "seconds": 0.8, "fade": 0.45, "drive": 4, "layers": [
    {"takes": ["metals:Claps/Clap_rr2.wav", "metals:Claps/Clap_rr6.wav", "metals:Claps/Clap_rr4.wav"], "loose": 0.034, "wide": 0.9, "length": 0.14, "fall": 0.07, "cut": [450, 9000], "level": 0}]},
   {"file": "Drums/Claps/Clap RnB Soft", "about": "two palms, late at night", "hall": "studio", "wet": -12, "seconds": 0.35, "fade": 0.18, "drive": 6, "loudness": -17, "layers": [
@@ -510,18 +496,14 @@
    {"take": "hat open", "length": 0.95, "fall": 0.5, "cut": [400, null], "level": 0}]},
   {"file": "Drums/Hats/Hat RnB Real", "about": "two good cymbals and a foot that keeps them together", "seconds": 0.12, "fade": 0.055, "hall": "booth", "wet": -16, "layers": [
    {"take": "hat funk", "length": 0.1, "fall": 0.05, "cut": [400, null], "bands": [[6000, 2, "high"]], "level": 0}]},
-  {"file": "Drums/Hats/Hat RnB Roll 1 Beat 68 BPM", "about": "eight thirty-seconds with a dip in the middle", "seconds": 0.88235, "fade": 0.02, "bpm": 68, "loudness": -23, "layers": [
-   {"take": "Drums/Hats/Hat RnB Machine", "length": 0.07, "times": [[0.0, 0], [0.11029, -7], [0.22059, -5], [0.33088, -9], [0.44118, -6], [0.55147, -8], [0.66176, -3], [0.77206, -1]], "level": 0}]},
-  {"file": "Drums/Hats/Hat RnB Roll Triplets 1 Beat 68 BPM", "about": "twelve small steps on tiptoe", "seconds": 0.88235, "fade": 0.02, "bpm": 68, "loudness": -23, "layers": [
-   {"take": "Drums/Hats/Hat RnB Machine", "length": 0.055, "times": [[0.0, 0], [0.07353, -9], [0.14706, -7], [0.22059, -4], [0.29412, -9], [0.36765, -7], [0.44118, -4], [0.51471, -8], [0.58824, -6], [0.66176, -3], [0.73529, -5], [0.80882, 0]], "level": 0}]},
   {"file": "Drums/Hats/Hat RnB Tape", "about": "darker on every copy", "seconds": 0.12, "fade": 0.05, "drive": 5, "cut": [400, 7500], "layers": [
    {"take": "hat phrase", "length": 0.1, "fall": 0.05, "cut": [500, 7000], "crush": [24000, 12], "level": 0}]},
-  {"file": "Drums/Hats/Hat RnB Tight", "about": "so short that it is nearly a tick", "seconds": 0.035, "fade": 0.014, "loudness": -24, "layers": [
+  {"file": "Drums/Hats/Hat RnB Tight", "about": "so short that it is nearly a tick", "hidden": true, "seconds": 0.035, "fade": 0.014, "loudness": -24, "layers": [
    {"metal": [317, 465, 540, 631, 822, 1047], "seconds": 0.03, "cut": [8000, null], "fall": 0.013, "level": 0},
    {"noise": -0.5, "seconds": 0.02, "cut": [8000, null], "fall": 0.009, "level": -8}]},
   {"file": "Drums/Cymbals/Crash RnB Big", "about": "for the last chorus", "hall": "church", "wet": -14, "seconds": 3.2, "fade": 1.7, "layers": [
    {"take": "crash right", "length": 2.6, "fall": 1.5, "cut": [220, null], "level": 0}]},
-  {"file": "Drums/Cymbals/Crash RnB Short", "about": "a hand, straight after the stick", "seconds": 0.36, "fade": 0.17, "layers": [
+  {"file": "Drums/Cymbals/Crash RnB Short", "about": "a hand, straight after the stick", "hidden": true, "seconds": 0.36, "fade": 0.17, "layers": [
    {"take": "crash right", "length": 0.3, "fall": 0.14, "cut": [300, null], "level": 0}]},
   {"file": "Drums/Cymbals/Crash RnB Soft", "about": "a cymbal that knows there is a singer", "hall": "hall", "wet": -13, "seconds": 3.0, "fade": 1.6, "layers": [
    {"take": "crash old", "pitch": -1, "length": 2.4, "fall": 1.4, "cut": [250, 8000], "level": 0}]},
@@ -578,7 +560,7 @@
    {"thump": [1720, 1650], "bend": 0.004, "seconds": 0.035, "level": 0},
    {"thump": [480, 460], "bend": 0.006, "seconds": 0.05, "level": -3},
    {"noise": 0, "seconds": 0.006, "cut": [2500, 14000], "fall": 0.004, "level": -10}]},
-  {"file": "Drums/Percussion/Rim RnB Plate", "about": "a side stick at the far end of a slow song", "seconds": 1.6, "fade": 0.95, "drive": 4, "layers": [
+  {"file": "Drums/Percussion/Rim RnB Plate", "about": "a side stick at the far end of a slow song", "hidden": true, "seconds": 1.6, "fade": 0.95, "drive": 4, "layers": [
    {"take": "side stick", "pitch": -1, "length": 0.15, "fall": 0.08, "cut": [180, null], "hall": "plate", "wet": -5, "level": 0}]},
   {"file": "Drums/Percussion/Rim RnB Soft", "about": "the side of the stick, laid across the drum", "hall": "booth", "wet": -14, "seconds": 0.22, "fade": 0.1, "drive": 5, "layers": [
    {"take": "side stick", "length": 0.15, "fall": 0.075, "cut": [180, null], "bands": [[3000, 3, "high"]], "level": 0}]},
@@ -594,11 +576,9 @@
    {"take": "fingers both", "start": 0.27, "length": 0.22, "fall": 0.1, "cut": [300, null], "level": 0}]},
   {"file": "Drums/Percussion/Snap RnB Crowd", "about": "six snaps around one microphone, not quite together", "seconds": 0.5, "fade": 0.27, "drive": 5, "loudness": -18, "layers": [
    {"takes": ["finger one", "finger two", "finger three", "finger four", "finger five", "finger six"], "loose": 0.016, "wide": 1.0, "start": 0.05, "length": 0.14, "fall": 0.07, "cut": [400, null], "hall": "studio", "wet": -11, "level": 0}]},
-  {"file": "Drums/Percussion/Snap RnB Echo 78 BPM", "about": "a snap, and the dotted eighths that agree with it", "seconds": 3.2, "fade": 1.5, "bpm": 78, "drive": 5, "loudness": -21, "layers": [
-   {"take": "finger one", "start": 0.025, "length": 0.12, "fall": 0.06, "cut": [450, null], "echo": [3, -7, 4], "hall": "plate", "wet": -13, "level": 0}]},
   {"file": "Drums/Percussion/Snap RnB One", "about": "one finger and one thumb, close enough to touch", "seconds": 0.15, "fade": 0.065, "drive": 8, "loudness": -20, "layers": [
    {"take": "finger two", "start": 0.05, "length": 0.13, "fall": 0.065, "cut": [350, null], "level": 0}]},
-  {"file": "Drums/Percussion/Snap RnB Plate", "about": "a snap, and the long bright shadow behind it", "seconds": 1.5, "fade": 0.9, "drive": 4, "loudness": -20, "layers": [
+  {"file": "Drums/Percussion/Snap RnB Plate", "about": "a snap, and the long bright shadow behind it", "hidden": true, "seconds": 1.5, "fade": 0.9, "drive": 4, "loudness": -20, "layers": [
    {"take": "finger three", "start": 0.055, "length": 0.12, "fall": 0.06, "cut": [400, null], "hall": "plate", "wet": -4, "level": 0}]},
   {"file": "Drums/Percussion/Snap RnB Stairs", "about": "somebody waiting at the bottom of the stairs", "seconds": 1.2, "fade": 0.7, "drive": 4, "loudness": -20, "layers": [
    {"take": "finger loud", "start": 1.13, "length": 0.2, "fall": 0.1, "cut": [300, null], "hall": "garage", "wet": -4, "level": 0}]},
@@ -639,8 +619,6 @@
    {"play": "upright bass", "notes": "C2", "seconds": 1.3, "cut": [34, null], "squash": 2, "level": 0}]},
   {"file": "Bass/Bass RnB Electric C2", "about": "a real electric bass and two patient fingers", "seconds": 1.7, "fade": 0.35, "drive": 3, "cut": [28, 7000], "layers": [
    {"play": "band bass", "notes": "C2", "seconds": 1.5, "cut": [34, null], "squash": 4, "drive": 3, "level": 0}]},
-  {"file": "Bass/Bass RnB Electric Short C2", "about": "the same string, stopped by the same hand", "seconds": 0.3, "fade": 0.08, "drive": 4, "cut": [28, 7000], "layers": [
-   {"play": "band bass", "notes": "C2", "seconds": 0.2, "release": 0.05, "cut": [34, null], "squash": 4, "drive": 3, "level": 0}]},
   {"file": "Bass/Bass RnB Fretless C2", "about": "a real fretless bass: it sings a little, because nothing stops it", "seconds": 0.85, "fade": 0.25, "drive": 2, "cut": [28, null], "layers": [
    {"play": "fretless bass", "notes": "C2", "seconds": 0.72, "level": 0}]},
   {"file": "Bass/Bass RnB Fretless Slide C2", "about": "the finger finds the C a moment after the note does", "seconds": 0.82, "fade": 0.2, "drive": 2, "cut": [28, null], "layers": [
@@ -662,9 +640,6 @@
   {"file": "Bass/Bass RnB Round C1", "about": "a sine with a little bit of thumb on it", "seconds": 0.85, "fade": 0.16, "drive": 5, "cut": [26, null], "layers": [
    {"play": "round bass", "notes": "C1", "seconds": 0.7, "level": 0},
    {"play": "sub", "notes": "C1", "seconds": 0.6, "level": -8}]},
-  {"file": "Bass/Bass RnB Round Short C1", "about": "the same, and gone", "seconds": 0.26, "fade": 0.07, "drive": 5, "cut": [26, null], "layers": [
-   {"play": "round bass", "notes": "C1", "seconds": 0.15, "level": 0},
-   {"play": "sub", "notes": "C1", "seconds": 0.13, "level": -8}]},
   {"file": "Bass/Bass RnB Slapped C2", "about": "a thumb that means business", "seconds": 0.33, "fade": 0.08, "drive": 4, "cut": [30, null], "layers": [
    {"play": "slapped bass", "notes": "C2", "seconds": 0.3, "squash": 3, "level": 0}]},
   {"file": "Bass/Bass RnB Slide Off C2", "about": "a long C, and then the whole hand slides off the neck", "seconds": 3.4, "fade": 0.5, "squash": 4, "drive": 3, "cut": [28, null], "layers": [
@@ -717,8 +692,6 @@
    {"play": "jazz guitar", "notes": "C3 Eb3 Bb3 D4 G4", "seconds": 2.2, "strum": 0.022, "level": 0}]},
   {"file": "Chords/Chord RnB Guitar Nylon Cm", "about": "a real nylon-string guitar, five strings, one breath", "seconds": 3.2, "fade": 1.3, "squash": 3, "layers": [
    {"play": "nylon guitar", "notes": "C3 G3 C4 Eb4 G4", "seconds": 2.4, "strum": 0.035, "hall": "studio", "wet": -13, "level": 0}]},
-  {"file": "Chords/Chord RnB Guitar Reverse 1 Bar 136 BPM C#m9", "about": "a guitar that knows how it ends", "bpm": 136, "seconds": 1.76471, "fade": 0.02, "backwards": true, "squash": 6, "layers": [
-   {"play": "clean guitar", "notes": "C#3 G#3 B3 D#4 E4", "seconds": 1.72, "strum": 0.02, "cut": [100, 6000], "hall": "hall", "wet": -6, "level": 0}]},
   {"file": "Chords/Chord RnB Guitar Steel Fm9", "about": "a real steel-string guitar and a pick, all six strings at once", "seconds": 3.4, "fade": 1.4, "squash": 4, "layers": [
    {"play": "steel guitar", "notes": "F2 C3 Ab3 C4 Eb4 G4", "seconds": 2.6, "strum": 0.02, "hall": "studio", "wet": -14, "level": 0}]},
   {"file": "Chords/Chord RnB Keys Abmaj9", "about": "and where it goes to forget about it", "seconds": 3.4, "fade": 1.1, "hall": "room", "wet": -13, "layers": [
@@ -733,13 +706,8 @@
    {"play": "electric piano", "notes": "F2 Eb3 Ab3 C4 G4", "seconds": 2.6, "strum": 0.007, "squash": 2, "pulse": [4.8, 3], "drive": 2, "bands": [[2600, 4, "high"]], "level": 0}]},
   {"file": "Chords/Chord RnB Keys G7#9", "about": "trouble, politely put", "seconds": 3.2, "fade": 1.1, "hall": "room", "wet": -13, "layers": [
    {"play": "electric piano", "notes": "G1 F2 B2 F3 Bb3", "seconds": 2.4, "strum": 0.007, "squash": 2, "pulse": [4.8, 3], "drive": 2, "bands": [[2600, 4, "high"]], "level": 0}]},
-  {"file": "Chords/Chord RnB Keys Phaser Fm9", "about": "the same piano at the bottom of a swimming pool with the lights on", "seconds": 3.8, "fade": 1.3, "squash": 3, "layers": [
-   {"play": "electric piano", "notes": "F2 Eb3 Ab3 C4 G4", "seconds": 2.8, "strum": 0.008, "phaser": [700, 1.4, 0.35, 2.0], "drive": 4, "hall": "plate", "wet": -14, "level": 0}]},
   {"file": "Chords/Chord RnB Keys Rolled Dbmaj9", "about": "rolled from the bottom, slowly, for the last chord", "seconds": 5.0, "fade": 1.8, "squash": 2, "layers": [
    {"play": "mellow electric piano", "notes": "Db2 Ab2 F3 C4 Eb4 Ab4", "seconds": 3.6, "strum": 0.085, "pulse": [4.2, 3], "hall": "plate", "wet": -12, "level": 0}]},
-  {"file": "Chords/Chord RnB Keys Tape Abmaj9", "about": "the same piano on a cassette that has been played too often", "seconds": 3.1, "fade": 0.9, "drive": 6, "layers": [
-   {"play": "mellow electric piano", "notes": "Ab2 G3 Bb3 C4 Eb4", "seconds": 2.6, "wow": [20, 0.8], "cut": [120, 3600], "drive": 6, "level": 0},
-   {"noise": 1, "seconds": 3.0, "cut": [600, 6000], "level": -32}]},
   {"file": "Chords/Chord RnB Piano Bb9sus", "about": "the chord before the choir stands up", "seconds": 4.6, "fade": 1.8, "squash": 3, "layers": [
    {"play": "grand piano", "notes": "Bb1 Bb2 Ab3 C4 Eb4 F4", "seconds": 3.0, "strum": 0.01, "hall": "church", "wet": -12, "level": 0}]},
   {"file": "Chords/Chord RnB Piano Cm9", "about": "a real grand piano, the lid half open", "seconds": 4.4, "fade": 1.7, "squash": 3, "layers": [
@@ -916,35 +884,14 @@
    {"take": "sisters", "start": 0.05, "length": 0.5, "pitch": -5.9, "rise": 0.003, "fall": 0.06, "cut": [170, null], "bands": [[4500, 4, "high"]], "level": 0}]},
   {"file": "Vocals/Vocal RnB Chop Deep C", "about": "an \"ahh\" from the bottom of the stairs", "seconds": 1.4, "fade": 0.6, "drive": 2, "squash": 3, "hall": "plate", "wet": -12, "layers": [
    {"take": "deep ahh", "start": 0.03, "length": 0.5, "pitch": -4.2, "rise": 0.004, "fall": 0.12, "cut": [95, null], "bands": [[3500, 4, "high"]], "level": 0}]},
-  {"file": "Vocals/Vocal RnB Chop Echo 136 BPM Eb", "about": "said once and heard five times", "bpm": 136, "seconds": 3.2, "fade": 1.4, "drive": 2, "squash": 3, "layers": [
-   {"take": "sisters", "start": 0.14, "length": 0.2, "pitch": -3.03, "rise": 0.003, "fall": 0.06, "cut": [170, null], "bands": [[4500, 4, "high"]], "echo": [3, -4.5, 4], "hall": "hall", "wet": -11, "level": 0}]},
   {"file": "Vocals/Vocal RnB Chop Fall C", "about": "starts the sentence, forgets the rest", "seconds": 1.5, "fade": 0.6, "drive": 2, "squash": 3, "hall": "plate", "wet": -12, "layers": [
    {"take": "sisters", "start": 1.42, "length": 0.62, "pitch": -7.94, "rise": 0.003, "fall": 0.4, "cut": [170, null], "bands": [[4500, 4, "high"]], "glide": [[0, 0], [0.55, 0], [1.0, -7]], "level": 0}]},
   {"file": "Vocals/Vocal RnB Chop High C", "about": "a word that lost both its ends, on tiptoe", "seconds": 0.9, "fade": 0.45, "drive": 2, "squash": 3, "hall": "plate", "wet": -12, "layers": [
    {"take": "word", "start": 2.55, "length": 0.34, "pitch": 5.74, "rise": 0.003, "fall": 0.05, "cut": [190, null], "bands": [[4500, 3, "high"]], "level": 0}]},
-  {"file": "Vocals/Vocal RnB Chop Stutter 1 Beat 136 BPM Eb", "about": "a word that got its sleeve caught in the door", "bpm": 136, "seconds": 0.44118, "fade": 0.015, "drive": 3, "layers": [
-   {"take": "sisters", "start": 0.14, "length": 0.082, "pitch": -3.03, "rise": 0.003, "fall": 0.02, "cut": [170, null], "bands": [[4500, 4, "high"]], "delay": 0.0, "level": -4},
-   {"take": "sisters", "start": 0.14, "length": 0.082, "pitch": -3.03, "rise": 0.003, "fall": 0.02, "cut": [170, null], "bands": [[4500, 4, "high"]], "delay": 0.11029, "level": -3},
-   {"take": "sisters", "start": 0.14, "length": 0.082, "pitch": -3.03, "rise": 0.003, "fall": 0.02, "cut": [170, null], "bands": [[4500, 4, "high"]], "delay": 0.22059, "level": -2},
-   {"take": "sisters", "start": 0.14, "length": 0.082, "pitch": -3.03, "rise": 0.003, "fall": 0.02, "cut": [170, null], "bands": [[4500, 4, "high"]], "delay": 0.33088, "level": -1}]},
   {"file": "Vocals/Vocal RnB Falsetto C", "about": "the note above the note", "seconds": 3.8, "fade": 1.5, "hall": "hall", "wet": -9, "layers": [
    {"take": "aah long", "start": 0.1, "length": 2.7, "pitch": 3.76, "rise": 0.05, "fall": 0.6, "ensemble": true, "cut": [200, null], "bands": [[4000, 4, "high"]], "level": 0}]},
   {"file": "Vocals/Vocal RnB Harmonies 4 Bars 100 BPM G#m", "about": "a whole song on one pair of lungs: the bass, the chords and the drums are all the same mouth", "bpm": 100, "seconds": 9.6, "fade": 0.01, "squash": 3, "layers": [
    {"take": "harmonies", "length": 9.6, "level": 0}]},
-  {"file": "Vocals/Vocal RnB Harmonies Slow 4 Bars 84 BPM Fm", "about": "the same four bars on a slower tape, three steps down", "bpm": 84, "seconds": 11.42857, "fade": 0.02, "squash": 3, "layers": [
-   {"take": "harmonies", "length": 9.6, "pitch": -3.01847, "hall": "room", "wet": -15, "level": 0}]},
-  {"file": "Vocals/Vocal RnB Harmony Bb7", "about": "and the chord that wants an answer", "seconds": 2.2, "fade": 0.9, "squash": 2, "layers": [
-   {"take": "harmonies", "start": 7.215, "length": 1.14, "pitch": -3, "rise": 0.004, "fall": 0.09, "hall": "plate", "wet": -12, "level": 0}]},
-  {"file": "Vocals/Vocal RnB Harmony Eb", "about": "the same singer, all of them, on their way up", "seconds": 1.5, "fade": 0.8, "squash": 2, "layers": [
-   {"take": "harmonies", "start": 1.82, "length": 0.57, "pitch": -3, "rise": 0.004, "fall": 0.09, "hall": "plate", "wet": -12, "level": 0}]},
-  {"file": "Vocals/Vocal RnB Harmony Ebmaj7", "about": "and the answer", "seconds": 1.4, "fade": 0.8, "squash": 2, "layers": [
-   {"take": "harmonies", "start": 6.02, "length": 0.56, "pitch": -1, "rise": 0.004, "fall": 0.09, "hall": "plate", "wet": -12, "level": 0}]},
-  {"file": "Vocals/Vocal RnB Harmony Fm", "about": "one singer, over and over, until there was a whole group of them", "seconds": 2.2, "fade": 0.9, "squash": 2, "layers": [
-   {"take": "harmonies", "start": 2.425, "length": 1.16, "pitch": -3, "rise": 0.004, "fall": 0.09, "hall": "plate", "wet": -12, "level": 0}]},
-  {"file": "Vocals/Vocal RnB Harmony Gm", "about": "lower and shorter: a full stop", "seconds": 1.4, "fade": 0.8, "squash": 2, "layers": [
-   {"take": "harmonies", "start": 3.635, "length": 0.55, "pitch": -1, "rise": 0.004, "fall": 0.09, "hall": "plate", "wet": -12, "level": 0}]},
-  {"file": "Vocals/Vocal RnB Harmony Long Fm", "about": "the group again, holding on for the end of the line", "seconds": 4.6, "fade": 1.6, "squash": 2, "layers": [
-   {"take": "harmonies", "start": 2.5, "length": 1.0, "pitch": -3, "rise": 0.004, "fall": 0.5, "grains": [0.16, 2.4], "hall": "hall", "wet": -9, "level": 0}]},
   {"file": "Vocals/Vocal RnB Hey", "about": "from the other side of the studio glass", "seconds": 1.1, "fade": 0.5, "drive": 3, "hall": "room", "wet": -10, "layers": [
    {"take": "shout hey", "cut": [130, null], "squash": 4, "level": 0}]},
   {"file": "Vocals/Vocal RnB Hey Gang", "about": "a whole group and one microphone", "seconds": 1.1, "fade": 0.5, "drive": 4, "squash": 3, "hall": "short plate", "wet": -10, "layers": [
@@ -962,19 +909,8 @@
    {"take": "harmonies", "start": 5.42, "length": 0.55, "cut": [90, null], "fall": 0.04, "level": 0}]},
   {"file": "Vocals/Vocal RnB Oh Yeah", "about": "two words, and every slow song there is", "seconds": 1.9, "fade": 0.6, "drive": 2, "hall": "plate", "wet": -12, "layers": [
    {"take": "oh yeah", "cut": [110, null], "bands": [[4000, 3, "high"]], "squash": 5, "level": 0}]},
-  {"file": "Vocals/Vocal RnB Ooh C", "about": "one note, close to the microphone, eyes closed", "seconds": 4.0, "fade": 1.5, "hall": "plate", "wet": -12, "layers": [
-   {"take": "ooh long", "start": 0.1, "length": 2.0, "pitch": -5.8, "rise": 0.05, "fall": 0.6, "cut": [150, null], "bands": [[2200, 8, "high"]], "ensemble": true, "level": 0}]},
-  {"file": "Vocals/Vocal RnB Reverse 1 Bar 66 BPM Cm7", "about": "a choir breathing in the first word of the chorus", "bpm": 66, "seconds": 3.63636, "fade": 0.02, "backwards": true, "squash": 4, "layers": [
-   {"take": "choir triad", "start": 0.28, "length": 2.6, "pitch": -1, "cut": [200, null], "bands": [[4000, 4, "high"]], "hall": "cathedral", "wet": -4, "level": 0},
-   {"play": "voice", "notes": "C3 G3", "seconds": 2.4, "cut": [110, null], "hall": "cathedral", "wet": -5, "level": -4}]},
-  {"file": "Vocals/Vocal RnB Run One 66 BPM Cm", "about": "one breath and twelve notes", "bpm": 66, "seconds": 4.83636, "fade": 1.0, "squash": 4, "hall": "plate", "wet": -11, "layers": [
+  {"file": "Vocals/Vocal RnB Run 66 BPM Cm", "about": "one breath and twelve notes", "bpm": 66, "seconds": 4.83636, "fade": 1.0, "squash": 4, "hall": "plate", "wet": -11, "layers": [
    {"take": "ooh long", "start": 0.12, "length": 4.53636, "rise": 0.02, "fall": 0.12, "glide": [[0, 1.2], [0.20477, 1.2], [0.24977, 4.2], [0.43205, 4.2], [0.47705, 6.2], [1.11386, 6.2], [1.15886, 9.2], [1.34114, 9.2], [1.38614, 8.2], [1.56841, 8.2], [1.61341, 6.2], [1.79568, 6.2], [1.84068, 4.2], [2.02295, 4.2], [2.06795, 1.2], [2.25023, 1.2], [2.29523, -0.8], [2.4775, -0.8], [2.5225, -2.8], [2.70477, -2.8], [2.74977, -0.8], [2.93205, -0.8], [2.97705, 1.2], [3.63636, 1.2]], "wow": [11, 5.2], "cut": [190, null], "bands": [[2500, 8, "high"]], "level": 0}]},
-  {"file": "Vocals/Vocal RnB Run Three 72 BPM Cm", "about": "three voices, one thought", "bpm": 72, "seconds": 3.8, "fade": 1.1, "squash": 4, "hall": "plate", "wet": -10, "layers": [
-   {"take": "ooh long", "start": 0.12, "length": 3.4, "rise": 0.02, "fall": 0.12, "glide": [[0, -2.8], [0.18583, -2.8], [0.23083, -0.8], [0.39417, -0.8], [0.43917, 1.2], [0.81083, 1.2], [0.85583, 4.2], [1.01917, 4.2], [1.06417, 1.2], [1.2275, 1.2], [1.2725, -0.8], [1.43583, -0.8], [1.48083, 1.2], [1.64417, 1.2], [1.68917, 6.2], [2.5, 6.2]], "wow": [11, 5.2], "cut": [190, null], "bands": [[2500, 8, "high"]], "pan": -0.25, "level": 0},
-   {"take": "ooh long", "start": 0.12, "length": 3.4, "rise": 0.02, "fall": 0.12, "glide": [[0, 1.2], [0.18583, 1.2], [0.23083, 4.2], [0.39417, 4.2], [0.43917, 6.2], [0.81083, 6.2], [0.85583, 8.2], [1.01917, 8.2], [1.06417, 6.2], [1.2275, 6.2], [1.2725, 4.2], [1.43583, 4.2], [1.48083, 6.2], [1.64417, 6.2], [1.68917, 9.2], [2.5, 9.2]], "wow": [11, 5.2], "cut": [190, null], "bands": [[2500, 8, "high"]], "pan": 0.25, "level": -2},
-   {"take": "ooh long", "start": 0.12, "length": 3.4, "rise": 0.02, "fall": 0.12, "glide": [[0, -5.8], [0.18583, -5.8], [0.23083, -3.8], [0.39417, -3.8], [0.43917, -2.8], [0.81083, -2.8], [0.85583, -0.8], [1.01917, -0.8], [1.06417, -2.8], [1.2275, -2.8], [1.2725, -3.8], [1.43583, -3.8], [1.48083, -2.8], [1.64417, -2.8], [1.68917, 1.2], [2.5, 1.2]], "wow": [11, 5.2], "cut": [190, null], "bands": [[2500, 8, "high"]], "level": -1}]},
-  {"file": "Vocals/Vocal RnB Run Two 94 BPM Cm", "about": "downstairs, two at a time", "bpm": 94, "seconds": 2.91489, "fade": 0.9, "squash": 4, "hall": "plate", "wet": -12, "layers": [
-   {"take": "ooh long", "start": 0.12, "length": 2.81489, "rise": 0.02, "fall": 0.12, "glide": [[0, 6.2], [0.29665, 6.2], [0.34165, 4.2], [0.37644, 4.2], [0.42144, 6.2], [0.45622, 6.2], [0.50122, 4.2], [0.6158, 4.2], [0.6608, 1.2], [0.77537, 1.2], [0.82037, -0.8], [0.93495, -0.8], [0.97995, 1.2], [1.09452, 1.2], [1.13952, -0.8], [1.17431, -0.8], [1.21931, -2.8], [1.2541, -2.8], [1.2991, -5.8], [1.91489, -5.8]], "wow": [11, 5.2], "cut": [190, null], "bands": [[2500, 8, "high"]], "level": 0}]},
   {"file": "Vocals/Vocal RnB Scat 4 Bars 120 BPM C", "about": "a trumpet solo by somebody who left the trumpet at home", "bpm": 120, "seconds": 8.0, "fade": 0.03, "hall": "room", "wet": -16, "layers": [
    {"take": "scat", "start": 0.023, "length": 8.04, "pitch": 0.08678, "cut": [110, null], "bands": [[4500, 3, "high"]], "squash": 5, "level": 0}]},
   {"file": "Vocals/Vocal RnB Sigh", "about": "after the last one", "seconds": 1.6, "fade": 0.6, "hall": "booth", "wet": -16, "loudness": -25, "layers": [
@@ -987,8 +923,6 @@
    {"take": "yeah", "cut": [110, null], "bands": [[4000, 3, "high"]], "squash": 4, "level": 0}]},
   {"file": "Vocals/Vocal RnB Yeah Low", "about": "the same word, further back in the chair", "seconds": 1.2, "fade": 0.5, "drive": 2, "hall": "booth", "wet": -13, "layers": [
    {"take": "yeah low", "pitch": -2, "cut": [90, null], "bands": [[4000, 3, "high"]], "squash": 4, "level": 0}]},
-  {"file": "FX/Chimes RnB Backwards 1 Bar 66 BPM", "about": "the mark tree, breathing in", "bpm": 66, "seconds": 3.63636, "fade": 0.4, "backwards": true, "loudness": -21, "layers": [
-   {"take": "metals:Mark Trees/Legacy/windchimes_desc1.wav", "start": 0.2, "length": 4.2, "cut": [600, null], "hall": "hall", "wet": -10, "level": 0}]},
   {"file": "FX/Chimes RnB Down", "about": "a real mark tree, brushed from the short end to the long one", "hall": "hall", "wet": -12, "seconds": 6.5, "fade": 2.2, "loudness": -21, "layers": [
    {"take": "metals:Mark Trees/Legacy/windchimes_desc1.wav", "cut": [600, null], "bands": [[6000, 2, "high"]], "level": 0}]},
   {"file": "FX/Chimes RnB Quick", "about": "the same tree, in a hurry", "hall": "hall", "wet": -13, "seconds": 5.0, "fade": 1.8, "loudness": -20, "layers": [
@@ -1014,10 +948,6 @@
   {"file": "FX/Fall RnB Strings Cm", "about": "a whole section sliding off its chairs", "seconds": 3.0, "fade": 1.2, "hall": "hall", "wet": -9, "squash": 3, "layers": [
    {"play": "violins", "notes": "G4 C5 Eb5", "seconds": 2.6, "lead": 0.05, "glide": [[0, 0], [0.5, 0], [2.2, -9]], "shape": [[0, 0], [0.8, -2], [2.2, -30]], "level": 0},
    {"play": "cellos", "notes": "C3 G3", "seconds": 2.6, "lead": 0.05, "glide": [[0, 0], [0.5, 0], [2.2, -9]], "shape": [[0, 0], [0.8, -2], [2.2, -30]], "level": -2}]},
-  {"file": "FX/Fall RnB Tape Stop Cm9", "about": "a finger on the reel, in the middle of the chorus", "seconds": 1.25, "fade": 0.14, "drive": 5, "cut": [30, null], "layers": [
-   {"play": "electric piano", "notes": "C3 Eb3 G3 Bb3 D4", "seconds": 2.4, "glide": [[0, 0], [0.16, 0], [0.5, -6], [0.85, -18], [1.15, -40]], "shape": [[0, 0], [0.9, -2], [1.2, -26]], "level": 0},
-   {"play": "warm pad", "notes": "C2 G2", "seconds": 1.6, "glide": [[0, 0], [0.16, 0], [0.5, -6], [0.85, -18], [1.15, -40]], "level": -4},
-   {"take": "Drums/Kicks/Kick RnB Neo Soul", "level": -4}]},
   {"file": "FX/Fx RnB Candle", "about": "a small flame, for company", "seconds": 2.1, "fade": 0.5, "squash": 4, "loudness": -23, "layers": [
    {"take": "candle", "start": 0.6, "length": 2.0, "fall": 0.5, "cut": [100, null], "squash": 9, "drive": 6, "level": 0}]},
   {"file": "FX/Fx RnB Champagne", "about": "a real glass, filling up", "seconds": 3.4, "fade": 0.7, "squash": 4, "loudness": -22, "layers": [
@@ -1097,45 +1027,6 @@
    {"play": "harp", "notes": "Ab5", "seconds": 1.6, "delay": 0.798, "cut": [100, null], "level": -0.54545},
    {"play": "harp", "notes": "Bb5", "seconds": 1.6, "delay": 0.84, "cut": [100, null], "level": -0.36364},
    {"play": "harp", "notes": "C6", "seconds": 1.6, "delay": 0.882, "cut": [100, null], "level": -0.18182}]},
-  {"file": "FX/Harp RnB Up and Down Cm", "about": "for the moment when somebody opens a door in slow motion", "hall": "hall", "wet": -10, "seconds": 4.4, "fade": 1.8, "squash": 3, "layers": [
-   {"play": "harp", "notes": "C3", "seconds": 1.6, "delay": 0.0, "cut": [100, null], "level": -5.0},
-   {"play": "harp", "notes": "D3", "seconds": 1.6, "delay": 0.036, "cut": [100, null], "level": -4.77273},
-   {"play": "harp", "notes": "Eb3", "seconds": 1.6, "delay": 0.072, "cut": [100, null], "level": -4.54545},
-   {"play": "harp", "notes": "F3", "seconds": 1.6, "delay": 0.108, "cut": [100, null], "level": -4.31818},
-   {"play": "harp", "notes": "G3", "seconds": 1.6, "delay": 0.144, "cut": [100, null], "level": -4.09091},
-   {"play": "harp", "notes": "Ab3", "seconds": 1.6, "delay": 0.18, "cut": [100, null], "level": -3.86364},
-   {"play": "harp", "notes": "Bb3", "seconds": 1.6, "delay": 0.216, "cut": [100, null], "level": -3.63636},
-   {"play": "harp", "notes": "C4", "seconds": 1.6, "delay": 0.252, "cut": [100, null], "level": -3.40909},
-   {"play": "harp", "notes": "D4", "seconds": 1.6, "delay": 0.288, "cut": [100, null], "level": -3.18182},
-   {"play": "harp", "notes": "Eb4", "seconds": 1.6, "delay": 0.324, "cut": [100, null], "level": -2.95455},
-   {"play": "harp", "notes": "F4", "seconds": 1.6, "delay": 0.36, "cut": [100, null], "level": -2.72727},
-   {"play": "harp", "notes": "G4", "seconds": 1.6, "delay": 0.396, "cut": [100, null], "level": -2.5},
-   {"play": "harp", "notes": "Ab4", "seconds": 1.6, "delay": 0.432, "cut": [100, null], "level": -2.27273},
-   {"play": "harp", "notes": "Bb4", "seconds": 1.6, "delay": 0.468, "cut": [100, null], "level": -2.04545},
-   {"play": "harp", "notes": "C5", "seconds": 1.6, "delay": 0.504, "cut": [100, null], "level": -1.81818},
-   {"play": "harp", "notes": "D5", "seconds": 1.6, "delay": 0.54, "cut": [100, null], "level": -1.59091},
-   {"play": "harp", "notes": "Eb5", "seconds": 1.6, "delay": 0.576, "cut": [100, null], "level": -1.36364},
-   {"play": "harp", "notes": "F5", "seconds": 1.6, "delay": 0.612, "cut": [100, null], "level": -1.13636},
-   {"play": "harp", "notes": "G5", "seconds": 1.6, "delay": 0.648, "cut": [100, null], "level": -0.90909},
-   {"play": "harp", "notes": "Ab5", "seconds": 1.6, "delay": 0.684, "cut": [100, null], "level": -0.68182},
-   {"play": "harp", "notes": "Bb5", "seconds": 1.6, "delay": 0.72, "cut": [100, null], "level": -0.45455},
-   {"play": "harp", "notes": "C6", "seconds": 1.6, "delay": 0.756, "cut": [100, null], "level": -0.22727},
-   {"play": "harp", "notes": "C6", "seconds": 1.6, "delay": 0.0, "cut": [100, null], "times": [[0.84, 0]], "level": 0.0},
-   {"play": "harp", "notes": "Bb5", "seconds": 1.6, "delay": 0.06, "cut": [100, null], "times": [[0.84, 0]], "level": -0.375},
-   {"play": "harp", "notes": "G5", "seconds": 1.6, "delay": 0.12, "cut": [100, null], "times": [[0.84, 0]], "level": -0.75},
-   {"play": "harp", "notes": "F5", "seconds": 1.6, "delay": 0.18, "cut": [100, null], "times": [[0.84, 0]], "level": -1.125},
-   {"play": "harp", "notes": "Eb5", "seconds": 1.6, "delay": 0.24, "cut": [100, null], "times": [[0.84, 0]], "level": -1.5},
-   {"play": "harp", "notes": "C5", "seconds": 1.6, "delay": 0.3, "cut": [100, null], "times": [[0.84, 0]], "level": -1.875},
-   {"play": "harp", "notes": "Bb4", "seconds": 1.6, "delay": 0.36, "cut": [100, null], "times": [[0.84, 0]], "level": -2.25},
-   {"play": "harp", "notes": "G4", "seconds": 1.6, "delay": 0.42, "cut": [100, null], "times": [[0.84, 0]], "level": -2.625},
-   {"play": "harp", "notes": "F4", "seconds": 1.6, "delay": 0.48, "cut": [100, null], "times": [[0.84, 0]], "level": -3.0},
-   {"play": "harp", "notes": "Eb4", "seconds": 1.6, "delay": 0.54, "cut": [100, null], "times": [[0.84, 0]], "level": -3.375},
-   {"play": "harp", "notes": "C4", "seconds": 1.6, "delay": 0.6, "cut": [100, null], "times": [[0.84, 0]], "level": -3.75},
-   {"play": "harp", "notes": "Bb3", "seconds": 1.6, "delay": 0.66, "cut": [100, null], "times": [[0.84, 0]], "level": -4.125},
-   {"play": "harp", "notes": "G3", "seconds": 1.6, "delay": 0.72, "cut": [100, null], "times": [[0.84, 0]], "level": -4.5},
-   {"play": "harp", "notes": "F3", "seconds": 1.6, "delay": 0.78, "cut": [100, null], "times": [[0.84, 0]], "level": -4.875},
-   {"play": "harp", "notes": "Eb3", "seconds": 1.6, "delay": 0.84, "cut": [100, null], "times": [[0.84, 0]], "level": -5.25},
-   {"play": "harp", "notes": "C3", "seconds": 1.6, "delay": 0.9, "cut": [100, null], "times": [[0.84, 0]], "level": -5.625}]},
   {"file": "FX/Impact RnB Car", "about": "a car door, and the end of the argument", "hall": "garage", "wet": -11, "seconds": 2.0, "fade": 1.0, "drive": 6, "squash": 4, "layers": [
    {"take": "car door", "start": 4.37, "length": 0.75, "fall": 0.3, "cut": [35, null], "bands": [[90, 5, 0.8]], "level": 0},
    {"thump": [95, 46], "bend": 0.05, "seconds": 0.5, "level": -7}]},
@@ -1150,17 +1041,6 @@
    {"take": "Drums/Claps/Clap RnB Soft", "level": -9}]},
   {"file": "FX/Needle RnB Drop", "about": "a real needle, finding a real record", "seconds": 2.6, "fade": 0.5, "squash": 5, "loudness": -26, "layers": [
    {"take": "needle", "start": 0.5, "length": 2.6, "fall": 0.5, "cut": [45, null], "squash": 10, "drive": 8, "level": 0}]},
-  {"file": "FX/Reverse RnB Cymbal 2 Beats 86 BPM", "about": "a crash that arrives instead of leaving", "bpm": 86, "seconds": 1.39535, "fade": 0.5, "backwards": true, "layers": [
-   {"take": "Drums/Cymbals/Crash RnB Soft", "hall": "hall", "wet": -9, "level": 0}]},
-  {"file": "FX/Reverse RnB Drum 1 Beat 106 BPM", "about": "the last beat, folded inside out", "bpm": 106, "seconds": 0.56604, "fade": 0.2, "backwards": true, "layers": [
-   {"take": "Drums/Snares/Snare RnB New Jack", "hall": "plate", "wet": -7, "level": 0}]},
-  {"file": "FX/Reverse RnB Electric 1 Bar 66 BPM Cm9", "about": "an electric piano that starts with its last echo", "bpm": 66, "seconds": 3.63636, "fade": 0.6, "backwards": true, "squash": 4, "layers": [
-   {"play": "electric piano", "notes": "C3 G3 Bb3 D4 Eb4", "seconds": 1.0, "cut": [90, null], "hall": "cathedral", "wet": 4, "level": 0}]},
-  {"file": "FX/Reverse RnB Guitar 1 Bar 94 BPM Fm9", "about": "a guitar walking backwards into the room", "bpm": 94, "seconds": 2.55319, "fade": 0.4, "backwards": true, "squash": 5, "layers": [
-   {"play": "clean guitar", "notes": "F3 C4 Eb4 Ab4", "seconds": 1.4, "strum": 0.02, "cut": [110, null], "hall": "hall", "wet": 0, "level": 0}]},
-  {"file": "FX/Reverse RnB Strings 1 Bar 72 BPM Cm", "about": "a string section, seen in the mirror", "bpm": 72, "seconds": 3.33333, "fade": 0.6, "backwards": true, "squash": 4, "layers": [
-   {"play": "violins short", "notes": "G4 C5 Eb5", "seconds": 0.5, "hall": "cathedral", "wet": 3, "level": 0},
-   {"play": "cellos short", "notes": "C3 G3", "seconds": 0.5, "hall": "cathedral", "wet": 3, "level": -1}]},
   {"file": "FX/Riser RnB Air 2 Bars 66 BPM", "about": "a long breath of noise, for a slow song", "bpm": 66, "seconds": 7.27273, "fade": 0.03, "loudness": -20, "layers": [
    {"noise": 0, "seconds": 7.32273, "cut": [250, null], "open": [[0, 320], [5.45455, 2200], [7.27273, 9000]], "sharp": 1.4, "shape": [[0, -28], [5.45455, -8], [7.27273, 0]], "chorus": [0.3, 5], "hall": "hall", "wet": -10, "level": 0}]},
   {"file": "FX/Riser RnB Cymbal 1 Bar 94 BPM", "about": "a real cymbal and two soft mallets", "bpm": 94, "seconds": 2.55319, "fade": 0.08, "squash": 3, "loudness": -19, "layers": [
@@ -1168,8 +1048,6 @@
   {"file": "FX/Riser RnB Filter 2 Bars 136 BPM C#m", "about": "a pad behind a curtain, and the curtain is moving", "bpm": 136, "seconds": 3.52941, "fade": 0.02, "drive": 3, "squash": 3, "layers": [
    {"play": "warm pad", "notes": "C#3 G#3 B3 E4", "seconds": 3.82941, "open": [[0, 240], [3.52941, 7000]], "sharp": 1.2, "shape": [[0, -14], [3.52941, 0]], "level": 0},
    {"noise": 0, "seconds": 3.52941, "cut": [700, null], "shape": [[0, -30], [3.52941, 0]], "level": -14}]},
-  {"file": "FX/Riser RnB Fingers 1 Bar 78 BPM", "about": "finger snaps, quicker and quicker", "bpm": 78, "seconds": 3.07692, "fade": 0.03, "hall": "plate", "wet": -12, "squash": 3, "layers": [
-   {"take": "Drums/Percussion/Snap RnB Both", "length": 0.25, "fall": 0.1, "times": [[0.0, -12.0], [0.76923, -9.0], [1.53846, -6.0], [1.92308, -4.5], [2.30769, -3.0], [2.5, -2.2], [2.69231, -1.5], [2.88462, -0.8]], "level": 0}]},
   {"file": "FX/Riser RnB Strings 2 Bars 72 BPM Cm", "about": "a real string section, leaning forward", "bpm": 72, "seconds": 6.66667, "fade": 0.05, "squash": 4, "hall": "hall", "wet": -11, "layers": [
    {"play": "cellos", "notes": "C3 G3", "seconds": 7.06667, "cut": [80, null], "shape": [[0, -22], [6.66667, 0]], "pan": 0.25, "level": -2},
    {"play": "violas", "notes": "C4 Eb4", "seconds": 7.06667, "shape": [[0, -22], [6.66667, 0]], "level": -1},
@@ -1193,15 +1071,6 @@
   {"file": "Textures/RnB Low Light C", "about": "one chord with the lamp turned down: it is neither happy nor sad, so it fits under both", "loop": 14, "cross": 5, "layers": [
    {"play": "warm pad", "notes": "C2 C3 G3 D4 G4", "seconds": 22, "chorus": [0.2, 6], "hall": "cathedral", "wet": -8, "level": 0},
    {"play": "cloud pad", "notes": "G4 C5", "seconds": 22, "hall": "cathedral", "wet": -6, "level": -9}]},
-  {"file": "Textures/RnB Party Upstairs 66 BPM C", "about": "the slow song that somebody else is dancing to, through the ceiling", "bpm": 66, "loop": 14.54545, "cross": 3.63636, "layers": [
-   {"take": "Drums/Kicks/Kick RnB Slow Jam", "times": [[0.0, 0], [1.59091, -4], [2.27273, -2], [3.63636, 0], [5.22727, -4], [5.90909, -2], [7.27273, 0], [8.86364, -4], [9.54545, -2], [10.90909, 0], [12.5, -4], [13.18182, -2], [14.54545, 0], [16.13636, -4], [16.81818, -2]], "cut": [30, 150], "level": 0},
-   {"take": "Drums/Snares/Snare RnB Slow Jam", "times": [[0.90909, 0], [2.72727, 0], [4.54545, 0], [6.36364, 0], [8.18182, 0], [10.0, 0], [11.81818, 0], [13.63636, 0], [15.45455, 0], [17.27273, 0]], "cut": [120, 420], "level": -9},
-   {"play": "warm sub", "notes": "C1", "seconds": 1.45455, "times": [[0.0, 0], [7.27273, 0], [14.54545, 0]], "cut": [28, 170], "level": -3},
-   {"play": "warm sub", "notes": "G1", "seconds": 1.45455, "times": [[2.27273, 0], [9.54545, 0], [16.81818, 0]], "cut": [28, 170], "level": -3},
-   {"play": "warm sub", "notes": "Ab1", "seconds": 1.45455, "times": [[3.63636, 0], [10.90909, 0]], "cut": [28, 170], "level": -3},
-   {"play": "warm sub", "notes": "Bb1", "seconds": 1.45455, "times": [[5.90909, 0], [13.18182, 0]], "cut": [28, 170], "level": -3},
-   {"play": "electric piano", "notes": "C3 Eb3 G3 Bb3", "seconds": 3.63636, "times": [[0.0, 0], [3.63636, 0], [7.27273, 0], [10.90909, 0], [14.54545, 0]], "cut": [90, 380], "hall": "room", "wet": -6, "level": -10},
-   {"noise": 2, "seconds": 18.18182, "cut": [50, 500], "level": -20}]},
   {"file": "Textures/RnB Quiet Storm", "about": "rain against a window, and thunder that is somebody else's problem", "loop": 13.5, "cross": 4.5, "apart": [2.9, 0.8], "layers": [
    {"take": "storm rain", "start": 0.5, "length": 18.5, "cut": [70, 7000], "level": 0},
    {"take": "far thunder", "length": 9.0, "rise": 1.0, "fall": 3.0, "cut": [25, 420], "delay": 4.0, "hall": "cathedral", "wet": -10, "level": -7}]},

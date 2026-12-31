@@ -118,16 +118,11 @@
   "ooh aha": {"take": "clips:eval/419161.wav", "title": "ooh-aha.wav", "author": "ellenmentor"},
   "yeah": {"take": "clips:dev/155892.wav", "title": "Yeah 2", "author": "unfa"},
   "call one": {"take": "clips:eval/391293.wav", "title": "female_vocal.wav", "author": "slimclic", "start": 4.13, "length": 0.46},
-  "call two": {"take": "clips:eval/391293.wav", "title": "female_vocal.wav", "author": "slimclic", "start": 6.38, "length": 0.42},
-  "call three": {"take": "clips:eval/391293.wav", "title": "female_vocal.wav", "author": "slimclic", "start": 7.5, "length": 0.37},
   "air horn": {"take": "clips:eval/68999.wav", "title": "airhorn-short.wav", "author": "guitarguy1985"},
   "ooh crowd": {"take": "clips:dev/324890.wav", "title": "Crowd Oooh.wav", "author": "Adam_N"},
   "cheer crowd": {"take": "clips:dev/346689.wav", "title": "Crowd cheer 2.wav", "author": "Adam_N"},
   "crackle loop": {"take": "clips:dev/371583.wav", "title": "Vinyl Record Crackle Loop", "author": "OwlStorm"},
-  "chop F4": {"take": "clips:eval/391293.wav", "title": "female_vocal.wav", "author": "slimclic", "start": 5.252, "length": 0.4},
-  "hum C4": {"take": "clips:dev/383849.wav", "title": "voc2.wav", "author": "ProtoSounds", "start": 0.0, "length": 1.1},
-  "hum Bb3": {"take": "clips:dev/383849.wav", "title": "voc2.wav", "author": "ProtoSounds", "start": 1.3, "length": 0.72},
-  "hum Eb4": {"take": "clips:dev/383849.wav", "title": "voc2.wav", "author": "ProtoSounds", "start": 2.32, "length": 0.9}
+  "chop F4": {"take": "clips:eval/391293.wav", "title": "female_vocal.wav", "author": "slimclic", "start": 5.252, "length": 0.4}
  },
  "halls": {
   "room": {"seconds": 0.4, "size": 0.3, "dark": 5000, "late": 0.003, "early": -3, "low_cut": 200},
@@ -158,8 +153,7 @@
   "dead guitar": {"take": "strokes:electric/mute_strings{layer}_rr{turn}_2.wav", "notes": "E4", "loud": 1, "soft": 2, "turns": [1, 2, 3, 4, 5], "short": true, "stroke": true, "cut": [250, null], "bands": [[2800, 8, 0.8]]},
   "picked bass": {"take": "bass guitars:babyblue/reg/babyblue_{note}_ff_rr{turn}.wav", "notes": "b1 c2 db2 d2 eb2 e2 f2 gb2 g2 ab2 a2 bb2 b2 c3 db3 d3 eb3 e3 f3 gb3 g3 ab3 a3 bb3 b3 c4 db4 d4 eb4", "octave": -1, "loud": 1, "turns": [1, 2, 3, 4, 5], "short": true, "early": 0.015, "cut": [34, null], "bands": [[75, 3, 1.0], [900, 4, 0.7], [2800, 4, 0.8]], "drive": 4},
   "electric piano": {"take": "electric pianos:A_{key:03}__{note}_{layer}.wav", "notes": "F1 B1 E2 A2 D3 G3 B3 D4 F4 B4:4 E5:4 A5:4 D6:4 G6:4 C7:4", "loud": 3, "cut": [40, null], "bands": [[1200, 6, 0.6], [2600, 12, "high"]], "drive": 6},
-  "chopped voice": {"take": "chop {note}", "notes": "F4", "loud": 1, "untuned": true, "pitch": 0.2, "cut": [170, null], "bands": [[3000, 6, "high"]]},
-  "hummed voice": {"take": "hum {note}", "notes": "C4 Bb3 Eb4", "loud": 1, "cut": [160, null], "bands": [[1200, 8, "high"]]}
+  "chopped voice": {"take": "chop {note}", "notes": "F4", "loud": 1, "untuned": true, "pitch": 0.2, "cut": [170, null], "bands": [[3000, 6, "high"]]}
  },
  "synths": {
   "deep bass": {"in_step": true, "waves": [["sine", 0, 0, 0], ["triangle", 0, 0, -3], ["saw", 0, 0, -13]], "drift": 0, "adsr": [0.004, 0.5, 0.7, 0.06], "filter": [520, 0.9, 0.45], "sweep": [1.0, 0.002, 0.09, 0.15, 0.05], "touch": 0.6, "drive": 4, "cut": [28, null]},
@@ -384,10 +378,6 @@
   {"file": "Drums/Kicks/Kick House Tight", "about": "over before the bass comes in", "seconds": 0.2, "fade": 0.06, "drive": 8, "layers": [
    {"thump": [290, 58.27], "bend": 0.022, "seconds": 0.3, "glide": [[0, 18], [0.004, 0]], "level": 0},
    {"noise": 0.5, "seconds": 0.008, "cut": [2500, 12000], "fall": 0.006, "level": -12}]},
-  {"file": "Drums/Kicks/Kick House Top", "about": "only the front of a kick, to lay over another one", "loudness": -20, "seconds": 0.09, "fade": 0.04, "drive": 7, "cut": [300, null], "layers": [
-   {"thump": [1000, 230], "bend": 0.01, "seconds": 0.09, "level": 0},
-   {"take": "kick live", "length": 0.06, "fall": 0.04, "cut": [900, null], "bands": [[3500, 6, "high"]], "level": -2},
-   {"noise": 0, "seconds": 0.012, "cut": [3000, 14000], "fall": 0.009, "level": -4}]},
   {"file": "Drums/Kicks/Kick House Warm", "about": "pushed gently, until its low end hums", "seconds": 0.48, "fade": 0.15, "drive": 9, "cut": [28, 9000], "layers": [
    {"thump": [230, 46.25], "bend": 0.036, "seconds": 0.7, "glide": [[0, 12], [0.006, 0]], "drive": 9, "level": 0},
    {"noise": 0.5, "seconds": 0.01, "cut": [1500, 9000], "fall": 0.008, "level": -16}]},
@@ -429,10 +419,7 @@
   {"file": "Drums/Snares/Snare House Lo-Fi", "about": "a snare with more hiss than wire", "seconds": 0.26, "fade": 0.1, "drive": 8, "cut": [120, 7500], "layers": [
    {"take": "snare open", "pitch": -1, "length": 0.2, "fall": 0.1, "cut": [150, null], "bands": [[2600, 8, "high"]], "crush": [12500, 9], "level": 0},
    {"noise": 1, "seconds": 0.2, "cut": [700, 6500], "shape": [[0, 0], [0.2, -30]], "crush": [12500, 9], "level": -6}]},
-  {"file": "Drums/Snares/Snare House Roll 1 Bar 126 BPM", "about": "sixteenths that grow for a bar", "seconds": 1.90476, "fade": 0.02, "drive": 5, "layers": [
-   {"take": "Drums/Snares/Snare House Classic", "pitch": 2, "length": 0.12, "fall": 0.05, "times": [[0.0, -16.0], [0.11905, -14.93], [0.2381, -13.87], [0.35714, -12.8], [0.47619, -11.73], [0.59524, -10.67], [0.71429, -9.6], [0.83333, -8.53], [0.95238, -7.47], [1.07143, -6.4], [1.19048, -5.33], [1.30952, -4.27], [1.42857, -3.2], [1.54762, -2.13], [1.66667, -1.07], [1.78571, 0.0]], "hall": "studio", "wet": -14, "level": 0},
-   {"take": "Drums/Claps/Clap House Tight", "times": [[0.0, -16.0], [0.11905, -14.93], [0.2381, -13.87], [0.35714, -12.8], [0.47619, -11.73], [0.59524, -10.67], [0.71429, -9.6], [0.83333, -8.53], [0.95238, -7.47], [1.07143, -6.4], [1.19048, -5.33], [1.30952, -4.27], [1.42857, -3.2], [1.54762, -2.13], [1.66667, -1.07], [1.78571, 0.0]], "level": -7}]},
-  {"file": "Drums/Snares/Snare House Skip", "about": "a light touch for the steps between the beats", "loudness": -21, "seconds": 0.1, "fade": 0.04, "layers": [
+  {"file": "Drums/Snares/Snare House Skip", "about": "a light touch for the steps between the beats", "hidden": true, "loudness": -21, "seconds": 0.1, "fade": 0.04, "layers": [
    {"take": "snare ghost", "pitch": 2, "length": 0.07, "fall": 0.04, "cut": [260, null], "bands": [[3500, 8, "high"]], "level": 0},
    {"noise": 0, "seconds": 0.05, "cut": [3000, 13000], "shape": [[0, 0], [0.05, -30]], "level": -8}]},
   {"file": "Drums/Snares/Snare House Tight", "about": "dry and gone", "seconds": 0.14, "fade": 0.05, "drive": 7, "layers": [
@@ -503,7 +490,7 @@
    {"take": "hat shank", "length": 0.11, "fall": 0.055, "cut": [450, null], "bands": [[7000, 4, "high"]], "width": 0.6, "level": 0}]},
   {"file": "Drums/Hats/Hat House Closed Soft", "about": "the same hat, hardly touched", "loudness": -24, "seconds": 0.11, "fade": 0.05, "layers": [
    {"take": "hat shank soft", "length": 0.1, "fall": 0.05, "cut": [450, null], "bands": [[7000, 5, "high"]], "width": 0.6, "level": 0}]},
-  {"file": "Drums/Hats/Hat House Dirty", "about": "a closed hat with the gain up", "seconds": 0.09, "fade": 0.03, "drive": 6, "layers": [
+  {"file": "Drums/Hats/Hat House Dirty", "about": "a closed hat with the gain up", "hidden": true, "seconds": 0.09, "fade": 0.03, "drive": 6, "layers": [
    {"take": "hat shank", "pitch": -1, "length": 0.08, "fall": 0.045, "cut": [800, null], "bands": [[5000, 5, 0.8]], "drive": 16, "crush": [24000, 9], "width": 0.6, "level": 0}]},
   {"file": "Drums/Hats/Hat House Disco", "about": "an open hat that hisses like a train between the beats", "seconds": 0.29, "fade": 0.05, "drive": 3, "layers": [
    {"take": "hat open gretsch", "length": 0.3, "cut": [600, null], "bands": [[7500, 4, "high"]], "fall": 0.3, "width": 0.6, "level": 0},
@@ -524,8 +511,6 @@
    {"take": "metals:Hi-Hat Cymbal/HiHat_Close_rr1_Mid.wav", "length": 0.05, "fall": 0.03, "delay": 0.27, "cut": [1500, null], "level": -12}]},
   {"file": "Drums/Hats/Hat House Pedal", "about": "the foot alone", "loudness": -22, "seconds": 0.12, "fade": 0.05, "drive": 3, "layers": [
    {"take": "metals:Hi-Hat Cymbal/HiHat_Close_rr2_Mid.wav", "length": 0.11, "fall": 0.06, "cut": [350, null], "bands": [[6000, 6, "high"]], "width": 0.6, "level": 0}]},
-  {"file": "Drums/Hats/Hat House Shuffle 1 Bar 122 BPM", "about": "a bar of a drummer's hat, swung, to lay under a beat", "seconds": 1.96721, "fade": 0.02, "drive": 3, "layers": [
-   {"takes": ["hat shank"], "length": 0.1, "fall": 0.05, "cut": [450, null], "bands": [[7000, 4, "high"]], "times": [[0.0, 0], [0.15, -13], [0.2459, -4], [0.3959, -10], [0.4918, 0], [0.6418, -13], [0.7377, -4], [0.8877, -10], [0.98361, 0], [1.13361, -13], [1.22951, -4], [1.37951, -10], [1.47541, 0], [1.62541, -13], [1.72131, -4], [1.87131, -10]], "width": 0.6, "level": 0}]},
   {"file": "Drums/Hats/Hat House Slack", "about": "two cymbals that never quite meet", "seconds": 0.42, "fade": 0.16, "drive": 3, "layers": [
    {"take": "hat slack", "length": 0.4, "fall": 0.2, "cut": [450, null], "bands": [[8000, 3, "high"]], "width": 0.6, "level": 0}]},
   {"file": "Drums/Hats/Hat House Steel", "about": "a hat cut out of sheet metal, half open", "seconds": 0.27, "fade": 0.09, "drive": 7, "layers": [
@@ -536,15 +521,12 @@
    {"noise": -1, "seconds": 0.025, "cut": [8000, null], "shape": [[0, 0], [0.025, -36]], "width": 0.6, "level": -6}]},
   {"file": "Drums/Hats/Hat UKG Loose", "about": "two loose cymbals for the end of a bar", "seconds": 0.44, "fade": 0.18, "drive": 3, "layers": [
    {"take": "hat half open", "pitch": 1, "length": 0.42, "fall": 0.24, "cut": [600, null], "bands": [[7000, 3, "high"]], "width": 0.6, "level": 0}]},
-  {"file": "Drums/Hats/Hat UKG Open", "about": "opens on the off-beat, and is shut again in time", "seconds": 0.21, "fade": 0.05, "drive": 4, "layers": [
+  {"file": "Drums/Hats/Hat UKG Open", "about": "opens on the off-beat, and is shut again in time", "hidden": true, "seconds": 0.21, "fade": 0.05, "drive": 4, "layers": [
    {"take": "hat open", "pitch": 2, "length": 0.21, "fall": 0.1, "cut": [700, null], "bands": [[7000, 4, "high"]], "width": 0.6, "level": 0},
    {"noise": -1, "seconds": 0.2, "cut": [8000, null], "shape": [[0, 0], [0.2, -26]], "width": 0.6, "level": -9}]},
-  {"file": "Drums/Hats/Hat UKG Shuffle 1 Bar 132 BPM", "about": "a bar of the shuffle that everything else leans on", "bpm": 132, "seconds": 1.81818, "fade": 0.015, "drive": 4, "layers": [
-   {"take": "hat shank", "pitch": 1, "length": 0.055, "fall": 0.03, "cut": [900, null], "bands": [[7000, 5, "high"]], "times": [[0.0, 0], [0.22727, -3], [0.37727, -7], [0.60455, -9], [0.68182, -1], [0.83182, -6], [0.90909, 0], [1.05909, -8], [1.13636, -3], [1.51364, -7], [1.59091, -1], [1.74091, -5]], "pan": 0.1, "width": 0.6, "level": 0},
-   {"take": "hat open", "pitch": 2, "length": 0.15, "fall": 0.08, "cut": [900, null], "bands": [[7000, 3, "high"]], "times": [[0.68182, 0], [1.59091, -1]], "width": 0.6, "level": -3}]},
-  {"file": "Drums/Hats/Hat UKG Skip", "about": "one touch and its shadow, a swung sixteenth later", "seconds": 0.17, "fade": 0.05, "drive": 4, "layers": [
+  {"file": "Drums/Hats/Hat UKG Skip", "about": "one touch and its shadow, a swung sixteenth later", "hidden": true, "seconds": 0.17, "fade": 0.05, "drive": 4, "layers": [
    {"take": "hat shank", "pitch": 1, "length": 0.06, "fall": 0.035, "cut": [900, null], "bands": [[7000, 4, "high"]], "times": [[0, 0], [0.08409, -6]], "width": 0.6, "level": 0}]},
-  {"file": "Drums/Hats/Hat UKG Tick", "about": "over before it has begun", "loudness": -23, "seconds": 0.04, "fade": 0.015, "drive": 5, "layers": [
+  {"file": "Drums/Hats/Hat UKG Tick", "about": "over before it has begun", "hidden": true, "loudness": -23, "seconds": 0.04, "fade": 0.015, "drive": 5, "layers": [
    {"take": "hat edge", "pitch": 3, "length": 0.035, "fall": 0.02, "cut": [2500, null], "bands": [[8000, 5, "high"]], "width": 0.6, "level": 0}]},
   {"file": "Drums/Cymbals/Crash House Bright", "about": "for the first beat of a new part", "seconds": 2.4, "fade": 1.3, "drive": 3, "layers": [
    {"take": "crash bright", "length": 2.6, "fall": 1.3, "cut": [320, null], "bands": [[700, -4, 0.8], [6000, 4, "high"]], "width": 0.8, "hall": "plate", "wet": -13, "level": 0}]},
@@ -566,7 +548,7 @@
    {"take": "skins:Bongos/BongoH_Hit1_v3_rr1_Mid.wav", "length": 0.24, "fall": 0.14, "cut": [160, null], "bands": [[4000, 3, "high"]], "level": 0}]},
   {"file": "Drums/Percussion/Bongo House Low", "about": "the large bongo", "seconds": 0.32, "fade": 0.14, "drive": 2, "layers": [
    {"take": "skins:Bongos/BongoL_Hit1_v3_rr1_Mid.wav", "length": 0.3, "fall": 0.18, "cut": [110, null], "bands": [[4000, 3, "high"]], "level": 0}]},
-  {"file": "Drums/Percussion/Bongo UKG Skip", "about": "two fingers on the small bongo, falling over each other", "seconds": 0.24, "fade": 0.1, "drive": 4, "layers": [
+  {"file": "Drums/Percussion/Bongo UKG Skip", "about": "two fingers on the small bongo, falling over each other", "hidden": true, "seconds": 0.24, "fade": 0.1, "drive": 4, "layers": [
    {"take": "skins:Bongos/BongoH_Hit1_v3_rr1_Mid.wav", "pitch": 2, "length": 0.13, "fall": 0.07, "cut": [200, null], "bands": [[3500, 5, "high"]], "times": [[0, -5], [0.06818, 0]], "level": 0}]},
   {"file": "Drums/Percussion/Cabasa House Rub", "about": "a wrist and a chain of beads", "loudness": -20, "seconds": 0.17, "fade": 0.06, "layers": [
    {"take": "metals:Cabasa/Cabasa1_Rub_v2_rr1_Mid.wav", "length": 0.16, "fall": 0.07, "cut": [1500, null], "width": 0.4, "level": 0}]},
@@ -580,7 +562,7 @@
    {"take": "skins:Conga/Conga_HitFM_v2_rr1_Sum.wav", "length": 0.2, "fall": 0.11, "cut": [130, null], "bands": [[3000, 5, "high"]], "level": 0}]},
   {"file": "Drums/Percussion/Cowbell House Disco", "about": "muted, and proud of it", "loudness": -17, "seconds": 0.24, "fade": 0.11, "drive": 3, "layers": [
    {"take": "metals:Cowbells/Cowbell1_Muted_v3_rr1_Mid.wav", "length": 0.2, "fall": 0.12, "cut": [350, null], "hall": "room", "wet": -16, "level": 0}]},
-  {"file": "Drums/Percussion/Cowbell House Rude", "about": "a cowbell that has been told to go lower", "loudness": -16, "seconds": 0.22, "fade": 0.09, "drive": 7, "layers": [
+  {"file": "Drums/Percussion/Cowbell House Rude", "about": "a cowbell that has been told to go lower", "hidden": true, "loudness": -16, "seconds": 0.22, "fade": 0.09, "drive": 7, "layers": [
    {"take": "metals:Cowbells/Cowbell1_Muted_v3_rr1_Mid.wav", "pitch": -5, "length": 0.18, "fall": 0.11, "cut": [250, null], "drive": 9, "level": 0},
    {"metal": [392, 587], "seconds": 0.16, "cut": [300, 7000], "shape": [[0, 0], [0.03, -5], [0.16, -36]], "level": -4}]},
   {"file": "Drums/Percussion/Perc House Blip", "about": "a short tone from nowhere in particular, for the third sixteenth", "seconds": 0.13, "fade": 0.06, "drive": 8, "hall": "room", "wet": -13, "layers": [
@@ -604,9 +586,9 @@
    {"thump": [1750, 1667], "bend": 0.002, "seconds": 0.03, "fall": 0.02, "level": 0},
    {"thump": [520, 455], "bend": 0.004, "seconds": 0.03, "fall": 0.02, "level": -3},
    {"noise": 0, "seconds": 0.004, "cut": [3000, null], "fall": 0.003, "level": -8}]},
-  {"file": "Drums/Percussion/Rim House Garage", "about": "a real side stick, tuned up", "seconds": 0.14, "fade": 0.06, "drive": 8, "layers": [
+  {"file": "Drums/Percussion/Rim House Garage", "about": "a real side stick, tuned up", "hidden": true, "seconds": 0.14, "fade": 0.06, "drive": 8, "layers": [
    {"take": "skins:Snare Drum, Modern 3/Snare4_Xstick_v2_rr1_Mid.wav", "pitch": 4, "length": 0.09, "fall": 0.05, "cut": [400, null], "bands": [[3000, 4, "high"]], "hall": "room", "wet": -14, "level": 0}]},
-  {"file": "Drums/Percussion/Rim UKG High", "about": "the same stick, six notes too high, to answer the other", "loudness": -18, "seconds": 0.07, "fade": 0.03, "drive": 6, "layers": [
+  {"file": "Drums/Percussion/Rim UKG High", "about": "another stick on another drum, six notes too high, to answer the first", "loudness": -18, "seconds": 0.07, "fade": 0.03, "drive": 6, "layers": [
    {"take": "side stick", "pitch": 6, "length": 0.05, "fall": 0.03, "cut": [600, null], "bands": [[3500, 4, "high"]], "level": 0},
    {"thump": [1320, 1109], "bend": 0.003, "seconds": 0.04, "level": -7}]},
   {"file": "Drums/Percussion/Rim UKG Knock", "about": "a stick on the edge of a small drum, two notes too high", "loudness": -17, "seconds": 0.09, "fade": 0.035, "drive": 7, "layers": [
@@ -616,8 +598,6 @@
    {"take": "metals:Shaker, Small/Mid_ShakerDouble_Up_rr1.wav", "length": 0.26, "fall": 0.1, "cut": [1200, null], "width": 0.4, "level": 0}]},
   {"file": "Drums/Percussion/Shaker House Short", "about": "one quick push of a small shaker", "loudness": -20, "seconds": 0.13, "fade": 0.05, "layers": [
    {"take": "metals:Shaker, Small/Mid_ShakerHighFaster_Down_rr1.wav", "length": 0.12, "fall": 0.06, "cut": [1500, null], "width": 0.4, "level": 0}]},
-  {"file": "Drums/Percussion/Shaker UKG Swing 1 Bar 132 BPM", "about": "a bar of a shaker that drags its feet", "loudness": -20, "bpm": 132, "seconds": 1.81818, "fade": 0.02, "layers": [
-   {"take": "metals:Shaker, Small/Mid_ShakerHighFaster_Down_rr1.wav", "length": 0.09, "fall": 0.05, "cut": [1800, null], "times": [[0.0, -2], [0.15, -9], [0.22727, -5], [0.37727, -4], [0.45455, -2], [0.60455, -9], [0.68182, -5], [0.83182, -4], [0.90909, -2], [1.05909, -9], [1.13636, -5], [1.28636, -4], [1.36364, -2], [1.51364, -9], [1.59091, -5], [1.74091, -4]], "width": 0.5, "level": 0}]},
   {"file": "Drums/Percussion/Snap House Dry", "about": "finger and thumb", "loudness": -17, "seconds": 0.15, "fade": 0.07, "drive": 9, "squash": 4, "layers": [
    {"take": "snap one", "length": 0.12, "fall": 0.06, "cut": [400, null], "bands": [[3500, 3, "high"]], "level": 0}]},
   {"file": "Drums/Percussion/Snap House Group", "about": "a street corner that snaps along", "loudness": -17, "seconds": 0.7, "fade": 0.35, "drive": 2, "layers": [
@@ -646,14 +626,14 @@
    {"take": "metals:Triangles/Triangle1_HitM_v1_rr2_Mid.wav", "length": 0.1, "fall": 0.05, "cut": [1200, null], "level": 0}]},
   {"file": "Drums/Percussion/Triangle House Open", "about": "a small ring above the beat", "loudness": -21, "seconds": 0.7, "fade": 0.35, "layers": [
    {"take": "metals:Triangles/Triangle1_Hit_v2_rr1_Mid.wav", "length": 0.7, "fall": 0.42, "cut": [1200, null], "level": 0}]},
-  {"file": "Drums/Percussion/Woodblock House Tech", "about": "a woodblock played into a drainpipe", "loudness": -17, "seconds": 0.2, "fade": 0.09, "drive": 4, "hall": "room", "wet": -13, "layers": [
+  {"file": "Drums/Percussion/Woodblock House Tech", "about": "a woodblock played into a drainpipe", "hidden": true, "loudness": -17, "seconds": 0.2, "fade": 0.09, "drive": 4, "hall": "room", "wet": -13, "layers": [
    {"take": "metals:Claves/Claves2_Hit_v2_rr1_Mid.wav", "pitch": -9, "length": 0.12, "fall": 0.07, "cut": [250, 9000], "drive": 4, "level": 0},
    {"thump": [900, 610], "bend": 0.006, "seconds": 0.07, "fall": 0.05, "level": -6}]},
   {"file": "Drums/Percussion/Woodblock UKG High", "about": "the high one of two", "loudness": -17, "seconds": 0.13, "fade": 0.06, "drive": 4, "hall": "room", "wet": -14, "layers": [
    {"take": "metals:Claves/Claves2_Hit_v2_rr1_Mid.wav", "pitch": -4, "length": 0.08, "fall": 0.05, "cut": [400, null], "drive": 3, "level": 0},
    {"thump": [1250, 932], "bend": 0.005, "seconds": 0.05, "level": -6}]},
   {"file": "Drums/Percussion/Woodblock UKG Low", "about": "the low one, which always comes a moment later", "loudness": -17, "seconds": 0.16, "fade": 0.07, "drive": 4, "hall": "room", "wet": -14, "layers": [
-   {"take": "metals:Claves/Claves2_Hit_v2_rr1_Mid.wav", "pitch": -11, "length": 0.1, "fall": 0.06, "cut": [250, null], "drive": 3, "level": 0},
+   {"take": "metals:Woodblock/wood_click_ff.wav", "pitch": -2, "length": 0.1, "fall": 0.06, "cut": [250, null], "drive": 3, "level": 0},
    {"thump": [840, 622], "bend": 0.006, "seconds": 0.07, "level": -5}]},
   {"file": "Bass/Bass House Acid A1", "about": "a saw, a singing filter and a lot of drive", "seconds": 0.42, "fade": 0.08, "drive": 4, "cut": [24, null], "layers": [
    {"play": "acid", "notes": "A1", "seconds": 0.34, "level": 0}]},
@@ -698,8 +678,6 @@
   {"file": "Bass/Bass House Laser A1", "about": "falls three octaves and lands on its feet", "seconds": 0.5, "fade": 0.07, "drive": 4, "cut": [28, null], "layers": [
    {"play": "round sub", "notes": "A1", "seconds": 0.4, "level": -2},
    {"play": "house zapper", "notes": "A1", "seconds": 0.4, "cut": [90, null], "fold": 1.3, "drive": 7, "dense": 6, "level": 4}]},
-  {"file": "Bass/Bass House Lo-Fi A1", "about": "a round bass from a tape that has been in a car", "seconds": 0.9, "fade": 0.2, "drive": 6, "cut": [30, 2600], "layers": [
-   {"play": "deep bass", "notes": "A1", "seconds": 0.7, "wow": [14, 1.4], "crush": [11000, 9], "level": 0}]},
   {"file": "Bass/Bass House Organ A1", "about": "the short, knocking organ bass of the nineties", "seconds": 0.4, "fade": 0.14, "cut": [24, null], "layers": [
    {"play": "organ bass", "notes": "A1", "seconds": 0.22, "level": 0},
    {"take": "Drums/Percussion/Perc House Tick", "pitch": -7, "level": -16}]},
@@ -749,8 +727,6 @@
   {"file": "Bass/Bass UKG Warp Slow A1", "about": "one long bend of a filter, for a note that lasts all bar", "seconds": 1.8, "fade": 0.06, "cut": [28, null], "drive": 6.0, "layers": [
    {"play": "round sub", "notes": "A1", "seconds": 1.7, "level": -2},
    {"play": "warp slow", "notes": "A1", "seconds": 1.7, "cut": [80, null], "drive": 3.0, "bands": [[1490.0, 3.0, 1.0]], "wobble": [[0, 0.3, 420, 3400]], "sharp": 2.52, "fold": 1.27, "level": 5.0}]},
-  {"file": "Bass/Bass UKG Warp Stretched A1", "about": "the warp again, in an old sampler that was asked to make it last", "seconds": 1.45, "fade": 0.2, "drive": 4, "cut": [28, null], "layers": [
-   {"take": "Bass/Bass UKG Warp A1", "length": 0.45, "grains": [0.05455, 3.0], "cut": [30, null], "level": 0}]},
   {"file": "Bass/Bass UKG Warp Talk A1", "about": "says one word, and it might be \"why\"", "seconds": 0.72, "fade": 0.06, "cut": [28, null], "drive": 4.0, "layers": [
    {"play": "round sub", "notes": "A1", "seconds": 0.6, "level": -2},
    {"play": "warp talk", "notes": "A1", "seconds": 0.6, "cut": [80, null], "drive": 12.0, "bands": [[1111.0, 0.0, 1.0]], "vowels": [[0, "o"], [0.3, "i"], [0.6, "o"]], "fold": 2.42, "dense": 12.0, "level": 3.0}]},
@@ -786,9 +762,6 @@
    {"play": "super saw", "notes": "A2 E3 A3 C4 E4 A4", "seconds": 1.6, "level": 0}]},
   {"file": "Chords/Chord House Vibraphone Am9", "about": "metal bars, a motor and a late drink", "seconds": 2.8, "fade": 0.9, "hall": "plate", "wet": -12, "layers": [
    {"play": "vibraphone", "notes": "A3 C4 E4 G4 B4", "seconds": 2.2, "pulse": [5.2, 3], "level": 0}]},
-  {"file": "Chords/Chord UKG Pad Am9", "about": "a slow, warm chord to put under everything that hops", "seconds": 4.6, "fade": 1.4, "layers": [
-   {"play": "warm pad", "notes": "A2 E3 G3 B3 C4", "seconds": 3.4, "chorus": [0.35, 4], "hall": "hall", "wet": -9, "level": 0},
-   {"play": "electric piano", "notes": "A2 E3 G3 B3 C4", "seconds": 3.2, "softly": true, "release": 0.6, "hall": "hall", "wet": -9, "level": -9}]},
   {"file": "Chords/Organ UKG Lead A4", "about": "one note of the organ that carries the tune", "seconds": 0.75, "fade": 0.32, "drive": 3, "hall": "studio", "wet": -11, "layers": [
    {"play": "club organ", "notes": "A4", "seconds": 0.34, "chorus": [5.5, 1.2], "level": 0},
    {"play": "tonewheel organ", "notes": "A4", "seconds": 0.34, "release": 0.05, "level": -5}]},
@@ -814,9 +787,9 @@
   {"file": "Chords/Stab UKG Keys Am9", "about": "an electric piano, let go as soon as it speaks", "seconds": 0.75, "fade": 0.34, "drive": 4, "hall": "studio", "wet": -13, "layers": [
    {"play": "electric piano", "notes": "G3 C4 E4 B4", "seconds": 0.2, "release": 0.08, "chorus": [0.6, 2], "cut": [200, null], "bands": [[330, -4, 0.8], [1200, 9, "high"]], "level": 0},
    {"play": "electric piano", "notes": "A2", "seconds": 0.2, "release": 0.08, "cut": [110, null], "bands": [[1200, 8, "high"]], "level": -10}]},
-  {"file": "Chords/Stab UKG Organ Am7", "about": "the chord that goes with the organ bass", "seconds": 0.42, "fade": 0.2, "drive": 4, "hall": "studio", "wet": -12, "layers": [
-   {"play": "club organ", "notes": "A3 C4 E4 G4", "seconds": 0.12, "drive": 5, "level": 0},
-   {"play": "tonewheel organ", "notes": "A3 C4 E4 G4", "seconds": 0.12, "release": 0.04, "level": -4}]},
+  {"file": "Chords/Stab UKG Organ Am9", "about": "the chord that goes with the organ bass, which plays the A under it", "seconds": 0.42, "fade": 0.2, "drive": 4, "hall": "studio", "wet": -12, "layers": [
+   {"play": "club organ", "notes": "C4 E4 G4 B4", "seconds": 0.12, "drive": 5, "level": 0},
+   {"play": "tonewheel organ", "notes": "C4 E4 G4 B4", "seconds": 0.12, "release": 0.04, "level": -4}]},
   {"file": "Chords/Stab UKG Piano Am7", "about": "two pianos and a short temper", "seconds": 0.8, "fade": 0.36, "drive": 4, "squash": 3, "hall": "room", "wet": -12, "layers": [
    {"play": "grand piano", "notes": "A3 C4 E4 G4 A4", "seconds": 0.27, "release": 0.1, "bands": [[250, -3, 0.9], [2600, 5, 0.8], [6500, 4, "high"]], "cut": [120, null], "level": 0},
    {"play": "upright piano", "notes": "A3 C4 E4 G4 A4", "seconds": 0.27, "release": 0.1, "bands": [[250, -3, 0.9], [2600, 5, 0.8]], "cut": [120, null], "level": -4}]},
@@ -834,36 +807,18 @@
    {"play": "voice", "notes": "A2 E3 A3 C4 E4", "seconds": 2.8, "release": 0.6, "ensemble": true, "level": 0}]},
   {"file": "Vocals/Vocal House Chop A4", "about": "another singer's Ah, cut short", "seconds": 0.55, "fade": 0.3, "squash": 4, "drive": 4, "hall": "studio", "wet": -9, "layers": [
    {"play": "voice", "notes": "A4", "seconds": 0.16, "release": 0.06, "bands": [[2500, 4, "high"]], "level": 0}]},
-  {"file": "Vocals/Vocal House Chop C5", "about": "and once more, higher", "seconds": 0.55, "fade": 0.3, "squash": 4, "drive": 4, "hall": "studio", "wet": -9, "layers": [
-   {"play": "voice", "notes": "C5", "seconds": 0.14, "release": 0.06, "bands": [[2500, 4, "high"]], "level": 0}]},
-  {"file": "Vocals/Vocal House Chop Rude A3", "about": "a sung note through a guitar amplifier", "seconds": 0.42, "fade": 0.18, "drive": 7, "hall": "room", "wet": -12, "layers": [
-   {"play": "chopped voice", "notes": "A3", "seconds": 0.24, "release": 0.03, "drive": 14, "crush": [18000, 9], "level": 0}]},
   {"file": "Vocals/Vocal House Hey", "about": "a short shout from the back of the room", "seconds": 1.1, "fade": 0.5, "squash": 4, "drive": 4, "layers": [
    {"take": "shout hey", "length": 0.5, "fall": 0.2, "cut": [180, null], "bands": [[3500, 3, "high"]], "hall": "club", "wet": -8, "level": 0}]},
   {"file": "Vocals/Vocal House Ooh A3", "about": "one long note from a singer, a little sleepy", "seconds": 3.0, "fade": 0.9, "squash": 3, "hall": "hall", "wet": -10, "layers": [
    {"play": "voice", "notes": "A3", "seconds": 2.2, "release": 0.5, "level": 0}]},
   {"file": "Vocals/Vocal House Ready", "about": "a man with a microphone asks a room if it is ready", "seconds": 1.9, "fade": 0.7, "drive": 4, "hall": "club", "wet": -9, "layers": [
    {"take": "ready", "start": 0.0, "length": 1.2, "fall": 0.2, "cut": [160, null], "bands": [[500, -3, 0.8], [3000, 4, "high"]], "squash": 6, "drive": 5, "level": 0}]},
-  {"file": "Vocals/Vocal House Ready Low", "about": "the same question from something that lives under the stage", "seconds": 2.9, "fade": 0.6, "drive": 5, "hall": "room", "wet": -10, "layers": [
-   {"take": "ready", "start": 0.0, "length": 1.2, "pitch": -9, "fall": 0.25, "cut": [80, null], "bands": [[1800, 6, "high"]], "squash": 6, "drive": 8, "level": 0},
-   {"take": "ready", "start": 0.0, "length": 1.2, "pitch": -16, "fall": 0.3, "cut": [60, 1800], "drive": 9, "level": -5}]},
-  {"file": "Vocals/Vocal House Ready Stutter 126 BPM", "about": "a-a-a-are you", "bpm": 126, "seconds": 3.02857, "fade": 0.5, "drive": 4, "hall": "club", "wet": -13, "layers": [
-   {"take": "ready", "start": 0.3, "length": 0.1, "fall": 0.02, "cut": [180, null], "drive": 6, "squash": 5, "times": [[0.0, -3], [0.11905, -2], [0.2381, -3], [0.35714, -2], [0.47619, -3], [0.59524, -2], [0.71429, -3], [0.83333, -2], [0.95238, -4.0], [1.0119, -3.5], [1.07143, -3.0], [1.13095, -2.5], [1.19048, -2.0], [1.25, -1.5], [1.30952, -1.0], [1.36905, -0.5]], "level": 0},
-   {"take": "ready", "start": 0.0, "length": 1.2, "fall": 0.2, "cut": [180, null], "drive": 6, "squash": 5, "delay": 1.42857, "level": 1}]},
   {"file": "Vocals/Vocal House Yeah", "about": "seven people agree", "seconds": 1.6, "fade": 0.7, "squash": 4, "drive": 3, "layers": [
    {"take": "shout yeah", "cut": [160, null], "bands": [[3500, 3, "high"]], "hall": "club", "wet": -9, "level": 0}]},
-  {"file": "Vocals/Vocal UKG Call Echo 132 BPM", "about": "a word from no language at all, going down the stairs", "bpm": 132, "seconds": 3.4, "fade": 1.2, "drive": 5, "squash": 4, "hall": "plate", "wet": -12, "layers": [
-   {"take": "call three", "pitch": 3, "cut": [300, 4200], "bands": [[2500, 3, "high"]], "fall": 0.08, "echo": [3, -3, 3.4], "level": 0}]},
-  {"file": "Vocals/Vocal UKG Call High", "about": "the same word, sped up until it is cheerful", "seconds": 0.7, "fade": 0.34, "drive": 5, "squash": 4, "hall": "plate", "wet": -11, "layers": [
+  {"file": "Vocals/Vocal UKG Call", "about": "a word from no language at all, sped up until it is cheerful", "seconds": 0.7, "fade": 0.34, "drive": 5, "squash": 4, "hall": "plate", "wet": -11, "layers": [
    {"take": "call one", "pitch": 5, "cut": [200, null], "bands": [[3000, 3, "high"]], "fall": 0.08, "level": 0}]},
-  {"file": "Vocals/Vocal UKG Call Low", "about": "the same word, after a long night", "seconds": 1.1, "fade": 0.4, "drive": 5, "squash": 4, "hall": "plate", "wet": -11, "layers": [
-   {"take": "call one", "pitch": -6, "cut": [100, null], "bands": [[2000, 6, "high"]], "fall": 0.12, "level": 0}]},
   {"file": "Vocals/Vocal UKG Chop A4", "about": "one syllable of one singer, too fast: the sound of a whole genre", "seconds": 0.5, "fade": 0.26, "drive": 5, "squash": 4, "hall": "plate", "wet": -11, "layers": [
    {"play": "chopped voice", "notes": "A4", "seconds": 0.17, "release": 0.03, "level": 0}]},
-  {"file": "Vocals/Vocal UKG Chop C5", "about": "the same syllable, faster still", "seconds": 0.5, "fade": 0.26, "drive": 5, "squash": 4, "hall": "plate", "wet": -11, "layers": [
-   {"play": "chopped voice", "notes": "C5", "seconds": 0.15, "release": 0.03, "level": 0}]},
-  {"file": "Vocals/Vocal UKG Chop E4", "about": "the same syllable, almost as it was sung", "seconds": 0.5, "fade": 0.26, "drive": 5, "squash": 4, "hall": "plate", "wet": -11, "layers": [
-   {"play": "chopped voice", "notes": "E4", "seconds": 0.2, "release": 0.03, "level": 0}]},
   {"file": "Vocals/Vocal UKG Ooh A3", "about": "one singer, twelve times, all of them going ooh", "seconds": 2.6, "fade": 0.9, "hall": "hall", "wet": -11, "layers": [
    {"take": "ooh aha", "start": 0.24, "length": 1.5, "pitch": -2, "rise": 0.02, "fall": 0.3, "cut": [150, null], "bands": [[3000, 5, "high"]], "squash": 3, "level": 0}]},
   {"file": "Vocals/Vocal UKG Skip 132 BPM Am", "about": "one syllable, cut up and dealt out again over a bar", "bpm": 132, "seconds": 2.81818, "fade": 0.8, "drive": 5, "squash": 4, "hall": "plate", "wet": -11, "layers": [
@@ -875,14 +830,6 @@
    {"play": "chopped voice", "notes": "A4", "seconds": 0.09091, "release": 0.02, "delay": 1.28636, "echo": [3, -13, 4], "level": -2},
    {"play": "chopped voice", "notes": "C5", "seconds": 0.09091, "release": 0.02, "delay": 1.51364, "echo": [3, -13, 4], "level": -1},
    {"play": "chopped voice", "notes": "A4", "seconds": 0.20455, "release": 0.02, "delay": 1.59091, "echo": [3, -13, 4], "level": 0}]},
-  {"file": "Vocals/Vocal UKG Stretched A3", "about": "half a word that an old sampler has made to last a bar", "seconds": 2.0, "fade": 0.5, "drive": 4, "squash": 4, "hall": "studio", "wet": -12, "layers": [
-   {"play": "hummed voice", "notes": "A3", "seconds": 0.62, "release": 0.03, "grains": [0.0591, 2.8], "level": 0},
-   {"take": "chop F4", "pitch": -7.8, "start": 0.085, "length": 0.2, "grains": [0.0591, 7.4], "cut": [250, null], "fall": 0.2, "level": -3}]},
-  {"file": "Vocals/Vocal UKG Stretched Slide", "about": "a call that takes three times as long as it did, and a hand on the pitch wheel", "seconds": 1.6, "fade": 0.3, "drive": 5, "squash": 4, "hall": "studio", "wet": -12, "layers": [
-   {"take": "call two", "pitch": 2, "grains": [0.046, 3.4], "glide": [[0, 0], [0.8, 0], [1.4, -12]], "cut": [200, null], "fall": 0.15, "level": 0}]},
-  {"file": "Vocals/Vocal UKG Stutter 132 BPM", "about": "eh, eh, e-e-e-eh", "bpm": 132, "seconds": 2.41818, "fade": 0.5, "drive": 5, "squash": 4, "hall": "plate", "wet": -11, "layers": [
-   {"take": "call one", "start": 0.0, "length": 0.1, "pitch": 4, "fall": 0.015, "cut": [200, null], "bands": [[3000, 3, "high"]], "times": [[0.0, 0], [0.45455, 0], [0.68182, -2], [0.90909, 0], [1.02273, -3], [1.13636, -1], [1.25, -3]], "level": 0},
-   {"take": "call one", "pitch": 4, "fall": 0.08, "cut": [200, null], "bands": [[3000, 3, "high"]], "delay": 1.36364, "echo": [2, -9, 4], "level": 0}]},
   {"file": "Vocals/Vocal UKG Yeah Fast", "about": "one man agrees, a third too high", "seconds": 1.0, "fade": 0.4, "drive": 3, "squash": 4, "hall": "studio", "wet": -9, "layers": [
    {"take": "yeah", "pitch": 4, "length": 0.62, "fall": 0.12, "cut": [200, null], "bands": [[2500, 4, "high"]], "level": 0}]},
   {"file": "FX/Crowd House Cheer", "about": "a few hundred people who have waited for this", "seconds": 5.6, "fade": 2.4, "squash": 4, "layers": [
@@ -902,17 +849,8 @@
    {"noise": 1, "seconds": 0.03, "cut": [200, 6000], "fall": 0.02, "level": -13}]},
   {"file": "FX/Fall House Steel", "about": "the bass lets go of the ladder", "seconds": 1.5, "fade": 0.45, "drive": 5, "hall": "studio", "wet": -12, "cut": [28, null], "layers": [
    {"play": "steel bass", "notes": "A2", "seconds": 1.7, "glide": [[0, 0], [0.1, 0], [0.95, -36]], "cut": [60, null], "fold": 2.0, "drive": 8, "dense": 8, "open": [[0, 9000], [0.9, 900]], "shape": [[0, 0], [0.75, -3], [1.05, -40]], "level": 0}]},
-  {"file": "FX/Glitch House Dirty 1 Bar 126 BPM", "about": "a bass and a voice that both got stuck in the door", "bpm": 126, "seconds": 1.90476, "fade": 0.02, "drive": 5, "hall": "room", "wet": -14, "cut": [30, null], "layers": [
-   {"take": "Bass/Bass House Dirty A1", "start": 0.05, "length": 0.07, "pitch": 12, "fall": 0.01, "cut": [150, null], "times": [[0.0, -2], [0.2381, -2], [0.47619, -2], [0.71429, -2], [0.95238, -1], [1.07143, -1], [1.19048, -1], [1.30952, -1], [1.42857, 0], [1.4881, 0], [1.54762, 0], [1.60714, 0], [1.66667, 0], [1.72619, 0], [1.78571, 0], [1.84524, 0]], "level": 0},
-   {"take": "Vocals/Vocal House Chop Rude A3", "length": 0.07, "fall": 0.01, "pitch": 5, "times": [[0.11905, -3], [0.35714, -3], [0.59524, -3], [0.83333, -3], [1.0119, -2], [1.13095, -2], [1.25, -2], [1.36905, -2]], "pan": 0.3, "level": -3},
-   {"take": "Drums/Percussion/Perc House Zap", "times": [[1.4881, 0], [1.60714, 0], [1.72619, 0], [1.84524, 0]], "pan": -0.35, "level": -7}]},
-  {"file": "FX/Glitch House Stutter 1 Bar 126 BPM", "about": "a chord that gets stuck, faster and faster", "seconds": 1.90476, "fade": 0.02, "drive": 5, "layers": [
-   {"play": "classic stab", "notes": "A3 C4 E4 A4", "seconds": 0.05, "times": [[0.0, -3], [0.2381, -3], [0.47619, -3], [0.71429, -3], [0.95238, -2], [1.07143, -2], [1.19048, -2], [1.30952, -2], [1.42857, -1], [1.4881, -1], [1.54762, -1], [1.60714, -1], [1.66667, -1], [1.72619, -1], [1.78571, -1], [1.84524, -1]], "crush": [15000, 9], "pan": -0.15, "hall": "room", "wet": -12, "level": 0},
-   {"take": "Drums/Percussion/Perc House Blip", "times": [[0.11905, -6], [0.35714, -6], [0.59524, -6], [0.83333, -6], [1.0119, -5], [1.13095, -5], [1.25, -5], [1.36905, -5]], "pan": 0.35, "level": -5},
-   {"take": "Drums/Claps/Clap House Tight", "length": 0.05, "times": [[1.42857, -14.0], [1.4881, -12.2], [1.54762, -10.4], [1.60714, -8.6], [1.66667, -6.8], [1.72619, -5.0], [1.78571, -3.2], [1.84524, -1.4]], "level": -2}]},
-  {"file": "FX/Horn UKG Air Skip 132 BPM", "about": "an air horn that has learned the beat", "bpm": 132, "seconds": 2.26364, "fade": 0.6, "drive": 4, "cut": [60, null], "hall": "club", "wet": -10, "layers": [
-   {"take": "air horn", "start": 0.3, "length": 0.1, "pitch": 2, "fall": 0.03, "times": [[0, 0], [0.375, -1]], "cut": [200, null], "drive": 4, "level": 0},
-   {"take": "air horn", "start": 0.27, "length": 0.62, "pitch": 2, "fall": 0.08, "delay": 0.68182, "cut": [200, null], "drive": 4, "level": 0}]},
+  {"file": "FX/Horn UKG Air", "about": "a real air horn, held out of a car window", "seconds": 1.9, "fade": 0.8, "drive": 4, "cut": [60, null], "layers": [
+   {"take": "air horn", "start": 0.27, "length": 1.0, "pitch": 2, "fall": 0.12, "cut": [200, null], "drive": 4, "hall": "club", "wet": -11, "level": 0}]},
   {"file": "FX/Impact House Big", "about": "the drop itself: a kick, a crash and an arena", "seconds": 3.8, "fade": 1.7, "drive": 6, "layers": [
    {"take": "Drums/Kicks/Kick House Big", "hall": "hall", "wet": -8, "level": 0},
    {"take": "Drums/Cymbals/Crash House Bright", "hall": "hall", "wet": -7, "level": -3},
@@ -926,12 +864,6 @@
    {"play": "laser", "notes": "A4", "seconds": 0.24, "times": [[0, 0], [0.35714, -3]], "cut": [180, 9000], "echo": [2.857, -9, 3.5], "hall": "plate", "wet": -13, "level": 0}]},
   {"file": "FX/Noise House Burst", "about": "white noise for one sixteenth, and its gate", "seconds": 0.4, "fade": 0.03, "drive": 7, "layers": [
    {"noise": 0, "seconds": 0.08, "cut": [400, null], "shape": [[0, 0], [0.08, -10]], "hall": "gate", "wet": 3, "level": 0}]},
-  {"file": "FX/Reverse House Crash", "about": "a crash that arrives instead of leaving", "seconds": 1.90476, "fade": 0.9, "backwards": true, "layers": [
-   {"take": "Drums/Cymbals/Crash House Bright", "hall": "hall", "wet": -8, "level": 0}]},
-  {"file": "FX/Reverse House Room", "about": "a clap's room, backwards: put its end on the backbeat", "seconds": 0.95238, "fade": 0.3, "backwards": true, "drive": 4, "squash": 4, "layers": [
-   {"take": "Drums/Claps/Clap House Big", "hall": "hall", "wet": 10, "level": -2}]},
-  {"file": "FX/Reverse House Swell Am", "about": "a wide chord and its hall, backwards", "seconds": 3.80952, "fade": 1.2, "backwards": true, "drive": 3, "squash": 3, "layers": [
-   {"play": "super saw", "notes": "A2 E3 A3 C4 E4 B4", "seconds": 0.3, "cut": [120, 4500], "hall": "cave", "wet": 10, "level": 0}]},
   {"file": "FX/Rewind UKG Pull Up", "about": "the hand comes down, and the tune runs back to its first beat", "seconds": 1.75, "fade": 0.3, "drive": 4, "squash": 3, "hall": "room", "wet": -14, "layers": [
    {"take": "needle one", "start": 0.62, "length": 0.5, "cut": [90, null], "hall": "room", "wet": -15, "level": -4},
    {"take": "Bass/Bass UKG Warp Slow A1", "reverse": true, "glide": [[0, 4], [0.12, 16], [0.5, 28], [0.9, 35]], "cut": [180, null], "bands": [[3000, 5, "high"]], "drive": 8, "shape": [[0, -6], [0.2, 0], [0.75, 0], [0.9, -16]], "delay": 0.4, "level": 0},
@@ -948,19 +880,6 @@
    {"noise": 0, "seconds": 7.7, "cut": [250, null], "open": [[0, 320], [4, 2200], [7.619, 15000]], "sharp": 1.6, "shape": [[0, -30], [4, -11], [7.619, 0]], "chorus": [0.3, 5], "hall": "plate", "wet": -10, "level": 0},
    {"saws": "A2 E3 A3 E4", "voices": 5, "spread": 18, "seconds": 14, "glide": [[0, 0], [3.81, 3], [7.619, 12]], "open": [[0, 240], [4, 1500], [7.619, 10000]], "sharp": 1.2, "shape": [[0, -24], [4, -8], [7.619, 0]], "level": -2, "hall": "plate", "wet": -11},
    {"noise": 0, "seconds": 1.90476, "cut": [1800, null], "pulse": [8.4, 14], "shape": [[0, -16], [1.90476, 0]], "delay": 5.71429, "level": -6}]},
-  {"file": "FX/Riser House Roll 2 Bars 126 BPM", "about": "snares and claps in eighths, then sixteenths, then faster than hands can", "seconds": 3.80952, "fade": 0.01, "drive": 4, "layers": [
-   {"take": "Drums/Snares/Snare House Classic", "pitch": -2, "times": [[0.0, -15.0], [0.2381, -14.14], [0.47619, -13.29], [0.71429, -12.43], [0.95238, -11.57], [1.19048, -10.71], [1.42857, -9.86], [1.66667, -9.0]], "length": 0.12, "fall": 0.05, "hall": "studio", "wet": -13, "level": 0},
-   {"take": "Drums/Snares/Snare House Classic", "pitch": 0, "times": [[1.90476, -8.0], [2.02381, -7.43], [2.14286, -6.86], [2.2619, -6.29], [2.38095, -5.71], [2.5, -5.14], [2.61905, -4.57], [2.7381, -4.0]], "length": 0.12, "fall": 0.05, "hall": "studio", "wet": -13, "level": 0},
-   {"take": "Drums/Snares/Snare House Classic", "pitch": 3, "times": [[2.85714, -4.0], [2.91667, -3.73], [2.97619, -3.47], [3.03571, -3.2], [3.09524, -2.93], [3.15476, -2.67], [3.21429, -2.4], [3.27381, -2.13], [3.33333, -1.87], [3.39286, -1.6], [3.45238, -1.33], [3.5119, -1.07], [3.57143, -0.8], [3.63095, -0.53], [3.69048, -0.27], [3.75, 0.0]], "length": 0.12, "fall": 0.05, "hall": "studio", "wet": -13, "level": 0},
-   {"take": "Drums/Claps/Clap House Classic", "pitch": 0, "times": [[0.0, -17.0], [0.2381, -16.14], [0.47619, -15.29], [0.71429, -14.43], [0.95238, -13.57], [1.19048, -12.71], [1.42857, -11.86], [1.66667, -11.0]], "length": 0.12, "fall": 0.05, "hall": "studio", "wet": -13, "level": 0},
-   {"take": "Drums/Claps/Clap House Classic", "pitch": 1, "times": [[1.90476, -10.0], [2.02381, -9.43], [2.14286, -8.86], [2.2619, -8.29], [2.38095, -7.71], [2.5, -7.14], [2.61905, -6.57], [2.7381, -6.0]], "length": 0.12, "fall": 0.05, "hall": "studio", "wet": -13, "level": 0},
-   {"take": "Drums/Claps/Clap House Classic", "pitch": 3, "times": [[2.85714, -6.0], [2.91667, -5.73], [2.97619, -5.47], [3.03571, -5.2], [3.09524, -4.93], [3.15476, -4.67], [3.21429, -4.4], [3.27381, -4.13], [3.33333, -3.87], [3.39286, -3.6], [3.45238, -3.33], [3.5119, -3.07], [3.57143, -2.8], [3.63095, -2.53], [3.69048, -2.27], [3.75, -2.0]], "length": 0.12, "fall": 0.05, "hall": "studio", "wet": -13, "level": 0},
-   {"noise": 0, "seconds": 3.85, "cut": [500, null], "open": [[0, 900], [3.8095, 14000]], "shape": [[0, -26], [3.8095, 0]], "level": -10}]},
-  {"file": "FX/Riser UKG Skip 2 Bars 132 BPM", "about": "two bars of rims and hats that run out of room", "bpm": 132, "seconds": 3.63636, "fade": 0.012, "drive": 4, "hall": "studio", "wet": -14, "layers": [
-   {"take": "Drums/Percussion/Rim UKG Knock", "times": [[0.0, -20.0], [0.37727, -18.65], [0.45455, -18.2], [0.83182, -16.85], [0.90909, -16.4], [1.28636, -15.05], [1.36364, -14.6], [1.74091, -13.25], [1.81818, -13.0], [2.04545, -12.0], [2.27273, -11.0], [2.5, -10.0], [2.72727, -9.0], [2.87727, -8.5], [2.95455, -8.0], [3.10455, -7.5], [3.18182, -7.0], [3.33182, -6.5], [3.40909, -6.0], [3.55909, -5.5]], "glide": [[0, 0], [3.63636, 9]], "level": 0},
-   {"take": "Drums/Hats/Hat UKG Tick", "times": [[0.0, -14.0], [0.15, -13.58], [0.22727, -13.16], [0.37727, -12.74], [0.45455, -12.32], [0.60455, -11.9], [0.68182, -11.48], [0.83182, -11.06], [0.90909, -10.64], [1.05909, -10.22], [1.13636, -9.8], [1.28636, -9.38], [1.36364, -8.96], [1.51364, -8.54], [1.59091, -8.12], [1.74091, -7.7], [1.81818, -7.28], [1.96818, -6.86], [2.04545, -6.44], [2.19545, -6.02], [2.27273, -5.6], [2.42273, -5.18], [2.5, -4.76], [2.65, -4.34], [2.72727, -3.92], [2.87727, -3.5], [2.95455, -3.08], [3.10455, -2.66], [3.18182, -2.24], [3.33182, -1.82], [3.40909, -1.4], [3.55909, -0.98]], "level": -6},
-   {"noise": 0, "seconds": 3.66636, "cut": [500, null], "open": [[0, 700], [3.63636, 15000]], "sharp": 2.2, "shape": [[0, -30], [3.63636, 0]], "level": 0},
-   {"play": "club organ", "notes": "A3 E4", "seconds": 3.93636, "glide": [[0, -5], [3.63636, 12]], "shape": [[0, -26], [3.63636, 0]], "chorus": [5.5, 1.2], "level": -7}]},
   {"file": "FX/Siren House Rude", "about": "a siren in a hurry, and in the way", "seconds": 2.6, "fade": 0.7, "drive": 6, "hall": "club", "wet": -11, "layers": [
    {"play": "sound box", "notes": "A4", "seconds": 1.9, "glide": [[0, 0], [0.12, 7], [0.24, 0], [0.36, 7], [0.48, 0], [0.6, 7], [0.72, 0], [0.84, 7], [0.96, 0], [1.08, 7], [1.2, 0], [1.9, -19]], "drive": 9, "shape": [[0, 0], [1.3, 0], [1.9, -26]], "level": 0}]},
   {"file": "FX/Siren House Slow", "about": "a siren with all the time in the world", "seconds": 5.6, "fade": 1.8, "drive": 5, "layers": [
@@ -997,7 +916,7 @@
    {"noise": 1, "seconds": 24, "cut": [380, 3400], "bands": [[1500, 4, 0.8]], "shape": [[0, -3], [3, 0], [6, -5], [9, -1], [13, -6], [16, -1], [20, -4], [24, -1]], "level": 0},
    {"tones": "A6", "partials": [[1, 0]], "beat": 0.4, "seconds": 24, "glide": [[0, -3], [4, 5], [7, -9], [11, 2], [15, -6], [19, 4], [24, -4]], "cut": [400, 3400], "shape": [[0, -20], [4, -10], [7, -24], [11, -12], [15, -22], [19, -9], [24, -20]], "level": -7},
    {"take": "Vocals/Vocal UKG Skip 132 BPM Am", "times": [[0.0, 0], [3.63636, -3], [7.27273, -6], [10.90909, 0], [14.54545, -3], [18.18182, -6]], "cut": [450, 2600], "crush": [8000, 8], "drive": 8, "level": -6},
-   {"take": "Chords/Stab UKG Organ Am7", "times": [[0.68182, 0], [1.59091, 0], [2.5, 0], [3.18182, 0], [4.31818, -2], [5.22727, -2], [6.13636, -2], [6.81818, -2], [7.95455, -4], [8.86364, -4], [9.77273, -4], [10.45455, -4], [11.59091, 0], [12.5, 0], [13.40909, 0], [14.09091, 0], [15.22727, -2], [16.13636, -2], [17.04545, -2], [17.72727, -2], [18.86364, -4], [19.77273, -4], [20.68182, -4], [21.36364, -4]], "cut": [450, 2600], "crush": [8000, 8], "drive": 8, "level": -9},
+   {"take": "Chords/Stab UKG Organ Am9", "times": [[0.68182, 0], [1.59091, 0], [2.5, 0], [3.18182, 0], [4.31818, -2], [5.22727, -2], [6.13636, -2], [6.81818, -2], [7.95455, -4], [8.86364, -4], [9.77273, -4], [10.45455, -4], [11.59091, 0], [12.5, 0], [13.40909, 0], [14.09091, 0], [15.22727, -2], [16.13636, -2], [17.04545, -2], [17.72727, -2], [18.86364, -4], [19.77273, -4], [20.68182, -4], [21.36364, -4]], "cut": [450, 2600], "crush": [8000, 8], "drive": 8, "level": -9},
    {"take": "crackle loop", "start": 0.05, "length": 4.8, "times": [[0.0, 0], [4.6, 0], [9.2, 0], [13.799999999999999, 0], [18.4, 0]], "cut": [500, 3400], "level": -10}]}
  ],
  "beats": [

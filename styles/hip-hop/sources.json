@@ -157,23 +157,6 @@
    ]
   },
   {
-   "file": "Drums/Kicks/Kick Hip-Hop Soft.flac",
-   "licence": "CC0-1.0",
-   "about": "the small kick before the big one",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Bass kick drum normal.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "captain k man",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/124999.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 124999 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "2012e909cd91f49fc81767b7493bd64c62e9b80b7fbb3206e18399f615b77412"
-    }
-   ]
-  },
-  {
    "file": "Drums/Kicks/Kick Hip-Hop Thud.flac",
    "licence": "CC0-1.0",
    "about": "a heavy book, dropped on a carpet",
@@ -187,31 +170,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "9cfa91a11fad6c843e001ad6365949200e2d5b4237cf1193a1493310f0f6c3c1"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Kicks/Kick Hip-Hop Top.flac",
-   "licence": "CC0-1.0",
-   "about": "only the beater, to lay over another kick",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Kick.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "RytmenPinnen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/102037.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 102037 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "e566e7cd273c41dbd19fc53e1146ee103fc6519660dc479928b287c1d87f257d"
-    },
-    {
-     "title": "Versilian Community Sample Library: bassdrum_hit_ff",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%202/bassdrum_hit_ff.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "d0ce17649553655127ee27dff312ece64c9ac698a9b66a470c3b51f244892c7b"
     }
    ]
   },
@@ -576,23 +534,6 @@
    ]
   },
   {
-   "file": "Drums/Snares/Snare Hip-Hop Top.flac",
-   "licence": "CC0-1.0",
-   "about": "wires and air, to lay over a dull one",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "SNARE Pearl Masters 14''x5'' P.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "minorr",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104243.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 104243 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "6206fa9562b0c5f7133d386681e9fb0c2b726b8ca513f7f2b14f697bb1dfb685"
-    }
-   ]
-  },
-  {
    "file": "Drums/Snares/Snare Hip-Hop West.flac",
    "licence": "CC0-1.0",
    "about": "a snare with a clap in its pocket",
@@ -803,23 +744,6 @@
    "file": "Drums/Hats/Hat Hip-Hop Closed.flac",
    "licence": "CC0-1.0",
    "about": "a real hat with a sampler's grain on it",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "SkibaCustomHiHats1145Top1215BottomClosedBowTip.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/93908.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 93908 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "762fbfdb584b98c618a8e882d142a2d3438859eb01d1ae896c4e9e875992617c"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Hats/Hat Hip-Hop Closed Soft.flac",
-   "licence": "CC0-1.0",
-   "about": "the same, for the steps in between",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -1670,14 +1594,6 @@
    "sources": []
   },
   {
-   "file": "Bass/Bass Hip-Hop Tape A1.flac",
-   "licence": "CC0-1.0",
-   "about": "a bass that a tired cassette pulls up and down",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
    "file": "Bass/Bass Hip-Hop Upright A1.flac",
    "licence": "CC0-1.0",
    "about": "a double bass, close enough to hear the hand",
@@ -1698,14 +1614,6 @@
    "file": "Bass/Bass Hip-Hop West A1.flac",
    "licence": "CC0-1.0",
    "about": "slow, fat and well polished",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
-   "file": "Bass/Bass Hip-Hop Worm A1.flac",
-   "licence": "CC0-1.0",
-   "about": "crawls up to its note",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -2890,26 +2798,9 @@
    ]
   },
   {
-   "file": "Vocals/Vocal Hip-Hop Chop A4.flac",
-   "licence": "CC0-1.0",
-   "about": "a vowel, cut on both sides",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Aaahh, from FSD50K, a collection of Freesound's sounds",
-     "author": "maurolupo",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/211628.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 211628 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "500d114c54277602e7900d18090fdd1ac5bb6821c7b1fede5cfcd389d1c94ca9"
-    }
-   ]
-  },
-  {
    "file": "Vocals/Vocal Hip-Hop Chop E4.flac",
    "licence": "CC0-1.0",
-   "about": "the same trick, lower",
+   "about": "a vowel, cut on both sides",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -3026,14 +2917,6 @@
    ]
   },
   {
-   "file": "FX/Downlifter Hip-Hop Tape.flac",
-   "licence": "CC0-1.0",
-   "about": "a chord on a cassette that has just given up",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
    "file": "FX/Fall Hip-Hop Horns.flac",
    "licence": "CC0-1.0",
    "about": "the horn section slides off its chairs",
@@ -3119,71 +3002,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "15fc0a2625e4cf3f6f55b4d4e251bb445d52bda4c1b59be49f816168ceec22fb"
-    }
-   ]
-  },
-  {
-   "file": "FX/Glitch Hip-Hop Skip 1 Bar 90 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "a needle that can't get past one spot",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: Player_vl2_rr1_A1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl2_rr1_A1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "ac6644ffc1aa25d194f024d3abdae4f06d6dff1ae42ba2a7e8edc1fddcdff12b"
-    },
-    {
-     "title": "Versilian Community Sample Library: Player_vl2_rr1_G2",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl2_rr1_G2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "078fe4f27f986b50e6bf39e8f637ff0efb9f4d2fb808e4b4fce54e6275d43fff"
-    },
-    {
-     "title": "Versilian Community Sample Library: Player_vl2_rr1_B2",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl2_rr1_B2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "c29207f80b8474f3b9ce59ac037d631818ab06305a350f8e3167ac02485826e4"
-    },
-    {
-     "title": "Versilian Community Sample Library: Player_vl2_rr1_D#3",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl2_rr1_D%233.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "b8077326e8bfba1b58e7c4c2bb0e82460a725e763373c0bed344accbed0f5031"
-    },
-    {
-     "title": "Record Scratch #5, from FSD50K, a collection of Freesound's sounds",
-     "author": "musicvision31",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/431780.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 431780 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "8ad43c7e9b81da9821b5a27b377f0b3f45a166ca077e5be5857df41be17664c6"
-    },
-    {
-     "title": "Kick.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "RytmenPinnen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/102037.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 102037 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "e566e7cd273c41dbd19fc53e1146ee103fc6519660dc479928b287c1d87f257d"
-    },
-    {
-     "title": "snaremuffled.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "stomachache",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/29796.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 29796 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "d7ec9192485ff2c0457a769c6155b92ca2e32673996e711cdf03266a27df6e3e"
     }
    ]
   },
@@ -3335,225 +3153,6 @@
    "sources": []
   },
   {
-   "file": "FX/Reverse Hip-Hop Crash.flac",
-   "licence": "CC0-1.0",
-   "about": "a crash that arrives instead of leaving",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "CRASH Paiste Pst5 18'' rigtht FF.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "minorr",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104214.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 104214 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "bef043596a8d13112edab7cf574d695a0c88cb89bc5ebd4dd80a3017290e796b"
-    }
-   ]
-  },
-  {
-   "file": "FX/Reverse Hip-Hop Strings Am.flac",
-   "licence": "CC0-1.0",
-   "about": "a string section that breathes in",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "VSCO 2 Community Edition: VlnEns_susVib_A3_v2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_A3_v2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "3fc4a9e22037643fce11e755da72c61c664893f83e637c24a7b5c2d3824ab986"
-    },
-    {
-     "title": "VSCO 2 Community Edition: VlnEns_susVib_C4_v2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_C4_v2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "5857387b40c412f756ef281c1171247664432a4e5078c98142d595d15cd92ef9"
-    },
-    {
-     "title": "VSCO 2 Community Edition: VlnEns_susVib_E4_v2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/susVib/VlnEns_susVib_E4_v2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "030c09a631ebbc7304fc0b47bb5c346cd646e7451d9fdc531870f2534c60d9e9"
-    },
-    {
-     "title": "VSCO 2 Community Edition: susvib_G1_v3_1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Cello%20Section/susvib/susvib_G1_v3_1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "e4c61d4ab855ec20ddb69ff608a1c066ff8a779ddd08d1dfe1d534d3a4563ad0"
-    },
-    {
-     "title": "VSCO 2 Community Edition: susvib_F2_v3_1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Cello%20Section/susvib/susvib_F2_v3_1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "d965197faf2e6ab8675f1d65505e5ba934a5ab769412d314bad94133e18f24d0"
-    }
-   ]
-  },
-  {
-   "file": "FX/Rewind Hip-Hop Long.flac",
-   "licence": "CC0-1.0",
-   "about": "stop the music and start again",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "VSCO 2 Community Edition: VlnEns_Spic_E4_v2_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_E4_v2_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "db063e7e21abb2d3271d0e96068601fbb48a91f2f0bfde8dea773ce1a6bacfb0"
-    },
-    {
-     "title": "VSCO 2 Community Edition: VlnEns_Spic_G4_v2_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_G4_v2_rr2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "f41d60066c6d0fa7d21308e97f237a34d6ac2765e477cc330ffb7e8821e4cc3c"
-    },
-    {
-     "title": "VSCO 2 Community Edition: VlnEns_Spic_B4_v2_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_B4_v2_rr2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "94f256b01d2c37eb429336d32385d8b05072e4e896f387731178d2a33a7a9b78"
-    },
-    {
-     "title": "VSCO 2 Community Edition: VlnEns_Spic_D5_v2_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_D5_v2_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "959a93165a9271657b4bc97c75eded62deab37b03128f71f0f1f4c8903e50b84"
-    },
-    {
-     "title": "VSCO 2 Community Edition: tenortbn_stac_A#1_v4_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/stac/tenortbn_stac_A%231_v4_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "5f825bebf5638d1216e50bcad6a265628fc8472e10c52808319a6d0544f75ea5"
-    },
-    {
-     "title": "VSCO 2 Community Edition: tenortbn_stac_F1_v4_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/stac/tenortbn_stac_F1_v4_rr2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "aad9c37bb7979bceabd9dd8fd1e1806d1cd5fe264233bd5048849ddedbc4b706"
-    },
-    {
-     "title": "VSCO 2 Community Edition: tenortbn_stac_F2_v4_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/stac/tenortbn_stac_F2_v4_rr2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "8477fa7bfa3ed4c6f0cf656a10b52813b98fca6d77151c2cee9150a446b0fae5"
-    },
-    {
-     "title": "VSCO 2 Community Edition: tenortbn_stac_A#2_v3_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/stac/tenortbn_stac_A%232_v3_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "c8749500734290d012793a583429dd7da7c95578176d9acd98825a09549e6b55"
-    },
-    {
-     "title": "VSCO 2 Community Edition: tenortbn_stac_D3_v4_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/stac/tenortbn_stac_D3_v4_rr2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "9dc4bb103b1fe85a9afe03c0a6a691b2253c9896ac188c289e5c933015d09bbb"
-    },
-    {
-     "title": "Versilian Community Sample Library: JHPiano_Sus_Close_G#2_vl4_rr1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_G%232_vl4_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "a727ec714d915f2ee3b38f37b3d0060499a26c57f457fd11aed879200e8a9bc5"
-    },
-    {
-     "title": "Versilian Community Sample Library: JHPiano_Sus_Close_E3_vl4_rr1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_E3_vl4_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "fb3a10e51a809597bd11738336e9c9e60f14e66ee7cf74471abd5047a37b74d5"
-    },
-    {
-     "title": "Versilian Community Sample Library: JHPiano_Sus_Close_F#3_vl4_rr1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_F%233_vl4_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "7090b05f36481cb59d28fdb94a0f4b87c13af2d8642b7d56f9bcce6a00b600e9"
-    },
-    {
-     "title": "Versilian Community Sample Library: JHPiano_Sus_Close_A#3_vl4_rr1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_A%233_vl4_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "6f1ecd441d044c5fcd2b115aa3a97b443016cb09cade08701699987b9cc1c741"
-    },
-    {
-     "title": "Versilian Community Sample Library: JHPiano_Sus_Close_C4_vl4_rr1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_C4_vl4_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "685f41c6e8e8e4668628a17c8e4bcb3a4993d65391a30d907332e531188e1c8e"
-    },
-    {
-     "title": "Versilian Community Sample Library: JHPiano_Sus_Close_E4_vl4_rr1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_E4_vl4_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "8dddd495a900b4c165149d5bad0fe2c0c82e17000819d0be07ba1be9b9a0fd9b"
-    },
-    {
-     "title": "Kick.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "RytmenPinnen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/102037.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 102037 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "e566e7cd273c41dbd19fc53e1146ee103fc6519660dc479928b287c1d87f257d"
-    },
-    {
-     "title": "crash2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "stomachache",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/29776.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 29776 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "66b3119f57d183f3451d8e7bee78a74e4dd628b60a8d95dc10bb199da40ff1b2"
-    },
-    {
-     "title": "Aaahh, from FSD50K, a collection of Freesound's sounds",
-     "author": "maurolupo",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/211628.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 211628 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "500d114c54277602e7900d18090fdd1ac5bb6821c7b1fede5cfcd389d1c94ca9"
-    }
-   ]
-  },
-  {
    "file": "FX/Riser Hip-Hop Filter 2 Bars 90 BPM.flac",
    "licence": "CC0-1.0",
    "about": "a string loop behind a door that slowly opens",
@@ -3605,120 +3204,6 @@
    ]
   },
   {
-   "file": "FX/Scratch Hip-Hop Drum.flac",
-   "licence": "CC0-1.0",
-   "about": "a snare, pulled back before it can finish",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: Snare2_HitSN_v7_rr1_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v7_rr1_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "e63d9ebb2d1f85456d7554448b52330031051bc45db36f5fe08ef5f5149421e6"
-    },
-    {
-     "title": "SNARE Pearl Masters 14''x5'' P.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "minorr",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104243.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 104243 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "6206fa9562b0c5f7133d386681e9fb0c2b726b8ca513f7f2b14f697bb1dfb685"
-    }
-   ]
-  },
-  {
-   "file": "FX/Scratch Hip-Hop Horns.flac",
-   "licence": "CC0-1.0",
-   "about": "a brass section on a very short lead",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "VSCO 2 Community Edition: Sum_SHTrumpet_stac_C3_v3_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Trumpet/stac/Sum_SHTrumpet_stac_C3_v3_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "6ee12d20bfc94165d3d900e40274c8d4343e683fed2fee64f1bfcb5e94d99aa4"
-    },
-    {
-     "title": "VSCO 2 Community Edition: Sum_SHTrumpet_stac_A2_v3_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A2_v3_rr2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "3264779a0c3bc85a18a4acacc8496fd5ead43f902a2f44ec1c9ed9fff24736d1"
-    },
-    {
-     "title": "VSCO 2 Community Edition: Sum_SHTrumpet_stac_D#3_v3_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Trumpet/stac/Sum_SHTrumpet_stac_D%233_v3_rr2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "e138e254fb93df7dbe08835d40e41d92524b66e4478ba14b6e7d4310e0b2da29"
-    },
-    {
-     "title": "VSCO 2 Community Edition: Sum_SHTrumpet_stac_F3_v3_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F3_v3_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "f7804f6694c8b0259337a03816de36540c1329d1e418001db65986060c35554c"
-    },
-    {
-     "title": "VSCO 2 Community Edition: Sum_SHTrumpet_stac_G3_v3_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Trumpet/stac/Sum_SHTrumpet_stac_G3_v3_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "fc88e87885839b5fb45e2fb63cc70afef0b3c0f13c129c7d0ee4aee3458f293d"
-    },
-    {
-     "title": "VSCO 2 Community Edition: Sum_SHTrumpet_stac_F3_v3_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F3_v3_rr2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "d32fabbd40ff9ac7cc8605f62536f5c365fd45f11829ffc5eec9330af7d3a426"
-    },
-    {
-     "title": "VSCO 2 Community Edition: tenortbn_stac_A#1_v4_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/stac/tenortbn_stac_A%231_v4_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "5f825bebf5638d1216e50bcad6a265628fc8472e10c52808319a6d0544f75ea5"
-    },
-    {
-     "title": "VSCO 2 Community Edition: tenortbn_stac_F1_v4_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/stac/tenortbn_stac_F1_v4_rr2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "aad9c37bb7979bceabd9dd8fd1e1806d1cd5fe264233bd5048849ddedbc4b706"
-    },
-    {
-     "title": "VSCO 2 Community Edition: tenortbn_stac_F2_v4_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/stac/tenortbn_stac_F2_v4_rr2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "8477fa7bfa3ed4c6f0cf656a10b52813b98fca6d77151c2cee9150a446b0fae5"
-    },
-    {
-     "title": "VSCO 2 Community Edition: tenortbn_stac_A#2_v3_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Tenor%20Trombone/stac/tenortbn_stac_A%232_v3_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "c8749500734290d012793a583429dd7da7c95578176d9acd98825a09549e6b55"
-    }
-   ]
-  },
-  {
    "file": "FX/Scratch Hip-Hop Phrase 1 Bar 90 BPM.flac",
    "licence": "CC0-1.0",
    "about": "a bar of an argument between two hands",
@@ -3732,64 +3217,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 211628 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "500d114c54277602e7900d18090fdd1ac5bb6821c7b1fede5cfcd389d1c94ca9"
-    }
-   ]
-  },
-  {
-   "file": "FX/Scratch Hip-Hop Phrase 2 Bars 90 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "a longer one, with a shout and a snare to answer it",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Aaahh, from FSD50K, a collection of Freesound's sounds",
-     "author": "maurolupo",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/211628.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 211628 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "500d114c54277602e7900d18090fdd1ac5bb6821c7b1fede5cfcd389d1c94ca9"
-    },
-    {
-     "title": "pandora huuto1.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "jukkis111",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/45603.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 45603 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "90ef5fa1a4e2cca5ab587c64ba41ecae6aa91b5e1076229640f4cc8203e36845"
-    },
-    {
-     "title": "Versilian Community Sample Library: Snare2_HitSN_v7_rr1_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v7_rr1_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "e63d9ebb2d1f85456d7554448b52330031051bc45db36f5fe08ef5f5149421e6"
-    },
-    {
-     "title": "SNARE Pearl Masters 14''x5'' P.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "minorr",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104243.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 104243 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "6206fa9562b0c5f7133d386681e9fb0c2b726b8ca513f7f2b14f697bb1dfb685"
-    }
-   ]
-  },
-  {
-   "file": "FX/Scratch Hip-Hop Shout.flac",
-   "licence": "CC0-1.0",
-   "about": "the crew's \"Hey\", rubbed back and forth",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "pandora huuto1.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "jukkis111",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/45603.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 45603 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "90ef5fa1a4e2cca5ab587c64ba41ecae6aa91b5e1076229640f4cc8203e36845"
     }
    ]
   },
@@ -3842,104 +3269,6 @@
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
-  },
-  {
-   "file": "FX/Turntable Hip-Hop Start.flac",
-   "licence": "CC0-1.0",
-   "about": "and found it again",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: Player_vl2_rr1_A1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl2_rr1_A1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "ac6644ffc1aa25d194f024d3abdae4f06d6dff1ae42ba2a7e8edc1fddcdff12b"
-    },
-    {
-     "title": "Versilian Community Sample Library: Player_vl2_rr1_G2",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl2_rr1_G2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "078fe4f27f986b50e6bf39e8f637ff0efb9f4d2fb808e4b4fce54e6275d43fff"
-    },
-    {
-     "title": "Versilian Community Sample Library: Player_vl2_rr1_B2",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl2_rr1_B2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "c29207f80b8474f3b9ce59ac037d631818ab06305a350f8e3167ac02485826e4"
-    },
-    {
-     "title": "Versilian Community Sample Library: Player_vl2_rr1_D#3",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl2_rr1_D%233.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "b8077326e8bfba1b58e7c4c2bb0e82460a725e763373c0bed344accbed0f5031"
-    }
-   ]
-  },
-  {
-   "file": "FX/Turntable Hip-Hop Stop.flac",
-   "licence": "CC0-1.0",
-   "about": "somebody has pulled the plug",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: Player_vl2_rr1_A1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl2_rr1_A1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "ac6644ffc1aa25d194f024d3abdae4f06d6dff1ae42ba2a7e8edc1fddcdff12b"
-    },
-    {
-     "title": "Versilian Community Sample Library: Player_vl2_rr1_G2",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl2_rr1_G2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "078fe4f27f986b50e6bf39e8f637ff0efb9f4d2fb808e4b4fce54e6275d43fff"
-    },
-    {
-     "title": "Versilian Community Sample Library: Player_vl2_rr1_B2",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl2_rr1_B2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "c29207f80b8474f3b9ce59ac037d631818ab06305a350f8e3167ac02485826e4"
-    },
-    {
-     "title": "Versilian Community Sample Library: Player_vl2_rr1_D#3",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl2_rr1_D%233.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "b8077326e8bfba1b58e7c4c2bb0e82460a725e763373c0bed344accbed0f5031"
-    },
-    {
-     "title": "Kick.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "RytmenPinnen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/102037.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 102037 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "e566e7cd273c41dbd19fc53e1146ee103fc6519660dc479928b287c1d87f257d"
-    },
-    {
-     "title": "HHAT Paiste 302+ 14'' open FF.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "minorr",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104225.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 104225 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "6464a6f5db9a06960f67f87743236a559e19cf30820bdb935764a1594bad21d9"
-    }
-   ]
   },
   {
    "file": "Textures/Hip-Hop Blue Strings Am.flac",

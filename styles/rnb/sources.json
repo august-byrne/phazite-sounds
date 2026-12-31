@@ -191,40 +191,6 @@
    ]
   },
   {
-   "file": "Drums/Kicks/Kick RnB Tape.flac",
-   "licence": "CC0-1.0",
-   "about": "a kick that has been recorded over something else, twice",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Bass kick drum normal.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "captain k man",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/124999.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 124999 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "2012e909cd91f49fc81767b7493bd64c62e9b80b7fbb3206e18399f615b77412"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Kicks/Kick RnB Top.flac",
-   "licence": "CC0-1.0",
-   "about": "the beater and nothing behind it",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "bdlight.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "stomachache",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/44856.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 44856 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "6cc1a73531c0d2743fe5cf99fa67bf946ad52f20b96ee123c52393b7cc68737d"
-    }
-   ]
-  },
-  {
    "file": "Drums/Kicks/Kick RnB Trap Soul.flac",
    "licence": "CC0-1.0",
    "about": "a short word up front and a low G that stays for the night",
@@ -418,31 +384,6 @@
    ]
   },
   {
-   "file": "Drums/Snares/Snare RnB Midnight.flac",
-   "licence": "CC0-1.0",
-   "about": "one stroke in an underground garage",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "snaremuffled.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "stomachache",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/29796.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 29796 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "d7ec9192485ff2c0457a769c6155b92ca2e32673996e711cdf03266a27df6e3e"
-    },
-    {
-     "title": "Simple 29.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "lafashion",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361730.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 361730 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "b0d7748ecd7c069c5cd012fbbd54f99afd4767b092f66cb97fb0d6a3d5ae5c06"
-    }
-   ]
-  },
-  {
    "file": "Drums/Snares/Snare RnB Millennium.flac",
    "licence": "CC0-1.0",
    "about": "thin, high and very sure of itself",
@@ -549,64 +490,6 @@
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
-  },
-  {
-   "file": "Drums/Snares/Snare RnB Roll 1 Bar 66 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "a bar of thirty-seconds that begins as a whisper",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "open_ghost_1.aif, from FSD50K, a collection of Freesound's sounds",
-     "author": "Heigh-hoo",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/9644.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 9644 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "d77d648b468a84372baa802ab112bc41d6ae69a34aa156c1fe76a8e1fc0bdb34"
-    },
-    {
-     "title": "Versilian Community Sample Library: Snare4_HitSN_v5_rr1_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_HitSN_v5_rr1_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "5d3a3a632bd2da7f3edc698de86ebcb5f596d4397990312598bca36b6c75e0e7"
-    },
-    {
-     "title": "snareC07.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "Matias.Reccius",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/45078.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 45078 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "55af8a1468e8bd14bc3083479061256a2feeefe4046289066930cc56808c91df"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Snares/Snare RnB Roll Triplets 1 Beat 94 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "six in a beat, each a little closer",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "SNARE Pearl Masters 14''x5'' P.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "minorr",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104243.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 104243 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "6206fa9562b0c5f7133d386681e9fb0c2b726b8ca513f7f2b14f697bb1dfb685"
-    },
-    {
-     "title": "Simple 33.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "lafashion",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361736.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 361736 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "c2383431d7c15262c6455a28bb3117b483fbe046137a77914eba294101f52fcf"
-    }
-   ]
   },
   {
    "file": "Drums/Snares/Snare RnB Slow Jam.flac",
@@ -771,55 +654,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 361740 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "5f53ff96224b145ec6be42f21610a40e010293c4cbc034e51c60976ef0721fb9"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Claps/Clap RnB Reverse 1 Beat 78 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "a clap that has been waiting behind the door",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: Clap_rr1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "4c9f3fe4a34733b9be6ed9ce5e5aad48b19c1029ae9c6dd1b96294a847539e3f"
-    },
-    {
-     "title": "Versilian Community Sample Library: Clap_rr3",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "e8c13dc41f31b479f8e3ec49e9dfc49c17d299cce36eedb657fe170f0e6fcb44"
-    },
-    {
-     "title": "Versilian Community Sample Library: Clap_rr4",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr4.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "3415613351d0af8de674ebc3e8200784c2ffc691da60698cb81ba03704ad748a"
-    },
-    {
-     "title": "Versilian Community Sample Library: Clap_rr6",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr6.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "b48d77c53e31f251b4304cf68daec2a85260becd1a93b81010b93adb7cdcfb46"
-    },
-    {
-     "title": "Handclap-08-ten.aif, from FSD50K, a collection of Freesound's sounds",
-     "author": "meisterleise",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377783.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 377783 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "d1001221867aa97605ad8ce5c4abad6eaad84c187608ec71424e067b88f2a292"
     }
    ]
   },
@@ -1059,22 +893,6 @@
    ]
   },
   {
-   "file": "Drums/Hats/Hat RnB Roll 1 Beat 68 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "eight thirty-seconds with a dip in the middle",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
-   "file": "Drums/Hats/Hat RnB Roll Triplets 1 Beat 68 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "twelve small steps on tiptoe",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
    "file": "Drums/Hats/Hat RnB Tape.flac",
    "licence": "CC0-1.0",
    "about": "darker on every copy",
@@ -1092,34 +910,9 @@
    ]
   },
   {
-   "file": "Drums/Hats/Hat RnB Tight.flac",
-   "licence": "CC0-1.0",
-   "about": "so short that it is nearly a tick",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
    "file": "Drums/Cymbals/Crash RnB Big.flac",
    "licence": "CC0-1.0",
    "about": "for the last chorus",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "CRASH Paiste Pst5 18'' rigtht FF.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "minorr",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104214.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 104214 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "bef043596a8d13112edab7cf574d695a0c88cb89bc5ebd4dd80a3017290e796b"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Cymbals/Crash RnB Short.flac",
-   "licence": "CC0-1.0",
-   "about": "a hand, straight after the stick",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -1549,23 +1342,6 @@
    "sources": []
   },
   {
-   "file": "Drums/Percussion/Rim RnB Plate.flac",
-   "licence": "CC0-1.0",
-   "about": "a side stick at the far end of a slow song",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "sidestick.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "stomachache",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/44863.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 44863 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "2b7c08d43aeb0b0e0ecea5ec89656cb9363c323a4749d10c7b397195164a680a"
-    }
-   ]
-  },
-  {
    "file": "Drums/Percussion/Rim RnB Soft.flac",
    "licence": "CC0-1.0",
    "about": "the side of the stick, laid across the drum",
@@ -1716,23 +1492,6 @@
    ]
   },
   {
-   "file": "Drums/Percussion/Snap RnB Echo 78 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "a snap, and the dotted eighths that agree with it",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Real Snap 12.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "lafashion",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361743.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 361743 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "ad48bb12f1902c951bdd2c1e6c1cd83bb2124849ff47c6fa8e36ed20de4dc519"
-    }
-   ]
-  },
-  {
    "file": "Drums/Percussion/Snap RnB One.flac",
    "licence": "CC0-1.0",
    "about": "one finger and one thumb, close enough to touch",
@@ -1746,23 +1505,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 361748 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "d7dc6fce07f333751d79889c71485871808e864a9e335d21fe6942d25e706483"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Percussion/Snap RnB Plate.flac",
-   "licence": "CC0-1.0",
-   "about": "a snap, and the long bright shadow behind it",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Real Snap 17.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "lafashion",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361752.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 361752 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "3259d40f389f0fc7cfd16cb5c4b3a85a098351b5aaa16fcd0402aa63bc186eda"
     }
    ]
   },
@@ -1993,23 +1735,6 @@
    ]
   },
   {
-   "file": "Bass/Bass RnB Electric Short C2.flac",
-   "licence": "CC0-1.0",
-   "about": "the same string, stopped by the same hand",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Black And Blue Basses: darkblack_c3_f_rr1.wav",
-     "author": "Drogomir Smolken (Karoryfer Samples)",
-     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_c3_f_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "2475b600fae4653310a7c9da3313c333cb9733a5b508e3b8708d0bd78f839c22"
-    }
-   ]
-  },
-  {
    "file": "Bass/Bass RnB Fretless C2.flac",
    "licence": "CC0-1.0",
    "about": "a real fretless bass: it sings a little, because nothing stops it",
@@ -2122,14 +1847,6 @@
    "file": "Bass/Bass RnB Round C1.flac",
    "licence": "CC0-1.0",
    "about": "a sine with a little bit of thumb on it",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
-   "file": "Bass/Bass RnB Round Short C1.flac",
-   "licence": "CC0-1.0",
-   "about": "the same, and gone",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -2683,55 +2400,6 @@
    ]
   },
   {
-   "file": "Chords/Chord RnB Guitar Reverse 1 Bar 136 BPM C#m9.flac",
-   "licence": "CC0-1.0",
-   "about": "a guitar that knows how it ends",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Black And Green Guitars: twang_db4_f_rr1.wav",
-     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
-     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_db4_f_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "77fa4267c2868c0392b69df04c3dbb37cf646e40a55f49d66cea76809e304fb0"
-    },
-    {
-     "title": "Black And Green Guitars: twang_ab4_f_rr1.wav",
-     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
-     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_ab4_f_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "c43fc7c843435208e354667667459030e2d221be1e958d290747060d46dd7957"
-    },
-    {
-     "title": "Black And Green Guitars: twang_b4_f_rr1.wav",
-     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
-     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_b4_f_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "3a2cd0b2457e64cd4cc646daea8abe7844dc6db7ef2883e3fb69f193badcac12"
-    },
-    {
-     "title": "Black And Green Guitars: twang_eb5_f_rr1.wav",
-     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
-     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_eb5_f_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "a23edd7232eb76c8db26586862cafd2c6f82e8d208b57b4c67d6459fc487386f"
-    },
-    {
-     "title": "Black And Green Guitars: twang_e5_f_rr1.wav",
-     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
-     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_e5_f_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "f39dd9676815cb42ee64d7957217c831531c6c7265adab63b3a80f170488f75f"
-    }
-   ]
-  },
-  {
    "file": "Chords/Chord RnB Guitar Steel Fm9.flac",
    "licence": "CC0-1.0",
    "about": "a real steel-string guitar and a pick, all six strings at once",
@@ -3067,55 +2735,6 @@
    ]
   },
   {
-   "file": "Chords/Chord RnB Keys Phaser Fm9.flac",
-   "licence": "CC0-1.0",
-   "about": "the same piano at the bottom of a swimming pool with the lights on",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_040__E2_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_040__E2_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "e5836a938d1d1da9f915306ee9f00763af539254d6e7cf2ba8d716fa8df7ffb3"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_050__D3_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_050__D3_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "3a04b412345ea0b973370cccfd0e3ac46a2bab80cfa20121fb71b6903c196b23"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_055__G3_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_055__G3_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "b88b90e7d01a159cb18cd8ebaf1d53aec6e99e3f5637279acfc148aae0d98cc2"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_059__B3_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_059__B3_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "6f9a23dfa45fce4cca920bab53658baa998e4d6bb98576f0494d2b5788ddbf43"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_065__F4_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_065__F4_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "47d276e1134f2036687a2e292df78d46328b7278c7e68db72084a4d249321098"
-    }
-   ]
-  },
-  {
    "file": "Chords/Chord RnB Keys Rolled Dbmaj9.flac",
    "licence": "CC0-1.0",
    "about": "rolled from the bottom, slowly, for the last chord",
@@ -3169,47 +2788,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
      "sha256": "47d276e1134f2036687a2e292df78d46328b7278c7e68db72084a4d249321098"
-    }
-   ]
-  },
-  {
-   "file": "Chords/Chord RnB Keys Tape Abmaj9.flac",
-   "licence": "CC0-1.0",
-   "about": "the same piano on a cassette that has been played too often",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_045__A2_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_045__A2_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "3688af2425db5df663790761432cacd22f9b43006c22d98005fc4d80f56e1ca2"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_055__G3_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_055__G3_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "b88b90e7d01a159cb18cd8ebaf1d53aec6e99e3f5637279acfc148aae0d98cc2"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_059__B3_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_059__B3_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "6f9a23dfa45fce4cca920bab53658baa998e4d6bb98576f0494d2b5788ddbf43"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_062__D4_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_062__D4_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "2ba9b967ddefb10992b5f6fc17285c878764ea8f653664ae7053e761f226a68a"
     }
    ]
   },
@@ -4828,23 +4406,6 @@
    ]
   },
   {
-   "file": "Vocals/Vocal RnB Chop Echo 136 BPM Eb.flac",
-   "licence": "CC0-1.0",
-   "about": "said once and heard five times",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Sisters voices.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "maurolupo",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/331130.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 331130 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "f8484b17e190ec3a37f972a3cfd221b5319f247c9260b40a79a47a78ff3f63f9"
-    }
-   ]
-  },
-  {
    "file": "Vocals/Vocal RnB Chop Fall C.flac",
    "licence": "CC0-1.0",
    "about": "starts the sentence, forgets the rest",
@@ -4879,23 +4440,6 @@
    ]
   },
   {
-   "file": "Vocals/Vocal RnB Chop Stutter 1 Beat 136 BPM Eb.flac",
-   "licence": "CC0-1.0",
-   "about": "a word that got its sleeve caught in the door",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Sisters voices.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "maurolupo",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/331130.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 331130 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "f8484b17e190ec3a37f972a3cfd221b5319f247c9260b40a79a47a78ff3f63f9"
-    }
-   ]
-  },
-  {
    "file": "Vocals/Vocal RnB Falsetto C.flac",
    "licence": "CC0-1.0",
    "about": "the note above the note",
@@ -4916,125 +4460,6 @@
    "file": "Vocals/Vocal RnB Harmonies 4 Bars 100 BPM G#m.flac",
    "licence": "CC0-1.0",
    "about": "a whole song on one pair of lungs: the bass, the chords and the drums are all the same mouth",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Matt's Beatbox Harmonies Loop (100 bpm), from FSD50K, a collection of Freesound's sounds",
-     "author": "notembug",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/203977.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 203977 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "93d2e1ea3a49c539b1387cc5c8903e04b87eb609051eeb5633a93d5c503ebcba"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal RnB Harmonies Slow 4 Bars 84 BPM Fm.flac",
-   "licence": "CC0-1.0",
-   "about": "the same four bars on a slower tape, three steps down",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Matt's Beatbox Harmonies Loop (100 bpm), from FSD50K, a collection of Freesound's sounds",
-     "author": "notembug",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/203977.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 203977 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "93d2e1ea3a49c539b1387cc5c8903e04b87eb609051eeb5633a93d5c503ebcba"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal RnB Harmony Bb7.flac",
-   "licence": "CC0-1.0",
-   "about": "and the chord that wants an answer",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Matt's Beatbox Harmonies Loop (100 bpm), from FSD50K, a collection of Freesound's sounds",
-     "author": "notembug",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/203977.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 203977 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "93d2e1ea3a49c539b1387cc5c8903e04b87eb609051eeb5633a93d5c503ebcba"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal RnB Harmony Eb.flac",
-   "licence": "CC0-1.0",
-   "about": "the same singer, all of them, on their way up",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Matt's Beatbox Harmonies Loop (100 bpm), from FSD50K, a collection of Freesound's sounds",
-     "author": "notembug",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/203977.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 203977 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "93d2e1ea3a49c539b1387cc5c8903e04b87eb609051eeb5633a93d5c503ebcba"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal RnB Harmony Ebmaj7.flac",
-   "licence": "CC0-1.0",
-   "about": "and the answer",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Matt's Beatbox Harmonies Loop (100 bpm), from FSD50K, a collection of Freesound's sounds",
-     "author": "notembug",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/203977.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 203977 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "93d2e1ea3a49c539b1387cc5c8903e04b87eb609051eeb5633a93d5c503ebcba"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal RnB Harmony Fm.flac",
-   "licence": "CC0-1.0",
-   "about": "one singer, over and over, until there was a whole group of them",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Matt's Beatbox Harmonies Loop (100 bpm), from FSD50K, a collection of Freesound's sounds",
-     "author": "notembug",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/203977.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 203977 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "93d2e1ea3a49c539b1387cc5c8903e04b87eb609051eeb5633a93d5c503ebcba"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal RnB Harmony Gm.flac",
-   "licence": "CC0-1.0",
-   "about": "lower and shorter: a full stop",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Matt's Beatbox Harmonies Loop (100 bpm), from FSD50K, a collection of Freesound's sounds",
-     "author": "notembug",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/203977.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 203977 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "93d2e1ea3a49c539b1387cc5c8903e04b87eb609051eeb5633a93d5c503ebcba"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal RnB Harmony Long Fm.flac",
-   "licence": "CC0-1.0",
-   "about": "the group again, holding on for the end of the line",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -5176,93 +4601,9 @@
    ]
   },
   {
-   "file": "Vocals/Vocal RnB Ooh C.flac",
-   "licence": "CC0-1.0",
-   "about": "one note, close to the microphone, eyes closed",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Uuuhh, from FSD50K, a collection of Freesound's sounds",
-     "author": "maurolupo",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/211629.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 211629 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "8e7f4fcff56c8eb8b4fab5c44ea5de71723a5f40936a0062c24a328a26291067"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal RnB Reverse 1 Bar 66 BPM Cm7.flac",
-   "licence": "CC0-1.0",
-   "about": "a choir breathing in the first word of the chorus",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Choir of Voices - Single Chord, from FSD50K, a collection of Freesound's sounds",
-     "author": "bone666138",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/274121.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 274121 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "26b42f28be52ee93535cb972611313786ffc50feca3a9b0876f894bbd65d4f77"
-    },
-    {
-     "title": "Singing one note II, from FSD50K, a collection of Freesound's sounds",
-     "author": "davidkyoku",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/156554.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 156554 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "847842c023beadd0bbd4283ef683427fe8c15ea0261d9401d5db91462c7b4263"
-    },
-    {
-     "title": "Singing one note, from FSD50K, a collection of Freesound's sounds",
-     "author": "davidkyoku",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/156553.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 156553 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "770e66c8b29df3c9183f9327e44f69c9ebb34ccfcaf5093c121f2942ef41511d"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal RnB Run One 66 BPM Cm.flac",
+   "file": "Vocals/Vocal RnB Run 66 BPM Cm.flac",
    "licence": "CC0-1.0",
    "about": "one breath and twelve notes",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Uuuhh, from FSD50K, a collection of Freesound's sounds",
-     "author": "maurolupo",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/211629.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 211629 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "8e7f4fcff56c8eb8b4fab5c44ea5de71723a5f40936a0062c24a328a26291067"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal RnB Run Three 72 BPM Cm.flac",
-   "licence": "CC0-1.0",
-   "about": "three voices, one thought",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Uuuhh, from FSD50K, a collection of Freesound's sounds",
-     "author": "maurolupo",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/211629.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 211629 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "8e7f4fcff56c8eb8b4fab5c44ea5de71723a5f40936a0062c24a328a26291067"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal RnB Run Two 94 BPM Cm.flac",
-   "licence": "CC0-1.0",
-   "about": "downstairs, two at a time",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -5375,23 +4716,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 345423 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "2bc82b585d652c4983cd5baf0a1710174ed3738c2038c09c94a243eecb707426"
-    }
-   ]
-  },
-  {
-   "file": "FX/Chimes RnB Backwards 1 Bar 66 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "the mark tree, breathing in",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: windchimes_desc1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Mark%20Trees/Legacy/windchimes_desc1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "171d34ccb881e5ece4728faae4e5f25fb8aa30831180457a1dce74e7fbf00c1a"
     }
    ]
   },
@@ -5584,55 +4908,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "d965197faf2e6ab8675f1d65505e5ba934a5ab769412d314bad94133e18f24d0"
-    }
-   ]
-  },
-  {
-   "file": "FX/Fall RnB Tape Stop Cm9.flac",
-   "licence": "CC0-1.0",
-   "about": "a finger on the reel, in the middle of the chorus",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_050__D3_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_050__D3_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "3a04b412345ea0b973370cccfd0e3ac46a2bab80cfa20121fb71b6903c196b23"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_055__G3_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_055__G3_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "b88b90e7d01a159cb18cd8ebaf1d53aec6e99e3f5637279acfc148aae0d98cc2"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_059__B3_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_059__B3_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "6f9a23dfa45fce4cca920bab53658baa998e4d6bb98576f0494d2b5788ddbf43"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_062__D4_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_062__D4_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "2ba9b967ddefb10992b5f6fc17285c878764ea8f653664ae7053e761f226a68a"
-    },
-    {
-     "title": "Bass kick drum normal.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "captain k man",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/124999.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 124999 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "2012e909cd91f49fc81767b7493bd64c62e9b80b7fbb3206e18399f615b77412"
     }
    ]
   },
@@ -6064,103 +5339,6 @@
    ]
   },
   {
-   "file": "FX/Harp RnB Up and Down Cm.flac",
-   "licence": "CC0-1.0",
-   "about": "for the moment when somebody opens a door in slow motion",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: KSHarp_A2_f1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_A2_f1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "c58aae0c0eec982c4cb45034d63b00567266fdbb9351354f916703ac4bc51b4e"
-    },
-    {
-     "title": "Versilian Community Sample Library: KSHarp_E3_f1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_E3_f1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "8a803bd6b96a121e83b4ad7e2e0ed40d9b93540f530e89d1a454957121b95f72"
-    },
-    {
-     "title": "Versilian Community Sample Library: KSHarp_G3_f1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_G3_f1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "90f1db1b266b37d2fa991cddb4c077b45f3fddf1be628a16be2fd833e5d32ebd"
-    },
-    {
-     "title": "Versilian Community Sample Library: KSHarp_B3_f1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_B3_f1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "f4e218e04bd27b3e56edb8bb34d41cb5b9960b21acaafb2a8553bea2b402ef66"
-    },
-    {
-     "title": "Versilian Community Sample Library: KSHarp_D4_f1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_D4_f1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "e81cba502669ecb390b02b803302f8492c29a1714893a16a342551b00bab6456"
-    },
-    {
-     "title": "Versilian Community Sample Library: KSHarp_F4_f1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_F4_f1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "990a38119a68a4b84166080be13027cfbbb4eb17333f8914c9e1a89884521155"
-    },
-    {
-     "title": "Versilian Community Sample Library: KSHarp_A4_f1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_A4_f1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "dd5cc854f4e7a01b9903cc49645e54905b06ed844a5164c0693224b60a862833"
-    },
-    {
-     "title": "Versilian Community Sample Library: KSHarp_C5_f1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_C5_f1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "52a002ae0359257f02b972a62f05e86a4bdbeed272820f934c356408e100cda8"
-    },
-    {
-     "title": "Versilian Community Sample Library: KSHarp_E5_f1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_E5_f1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "354bd7ee7d468171593adb6c48a735c4666ec8b2b8c88f611247ac3aa5ce9060"
-    },
-    {
-     "title": "Versilian Community Sample Library: KSHarp_G5_f1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_G5_f1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "32ad10059918ed0f60d40c1c35c28031d19e4356edceacf1dcf539279ac822c1"
-    },
-    {
-     "title": "Versilian Community Sample Library: KSHarp_B5_f1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_B5_f1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "f9433c5820187b1b9ad2ad347cbc4a5db4fa0fa8f36be010b650ee9e3edc6dd1"
-    }
-   ]
-  },
-  {
    "file": "FX/Impact RnB Car.flac",
    "licence": "CC0-1.0",
    "about": "a car door, and the end of the argument",
@@ -6253,179 +5431,6 @@
    ]
   },
   {
-   "file": "FX/Reverse RnB Cymbal 2 Beats 86 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "a crash that arrives instead of leaving",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "crash2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "stomachache",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/29776.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 29776 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "66b3119f57d183f3451d8e7bee78a74e4dd628b60a8d95dc10bb199da40ff1b2"
-    }
-   ]
-  },
-  {
-   "file": "FX/Reverse RnB Drum 1 Beat 106 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "the last beat, folded inside out",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Tama Starclassic 2.aif, from FSD50K, a collection of Freesound's sounds",
-     "author": "zinzan_101",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/91325.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 91325 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "a0f1b63da57d76a0d7ffcb8075048a24b26bc3a9d61806df83094e8a84d801d4"
-    },
-    {
-     "title": "Clap 1, from FSD50K, a collection of Freesound's sounds",
-     "author": "Hard3eat",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/265604.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 265604 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "577ce6cc46b4596f323aaa025594a97408e7258c85ddbd7a4a3b06cb91e49553"
-    }
-   ]
-  },
-  {
-   "file": "FX/Reverse RnB Electric 1 Bar 66 BPM Cm9.flac",
-   "licence": "CC0-1.0",
-   "about": "an electric piano that starts with its last echo",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_050__D3_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_050__D3_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "3a04b412345ea0b973370cccfd0e3ac46a2bab80cfa20121fb71b6903c196b23"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_055__G3_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_055__G3_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "b88b90e7d01a159cb18cd8ebaf1d53aec6e99e3f5637279acfc148aae0d98cc2"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_059__B3_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_059__B3_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "6f9a23dfa45fce4cca920bab53658baa998e4d6bb98576f0494d2b5788ddbf43"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_062__D4_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_062__D4_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "2ba9b967ddefb10992b5f6fc17285c878764ea8f653664ae7053e761f226a68a"
-    }
-   ]
-  },
-  {
-   "file": "FX/Reverse RnB Guitar 1 Bar 94 BPM Fm9.flac",
-   "licence": "CC0-1.0",
-   "about": "a guitar walking backwards into the room",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Black And Green Guitars: twang_f4_f_rr1.wav",
-     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
-     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_f4_f_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "efa2fabed42f31c14f619704e0761e8e964aeb273c4ccb3913e9f605487f678b"
-    },
-    {
-     "title": "Black And Green Guitars: twang_c5_f_rr1.wav",
-     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
-     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_c5_f_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "a3778ef1c2434b200bb067e786838acd1af92bd481aa091ace4041c48077e99e"
-    },
-    {
-     "title": "Black And Green Guitars: twang_eb5_f_rr1.wav",
-     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
-     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_eb5_f_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "a23edd7232eb76c8db26586862cafd2c6f82e8d208b57b4c67d6459fc487386f"
-    },
-    {
-     "title": "Black And Green Guitars: twang_ab5_f_rr1.wav",
-     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
-     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_ab5_f_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "42c2369b36d505fe517cb8dacad4f3209581567ceb05a76e3152974bd52e7790"
-    }
-   ]
-  },
-  {
-   "file": "FX/Reverse RnB Strings 1 Bar 72 BPM Cm.flac",
-   "licence": "CC0-1.0",
-   "about": "a string section, seen in the mirror",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "VSCO 2 Community Edition: VlnEns_Spic_F#3_v2_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_F%233_v2_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "b24b5f833660b73c9ea8beade5faa73989a7016916cf5f1bece93bdb4938b221"
-    },
-    {
-     "title": "VSCO 2 Community Edition: VlnEns_Spic_C4_v2_rr2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_C4_v2_rr2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "a6dbe1a0118aceb93665afb4d8bf1fab249d0842c75801745bf9d3526bddcf73"
-    },
-    {
-     "title": "VSCO 2 Community Edition: VlnEns_Spic_E4_v2_rr1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_E4_v2_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "db063e7e21abb2d3271d0e96068601fbb48a91f2f0bfde8dea773ce1a6bacfb0"
-    },
-    {
-     "title": "VSCO 2 Community Edition: spic_B1_v2_RR1",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Cello%20Section/spic/spic_B1_v2_RR1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "3883a65c6d301bf6f61b21d5ec6e27f9740ba219b5b022a9e5f3a67c62aeaa2a"
-    },
-    {
-     "title": "VSCO 2 Community Edition: spic_F2_v2_RR2",
-     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
-     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Cello%20Section/spic/spic_F2_v2_RR2.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "f00536e596eadd7b61f944f812e7d08683ee0d7ddfedac6573516657585dfbbe"
-    }
-   ]
-  },
-  {
    "file": "FX/Riser RnB Air 2 Bars 66 BPM.flac",
    "licence": "CC0-1.0",
    "about": "a long breath of noise, for a slow song",
@@ -6457,23 +5462,6 @@
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
-  },
-  {
-   "file": "FX/Riser RnB Fingers 1 Bar 78 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "finger snaps, quicker and quicker",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "finger-snap-stereo-10.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "newagesoup",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/364730.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 364730 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "296623a143ceae2fa9b29b949406e7af5312c94efddd33974458b367bd06bcd6"
-    }
-   ]
   },
   {
    "file": "FX/Riser RnB Strings 2 Bars 72 BPM Cm.flac",
@@ -6631,63 +5619,6 @@
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
-  },
-  {
-   "file": "Textures/RnB Party Upstairs 66 BPM C.flac",
-   "licence": "CC0-1.0",
-   "about": "the slow song that somebody else is dancing to, through the ceiling",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Bass kick drum normal.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "captain k man",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/124999.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 124999 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "2012e909cd91f49fc81767b7493bd64c62e9b80b7fbb3206e18399f615b77412"
-    },
-    {
-     "title": "snare - Premier Artist Maple - tight 3 eq.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "bigjoedrummer",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/111657.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 111657 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "86020f1d90911af038354be0737d3d824719c6c931c95620c445de959721c8e9"
-    },
-    {
-     "title": "Real Snap 12.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "lafashion",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361743.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 361743 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "ad48bb12f1902c951bdd2c1e6c1cd83bb2124849ff47c6fa8e36ed20de4dc519"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_050__D3_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_050__D3_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "3a04b412345ea0b973370cccfd0e3ac46a2bab80cfa20121fb71b6903c196b23"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_055__G3_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_055__G3_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "b88b90e7d01a159cb18cd8ebaf1d53aec6e99e3f5637279acfc148aae0d98cc2"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_059__B3_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_059__B3_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "6f9a23dfa45fce4cca920bab53658baa998e4d6bb98576f0494d2b5788ddbf43"
-    }
-   ]
   },
   {
    "file": "Textures/RnB Quiet Storm.flac",

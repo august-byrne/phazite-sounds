@@ -198,23 +198,6 @@
    "sources": []
   },
   {
-   "file": "Drums/Kicks/Kick House Top.flac",
-   "licence": "CC0-1.0",
-   "about": "only the front of a kick, to lay over another one",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Kick.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "RytmenPinnen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/102037.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 102037 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "e566e7cd273c41dbd19fc53e1146ee103fc6519660dc479928b287c1d87f257d"
-    }
-   ]
-  },
-  {
    "file": "Drums/Kicks/Kick House Warm.flac",
    "licence": "CC0-1.0",
    "about": "pushed gently, until its low end hums",
@@ -403,40 +386,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 45078 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "55af8a1468e8bd14bc3083479061256a2feeefe4046289066930cc56808c91df"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Snares/Snare House Roll 1 Bar 126 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "sixteenths that grow for a bar",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Simple 33.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "lafashion",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361736.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 361736 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "c2383431d7c15262c6455a28bb3117b483fbe046137a77914eba294101f52fcf"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Snares/Snare House Skip.flac",
-   "licence": "CC0-1.0",
-   "about": "a light touch for the steps between the beats",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "SNARE Pearl Masters 14''x5'' RimmStyle P.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "minorr",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104248.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 104248 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "db6f0fe25822172161057583d1fa430aec61d00893867b14f875667a595c4974"
     }
    ]
   },
@@ -924,23 +873,6 @@
    ]
   },
   {
-   "file": "Drums/Hats/Hat House Dirty.flac",
-   "licence": "CC0-1.0",
-   "about": "a closed hat with the gain up",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "HHAT Paiste 302+ 14'' FF.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "minorr",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104222.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 104222 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "2231ad917158a9fddb1a20b44c9f16650e1a2e6edfb6856a038ebcd7bc4fd048"
-    }
-   ]
-  },
-  {
    "file": "Drums/Hats/Hat House Disco.flac",
    "licence": "CC0-1.0",
    "about": "an open hat that hisses like a train between the beats",
@@ -1058,23 +990,6 @@
    ]
   },
   {
-   "file": "Drums/Hats/Hat House Shuffle 1 Bar 122 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "a bar of a drummer's hat, swung, to lay under a beat",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "HHAT Paiste 302+ 14'' FF.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "minorr",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104222.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 104222 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "2231ad917158a9fddb1a20b44c9f16650e1a2e6edfb6856a038ebcd7bc4fd048"
-    }
-   ]
-  },
-  {
    "file": "Drums/Hats/Hat House Slack.flac",
    "licence": "CC0-1.0",
    "about": "two cymbals that never quite meet",
@@ -1139,82 +1054,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 104229 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "ed9b92d429550deda96f6ef08ff5e2eb555a1332ce3f439338255ce1ad05afd6"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Hats/Hat UKG Open.flac",
-   "licence": "CC0-1.0",
-   "about": "opens on the off-beat, and is shut again in time",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "SkibaCustomHiHats1145Top1215BottomClosedEdgeShank.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/93909.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 93909 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "8629cebf0e161cc6e14c9f769996c4ceadcf2c3cc2fbea7868aba23921fd7400"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Hats/Hat UKG Shuffle 1 Bar 132 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "a bar of the shuffle that everything else leans on",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "HHAT Paiste 302+ 14'' FF.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "minorr",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104222.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 104222 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "2231ad917158a9fddb1a20b44c9f16650e1a2e6edfb6856a038ebcd7bc4fd048"
-    },
-    {
-     "title": "SkibaCustomHiHats1145Top1215BottomClosedEdgeShank.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/93909.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 93909 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "8629cebf0e161cc6e14c9f769996c4ceadcf2c3cc2fbea7868aba23921fd7400"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Hats/Hat UKG Skip.flac",
-   "licence": "CC0-1.0",
-   "about": "one touch and its shadow, a swung sixteenth later",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "HHAT Paiste 302+ 14'' FF.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "minorr",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104222.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 104222 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "2231ad917158a9fddb1a20b44c9f16650e1a2e6edfb6856a038ebcd7bc4fd048"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Hats/Hat UKG Tick.flac",
-   "licence": "CC0-1.0",
-   "about": "over before it has begun",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "SkibaCustomHiHats1145Top1215BottomClosedEdgeShank.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/93909.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 93909 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "8629cebf0e161cc6e14c9f769996c4ceadcf2c3cc2fbea7868aba23921fd7400"
     }
    ]
   },
@@ -1363,23 +1202,6 @@
    ]
   },
   {
-   "file": "Drums/Percussion/Bongo UKG Skip.flac",
-   "licence": "CC0-1.0",
-   "about": "two fingers on the small bongo, falling over each other",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: BongoH_Hit1_v3_rr1_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bongos/BongoH_Hit1_v3_rr1_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "e93ed5c0fbafc3f122ced7c56c3f08021d8616e96c81c42aa62c5f368111d001"
-    }
-   ]
-  },
-  {
    "file": "Drums/Percussion/Cabasa House Rub.flac",
    "licence": "CC0-1.0",
    "about": "a wrist and a chain of beads",
@@ -1482,23 +1304,6 @@
    ]
   },
   {
-   "file": "Drums/Percussion/Cowbell House Rude.flac",
-   "licence": "CC0-1.0",
-   "about": "a cowbell that has been told to go lower",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: Cowbell1_Muted_v3_rr1_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Cowbells/Cowbell1_Muted_v3_rr1_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "aeac086aae2ebe56ec5bcf13dac8cfb4fa76666678bd4267149517c548cafe9a"
-    }
-   ]
-  },
-  {
    "file": "Drums/Percussion/Perc House Blip.flac",
    "licence": "CC0-1.0",
    "about": "a short tone from nowhere in particular, for the third sixteenth",
@@ -1573,26 +1378,9 @@
    "sources": []
   },
   {
-   "file": "Drums/Percussion/Rim House Garage.flac",
-   "licence": "CC0-1.0",
-   "about": "a real side stick, tuned up",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: Snare4_Xstick_v2_rr1_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_Xstick_v2_rr1_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "547988ba9c75ac4cb54222c240f0ee56f6224b0578fa87a044e182b9cfd8c135"
-    }
-   ]
-  },
-  {
    "file": "Drums/Percussion/Rim UKG High.flac",
    "licence": "CC0-1.0",
-   "about": "the same stick, six notes too high, to answer the other",
+   "about": "another stick on another drum, six notes too high, to answer the first",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -1644,23 +1432,6 @@
    "file": "Drums/Percussion/Shaker House Short.flac",
    "licence": "CC0-1.0",
    "about": "one quick push of a small shaker",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Down_rr1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Down_rr1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "cf4cb388ffcff5a042149e0645123b089ae85e8342876421e817dce55ce66a5a"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Percussion/Shaker UKG Swing 1 Bar 132 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "a bar of a shaker that drags its feet",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -1851,23 +1622,6 @@
    ]
   },
   {
-   "file": "Drums/Percussion/Woodblock House Tech.flac",
-   "licence": "CC0-1.0",
-   "about": "a woodblock played into a drainpipe",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: Claves2_Hit_v2_rr1_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claves/Claves2_Hit_v2_rr1_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "37849406e124df98de59f74ad0a1a621ea1ee8151bcf6dcc9981462db4ba88ef"
-    }
-   ]
-  },
-  {
    "file": "Drums/Percussion/Woodblock UKG High.flac",
    "licence": "CC0-1.0",
    "about": "the high one of two",
@@ -1892,12 +1646,12 @@
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
     {
-     "title": "Versilian Community Sample Library: Claves2_Hit_v2_rr1_Mid",
+     "title": "Versilian Community Sample Library: wood_click_ff",
      "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claves/Claves2_Hit_v2_rr1_Mid.wav",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "37849406e124df98de59f74ad0a1a621ea1ee8151bcf6dcc9981462db4ba88ef"
+     "sha256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75"
     }
    ]
   },
@@ -2043,14 +1797,6 @@
    "file": "Bass/Bass House Laser A1.flac",
    "licence": "CC0-1.0",
    "about": "falls three octaves and lands on its feet",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
-   "file": "Bass/Bass House Lo-Fi A1.flac",
-   "licence": "CC0-1.0",
-   "about": "a round bass from a tape that has been in a car",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -2212,14 +1958,6 @@
    "file": "Bass/Bass UKG Warp Slow A1.flac",
    "licence": "CC0-1.0",
    "about": "one long bend of a filter, for a note that lasts all bar",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
-   "file": "Bass/Bass UKG Warp Stretched A1.flac",
-   "licence": "CC0-1.0",
-   "about": "the warp again, in an old sampler that was asked to make it last",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -2737,47 +2475,6 @@
    ]
   },
   {
-   "file": "Chords/Chord UKG Pad Am9.flac",
-   "licence": "CC0-1.0",
-   "about": "a slow, warm chord to put under everything that hops",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_045__A2_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_045__A2_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "3688af2425db5df663790761432cacd22f9b43006c22d98005fc4d80f56e1ca2"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_050__D3_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_050__D3_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "3a04b412345ea0b973370cccfd0e3ac46a2bab80cfa20121fb71b6903c196b23"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_055__G3_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_055__G3_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "b88b90e7d01a159cb18cd8ebaf1d53aec6e99e3f5637279acfc148aae0d98cc2"
-    },
-    {
-     "title": "Discord SFZ GM Bank, Electric Piano 1: A_059__B3_3",
-     "author": "Jeff Learman",
-     "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/A_059__B3_3.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman",
-     "sha256": "6f9a23dfa45fce4cca920bab53658baa998e4d6bb98576f0494d2b5788ddbf43"
-    }
-   ]
-  },
-  {
    "file": "Chords/Organ UKG Lead A4.flac",
    "licence": "CC0-1.0",
    "about": "one note of the organ that carries the tune",
@@ -3062,9 +2759,9 @@
    ]
   },
   {
-   "file": "Chords/Stab UKG Organ Am7.flac",
+   "file": "Chords/Stab UKG Organ Am9.flac",
    "licence": "CC0-1.0",
-   "about": "the chord that goes with the organ bass",
+   "about": "the chord that goes with the organ bass, which plays the A under it",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -3083,6 +2780,14 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 245078 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "4dfc6cb1f69a3dae73bf9e7be17c4a7ea78f272eb3e17dfd9934f3abe567676f"
+    },
+    {
+     "title": "b4.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "hammondman",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/245063.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 245063 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "b8b18622f1bfa73801923b4d9ff8cc28299334ed81df243225986c197a2ff42a"
     }
    ]
   },
@@ -3316,40 +3021,6 @@
    ]
   },
   {
-   "file": "Vocals/Vocal House Chop C5.flac",
-   "licence": "CC0-1.0",
-   "about": "and once more, higher",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Aaahh, from FSD50K, a collection of Freesound's sounds",
-     "author": "maurolupo",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/211628.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 211628 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "500d114c54277602e7900d18090fdd1ac5bb6821c7b1fede5cfcd389d1c94ca9"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal House Chop Rude A3.flac",
-   "licence": "CC0-1.0",
-   "about": "a sung note through a guitar amplifier",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "female_vocal.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "slimclic",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/391293.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 391293 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "7a07c93009e7f365bd20e190e5daa40a500ea3e628953e5cc8aaffbe7722c9af"
-    }
-   ]
-  },
-  {
    "file": "Vocals/Vocal House Hey.flac",
    "licence": "CC0-1.0",
    "about": "a short shout from the back of the room",
@@ -3401,40 +3072,6 @@
    ]
   },
   {
-   "file": "Vocals/Vocal House Ready Low.flac",
-   "licence": "CC0-1.0",
-   "about": "the same question from something that lives under the stage",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Are you ready.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "RandyLG",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/134696.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 134696 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "04a675b88b064d9153450be6a2cdb40e889ab4f3d72564dcbce7cd1f759cfa0f"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal House Ready Stutter 126 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "a-a-a-are you",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Are you ready.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "RandyLG",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/134696.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 134696 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "04a675b88b064d9153450be6a2cdb40e889ab4f3d72564dcbce7cd1f759cfa0f"
-    }
-   ]
-  },
-  {
    "file": "Vocals/Vocal House Yeah.flac",
    "licence": "CC0-1.0",
    "about": "seven people agree",
@@ -3452,43 +3089,9 @@
    ]
   },
   {
-   "file": "Vocals/Vocal UKG Call Echo 132 BPM.flac",
+   "file": "Vocals/Vocal UKG Call.flac",
    "licence": "CC0-1.0",
-   "about": "a word from no language at all, going down the stairs",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "female_vocal.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "slimclic",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/391293.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 391293 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "7a07c93009e7f365bd20e190e5daa40a500ea3e628953e5cc8aaffbe7722c9af"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal UKG Call High.flac",
-   "licence": "CC0-1.0",
-   "about": "the same word, sped up until it is cheerful",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "female_vocal.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "slimclic",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/391293.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 391293 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "7a07c93009e7f365bd20e190e5daa40a500ea3e628953e5cc8aaffbe7722c9af"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal UKG Call Low.flac",
-   "licence": "CC0-1.0",
-   "about": "the same word, after a long night",
+   "about": "a word from no language at all, sped up until it is cheerful",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -3506,40 +3109,6 @@
    "file": "Vocals/Vocal UKG Chop A4.flac",
    "licence": "CC0-1.0",
    "about": "one syllable of one singer, too fast: the sound of a whole genre",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "female_vocal.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "slimclic",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/391293.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 391293 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "7a07c93009e7f365bd20e190e5daa40a500ea3e628953e5cc8aaffbe7722c9af"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal UKG Chop C5.flac",
-   "licence": "CC0-1.0",
-   "about": "the same syllable, faster still",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "female_vocal.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "slimclic",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/391293.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 391293 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "7a07c93009e7f365bd20e190e5daa40a500ea3e628953e5cc8aaffbe7722c9af"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal UKG Chop E4.flac",
-   "licence": "CC0-1.0",
-   "about": "the same syllable, almost as it was sung",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -3574,65 +3143,6 @@
    "file": "Vocals/Vocal UKG Skip 132 BPM Am.flac",
    "licence": "CC0-1.0",
    "about": "one syllable, cut up and dealt out again over a bar",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "female_vocal.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "slimclic",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/391293.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 391293 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "7a07c93009e7f365bd20e190e5daa40a500ea3e628953e5cc8aaffbe7722c9af"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal UKG Stretched A3.flac",
-   "licence": "CC0-1.0",
-   "about": "half a word that an old sampler has made to last a bar",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "voc2.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "ProtoSounds",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/383849.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 383849 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "e65ef4ab178ce8e550c3542046b5db0243ab9c8ca6cc83d5cbd33b315852dca3"
-    },
-    {
-     "title": "female_vocal.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "slimclic",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/391293.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 391293 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "7a07c93009e7f365bd20e190e5daa40a500ea3e628953e5cc8aaffbe7722c9af"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal UKG Stretched Slide.flac",
-   "licence": "CC0-1.0",
-   "about": "a call that takes three times as long as it did, and a hand on the pitch wheel",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "female_vocal.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "slimclic",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/391293.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 391293 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "7a07c93009e7f365bd20e190e5daa40a500ea3e628953e5cc8aaffbe7722c9af"
-    }
-   ]
-  },
-  {
-   "file": "Vocals/Vocal UKG Stutter 132 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "eh, eh, e-e-e-eh",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -3755,43 +3265,9 @@
    "sources": []
   },
   {
-   "file": "FX/Glitch House Dirty 1 Bar 126 BPM.flac",
+   "file": "FX/Horn UKG Air.flac",
    "licence": "CC0-1.0",
-   "about": "a bass and a voice that both got stuck in the door",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "female_vocal.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "slimclic",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/391293.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 391293 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "7a07c93009e7f365bd20e190e5daa40a500ea3e628953e5cc8aaffbe7722c9af"
-    }
-   ]
-  },
-  {
-   "file": "FX/Glitch House Stutter 1 Bar 126 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "a chord that gets stuck, faster and faster",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Simple 33.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "lafashion",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361736.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 361736 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "c2383431d7c15262c6455a28bb3117b483fbe046137a77914eba294101f52fcf"
-    }
-   ]
-  },
-  {
-   "file": "FX/Horn UKG Air Skip 132 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "an air horn that has learned the beat",
+   "about": "a real air horn, held out of a car window",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -3888,56 +3364,6 @@
    "sources": []
   },
   {
-   "file": "FX/Reverse House Crash.flac",
-   "licence": "CC0-1.0",
-   "about": "a crash that arrives instead of leaving",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "CRASH Zildian A Custom 16'' centr FF.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "minorr",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104218.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 104218 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "c44d64a0706ee689930b16a3489c47a59ee2d5d2480a171e98c216acafd38114"
-    }
-   ]
-  },
-  {
-   "file": "FX/Reverse House Room.flac",
-   "licence": "CC0-1.0",
-   "about": "a clap's room, backwards: put its end on the backbeat",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Handclap-08-ten.aif, from FSD50K, a collection of Freesound's sounds",
-     "author": "meisterleise",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377783.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 377783 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "d1001221867aa97605ad8ce5c4abad6eaad84c187608ec71424e067b88f2a292"
-    },
-    {
-     "title": "Handclap-05-six.aif, from FSD50K, a collection of Freesound's sounds",
-     "author": "meisterleise",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377780.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 377780 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "1d8963999b78751c89ea597321d2c7f8406ac37601a6f2e683224d8fd19c7b43"
-    }
-   ]
-  },
-  {
-   "file": "FX/Reverse House Swell Am.flac",
-   "licence": "CC0-1.0",
-   "about": "a wide chord and its hall, backwards",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
    "file": "FX/Rewind UKG Pull Up.flac",
    "licence": "CC0-1.0",
    "about": "the hand comes down, and the tune runs back to its first beat",
@@ -4018,39 +3444,6 @@
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
-  },
-  {
-   "file": "FX/Riser House Roll 2 Bars 126 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "snares and claps in eighths, then sixteenths, then faster than hands can",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
-   "file": "FX/Riser UKG Skip 2 Bars 132 BPM.flac",
-   "licence": "CC0-1.0",
-   "about": "two bars of rims and hats that run out of room",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: Snare4_Xstick_v2_rr1_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_Xstick_v2_rr1_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "547988ba9c75ac4cb54222c240f0ee56f6224b0578fa87a044e182b9cfd8c135"
-    },
-    {
-     "title": "SkibaCustomHiHats1145Top1215BottomClosedEdgeShank.wav, from FSD50K, a collection of Freesound's sounds",
-     "author": "pjcohen",
-     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/93909.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "The licence of clip 93909 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
-     "sha256": "8629cebf0e161cc6e14c9f769996c4ceadcf2c3cc2fbea7868aba23921fd7400"
-    }
-   ]
   },
   {
    "file": "FX/Siren House Rude.flac",
@@ -4204,6 +3597,14 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 245078 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "4dfc6cb1f69a3dae73bf9e7be17c4a7ea78f272eb3e17dfd9934f3abe567676f"
+    },
+    {
+     "title": "b4.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "hammondman",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/245063.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 245063 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "b8b18622f1bfa73801923b4d9ff8cc28299334ed81df243225986c197a2ff42a"
     },
     {
      "title": "Vinyl Record Crackle Loop, from FSD50K, a collection of Freesound's sounds",
@@ -7022,6 +6423,14 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "37849406e124df98de59f74ad0a1a621ea1ee8151bcf6dcc9981462db4ba88ef"
+    },
+    {
+     "title": "Versilian Community Sample Library: wood_click_ff",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75"
     }
    ]
   },
@@ -7127,6 +6536,14 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "37849406e124df98de59f74ad0a1a621ea1ee8151bcf6dcc9981462db4ba88ef"
+    },
+    {
+     "title": "Versilian Community Sample Library: wood_click_ff",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75"
     }
    ]
   },
@@ -7224,6 +6641,14 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "37849406e124df98de59f74ad0a1a621ea1ee8151bcf6dcc9981462db4ba88ef"
+    },
+    {
+     "title": "Versilian Community Sample Library: wood_click_ff",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75"
     }
    ]
   },
@@ -7606,12 +7031,12 @@
      "sha256": "885ebf1d70f8e888f576682e4e4112b92b69649162f392c83b3379c91a09cf41"
     },
     {
-     "title": "Versilian Community Sample Library: Claves2_Hit_v2_rr1_Mid",
+     "title": "Versilian Community Sample Library: wood_click_ff",
      "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claves/Claves2_Hit_v2_rr1_Mid.wav",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "37849406e124df98de59f74ad0a1a621ea1ee8151bcf6dcc9981462db4ba88ef"
+     "sha256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75"
     },
     {
      "title": "HHAT Paiste 302+ 14'' semi open F.wav, from FSD50K, a collection of Freesound's sounds",
@@ -7695,12 +7120,12 @@
      "sha256": "885ebf1d70f8e888f576682e4e4112b92b69649162f392c83b3379c91a09cf41"
     },
     {
-     "title": "Versilian Community Sample Library: Claves2_Hit_v2_rr1_Mid",
+     "title": "Versilian Community Sample Library: wood_click_ff",
      "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claves/Claves2_Hit_v2_rr1_Mid.wav",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "37849406e124df98de59f74ad0a1a621ea1ee8151bcf6dcc9981462db4ba88ef"
+     "sha256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75"
     },
     {
      "title": "HHAT Paiste 302+ 14'' semi open F.wav, from FSD50K, a collection of Freesound's sounds",
@@ -9021,12 +8446,12 @@
      "sha256": "74d75698a9c625ff94a9cd342e4dd11e2fc29075169a99169a8677853c105bcd"
     },
     {
-     "title": "Versilian Community Sample Library: Claves2_Hit_v2_rr1_Mid",
+     "title": "Versilian Community Sample Library: wood_click_ff",
      "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claves/Claves2_Hit_v2_rr1_Mid.wav",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "37849406e124df98de59f74ad0a1a621ea1ee8151bcf6dcc9981462db4ba88ef"
+     "sha256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75"
     },
     {
      "title": "SNARE Pearl Masters 14''x5'' RimmStyle P.wav, from FSD50K, a collection of Freesound's sounds",
@@ -9118,12 +8543,12 @@
      "sha256": "74d75698a9c625ff94a9cd342e4dd11e2fc29075169a99169a8677853c105bcd"
     },
     {
-     "title": "Versilian Community Sample Library: Claves2_Hit_v2_rr1_Mid",
+     "title": "Versilian Community Sample Library: wood_click_ff",
      "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claves/Claves2_Hit_v2_rr1_Mid.wav",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "37849406e124df98de59f74ad0a1a621ea1ee8151bcf6dcc9981462db4ba88ef"
+     "sha256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75"
     },
     {
      "title": "SNARE Pearl Masters 14''x5'' RimmStyle P.wav, from FSD50K, a collection of Freesound's sounds",
@@ -9223,12 +8648,12 @@
      "sha256": "74d75698a9c625ff94a9cd342e4dd11e2fc29075169a99169a8677853c105bcd"
     },
     {
-     "title": "Versilian Community Sample Library: Claves2_Hit_v2_rr1_Mid",
+     "title": "Versilian Community Sample Library: wood_click_ff",
      "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claves/Claves2_Hit_v2_rr1_Mid.wav",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_ff.wav",
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "37849406e124df98de59f74ad0a1a621ea1ee8151bcf6dcc9981462db4ba88ef"
+     "sha256": "9a911c66212d50a09494821bf9af8ce6e007612e232b5905f838348cb1d63b75"
     }
    ]
   },

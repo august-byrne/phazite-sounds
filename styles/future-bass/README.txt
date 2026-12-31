@@ -1,7 +1,7 @@
 Phazite Future
 ==============
 
-341 free sounds for future bass, from the kind that fills a field to the kind that fits in a toy box: super-saw chords
+297 free sounds for future bass, from the kind that fills a field to the kind that fits in a toy box: super-saw chords
 that breathe in time, voices cut into pieces, tuned snares, plucks, music boxes, coins, cameras and squeaky toys, and
 twelve beats from 90 to 170 BPM with music to go with them, as 44.1 kHz FLAC files. They work in Phazite and in any
 other program that reads FLAC.
@@ -9,16 +9,16 @@ other program that reads FLAC.
 What is in it
 -------------
 
-  Drums     fifteen kicks; eighteen snares, two of them tuned to notes of E major and four of them rolls; claps, hats
-            and cymbals; and 35 other things to hit: snaps, rims, shakers, toms, blocks, a cowbell, camera shutters,
-            coins, a cork, a drop of water, bells, a rubber duck and the key of a music box
-  Bass      23 basses, all of them on E: subs, 808s, saws, a Reese, wobbles, a growl, an electric bass and a double
+  Drums     fourteen kicks; thirteen snares, two of them tuned to notes of E major; claps, hats and cymbals; and 34
+            other things to hit: snaps, rims, shakers, toms, blocks, a cowbell, camera shutters, coins, a cork, a drop
+            of water, bells, a rubber duck and the key of a music box
+  Bass      twenty basses, all of them on E: subs, 808s, saws, a Reese, a wobble, a growl, an electric bass and a double
             bass
-  Chords    super saws, with and without a wobble, pads, a grand piano, an electric piano, a guitar, strings, stabs,
-            plucks, bells, three arpeggios and eight leads, on E or on chords of E major
-  Vocals    chops, stutters, a scat singer, a line of a song, low and high, long notes, choirs, shouts and a breath
-  FX        risers and downlifters, impacts, reverses, tape stops, glitches, sounds from a video game that doesn't
-            exist, twinkles, a harp, a cuckoo clock, a bottle of soda, a balloon and a toy train
+  Chords    super saws, with and without a wobble, pads, a grand piano, an electric piano, a guitar, strings, a stab,
+            plucks, bells, three arpeggios and seven leads, on E or on chords of E major
+  Vocals    chops, a scat singer, a line of a song, long notes, choirs, shouts and a breath
+  FX        risers and downlifters, impacts, a power cut, two glitches, sounds from a video game that doesn't exist,
+            twinkles, a harp, a cuckoo clock, a bottle of soda, a balloon and a toy train
   Textures  a bedroom, birds, rain, insects, a beach, an arcade, a mobile and a wall of saws, which run on without a
             seam when you loop them
   Loops     twelve drum beats, each with a version without its low drums and a fill; and twelve pieces of music, each

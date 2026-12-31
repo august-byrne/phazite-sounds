@@ -189,23 +189,6 @@
    ]
   },
   {
-   "file": "Drums/Snares/Snare Retrowave Reverse.flac",
-   "licence": "CC0-1.0",
-   "about": "a snare in an empty stadium, played backwards into the next beat",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr2_Mid",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr2_Mid.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "92246f90e1a2d11e24280207976d449d3a41c3b9cbdc4e502d94b6d7efb128ac"
-    }
-   ]
-  },
-  {
    "file": "Drums/Snares/Snare Retrowave Tight.flac",
    "licence": "CC0-1.0",
    "about": "a dry, dampened snare",
@@ -355,22 +338,6 @@
    "sources": []
   },
   {
-   "file": "Drums/Hats/Hat Retrowave Closed Soft.flac",
-   "licence": "CC0-1.0",
-   "about": "the closed hat, darker and shorter",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
-   "file": "Drums/Hats/Hat Retrowave Half Open.flac",
-   "licence": "CC0-1.0",
-   "about": "the same hat, not quite closed",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
    "file": "Drums/Hats/Hat Retrowave Open.flac",
    "licence": "CC0-1.0",
    "about": "a drum machine's open hat",
@@ -443,23 +410,6 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "54e030aaee7201d6b6e42f74ba6a7a699b24c3075869d28baa097332f1b4e0ba"
-    }
-   ]
-  },
-  {
-   "file": "Drums/Cymbals/Cymbal Retrowave Reverse.flac",
-   "licence": "CC0-1.0",
-   "about": "a crash backwards, for one bar at 100 BPM",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: susCymb2_hit_f1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%202/susCymb2_hit_f1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "f34e43ec6f1118040096ff565fc8b15b1a9cc6f5eb3b5cd277045bacf8724c9b"
     }
    ]
   },
@@ -985,7 +935,7 @@
   {
    "file": "Chords/Chord Retrowave Stab Am.flac",
    "licence": "CC0-1.0",
-   "about": "a short, hard chord",
+   "about": "a hollow, hard chord that is over before you can name it",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -1073,31 +1023,6 @@
    "sources": []
   },
   {
-   "file": "FX/Reverse Retrowave Cymbal.flac",
-   "licence": "CC0-1.0",
-   "about": "a crash backwards that stops dead on the next downbeat, for two bars at 100 BPM",
-   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": [
-    {
-     "title": "Versilian Community Sample Library: susCymb1_hit_fff1",
-     "author": "Versilian Studios",
-     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_fff1.wav",
-     "licence": "CC0-1.0",
-     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
-     "sha256": "993ceb041adaad19c88042e9d6e66707c30eda6e44a5a263d68bb4a3cdb2ca02"
-    }
-   ]
-  },
-  {
-   "file": "FX/Reverse Retrowave Swell Am.flac",
-   "licence": "CC0-1.0",
-   "about": "a brass chord in a stadium, played backwards",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
    "file": "FX/Riser Retrowave Long 4 Bars 100 BPM.flac",
    "licence": "CC0-1.0",
    "about": "saws climbing an octave through an opening filter, for four bars at 100 BPM",
@@ -1142,14 +1067,6 @@
    "file": "FX/Sweep Retrowave Up 1 Bar 100 BPM.flac",
    "licence": "CC0-1.0",
    "about": "a filter opening on hiss, for one bar at 100 BPM",
-   "made": "synthesized by tools/packs/render.py",
-   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
-   "sources": []
-  },
-  {
-   "file": "FX/Tape Stop Retrowave Am.flac",
-   "licence": "CC0-1.0",
-   "about": "a chord whose tape is stopped by hand",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []

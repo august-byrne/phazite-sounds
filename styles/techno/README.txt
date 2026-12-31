@@ -1,7 +1,7 @@
 Phazite Techno
 ==============
 
-196 free sounds for techno: kicks, claps and machine hats, steel and steam, rumbles and acid lines, dub chords and
+186 free sounds for techno: kicks, claps and machine hats, steel and steam, rumbles and acid lines, dub chords and
 rave stabs, and twelve beats with music to go with them, from 122 to 150 BPM, as 44.1 kHz FLAC files. They work in
 Phazite and in any other program that reads FLAC.
 
@@ -9,15 +9,15 @@ Phazite and in any other program that reads FLAC.
 What is in it
 -------------
 
-  Drums     thirteen kicks, from a click to a distorted one that fills the room; snares, claps, hats and cymbals, some
-            made as a drum machine makes them and some real; toms, congas and rimshots; and what a factory leaves
-            lying about: anvils, pipes, chains, sheets of steel, a riveting hammer and steam
-  Bass      twelve synthesized basses, all of them on A but the rumble, which is on F
+  Drums     twelve kicks, from a click to a distorted one that fills the room; snares, claps, hats and cymbals, some
+            made as a drum machine makes them and some real; toms, congas and rimshots; and what a factory leaves lying
+            about: anvils, pipes, chains, sheets of steel, a riveting hammer and steam
+  Bass      eleven synthesized basses, all of them on A but the rumble, which is on F
   Chords    stabs for dub, Detroit, rave and warehouse techno, an organ, struck steel, keys, strings and a pad, in A
             minor
-  FX        risers, downlifters, sweeps, impacts, sirens, reverses, steam and a power cut
-  Textures  drones, a conveyor belt, a rusty crank, the air of an empty hall, a party behind a wall and the last groove
-            of a record, which run on without a seam when you loop them
+  FX        risers, downlifters, sweeps, impacts, sirens, steam, a servo motor and a power cut
+  Textures  drones, a conveyor belt, a rusty crank, the air of an empty hall and the last groove of a record, which run
+            on without a seam when you loop them
   Loops     twelve drum beats, each with a version without its low drums and a fill; and twelve pieces of music, each
             with its bass and one to three of these as loops: its chords, its arpeggio, its lead
 

@@ -1,7 +1,7 @@
 Phazite Retrowave
 =================
 
-128 free sounds for retrowave, which is also called synthwave, and other music that remembers the 1980s: gated
+121 free sounds for retrowave, which is also called synthwave, and other music that remembers the 1980s: gated
 drums, drum machines, rolling basses, wide pads, arpeggios, risers and loops, as 44.1 kHz FLAC files. They work in
 Phazite and in any other program that reads FLAC.
 
@@ -14,7 +14,7 @@ What is in it
   Bass      nine synthesized basses, all of them on A
   Chords    synth brass, strings, pads, electric keys, bells and an orchestra hit, in A minor and the chords
             around it
-  FX        risers, downlifters, sweeps, impacts, lasers, reverses, a tape stop, a stinger and a car going by
+  FX        risers, downlifters, sweeps, impacts, lasers, a stinger and a car going by
   Textures  pads, a drone, a pulse, tape hiss and an empty television channel, which run on without a seam when
             you loop them
   Loops     six drum beats, each with a version without its low drums and a fill; and six pieces of music, each

@@ -1,7 +1,7 @@
 Phazite RnB
 ===========
 
-363 free sounds for R&B and neo-soul, from the slow jam to the roller disco: electric pianos, organs, guitars, harps
+322 free sounds for R&B and neo-soul, from the slow jam to the roller disco: electric pianos, organs, guitars, harps
 and strings, basses with fingers on them, snaps, claps, chimes, singers, rain on the window, and twelve beats from 64
 to 136 BPM with music to go with them, as 44.1 kHz FLAC files. They work in Phazite and in any other program that
 reads FLAC.
@@ -9,19 +9,20 @@ reads FLAC.
 What is in it
 -------------
 
-  Drums     fifteen kicks; eighteen snares, two of them rolls; claps, hats and cymbals; and 42 other things to hit:
-            finger snaps, rims, shakers, tambourines, congas, bongos, cowbells, triangles, toms, a cajon, a cabasa,
-            finger cymbals, ice, a lighter and two champagne glasses
-  Bass      23 basses, all of them on C: 808s, subs, synth basses, a double bass, a fretless bass, and an electric
-            bass played with fingers, a pick, a thumb and a palm on its strings
+  Drums     thirteen kicks; fifteen snares; claps, hats and cymbals; and 39 other things to hit: finger snaps, rims,
+            shakers, tambourines, congas, bongos, cowbells, triangles, toms, a cajon, a cabasa, finger cymbals, ice, a
+            lighter and two champagne glasses
+  Bass      21 basses, all of them on C: 808s, subs, synth basses, a double bass, a fretless bass, and an electric bass
+            played with fingers, a pick, a thumb and a palm on its strings
   Chords    an electric piano, a digital one, a grand piano, an organ, guitars, strings, horns, an orchestra hit, a
             wah pedal, pads, plucks, bells, two arpeggios and eleven leads, among them a saxophone, a flute, a trumpet
             with a mute and a synthesizer that talks, on C or on chords that go with C minor
-  Vocals    runs, harmonies, choirs, hums, chops, shouts, a scat singer, a whisper, a sigh and a breath
-  FX        chimes, harps, risers and downlifters, impacts, reverses, a tape stop, a needle on a record, a telephone,
-            a lighter, champagne, ice, high heels and a congregation
-  Textures  rain, a city at night, a fire, the empty groove of a record, a cassette, a chord and a party upstairs,
-            which run on without a seam when you loop them
+  Vocals    a run, harmonies, choirs, hums, chops, shouts, a scat singer, a mouth that plays the drums, a whisper, a
+            sigh and a breath
+  FX        chimes, harps, risers and downlifters, impacts, a needle on a record, a telephone, a lighter, champagne,
+            ice, high heels and a congregation
+  Textures  rain, a city at night, a fire, the empty groove of a record, a cassette and a chord, which run on without a
+            seam when you loop them
   Loops     twelve drum beats, each with a version without its low drums and a fill; and twelve pieces of music, each
             with its bass, its chords, an arpeggio and a tune as loops
 
@@ -40,7 +41,7 @@ A sound with a note or a chord at the end of its name is on it: "Bass RnB Electr
 Cm9" is a C minor ninth. The chords of the electric piano make a progression that comes home to C minor: Fm9, Bb13,
 Ebmaj9, Abmaj9, G7#9 and Cm9.
 
-A single sound with a tempo in its name keeps to it: "Vocal RnB Run One 66 BPM Cm" is sung in time at 66 BPM.
+A single sound with a tempo in its name keeps to it: "Vocal RnB Run 66 BPM Cm" is sung in time at 66 BPM.
 
 Use them in anything
 --------------------

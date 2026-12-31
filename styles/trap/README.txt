@@ -1,7 +1,7 @@
 Phazite Trap
 ============
 
-269 free sounds for trap, from a dark street to the main stage of a festival: hard and quiet drums, 808s, bells, pianos,
+236 free sounds for trap, from a dark street to the main stage of a festival: hard and quiet drums, 808s, bells, pianos,
 strings, a choir, sirens, and fourteen beats from 130 to 155 BPM with music to go with each of them, as 44.1 kHz FLAC
 files. They work in Phazite and in any other program that reads FLAC.
 
@@ -9,14 +9,12 @@ files. They work in Phazite and in any other program that reads FLAC.
 What is in it
 -------------
 
-  Drums     thirteen kicks and sixteen snares, two rolls and a build-up among them; claps, thirteen hats, and six hat
-            rolls that last a bar; crashes, congas, toms, cowbells, rims and snapping fingers; and a lock, a lighter,
-            scissors, coins, a camera and a can of spray paint to play as drums
-  Bass      sixteen 808s, long, short, clean, dirty and sliding, a sub and a reese, all of them on C
+  Drums     twelve kicks and eleven snares; claps, twelve hats and crashes; congas, toms, cowbells, rims and snapping
+            fingers; and a lock, a lighter, scissors, coins, a camera and a can of spray paint to play as drums
+  Bass      nine 808s, long, short, clean, dirty and made to be bent, a sub and a Reese, all of them on C
   Chords    five bells, three plucks, five leads, seven chords and three stabs, all on a C, or in C minor
-  Vocals    long and short notes of two singers, two choirs made of them, a group that shouts and somebody who chants
-  FX        risers, downlifters, impacts, reverses, sirens, horns, a stutter, a noise gate, a rewind, a tape that stops,
-            a phone, a heartbeat and two crowds
+  Vocals    long notes of two singers, a choir made of them, a group that shouts and somebody who chants
+  FX        risers, downlifters, impacts, sirens, horns, a noise gate, a phone, a heartbeat and two crowds
   Textures  two pads, a low note on a tape, a night train, an underpass and a road in the rain, which run on without a
             seam when you loop them
   Loops     fourteen drum beats, each with a version without its low drums and a fill; and fourteen pieces of music,
@@ -47,7 +45,7 @@ any song, sell what you make with them, and change them, without asking or givin
 Where they come from
 --------------------
 
-Two in five of the sounds, with all of the basses, are synthesized by the program that makes this pack. No drum
+More than a third of the sounds, with all of the basses, are synthesized by the program that makes this pack. No drum
 machine, synthesizer or preset was recorded for them, and nothing was sampled from a record: an 808 here is a sine that
 starts high, falls to its note in a hundredth of a second and is pushed until it has a sound. The beats and the music
 were written for Phazite. All of that is dedicated to the public domain under CC0 1.0 as well.

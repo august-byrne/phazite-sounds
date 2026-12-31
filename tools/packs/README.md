@@ -114,6 +114,8 @@ What is done to the whole sound: `drive`, `squash` (evens out its loud parts, by
 
 `loudness` replaces the folder's for this sound.
 
+A pack holds no sound that is only another of its sounds cut, repeated, reversed, pitched or put through an effect: whoever has the pack can do that. Where a beat needs one, `hidden` (`true`) makes the sound for the pack's own beats and sounds to play, and leaves it out of the pack.
+
 ### Beats
 
 A kit has recordings for `hard`, `medium` and `soft` hits, which take turns, a `level`, and any of the words for a layer's sound. It can play one of the pack's own sounds too, by its `file`, so that a beat has the pack's own drums. A beat has a `name`, a `bpm`, `bars`, an `about`, `lines` and a `fill` (lines too), and makes three loops: all of it, a light one without the lines marked `low`, and the fill. It can have these too, as a set can:

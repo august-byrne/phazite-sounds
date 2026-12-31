@@ -1,7 +1,7 @@
 Phazite Hip-Hop
 ===============
 
-256 free sounds for hip-hop, from a dusty cellar to a block party: loud and quiet drums, basses, an electric piano,
+238 free sounds for hip-hop, from a dusty cellar to a block party: loud and quiet drums, basses, an electric piano,
 horns, strings, a turntable, and eighteen beats from 75 to 106 BPM, fourteen of them with music to go with them, as
 44.1 kHz FLAC files. They work in Phazite and in any other program that reads FLAC.
 
@@ -9,15 +9,15 @@ horns, strings, a turntable, and eighteen beats from 75 to 106 BPM, fourteen of 
 What is in it
 -------------
 
-  Drums     fourteen kicks and eighteen snares, clean, dusty and from the end of a tape; claps, hats, rides and crashes;
+  Drums     twelve kicks and seventeen snares, clean, dusty and from the end of a tape; claps, hats, rides and crashes;
             congas, bongos, a tambourine, a shaker, a cowbell, side sticks, snapping fingers, and a pen on a table
-  Bass      fourteen basses, all of them on A: a double bass, a bass guitar that is fingered, picked, muted and slapped,
+  Bass      twelve basses, all of them on A: a double bass, a bass guitar that is fingered, picked, muted and slapped,
             the low end of an electric piano, subs, two 808s, and a slow and shiny one from the west
   Chords    an electric piano, bright or mellow, a grand, an old upright, an organ, guitars, a harp, a vibraphone, a
             music box and strings, and six stabs; all in A minor, or in the D minor and the E7 that go with it
   Vocals    long and short notes of two singers, a choir made of them, somebody who hums, and three shouts
-  FX        seven scratches and two phrases of them, a turntable that stops and one that starts, a rewind, a needle,
-            horns that fall off their chairs, impacts, reverses, a riser, a siren and a street full of people
+  FX        four scratches and a phrase of them, a needle, a radio between two stations, an air horn, horns that fall
+            off their chairs, impacts, a riser, a siren and a street full of people
   Textures  the dust of a record, the end of its side, the hiss of a cassette, a subway platform, a pad and slow
             strings, which run on without a seam when you loop them
   Loops     eighteen drum beats, each with a version without its low drums and a fill; and fourteen pieces of music,

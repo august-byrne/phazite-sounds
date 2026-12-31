@@ -693,6 +693,17 @@ class Packs(unittest.TestCase):
         for hit in range(4):
             self.assertLess(np.argmax(loop[hit * RATE // 2 : (hit + 1) * RATE // 2]) / RATE, 0.03)
 
+    def test_a_hidden_sound_is_played_and_isnt_in_the_pack(self):
+        with tempfile.TemporaryDirectory() as folder:
+            hidden = json.loads(json.dumps(self.RECIPES))
+            next(sound for sound in hidden["sounds"] if sound["file"] == "Drums/Thump")["hidden"] = True
+            (Path(folder) / "recipes.json").write_text(json.dumps(hidden), encoding="utf-8")
+            renderer = render.Renderer(Path(folder), self.place.name)
+            self.assertNotIn("Drums/Thump", [sound["file"] for sound in renderer.pack.sounds])
+            beat = next(sound for sound in renderer.pack.sounds if sound["file"].endswith("Test Own Percussion 120 BPM"))
+            self.assertTrue(np.array_equal(renderer.render(beat)[0], self.made[beat["file"]]))
+        self.refused(lambda pack: pack["sounds"].append({"file": "Drums/Unheard", "about": "nobody plays it", "hidden": True, "layers": [{"noise": 0, "seconds": 0.1}]}), "nothing plays it")
+
     def test_one_microphone_of_two_that_cancel_each_other(self):
         sound = self.made["Drums/One Side"]
         self.assertTrue(np.array_equal(sound[:, 0], sound[:, 1]))

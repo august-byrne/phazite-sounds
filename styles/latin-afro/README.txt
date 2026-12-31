@@ -1,7 +1,7 @@
 Phazite Latin and Afro
 ======================
 
-208 free sounds for Latin and African dance music: hand drums, bells, shakers and scrapers, kicks, basses, chords,
+202 free sounds for Latin and African dance music: hand drums, bells, shakers and scrapers, kicks, basses, chords,
 risers, and loops with their notes, as 44.1 kHz FLAC files. They work in Phazite and in any other program that reads
 FLAC.
 
@@ -9,14 +9,14 @@ FLAC.
 What is in it
 -------------
 
-  Drums     kicks, snares, claps, hats and cymbals, and 75 percussion sounds: congas, bongos, timbales, cowbells,
+  Drums     kicks, snares, claps, hats and cymbals, and 73 percussion sounds: congas, bongos, timbales, cowbells,
             claves, guiros, maracas and a cajon; the drums, bells, shaker and whistle of a samba band; and djembe,
             dundun, talking drum, udu, slit drum, shekere and hand drums from Ghana
-  Bass      ten basses, all of them on A: a plucked double bass, an electric bass, a giant thumb piano, and synthesized
-            ones, such as the log drum of amapiano
+  Bass      eight basses, all of them on A: a plucked double bass, an electric bass, a giant thumb piano, and
+            synthesized ones, such as the log drum of amapiano
   Chords    piano, brass, accordion, vibraphone, marimba, thumb piano, a strummed lute, organ, electric piano and a
             pluck, in A minor and the chord that leads back to it
-  FX        risers, downlifters, impacts, an echoing drum, a rainstick, chimes, a siren, an air horn and a whistle
+  FX        risers, downlifters, impacts, a rainstick, chimes, a siren and an air horn
   Textures  thumb pianos, an accordion, an ocean drum, a rainstick and seeds, which run on without a seam when you
             loop them
   Loops     twelve drum beats, each with a version without its low drums and a fill; and ten pieces of music, each
@@ -57,17 +57,18 @@ Most of these sounds are made from recordings that are dedicated to the public d
     https://github.com/sfzinstruments/karoryfer.meatbass
   - an electric piano by Jeff Learman, from the Discord SFZ GM Bank:
     https://github.com/sfzinstruments/Discord-SFZ-GM-Bank
-  - clips by six of Freesound's authors: hand drums and shakers by soneproject, timbales by Suicidity, maracas by
-    juancamiloorjuela, a shekere by memexikon, rainsticks by cabled_mess and an accordion by hammondman. They are from
-    FSD50K, a collection of Freesound's sounds by Eduardo Fonseca and others at the Music Technology Group of
+  - clips by six of Freesound's authors: hand drums and shakers by soneproject, timbales and two cowbells by Suicidity,
+    maracas by juancamiloorjuela, a shekere by memexikon, rainsticks by cabled_mess and an accordion by hammondman. They
+    are from FSD50K, a collection of Freesound's sounds by Eduardo Fonseca and others at the Music Technology Group of
     Universitat Pompeu Fabra: https://zenodo.org/records/4060432
     Each clip in FSD50K has a licence of its own, and only clips under CC0 are used here.
 Credit isn't required, but they deserve it.
 
 No recording under CC0 was found of some instruments, so others stand in for them. The surdos, caixa, repique, tamborim,
 pandeiro, dunduns, talking drum, udu, guira, caxixi and the shake of the shekere are made from frame drums, snares,
-congas, orchestra drums, the hand drums from Ghana, tambourines, a cabasa and shakers, some with a synthesized part. The
-cuica, the log drum, the air horn, the organ and half of the basses are synthesized.
+congas, orchestra drums, the hand drums from Ghana, tambourines, a cabasa and shakers, some with a synthesized part, and
+the slap of the small conga from a djembe's. The cuica, the log drum, the air horn, the organ and half of the basses are
+synthesized.
 
 The rhythms follow the traditions of each dance. The music was written for Phazite. All of that is dedicated to the
 public domain under CC0 1.0 as well.
