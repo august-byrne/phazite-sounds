@@ -44,7 +44,12 @@
   "electric pianos": {"title": "Discord SFZ GM Bank, Electric Piano 1", "author": "Jeff Learman",
    "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/",
    "download": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201/",
-   "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman"}
+   "licenceEvidence": "The head of 005-Electric Piano 1.sfz at that commit: License: Creative Commons CC0, Jeff Learman"},
+  "freesound": {"title": "Freesound", "author": "The authors that each sound names",
+   "url": "https://freesound.org/s/{file}/",
+   "download": "https://datasets-server.huggingface.co/rows?dataset=benjamin-paine/freesound-laion-640k&config=default&length=1&{row}",
+   "inside": "rows 0 row audio 0 src",
+   "licenceEvidence": "The page of sound {file} on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)"}
  },
  "recordings": {
   "kick live": {"take": "clips:dev/102037.wav", "title": "Kick.wav", "author": "RytmenPinnen"},
@@ -141,14 +146,50 @@
   "gym lights": {"take": "clips:eval/262510.wav", "title": "Gym Lights Powering Up", "author": "OBXJohn"},
   "substation": {"take": "clips:eval/362443.wav", "title": "electrified crickets", "author": "aerror"},
   "crackle loop": {"take": "clips:dev/371583.wav", "title": "Vinyl Record Crackle Loop", "author": "OwlStorm"},
-  "accordion E4": {"take": "clips:dev/333720.wav", "title": "e3.wav", "author": "hammondman"},
-  "accordion F#4": {"take": "clips:dev/333723.wav", "title": "fdz3.wav", "author": "hammondman"},
-  "accordion G#4": {"take": "clips:dev/333724.wav", "title": "gdz3.wav", "author": "hammondman"},
-  "accordion A#4": {"take": "clips:dev/333712.wav", "title": "adz3.wav", "author": "hammondman"},
-  "accordion C5": {"take": "clips:dev/333718.wav", "title": "c4.wav", "author": "hammondman"},
-  "accordion D5": {"take": "clips:dev/333715.wav", "title": "d4.wav", "author": "hammondman"},
-  "accordion F5": {"take": "clips:dev/333721.wav", "title": "f4.wav", "author": "hammondman"},
-  "accordion G5": {"take": "clips:dev/333725.wav", "title": "g4.wav", "author": "hammondman"}
+  "melodica F3": {"take": "freesound:155074.flac", "row": "split=train&offset=108437", "title": "melodica fa0", "author": "urlande"},
+  "melodica F#3": {"take": "freesound:155057.flac", "row": "split=train&offset=304919", "title": "melodica Fa#0", "author": "urlande"},
+  "melodica G3": {"take": "freesound:155090.flac", "row": "split=train&offset=298073", "title": "melodica sol0", "author": "urlande"},
+  "melodica G#3": {"take": "freesound:155085.flac", "row": "split=train&offset=358377", "title": "melodica sol#0", "author": "urlande"},
+  "melodica A3": {"take": "freesound:155076.flac", "row": "split=train&offset=275388", "title": "melodica la0", "author": "urlande"},
+  "melodica A#3": {"take": "freesound:155079.flac", "row": "split=train&offset=103371", "title": "melodica la#0", "author": "urlande"},
+  "melodica B3": {"take": "freesound:155084.flac", "row": "split=train&offset=334104", "title": "melodica si0", "author": "urlande"},
+  "melodica C4": {"take": "freesound:155060.flac", "row": "split=train&offset=11689", "title": "melodica do1", "author": "urlande"},
+  "melodica C#4": {"take": "freesound:155056.flac", "row": "split=train&offset=197747", "title": "melodica do#1", "author": "urlande"},
+  "melodica D4": {"take": "freesound:155069.flac", "row": "split=train&offset=406501", "title": "melodica ré1", "author": "urlande"},
+  "melodica D#4": {"take": "freesound:155070.flac", "row": "split=train&offset=223034", "title": "melodica ré#1", "author": "urlande"},
+  "melodica E4": {"take": "freesound:155067.flac", "row": "split=train&offset=396732", "title": "melodica mi1", "author": "urlande"},
+  "melodica F4": {"take": "freesound:155073.flac", "row": "split=train&offset=432106", "title": "melodica fa1", "author": "urlande"},
+  "melodica F#4": {"take": "freesound:155061.flac", "row": "split=train&offset=68841", "title": "melodica fa#1", "author": "urlande"},
+  "melodica G4": {"take": "freesound:155089.flac", "row": "split=train&offset=289947", "title": "melodica sol1", "author": "urlande"},
+  "melodica G#4": {"take": "freesound:155088.flac", "row": "split=train&offset=393461", "title": "melodica sol#1", "author": "urlande"},
+  "melodica A4": {"take": "freesound:155081.flac", "row": "split=train&offset=125181", "title": "melodica la1", "author": "urlande"},
+  "melodica A#4": {"take": "freesound:155078.flac", "row": "split=train&offset=238651", "title": "melodica la#1", "author": "urlande"},
+  "melodica B4": {"take": "freesound:155083.flac", "row": "split=train&offset=453476", "title": "melodica si1", "author": "urlande"},
+  "melodica C5": {"take": "freesound:155059.flac", "row": "split=train&offset=296222", "title": "melodica do2", "author": "urlande"},
+  "melodica C#5": {"take": "freesound:155055.flac", "row": "split=train&offset=51990", "title": "melodica do#2", "author": "urlande"},
+  "melodica D5": {"take": "freesound:155062.flac", "row": "split=train&offset=205242", "title": "melodica ré2", "author": "urlande"},
+  "erhu D4": {"take": "freesound:467479.flac", "row": "split=train&offset=176191", "title": "001-Erhu D4", "author": "tarane468"},
+  "erhu F4": {"take": "freesound:467478.flac", "row": "split=train&offset=373535", "title": "002-Erhu-F4", "author": "tarane468"},
+  "erhu G#4": {"take": "freesound:467477.flac", "row": "split=train&offset=307498", "title": "003-Erhu-G#4", "author": "tarane468"},
+  "erhu B4": {"take": "freesound:467476.flac", "row": "split=test&offset=48185", "title": "004-Erhu-B4", "author": "tarane468"},
+  "erhu D5": {"take": "freesound:467483.flac", "row": "split=train&offset=411592", "title": "005-Erhu-D5", "author": "tarane468"},
+  "erhu F5": {"take": "freesound:467482.flac", "row": "split=train&offset=184937", "title": "006-Erhu-F5", "author": "tarane468"},
+  "erhu G#5": {"take": "freesound:467481.flac", "row": "split=train&offset=272270", "title": "007-Erhu-G#5", "author": "tarane468"},
+  "erhu B5": {"take": "freesound:467480.flac", "row": "split=train&offset=333966", "title": "008-Erhu-B5", "author": "tarane468"},
+  "dizi G4": {"take": "freesound:384940.flac", "row": "split=train&offset=57296", "title": "Flute Dizi C 067 G5", "author": "Hypnotriod"},
+  "dizi A4": {"take": "freesound:384938.flac", "row": "split=train&offset=160294", "title": "Flute Dizi C 069 A5", "author": "Hypnotriod"},
+  "dizi B4": {"take": "freesound:384944.flac", "row": "split=train&offset=295111", "title": "Flute Dizi C 071 B5", "author": "Hypnotriod"},
+  "dizi C5": {"take": "freesound:384943.flac", "row": "split=train&offset=267257", "title": "Flute Dizi C 072 C6", "author": "Hypnotriod"},
+  "dizi D5": {"take": "freesound:384941.flac", "row": "split=train&offset=178041", "title": "Flute Dizi C 074 D6", "author": "Hypnotriod"},
+  "dizi E5": {"take": "freesound:384945.flac", "row": "split=train&offset=405438", "title": "Flute Dizi C 076 E6", "author": "Hypnotriod"},
+  "dizi G5": {"take": "freesound:384954.flac", "row": "split=train&offset=432581", "title": "Flute Dizi C 079 G6", "author": "Hypnotriod"},
+  "dizi A5": {"take": "freesound:384960.flac", "row": "split=train&offset=148441", "title": "Flute Dizi C 081 A6", "author": "Hypnotriod"},
+  "they are gone": {"take": "freesound:211402.flac", "row": "split=train&offset=394891", "title": "Villian Speak", "author": "mcthespian"},
+  "anguish": {"take": "freesound:210602.flac", "row": "split=train&offset=326788", "title": "severe mental anguish", "author": "cognito perceptu"},
+  "yo": {"take": "freesound:388611.flac", "row": "split=test&offset=46949", "title": "yo", "author": "Sami_Kullström"},
+  "rap movement": {"take": "freesound:207623.flac", "row": "split=train&offset=190049", "title": "The Movement Vocals", "author": "Plaedo"},
+  "gunshot": {"take": "freesound:388194.flac", "row": "split=train&offset=174238", "title": "Single Pistol Gunshot 3.2", "author": "morganpurkis"},
+  "gun cock": {"take": "freesound:182230.flac", "row": "split=test&offset=20678", "title": "ghost gun cock far", "author": "martian"}
  },
  "halls": {
   "room": {"seconds": 0.4, "size": 0.3, "dark": 5000, "late": 0.003, "early": -3, "low_cut": 200},
@@ -179,7 +220,11 @@
   "muted trumpet": {"take": "brass:Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_{note}_v{layer}_rr1.wav", "notes": "A#2 C3 D#3 G#3 A#3 D4 F4 A4", "octave": 1, "loud": 3, "soft": 1, "early": 0.015, "cut": [220, 6000], "bands": [[600, 6, 0.6], [3000, -12, 0.6]]},
   "trombones": {"take": "brass:Tenor Trombone/sus/tenortbn_sus_{note}_v{layer}_1.wav", "notes": "A#0:2 C#1:2 D#1 F1 A#1 D2 F2 C3 C#3 D#3 F3", "octave": 1, "loud": 3, "soft": 1, "lead": 0.1, "cut": [60, null]},
   "violins trembling": {"take": "strings:Violin Section/Trem/VlnEns_Trem_{note}_v{layer}.wav", "notes": "G2 A2 B2 D3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "cut": [140, null]},
-  "accordion": {"take": "accordion {note}", "notes": "E4 F#4 G#4 A#4 C5 D5 F5 G5", "loud": 1, "early": 0.032, "cut": [120, null]}
+  "melodica": {"take": "melodica {note}", "notes": "F3 F#3 G3 G#3 A3 A#3 B3 C4 C#4 D4 D#4 E4 F4 F#4 G4 G#4 A4 A#4 B4 C5 C#5 D5", "loud": 1, "cut": [180, null], "bands": [[2600, 2, 0.8]]},
+  "erhu": {"take": "erhu {note}", "notes": "D4 F4 G#4 B4 D5 F5 G#5 B5", "loud": 1, "slide": 0.09, "vibrato": [32, 5.6, 0.25], "cut": [220, null], "bands": [[2400, 3, 0.8]]},
+  "dizi": {"take": "dizi {note}", "notes": "G4 A4 B4 C5 D5 E5 G5 A5", "loud": 1, "slide": 0.06, "vibrato": [22, 5.2, 0.35], "cut": [300, null]},
+  "zither": {"take": "pianos:Dan Tranh/Normal/{note}_ff_1.wav", "notes": "B1 C#2 D#2 F#2 G#2 B2 C#3 D#3 F#3 G#3 B3 C#4 D#4 F#4 G#4", "octave": 1, "loud": 1, "cut": [110, null], "bands": [[3500, 4, "high"]]},
+  "bent zither": {"take": "pianos:Dan Tranh/Vibrato/{note}_vib_ff_1.wav", "notes": "B1 C#2 D#2 F#2 G#2 B2 C#3 D#3 F#3 G#3 B3 C#4 D#4 F#4 G#4", "octave": 1, "loud": 1, "cut": [110, null], "bands": [[3500, 4, "high"]]}
  },
  "synths": {
   "clean sub": {"in_step": true, "waves": [["sine", 0, 0, 0], ["sine", 12, 0, -24], ["sine", 19, 0, -30]], "drift": 0, "adsr": [0.006, 0.1, 1.0, 0.03], "slide": 0.09},
@@ -205,6 +250,10 @@
   "zapper": {"in_step": true, "waves": [["sine", 0, 0, 0], ["pulse", 0, 0, -7]], "duty": [0.4, 0, 0], "drift": 0, "fm": [[2, 3.2, 0.25, 1.0], [1, 1.6, 0.4, 0.8]], "bend": [38, 0.12], "adsr": [0.001, 0.3, 0.7, 0.03]},
   "foghorn": {"in_step": true, "waves": [["saw", 0, -6, 0], ["saw", 0, 6, 0], ["triangle", -12, 0, 0]], "drift": 0, "bend": [2, 0.12], "adsr": [0.02, 0.6, 0.9, 0.1], "filter": [620, 2.4, 0.4], "sweep": [0.9, 0.08, 0.6, 0.4, 0.15], "drive": 12},
   "grime square": {"in_step": true, "waves": [["pulse", 0, 0, 0], ["pulse", 0, 8, -6]], "duty": [0.5, 0, 0], "drift": 0, "adsr": [0.003, 0.3, 0.75, 0.05], "filter": [1500, 1.5, 0.4], "sweep": [1.5, 0.003, 0.12, 0.3, 0.06], "slide": 0.05},
+  "gliding square": {"mono": true, "waves": [["pulse", 0, 0, 0], ["pulse", 0, 7, -5]], "duty": [0.5, 0, 0], "drift": 0, "adsr": [0.007, 0.3, 0.85, 0.05], "slide": 0.075, "filter": [4200, 0.15, 0.4], "cut": [30, null]},
+  "gliding sub": {"mono": true, "waves": [["sine", 0, 0, 0]], "drift": 0, "adsr": [0.007, 0.3, 0.95, 0.05], "slide": 0.075, "filter": [1200, 0.05, 0.3]},
+  "kicked note": {"in_step": true, "waves": [["sine", 0, 0, 0], ["triangle", 0, 0, -8]], "drift": 0, "adsr": [0.001, 0.5, 0.7, 0.02], "bend": [22, 0.012], "drive": 38, "cut": [30, null], "bands": [[900, 6, "high"]]},
+  "machine gun": {"in_step": true, "waves": [["sine", 0, 0, 0]], "drift": 0, "fm": [[1.41, 7.5, 0.028, 0.5], [3, 5.0, 0.016, 0.2]], "adsr": [0.001, 0.06, 0.0, 0.02], "bend": [10, 0.014], "drive": 12},
   "purple bass": {"in_step": true, "waves": [["saw", 0, 0, 0], ["pulse", 0, 9, -3], ["pulse", -12, 0, -6]], "duty": [0.35, 0.1, 1.2], "drift": 0, "adsr": [0.004, 0.4, 0.85, 0.07], "filter": [1700, 1.7, 0.4], "sweep": [1.4, 0.004, 0.22, 0.35, 0.08], "bend": [-5, 0.07], "slide": 0.08},
   "barker": {"in_step": true, "waves": [["saw", 0, -11, 0], ["saw", 0, 11, 0], ["sine", 0, 0, 0]], "drift": 0, "adsr": [0.002, 0.3, 0.95, 0.02], "fm": [[1.01, 7.65, 0.52, 4.24], [2, 3.24, 0.55, 8.06], [3, 8.62, 0.51, 6.23]], "bend": [24, 0.12]},
   "dark pad": {"waves": [["saw", 0, -9, 0], ["saw", 0, 9, 0], ["pulse", 0, 0, -4]], "voices": 2, "spread": 9, "wide": 0.9, "drift": 5, "duty": [0.5, 0.25, 0.2], "adsr": [0.4, 1.0, 0.9, 0.9], "filter": [620, 1.3, 0.4], "sway": [0.8, 0.09], "cut": [160, null]},
@@ -300,7 +349,14 @@
   "kick clean": {"hard": ["Drums/Kicks/Kick Dubstep Clean"]},
   "clap big": {"hard": ["Drums/Claps/Clap Dubstep Big"]},
   "kick dusty": {"hard": ["Drums/Kicks/Kick Dubstep Dusty"]},
-  "snare dusty": {"hard": ["Drums/Snares/Snare Dubstep Dusty"]}
+  "snare dusty": {"hard": ["Drums/Snares/Snare Dubstep Dusty"]},
+  "perc ice": {"hard": ["Drums/Percussion/Perc Dubstep Ice"]},
+  "perc stomp": {"hard": ["Drums/Percussion/Perc Dubstep Stomp"]},
+  "block temple": {"hard": ["Drums/Percussion/Block Dubstep Temple"]},
+  "gong small": {"hard": ["Drums/Cymbals/Cymbal Dubstep Gong"]},
+  "gunshot 140 bpm": {"hard": ["FX/Fx Dubstep Gunshot 140 BPM"]},
+  "gun cock": {"hard": ["FX/Fx Dubstep Gun Cock"]},
+  "yo": {"hard": ["Vocals/Vocal Dubstep Yo"]}
  },
  "breaks": {
   "crate": {"take": "crate break", "bpm": 130, "pitch": 2, "cut": [150, null], "bands": [[450, -2, 1.0], [2800, 10, "high"]], "drive": 14, "squash": 5, "crush": [20000, 12]}
@@ -511,6 +567,8 @@
   {"file": "Drums/Cymbals/Crash Dubstep Trashy", "about": "cracked, bent and still in use", "seconds": 1.4, "fade": 0.6, "drive": 6, "layers": [
    {"take": "crash trashy", "length": 1.3, "fall": 0.8, "cut": [350, null], "drive": 5, "width": 0.8, "level": 0},
    {"take": "oddities:metal_hit5.wav", "length": 0.5, "fall": 0.3, "cut": [700, null], "level": -10}]},
+  {"file": "Drums/Cymbals/Cymbal Dubstep Gong", "about": "a small gong at the start of the eight bars, and nobody bows", "seconds": 3.6, "fade": 1.6, "drive": 3, "layers": [
+   {"take": "metals:Gong 1/gong_mf.wav", "pitch": 5, "length": 3.4, "fall": 2.2, "cut": [110, null], "level": 0}]},
   {"file": "Drums/Cymbals/Ride Dubstep Cup", "about": "the cup, for the beat that turns everything round", "seconds": 1.2, "fade": 0.6, "drive": 9, "layers": [
    {"take": "ride bell", "length": 1.1, "fall": 0.7, "cut": [400, null], "width": 0.6, "squash": 6, "level": 0}]},
   {"file": "Drums/Cymbals/Ride Dubstep Dark", "about": "a slow shimmer under a low ceiling", "seconds": 1.5, "fade": 0.7, "drive": 2, "layers": [
@@ -521,6 +579,8 @@
    {"take": "splash", "length": 0.45, "fall": 0.28, "cut": [500, null], "echo": [3, -6, 4], "hall": "spring", "wet": -9, "level": 0}]},
   {"file": "Drums/Percussion/Block Dubstep Deep", "about": "a hollow block, tuned down to a knock", "seconds": 0.22, "fade": 0.1, "drive": 5, "loudness": -17, "layers": [
    {"take": "metals:Woodblock/wood_click_f_rr1.wav", "pitch": -6, "length": 0.13, "fall": 0.075, "cut": [250, null], "hall": "room", "wet": -12, "level": 0}]},
+  {"file": "Drums/Percussion/Block Dubstep Temple", "about": "a small round block, struck in an empty temple", "seconds": 0.9, "fade": 0.4, "layers": [
+   {"take": "metals:Woodblock/wood_click_f_rr1.wav", "pitch": -2, "length": 0.16, "fall": 0.1, "bands": [[900, 5, 1.2]], "hall": "hall", "wet": -11, "level": 0}]},
   {"file": "Drums/Percussion/Bongo Dubstep Echo 140 BPM", "about": "two notes and a wet wall", "bpm": 140, "seconds": 2.6, "fade": 1.1, "drive": 4, "layers": [
    {"take": "skins:Bongos/BongoH_Hit1_v2_rr1_Mid.wav", "length": 0.2, "fall": 0.11, "cut": [180, 6500], "times": [[0, 0], [0.32143, -3]], "echo": [3, -7, 4], "hall": "spring", "wet": -8, "level": 0}]},
   {"file": "Drums/Percussion/Conga Dubstep High", "about": "a tight skin, quick and dry", "seconds": 0.26, "fade": 0.11, "drive": 5, "layers": [
@@ -541,9 +601,16 @@
   {"file": "Drums/Percussion/Perc Dubstep Drip", "about": "water, somewhere behind the bass bins", "seconds": 1.6, "fade": 0.8, "loudness": -19, "hall": "cave", "wet": -7, "layers": [
    {"thump": [620, 1250], "bend": 0.02, "seconds": 0.07, "level": 0},
    {"noise": 0, "seconds": 0.006, "cut": [4000, null], "fall": 0.005, "level": -20}]},
+  {"file": "Drums/Percussion/Perc Dubstep Ice", "about": "a tiny clink, like ice in a glass or the door of a very small car: grime's other hi-hat", "seconds": 0.09, "fade": 0.03, "drive": 4, "cut": [900, null], "loudness": -19, "layers": [
+   {"tones": "C7", "partials": [[1, 0], [1.593, -4], [2.626, -9]], "seconds": 0.08, "shape": [[0, 0], [0.012, -3], [0.07, -40]], "fall": 0.01, "level": 0},
+   {"noise": 0, "seconds": 0.006, "cut": [3000, null], "fall": 0.005, "level": -9}]},
   {"file": "Drums/Percussion/Perc Dubstep Knock", "about": "knuckles on a flight case", "seconds": 0.14, "fade": 0.05, "drive": 8, "loudness": -16, "layers": [
    {"take": "skins:Legacy Snares/drum3_marching/snare3_click_rr1.wav", "pitch": -5, "length": 0.12, "fall": 0.07, "cut": [200, null], "bands": [[3000, 4, "high"]], "level": 0},
    {"thump": [340, 190], "bend": 0.012, "seconds": 0.08, "level": -4}]},
+  {"file": "Drums/Percussion/Perc Dubstep Stomp", "about": "a boot on a hollow floor, cut off dry", "seconds": 0.13, "fade": 0.04, "drive": 11, "layers": [
+   {"thump": [190, 92], "bend": 0.014, "seconds": 0.11, "level": 0},
+   {"take": "metals:Woodblock/wood_click_f_rr1.wav", "pitch": -14, "length": 0.06, "fall": 0.04, "cut": [150, 2500], "level": -5},
+   {"noise": 1.5, "seconds": 0.03, "cut": [200, 1800], "fall": 0.025, "level": -8}]},
   {"file": "Drums/Percussion/Perc Dubstep Zap", "about": "a spark between two cables", "seconds": 0.11, "fade": 0.04, "drive": 6, "loudness": -18, "layers": [
    {"thump": [3600, 280], "bend": 0.02, "seconds": 0.1, "level": 0},
    {"noise": 0, "seconds": 0.02, "cut": [4000, null], "fall": 0.015, "level": -11}]},
@@ -577,6 +644,11 @@
   {"file": "Bass/Bass Dubstep Foghorn F1", "about": "something enormous in the harbor would like to come in", "seconds": 2.3, "fade": 0.45, "drive": 5, "cut": [28, 8000], "hall": "bunker", "wet": -17, "layers": [
    {"play": "clean sub", "notes": "F1", "seconds": 1.9, "level": -2},
    {"play": "foghorn", "notes": "F2", "seconds": 1.9, "cut": [110, 8000], "vowels": [[0, "u"], [0.35, "a"], [1.3, "o"], [2.0, "u"]], "open": [[0, 320], [0.35, 2300], [1.3, 1700], [2.0, 340]], "sharp": 1.6, "drive": 7, "dense": 8, "chorus": [0.4, 3], "bands": [[1600, 7, "high"]], "level": 5}]},
+  {"file": "Bass/Bass Dubstep Grime Buzz F1", "about": "a drum machine's long kick, driven until it buzzes like a square", "seconds": 0.42, "fade": 0.04, "drive": 5, "layers": [
+   {"play": "kicked note", "notes": "F1", "seconds": 0.36, "cut": [30, 5200], "squash": 4, "level": 0}]},
+  {"file": "Bass/Bass Dubstep Grime Glide F1", "about": "a cold square that slides up a fifth, thinks about it, and slides back", "seconds": 1.2, "fade": 0.07, "drive": 6, "cut": [28, 9000], "layers": [
+   {"play": "clean sub", "notes": "F1", "seconds": 1.1, "glide": [[0, 0], [0.42, 0], [0.5, 7], [0.78, 7], [0.86, 0]], "level": -3},
+   {"play": "grime square", "notes": "F1", "seconds": 1.1, "glide": [[0, 0], [0.42, 0], [0.5, 7], [0.78, 7], [0.86, 0]], "cut": [70, null], "drive": 6, "bands": [[1500, 3, "high"]], "level": 3}]},
   {"file": "Bass/Bass Dubstep Grime Square F1", "about": "cold, hollow and as square as a tower block", "seconds": 0.6, "fade": 0.07, "drive": 6, "cut": [28, 9000], "layers": [
    {"play": "clean sub", "notes": "F1", "seconds": 0.5, "level": -2},
    {"play": "grime square", "notes": "F1", "seconds": 0.5, "cut": [70, null], "drive": 6, "bands": [[1500, 3, "high"]], "level": 3}]},
@@ -603,6 +675,16 @@
   {"file": "Bass/Bass Dubstep Laser F1", "about": "drops three octaves into its note, every single time", "seconds": 0.5, "fade": 0.06, "drive": 4, "cut": [28, 12000], "layers": [
    {"play": "clean sub", "notes": "F1", "seconds": 0.42, "level": -1},
    {"play": "zapper", "notes": "F1", "seconds": 0.42, "cut": [120, null], "open": [[0, 9000], [0.12, 3600], [0.42, 1200]], "sharp": 1.6, "fold": 1.6, "drive": 8, "dense": 12, "bands": [[2000, 5, "high"]], "level": 6}]},
+  {"file": "Bass/Bass Dubstep Machine Gun 150 BPM F1", "about": "eight shots in half a bar, each one bent a little differently", "bpm": 150, "seconds": 0.8, "fade": 0.03, "drive": 6.0, "squash": 3, "cut": [28, 13000], "layers": [
+   {"play": "clean sub", "notes": "F1", "seconds": 0.13, "times": [[0.0, 0]], "level": -1},
+   {"play": "machine gun", "notes": "F1", "seconds": 0.09, "times": [[0.0, 0], [0.3, 0], [0.6, 0]], "cut": [110, null], "fold": 2.4, "drive": 12.0, "dense": 14.0, "bands": [[300, 2.0, 0.8], [2500, 5.0, "high"]], "level": 4},
+   {"play": "machine gun", "notes": "F1", "seconds": 0.09, "times": [[0.1, -3], [0.4, -3], [0.7, -3]], "cut": [110, null], "fold": 4.6, "drive": 12.0, "dense": 14.0, "bands": [[300, 2.0, 0.8], [2500, 5.0, "high"]], "level": 4},
+   {"play": "machine gun", "notes": "F2", "seconds": 0.09, "times": [[0.2, -3], [0.5, -3]], "cut": [110, null], "fold": 3.2, "drive": 12.0, "dense": 14.0, "bands": [[300, 2.0, 0.8], [2500, 5.0, "high"]], "level": 4}]},
+  {"file": "Bass/Bass Dubstep Machine Gun Triplets 150 BPM F1", "about": "twelve shots in the time of eight: take cover", "bpm": 150, "seconds": 0.8, "fade": 0.03, "drive": 6.0, "squash": 3, "cut": [28, 13000], "layers": [
+   {"play": "clean sub", "notes": "F1", "seconds": 0.13, "times": [[0.0, 0]], "level": -1},
+   {"play": "machine gun", "notes": "F1", "seconds": 0.09, "times": [[0.0, 0], [0.2, 0], [0.4, 0], [0.6, 0]], "cut": [110, null], "fold": 2.4, "drive": 12.0, "dense": 14.0, "bands": [[300, 2.0, 0.8], [2500, 5.0, "high"]], "level": 4},
+   {"play": "machine gun", "notes": "F1", "seconds": 0.09, "times": [[0.06667, -3], [0.26667, -3], [0.46667, -3], [0.66667, -3]], "cut": [110, null], "fold": 4.6, "drive": 12.0, "dense": 14.0, "bands": [[300, 2.0, 0.8], [2500, 5.0, "high"]], "level": 4},
+   {"play": "machine gun", "notes": "F2", "seconds": 0.09, "times": [[0.13333, -3], [0.33333, -3], [0.53333, -3], [0.73333, -3]], "cut": [110, null], "fold": 3.2, "drive": 12.0, "dense": 14.0, "bands": [[300, 2.0, 0.8], [2500, 5.0, "high"]], "level": 4}]},
   {"file": "Bass/Bass Dubstep Purple F1", "about": "slides up into its note from below, in a very good mood", "seconds": 1.05, "fade": 0.14, "drive": 4, "cut": [28, 10000], "layers": [
    {"play": "clean sub", "notes": "F1", "seconds": 0.9, "level": -1},
    {"play": "purple bass", "notes": "F2", "seconds": 0.9, "cut": [90, null], "drive": 6, "chorus": [0.6, 3], "bands": [[1600, 4, "high"]], "level": 4}]},
@@ -669,6 +751,12 @@
   {"file": "Bass/Bass Dubstep Wobble Triplet 140 BPM F1", "about": "three times a beat, against the drums", "bpm": 140, "seconds": 1.71429, "fade": 0.03, "drive": 5, "cut": [28, 11500], "layers": [
    {"play": "clean sub", "notes": "F1", "seconds": 1.69429, "level": -1},
    {"play": "wobbler", "notes": "F1", "seconds": 1.69429, "wobble": [[0, 3, 220, 5000]], "sharp": 2.2, "cut": [110, null], "fold": 1.1, "drive": 8, "dense": 10, "chorus": [0.5, 2], "bands": [[320, 1, 0.8], [1800, 6, "high"]], "level": 7}]},
+  {"file": "Bass/Bass Dubstep Yoi F1", "about": "one word, very rude, over before you can object: \"yoi\"", "seconds": 0.34, "fade": 0.04, "drive": 7.0, "cut": [28, 9100.0], "bands": [[2000, 4.0, "high"]], "layers": [
+   {"play": "clean sub", "notes": "F1", "seconds": 0.3, "level": -1},
+   {"play": "rude talker", "notes": "F1", "seconds": 0.3, "vowels": [[0.0, "i"], [0.1, "o"], [0.19, "o"], [0.3, "i"]], "cut": [120, null], "fold": 3.2, "drive": 9.0, "dense": 12.0, "bands": [[300, -2.0, 0.8], [1500, 3.0, "high"]], "level": 6.0}]},
+  {"file": "Bass/Bass Dubstep Yow F1", "about": "the same mouth disagrees: \"yow\"", "seconds": 0.46, "fade": 0.05, "drive": 7.0, "cut": [28, 9100.0], "bands": [[2000, 4.0, "high"]], "layers": [
+   {"play": "clean sub", "notes": "F1", "seconds": 0.42, "level": -1},
+   {"play": "rude talker", "notes": "F1", "seconds": 0.42, "vowels": [[0.0, "i"], [0.09, "a"], [0.24, "o"], [0.42, "u"]], "glide": [[0, -3], [0.08, 0], [0.3, 0], [0.42, -4]], "cut": [120, null], "fold": 3.2, "drive": 9.0, "dense": 12.0, "bands": [[300, -2.0, 0.8], [1500, 3.0, "high"]], "level": 6.0}]},
   {"file": "Chords/Bell Dubstep Cold F", "about": "one note on a very clean window", "seconds": 3.0, "fade": 1.4, "loudness": -18, "layers": [
    {"play": "night bell", "notes": "F5", "seconds": 0.6, "hall": "cave", "wet": -7, "level": 0}]},
   {"file": "Chords/Chord Dubstep Dark Fm", "about": "a pad with the curtains drawn", "seconds": 4.9, "fade": 1.4, "layers": [
@@ -691,10 +779,16 @@
    {"play": "super saw", "notes": "F2 C3 F3 Ab3 C4 F4", "seconds": 1.9, "hall": "plate", "wet": -11, "level": 0}]},
   {"file": "Chords/Chord Dubstep Warm Fm9", "about": "a wide, slow chord for the hour after the club", "seconds": 5.0, "fade": 1.5, "layers": [
    {"play": "warm pad", "notes": "F2 C3 Eb3 G3 Ab3 C4", "seconds": 3.7, "chorus": [0.35, 4], "hall": "hall", "wet": -9, "level": 0}]},
+  {"file": "Chords/Lead Dubstep Fiddle F", "about": "two strings and a bow, from a very long way east of here", "seconds": 2.4, "fade": 0.8, "layers": [
+   {"play": "erhu", "notes": "F4", "seconds": 1.7, "glide": [[0, -2], [0.12, 0], [1.3, 0], [1.7, -1]], "release": 0.2, "hall": "studio", "wet": -11, "level": 0}]},
+  {"file": "Chords/Lead Dubstep Melodica 140 BPM F", "about": "a small keyboard with a mouthpiece, one breath, and a long spring", "bpm": 140, "seconds": 2.4, "fade": 1.0, "layers": [
+   {"play": "melodica", "notes": "F4", "seconds": 0.62, "glide": [[0, -0.6], [0.06, 0]], "release": 0.06, "echo": [3, -9, 4], "hall": "spring", "wet": -9, "level": 0}]},
   {"file": "Chords/Lead Dubstep Purple F", "about": "bends up to its note and shakes when it gets there", "seconds": 1.4, "fade": 0.4, "layers": [
    {"play": "purple lead", "notes": "F4", "seconds": 0.9, "drive": 4, "chorus": [0.6, 3], "hall": "plate", "wet": -13, "level": 0}]},
   {"file": "Chords/Pluck Dubstep Cold F", "about": "a small square note that leaves its breath in the air", "seconds": 1.5, "fade": 0.7, "layers": [
    {"play": "cold pluck", "notes": "F4", "seconds": 0.16, "hall": "hall", "wet": -7, "level": 0}]},
+  {"file": "Chords/Pluck Dubstep Zither F", "about": "a string of a Vietnamese zither, plucked and bent by the other hand", "seconds": 2.4, "fade": 1.1, "layers": [
+   {"play": "bent zither", "notes": "F4", "seconds": 2.0, "release": 0.4, "drive": 3, "hall": "room", "wet": -12, "level": 0}]},
   {"file": "Chords/Stab Dubstep Dark Fm", "about": "three notes and a cellar", "seconds": 1.0, "fade": 0.45, "drive": 3, "layers": [
    {"play": "sampler stab", "notes": "F2 F3 Ab3 C4", "seconds": 0.32, "cut": [110, 2600], "drive": 5, "hall": "bunker", "wet": -7, "level": 0}]},
   {"file": "Chords/Stab Dubstep Dub 140 BPM Fm9", "about": "a dark chord and the echoes that follow it down the stairs", "bpm": 140, "seconds": 4.2, "fade": 1.6, "layers": [
@@ -722,6 +816,8 @@
   {"file": "Vocals/Vocal Dubstep Beast", "about": "somebody at the end of their patience, and an octave below it", "seconds": 1.6, "fade": 0.4, "drive": 6, "hall": "bunker", "wet": -11, "layers": [
    {"take": "angry", "start": 0.42, "length": 1.0, "pitch": -7, "cut": [60, null], "bands": [[1500, 6, "high"]], "drive": 9, "dense": 9, "fall": 0.3, "level": 0},
    {"take": "angry", "start": 0.42, "length": 1.0, "pitch": -14, "cut": [45, 2500], "drive": 10, "fall": 0.4, "level": -4}]},
+  {"file": "Vocals/Vocal Dubstep Bend Time", "about": "an MC with one line to spare: \"Bend time backwards\"", "seconds": 1.7, "fade": 0.2, "layers": [
+   {"take": "rap movement", "start": 33.97, "length": 1.3, "fall": 0.06, "cut": [150, null], "bands": [[2600, 4, 0.8]], "drive": 5, "squash": 9, "level": 0, "hall": "room", "wet": -15}]},
   {"file": "Vocals/Vocal Dubstep Choir Fm", "about": "one voice, five times, holding a chord", "seconds": 4.4, "fade": 1.4, "layers": [
    {"play": "voice", "notes": "F3 Ab3 C4 F4 Ab4", "seconds": 2.8, "release": 0.6, "ensemble": true, "hall": "hall", "wet": -7, "level": 0}]},
   {"file": "Vocals/Vocal Dubstep Chop F", "about": "a sliver of a voice, cut off before it can finish", "seconds": 0.27, "fade": 0.07, "layers": [
@@ -740,8 +836,16 @@
    {"takes": ["hey one", "hey two"], "loose": 0.01, "wide": 0.7, "cut": [120, null], "hall": "studio", "wet": -16, "level": 0}]},
   {"file": "Vocals/Vocal Dubstep Hum F", "about": "a woman hums one note in an empty stairwell", "seconds": 2.6, "fade": 1.2, "layers": [
    {"take": "hum", "start": 8.02, "length": 0.62, "pitch": 1.64, "rise": 0.03, "fall": 0.2, "cut": [200, null], "bands": [[2500, 6, "high"]], "hall": "cave", "wet": -6, "level": 0}]},
+  {"file": "Vocals/Vocal Dubstep Mental Anguish", "about": "what the voice asks in the half beat before the drop: \"Are you experiencing severe mental anguish?\"", "seconds": 3.2, "fade": 0.25, "layers": [
+   {"take": "anguish", "cut": [150, null], "bands": [[2500, 3, 0.8]], "squash": 8, "drive": 4, "hall": "studio", "wet": -14, "level": 0}]},
+  {"file": "Vocals/Vocal Dubstep They're Gone", "about": "a calm voice in a long spring: \"But now, they're gone\"", "seconds": 4.4, "fade": 1.5, "layers": [
+   {"take": "they are gone", "start": 2.43, "length": 2.45, "rise": 0.01, "fall": 0.2, "pitch": -1, "cut": [140, 4600], "squash": 7, "drive": 3, "hall": "spring", "wet": -8, "level": 0}]},
   {"file": "Vocals/Vocal Dubstep Yeah", "about": "one short, dry yeah", "seconds": 0.5, "fade": 0.12, "drive": 3, "layers": [
    {"take": "yeah", "length": 0.42, "fall": 0.14, "cut": [140, null], "bands": [[3000, 5, "high"]], "squash": 4, "hall": "room", "wet": -15, "level": 0}]},
+  {"file": "Vocals/Vocal Dubstep Yo", "about": "the shortest speech an MC can make: \"Yo\"", "seconds": 0.9, "fade": 0.2, "layers": [
+   {"take": "yo", "start": 0.0, "length": 0.62, "fall": 0.1, "cut": [120, null], "bands": [[2600, 4, 0.8]], "squash": 7, "drive": 5, "hall": "room", "wet": -13, "level": 0}]},
+  {"file": "Vocals/Vocal Dubstep You Already Love It", "about": "and another, before the riff comes back: \"You already love it\"", "seconds": 1.6, "fade": 0.2, "layers": [
+   {"take": "rap movement", "start": 36.63, "length": 1.08, "fall": 0.06, "cut": [150, null], "bands": [[2600, 4, 0.8]], "drive": 5, "squash": 9, "level": 0, "hall": "room", "wet": -15}]},
   {"file": "FX/Crowd Dubstep Reload", "about": "a few hundred people who have just heard the bass", "seconds": 4.4, "fade": 1.6, "squash": 4, "drive": 3, "layers": [
    {"take": "ooh crowd", "start": 0.95, "length": 2.6, "rise": 0.05, "fall": 0.9, "cut": [180, null], "bands": [[2500, 4, "high"]], "width": 1.1, "hall": "bunker", "wet": -11, "level": 0},
    {"take": "cheer", "start": 4.4, "length": 4.2, "rise": 0.4, "fall": 1.8, "cut": [220, null], "bands": [[3000, 4, "high"]], "width": 1.0, "hall": "bunker", "wet": -12, "level": -3}]},
@@ -762,6 +866,12 @@
   {"file": "FX/Fall Dubstep Growl", "about": "a growl that loses its footing", "seconds": 1.4, "fade": 0.4, "drive": 5, "cut": [28, null], "layers": [
    {"play": "growl", "notes": "F2", "seconds": 1.5, "glide": [[0, 0], [0.12, 0], [0.8, -30]], "cut": [60, null], "vowels": [[0, "e"], [0.2, "a"], [0.5, "o"], [0.85, "u"]], "drive": 8, "dense": 9, "shape": [[0, 0], [0.65, -3], [0.95, -40]], "hall": "studio", "wet": -11, "level": 0},
    {"play": "clean sub", "notes": "F2", "seconds": 1.5, "glide": [[0, 0], [0.12, 0], [0.8, -26]], "shape": [[0, -3], [0.65, -3], [0.95, -40]], "level": -2}]},
+  {"file": "FX/Fall Dubstep Zither", "about": "a hand falls down all the strings of a zither at once", "seconds": 3.6, "fade": 1.4, "layers": [
+   {"take": "pianos:Dan Tranh/Gliss/Gliss_Dwn_Med_ff_1.wav", "length": 3.0, "fall": 1.6, "cut": [110, null], "bands": [[3500, 3, "high"]], "hall": "hall", "wet": -12, "level": 0}]},
+  {"file": "FX/Fx Dubstep Gun Cock", "about": "two clicks that make a room go quiet", "seconds": 0.8, "fade": 0.2, "layers": [
+   {"take": "gun cock", "cut": [180, null], "bands": [[3000, 4, "high"]], "squash": 5, "drive": 4, "hall": "bunker", "wet": -13, "level": 0}]},
+  {"file": "FX/Fx Dubstep Gunshot 140 BPM", "about": "one shot between two tower blocks, and both of them answer", "bpm": 140, "seconds": 2.6, "fade": 1.1, "layers": [
+   {"take": "gunshot", "length": 0.9, "fall": 0.35, "cut": [45, null], "drive": 8, "squash": 6, "echo": [3, -8, 6], "hall": "cave", "wet": -13, "level": 0}]},
   {"file": "FX/Horn Dubstep Air", "about": "a real air horn: one press, and everybody looks", "seconds": 2.2, "fade": 0.7, "drive": 4, "cut": [60, null], "layers": [
    {"take": "air horn", "start": 0.27, "length": 1.25, "fall": 0.12, "cut": [180, null], "drive": 4, "hall": "hall", "wet": -12, "level": 0}]},
   {"file": "FX/Horn Dubstep Harbor F", "about": "a real foghorn, tuned to F, with a sine under it for people in cars", "seconds": 3.6, "fade": 1.0, "drive": 5, "cut": [28, 9000], "layers": [
@@ -895,35 +1005,10 @@
    {"kit": "short tom", "hits": "......x......x.. ..x.x.x..x.x.xXX", "low": true, "level": -5, "pan": -0.15, "hall": "bunker", "wet": -12},
    {"kit": "frame dungeon", "hits": "...x.......x..x. xx.xx.xx.xx.xxXX", "level": -8, "pan": 0.25, "hall": "room", "wet": -13},
    {"kit": "hat dark", "hits": "x..x..x..x..x.x. x..x..x.........", "level": -10, "pan": 0.2}]},
-  {"name": "Future Garage", "bpm": 134, "bars": 4, "about": "a shuffle heard through rain, on the way home", "swing": 0.42, "loose": 0.004, "drive": 3, "squash": 2, "lines": [
-   {"kit": "short round kick", "hits": "X.........X..... X......x..X..... X.........X..... X..x......X..x..", "low": true, "level": 0},
-   {"kit": "snare hollow", "hits": "....X.......X... ....X.......X... ....X.......X... ....X.......X..x", "level": -4},
-   {"kit": "snap hall", "hits": "....x.......x...", "level": -8},
-   {"kit": "rim dry", "hits": ".......x..x..... ..x......x...x.. .......x..x..... ..x....x.x......", "level": -12, "pan": -0.3, "hall": "bunker", "wet": -12},
-   {"kit": "hat skip", "hits": "..x..xx...x..x.x ..x..x.x..x..xx. ..x..xx...x..x.x ..x.xx.x..x.x.x.", "level": -10, "pan": 0.18},
-   {"kit": "hat dusty", "hits": "x..x..x.x..x..x.", "level": -13, "pan": -0.15},
-   {"kit": "short open hat", "hits": "..X...x...X...x.", "level": -13, "pan": 0.1},
-   {"kit": "perc chain", "hits": "..............x. ................ ..............x. ......x.........", "level": -15, "pan": 0.4, "hall": "cave", "wet": -9},
-   {"kit": "perc click", "hits": "x......x....x...", "level": -14, "pan": -0.4, "hall": "plate", "wet": -9}], "fill": [
-   {"kit": "short round kick", "hits": "X.........X..... X......x........", "low": true, "level": 0},
-   {"kit": "snare hollow", "hits": "....X.......X... ....X..x..x.X.xx", "level": -4},
-   {"kit": "snap hall", "hits": "....x.......x... ....x.......x...", "level": -8},
-   {"kit": "rim dry", "hits": ".......x..x..... ..x....x.xx.x.xx", "level": -11, "pan": -0.3, "hall": "bunker", "wet": -12},
-   {"kit": "hat skip", "hits": "..x..xx...x..x.x ..x..x.x........", "level": -10, "pan": 0.18}]},
-  {"name": "Grime", "bpm": 140, "bars": 4, "about": "eight bars, a square kick and a clap that has just been told to leave", "drive": 6, "squash": 3, "lines": [
-   {"kit": "kick grime", "hits": "X..X..X...X..... X..X..X......X.. X..X..X...X..... X..X..X...X..X..", "low": true, "level": 0},
-   {"kit": "clap grime", "hits": "....X.......X... ....X.......X..X ....X.......X... ....X..X....X...", "level": -3},
-   {"kit": "snare grime", "hits": "....X.......X... ....X.......X..x ....X.......X... ....X..x....X...", "level": -5},
-   {"kit": "hat steel", "hits": "x.xxx.xxx.xxx.xx x.xxx.xxx.xxx.f.", "level": -9, "pan": 0.12},
-   {"kit": "hat machine open", "hits": "..............X. ................ ..............X. ......X.........", "level": -10, "pan": 0.12},
-   {"kit": "cowbell grime", "hits": "...x..x......... ................ ...x..x......... ..........x..x..", "level": -13, "pan": -0.3},
-   {"kit": "perc zap", "hits": "................ ..........x..... ................ ............x...", "level": -13, "pan": 0.35},
-   {"kit": "tom machine", "hits": "................ ................ ................ ........x..x..x.", "low": true, "level": -10, "pan": 0.2}], "fill": [
-   {"kit": "kick grime", "hits": "X..X..X...X..... X..X..X.........", "low": true, "level": 0},
-   {"kit": "clap grime", "hits": "....X.......X... ....X..X..X.X.XX", "level": -3},
-   {"kit": "snare grime", "hits": "....X.......X... ....X..x.xxxXXXX", "level": -4},
-   {"kit": "hat steel", "hits": "x.xxx.xxx.xxx.xx x.xxx.xx........", "level": -9, "pan": 0.12},
-   {"kit": "tom machine", "hits": "................ ........X..X..X.", "low": true, "level": -8, "pan": 0.2}]},
+  {"name": "Future Garage", "bpm": 134, "bars": 4, "about": "a shuffle heard through rain, on the way home", "swing": 0.26, "loose": 0.004, "drive": 3, "squash": 2, "lines": [{"kit": "short round kick", "hits": "X.........X..... X......x..X..... X.........X..... X..x......X..x..", "low": true, "level": 0}, {"kit": "snare hollow", "hits": "....X.......X... ....X.......X... ....X.......X... ....X.......X..x", "level": -4}, {"kit": "snap hall", "hits": "....x.......x...", "level": -8}, {"kit": "rim dry", "hits": ".......x..x..... ..x......x...x.. .......x..x..... ..x....x.x......", "level": -12, "pan": -0.3, "hall": "bunker", "wet": -12}, {"kit": "hat skip", "hits": "..x..xx...x..x.x ..x..x.x..x..xx. ..x..xx...x..x.x ..x.xx.x..x.x.x.", "level": -10, "pan": 0.18}, {"kit": "hat dusty", "hits": "x..x..x.x..x..x.", "level": -13, "pan": -0.15}, {"kit": "short open hat", "hits": "..X...x...X...x.", "level": -13, "pan": 0.1}, {"kit": "perc chain", "hits": "..............x. ................ ..............x. ......x.........", "level": -15, "pan": 0.4, "hall": "cave", "wet": -9}, {"kit": "perc click", "hits": "x......x....x...", "level": -14, "pan": -0.4, "hall": "plate", "wet": -9}], "fill": [{"kit": "short round kick", "hits": "X.........X..... X......x........", "low": true, "level": 0}, {"kit": "snare hollow", "hits": "....X.......X... ....X..x..x.X.xx", "level": -4}, {"kit": "snap hall", "hits": "....x.......x... ....x.......x...", "level": -8}, {"kit": "rim dry", "hits": ".......x..x..... ..x....x.xx.x.xx", "level": -11, "pan": -0.3, "hall": "bunker", "wet": -12}, {"kit": "hat skip", "hits": "..x..xx...x..x.x ..x..x.x........", "level": -10, "pan": 0.18}]},
+  {"name": "Grime", "bpm": 140, "bars": 4, "about": "a square kick, a clap that has just been told to leave, and ice in the corners", "drive": 6, "squash": 3, "lines": [{"kit": "kick grime", "hits": "X..X..X...X..... X..X..X......X.. X..X..X...X..... X..X..X...X..X..", "low": true, "level": 0}, {"kit": "clap grime", "hits": "....X.......X... ....X.......X..X ....X.......X... ....X..X....X...", "level": -3}, {"kit": "snare grime", "hits": "....X.......X... ....X.......X..x ....X.......X... ....X..x....X...", "level": -5}, {"kit": "hat steel", "hits": "x.xxx.xxx.xxx.xx x.xxx.xxx.xxx.f.", "level": -9, "pan": 0.12}, {"kit": "hat machine open", "hits": "..............X. ................ ..............X. ......X.........", "level": -10, "pan": 0.12}, {"kit": "perc zap", "hits": "................ ..........x..... ................ ............x...", "level": -13, "pan": 0.35}, {"kit": "tom machine", "hits": "................ ................ ................ ........x..x..x.", "low": true, "level": -10, "pan": 0.2}, {"kit": "perc ice", "hits": "...x..x......... ...x..x.....x... ...x..x......... ..x...x.....x...", "level": -9, "pan": -0.35}, {"kit": "perc stomp", "hits": "................ ..............x. ................ ............x.x.", "level": -8, "low": true}], "fill": [{"kit": "kick grime", "hits": "X..X..X...X..... X..X..X.........", "low": true, "level": 0}, {"kit": "clap grime", "hits": "....X.......X... ....X..X..X.X.XX", "level": -3}, {"kit": "snare grime", "hits": "....X.......X... ....X..x.xxxXXXX", "level": -4}, {"kit": "hat steel", "hits": "x.xxx.xxx.xxx.xx x.xxx.xx........", "level": -9, "pan": 0.12}, {"kit": "tom machine", "hits": "................ ........X..X..X.", "low": true, "level": -8, "pan": 0.2}]},
+  {"name": "Grime Switch", "bpm": 140, "bars": 4, "about": "the second half of \"Grime\": after eight bars somebody changes everything, and the MC doesn't blink", "drive": 6, "squash": 3, "lines": [{"kit": "kick grime", "hits": "X.........X..... X.........X..X.. X.........X..... X..X......X..X..", "level": 0, "low": true}, {"kit": "clap grime", "hits": "....X.......X... ....X......xX... ....X.......X... ....X..x...xX..x", "level": -3}, {"kit": "snare grime", "hits": "....X.......X... ....X......xX... ....X.......X... ....X..x...xX..X", "level": -5}, {"kit": "hat steel", "hits": "x...x...x...x... x...x...x...x.xx x...x...x...x... x...x...x.x.x.f.", "level": -9, "pan": 0.12}, {"kit": "tom machine", "hits": "......x..x...... ......x..x....x. ......x..x...... ..x...x..x..x.x.", "level": -7, "low": true, "pan": 0.2}, {"kit": "cowbell grime", "hits": "...x............ ...x......x..... ...x............ ...x......x..x..", "level": -13, "pan": -0.3}, {"kit": "perc ice", "hits": ".......x.......x", "level": -10, "pan": -0.35}, {"kit": "gun cock", "hits": "................ ................ ................ ........X.......", "level": -11, "pan": 0.25}, {"kit": "gunshot 140 bpm", "hits": "................ ................ ................ ............X...", "level": -9}], "fill": [{"kit": "kick grime", "hits": "X.........X..... X.........X.....", "level": 0, "low": true}, {"kit": "clap grime", "hits": "....X.......X... ....X.......X.XX", "level": -3}, {"kit": "snare grime", "hits": "....X.......X... ....X.xxxX.xXrXr", "level": -4}, {"kit": "hat steel", "hits": "x...x...x...x... x...x...........", "level": -9, "pan": 0.12}, {"kit": "tom machine", "hits": "......x..x...... ......x..x..X.X.", "level": -7, "low": true, "pan": 0.2}, {"kit": "yo", "hits": "................ ............X...", "level": -7}]},
+  {"name": "Sinogrime", "bpm": 140, "bars": 4, "about": "the same cheap kick and clap, in a courtyard with a gong, a block and a drum for the end of the war", "drive": 6, "squash": 3, "lines": [{"kit": "kick grime", "hits": "X.....X...X..... X..X......X..... X.....X...X..... X..X......X..X..", "level": 0, "low": true}, {"kit": "clap grime", "hits": "....X.......X...", "level": -3}, {"kit": "snare grime", "hits": "....X.......X...", "level": -6}, {"kit": "hat steel", "hits": "x.x.x.x.x.x.xxx.", "level": -11, "pan": 0.12}, {"kit": "block temple", "hits": "..x..x....x..x.. ..x..x....x..... ..x..x....x..x.. ..x..x.x..x.x...", "level": -9, "pan": -0.3}, {"kit": "frame dungeon", "hits": "................ ..........x..xxx ................ ......x...x.xxxx", "level": -6, "pan": 0.15, "low": true}, {"kit": "gong small", "hits": "X............... ................ ................ ................", "level": -9}, {"kit": "perc ice", "hits": "...........x.... .......x........ ...........x.... .......x......x.", "level": -11, "pan": 0.35}], "fill": [{"kit": "kick grime", "hits": "X.....X...X..... X..X............", "level": 0, "low": true}, {"kit": "clap grime", "hits": "....X.......X... ....X.......X.XX", "level": -3}, {"kit": "snare grime", "hits": "....X.......X... ....X.......XrXr", "level": -5}, {"kit": "block temple", "hits": "..x..x....x..x.. ..x..x.x.x.x....", "level": -9, "pan": -0.3}, {"kit": "frame dungeon", "hits": "................ ......xxXxxxXxXX", "level": -4, "low": true}, {"kit": "gong small", "hits": "................ ..............X.", "level": -10}]},
   {"name": "Heavy", "bpm": 140, "bars": 4, "about": "a kick like a car door, a snare like the whole car, and hardly anything else", "drive": 7, "squash": 4, "lines": [
    {"kit": "kick hard", "hits": "X.....X......... X.....X...X..... X.....X......... X..X..X...X..X..", "low": true, "level": 0},
    {"kit": "snare big", "hits": "........X.......", "level": -1},
@@ -981,22 +1066,7 @@
    {"kit": "snare tight", "hits": "................ .........xx.xxXX", "level": -4},
    {"kit": "hat crisp", "hits": "x...x...x...x... x...x...........", "level": -10},
    {"kit": "ride steppers", "hits": "x...x...x...x... x...x...........", "level": -13, "pan": 0.15}]},
-  {"name": "Steppers", "bpm": 140, "bars": 4, "about": "a kick on every beat, a snare on every other, and a march through the middle of the night", "swing": 0.12, "drive": 4, "squash": 3, "lines": [
-   {"kit": "kick deep", "hits": "X...X...X...X...", "low": true, "level": 0},
-   {"kit": "snare layered", "hits": "........X.......", "level": -3},
-   {"kit": "rim hall", "hits": "............x... ......x......... ............x... ......x....x....", "level": -12, "pan": -0.25},
-   {"kit": "hat half open", "hits": "..X...X...X...X.", "level": -9, "pan": 0.12},
-   {"kit": "hat closed", "hits": "x.xox.xox.xox.xo", "level": -12, "pan": 0.12},
-   {"kit": "ride cup", "hits": "x.....x.....x... ................ ................ ................", "level": -14, "pan": -0.2},
-   {"kit": "shaker long", "hits": "x..x..x.x..x..x.", "level": -14, "pan": -0.3},
-   {"kit": "bongo echo 140 bpm", "hits": "................ ..............x. ................ ................", "level": -12, "pan": 0.35},
-   {"kit": "conga high", "hits": ".....x....x..... ..x......x..x... .....x....x..... ..x......x..x.x.", "level": -13, "pan": 0.3, "hall": "room", "wet": -13}], "fill": [
-   {"kit": "kick deep", "hits": "X...X...X...X... X...X...........", "low": true, "level": 0},
-   {"kit": "snare layered", "hits": "........X....... ........X.x.X.XX", "level": -3},
-   {"kit": "hat half open", "hits": "..X...X...X...X. ..X...X.........", "level": -9, "pan": 0.12},
-   {"kit": "hat closed", "hits": "x.xox.xox.xox.xo x.xox.xo........", "level": -12, "pan": 0.12},
-   {"kit": "shaker long", "hits": "x..x..x.x..x..x. x..x..x.xxxxXXXX", "level": -13, "pan": -0.3},
-   {"kit": "tom low", "hits": "................ ..........x.x.x.", "low": true, "level": -7, "pan": -0.2, "hall": "bunker", "wet": -12}]},
+  {"name": "Steppers", "bpm": 140, "bars": 4, "about": "a kick on every beat, one snare in the middle of the bar, and a march through the night", "swing": 0.12, "drive": 4, "squash": 3, "lines": [{"kit": "kick deep", "hits": "X...X...X...X...", "low": true, "level": 0}, {"kit": "snare layered", "hits": "........X.......", "level": -3}, {"kit": "rim hall", "hits": "............x... ......x......... ............x... ......x....x....", "level": -12, "pan": -0.25}, {"kit": "hat half open", "hits": "..X...X...X...X.", "level": -9, "pan": 0.12}, {"kit": "hat closed", "hits": "x.xox.xox.xox.xo", "level": -12, "pan": 0.12}, {"kit": "ride cup", "hits": "x.....x.....x... ................ ................ ................", "level": -14, "pan": -0.2}, {"kit": "shaker long", "hits": "x..x..x.x..x..x.", "level": -14, "pan": -0.3}, {"kit": "bongo echo 140 bpm", "hits": "................ ..............x. ................ ................", "level": -12, "pan": 0.35}, {"kit": "conga high", "hits": ".....x....x..... ..x......x..x... .....x....x..... ..x......x..x.x.", "level": -13, "pan": 0.3, "hall": "room", "wet": -13}], "fill": [{"kit": "kick deep", "hits": "X...X...X...X... X...X...........", "low": true, "level": 0}, {"kit": "snare layered", "hits": "........X....... ........X.x.X.XX", "level": -3}, {"kit": "hat half open", "hits": "..X...X...X...X. ..X...X.........", "level": -9, "pan": 0.12}, {"kit": "hat closed", "hits": "x.xox.xox.xox.xo x.xox.xo........", "level": -12, "pan": 0.12}, {"kit": "shaker long", "hits": "x..x..x.x..x..x. x..x..x.xxxxXXXX", "level": -13, "pan": -0.3}, {"kit": "tom low", "hits": "................ ..........x.x.x.", "low": true, "level": -7, "pan": -0.2, "hall": "bunker", "wet": -12}]},
   {"name": "Tearout", "bpm": 150, "bars": 4, "about": "faster, louder, and somebody has taken the brakes off", "drive": 8, "squash": 4, "lines": [
    {"kit": "kick dirty", "hits": "X..X..X...X..... X.....X...X..X.. X..X..X...X..... X..X..X.....X.X.", "low": true, "level": 0},
    {"kit": "snare hard", "hits": "........X.......", "level": -1},
@@ -1048,14 +1118,14 @@
     {"notes": "F#2+C#3+A3:16 | F#2+C#3+A3:16 | D3+A3+C#4:16 | B2+F#3+A3:16 | F#2+C#3+A3:16 | G2+D3+B3:16 | D3+A3+C#4:16 | C#3+F3+B3:16 |", "with": [{"play": "dark pad", "hall": "cave", "wet": -7, "level": -7}]}]},
    "Melody": {"loose": 0.006, "voices": [
     {"notes": "-:4 C#5:4? -:2 B4:2 A4:4 | -:16 | -:4 A4:4? -:2 G#4:2 F#4:4 | -:16 | -:4 C#5:4? -:2 E5:2 D5:4 | -:8 C#5:4? B4:4? | A4:6? -:2 G#4:6? -:2 | F4:8? -:8 |", "with": [{"play": "vibraphone", "hold": 1.2, "release": 0.8, "pulse": [4.6, 3], "cut": [150, 5000], "echo": [3, -9, 4], "hall": "cave", "wet": -6, "level": 0}]}]}}},
-  {"name": "Dub", "bpm": 140, "key": "Gm", "bars": 8, "about": "a bass guitar, an upstroke and a tape machine with too much to say", "swing": 0.18, "loose": 0.004, "parts": {
+  {"name": "Dub", "bpm": 140, "key": "Gm", "bars": 8, "about": "a bass guitar, an upstroke, a melodica and a tape machine with too much to say", "swing": 0.18, "loose": 0.004, "parts": {
    "Bass": {"drive": 3, "cut": [26, 5000], "loose": 0.004, "voices": [
     {"notes": "G1:4! -:2 G1:2 Bb1:4 D2:2 -:2 | C2:4! -:2 C2:2 Bb1:2 -:2 G1:4 | G1:4! -:2 G1:2 Bb1:4 D2:2 -:2 | F1:4! -:2 F1:2 A1:4 C2:2 -:2 | Eb2:4! -:2 Eb2:2 D2:4 C2:2 -:2 | C2:4! -:2 C2:2 Bb1:4 A1:2 -:2 | G1:4! -:2 G1:2 Bb1:4 D2:2 -:2 | D2:4! -:4 C2:2 A1:2 F#1:4 |", "with": [{"play": "band bass", "hold": 0.93, "squash": 4, "level": 0}, {"play": "clean sub", "hold": 0.9, "level": -5}]}]},
    "Chords": {"voices": [
     {"notes": "-:2 G3+Bb3+D4:1? -:1 G3+Bb3+D4:1 G3+Bb3+D4:1? -:2 -:2 G3+Bb3+D4:1? -:1 G3+Bb3+D4:1 G3+Bb3+D4:1? -:2 | -:2 G3+C4+Eb4:1? -:1 G3+C4+Eb4:1 G3+C4+Eb4:1? -:2 -:2 G3+C4+Eb4:1? -:1 G3+C4+Eb4:1 G3+C4+Eb4:1? -:2 | -:2 G3+Bb3+D4:1? -:1 G3+Bb3+D4:1 G3+Bb3+D4:1? -:2 -:2 G3+Bb3+D4:1? -:1 G3+Bb3+D4:1 G3+Bb3+D4:1? -:2 | -:2 F3+A3+C4:1? -:1 F3+A3+C4:1 F3+A3+C4:1? -:2 -:2 F3+A3+C4:1? -:1 F3+A3+C4:1 F3+A3+C4:1? -:2 | -:2 G3+Bb3+Eb4:1? -:1 G3+Bb3+Eb4:1 G3+Bb3+Eb4:1? -:2 -:2 G3+Bb3+Eb4:1? -:1 G3+Bb3+Eb4:1 G3+Bb3+Eb4:1? -:2 | -:2 G3+C4+Eb4:1? -:1 G3+C4+Eb4:1 G3+C4+Eb4:1? -:2 -:2 G3+C4+Eb4:1? -:1 G3+C4+Eb4:1 G3+C4+Eb4:1? -:2 | -:2 G3+Bb3+D4:1? -:1 G3+Bb3+D4:1 G3+Bb3+D4:1? -:2 -:2 G3+Bb3+D4:1? -:1 G3+Bb3+D4:1 G3+Bb3+D4:1? -:2 | -:2 F#3+A3+C4+D4:1? -:1 F#3+A3+C4+D4:1 F#3+A3+C4+D4:1? -:2 -:2 F#3+A3+C4+D4:1? -:1 F#3+A3+C4+D4:1 F#3+A3+C4+D4:1? -:2 |", "with": [{"play": "tonewheel organ", "hold": 0.8, "release": 0.04, "cut": [160, 3800], "hall": "room", "wet": -14, "level": -3}]},
     {"notes": "-:4 D5+Bb4+G4:1! -:7 D5+Bb4+G4:1! -:3 | -:4 Eb5+C5+G4:1! -:7 Eb5+C5+G4:1! -:3 | -:4 D5+Bb4+G4:1! -:7 D5+Bb4+G4:1! -:3 | -:4 C5+A4+F4:1! -:7 C5+A4+F4:1! -:3 | -:4 Eb5+Bb4+G4:1! -:7 Eb5+Bb4+G4:1! -:3 | -:4 Eb5+C5+G4:1! -:7 Eb5+C5+G4:1! -:3 | -:4 D5+Bb4+G4:1! -:7 D5+Bb4+G4:1! -:3 | -:4 D5+C5+A4:1! -:7 D5+C5+A4:1! -:3 |", "with": [{"play": "funk guitar", "strum": 0.006, "hold": 0.8, "release": 0.05, "bands": [[2500, 3, "high"]], "echo": [3, -9, 4], "hall": "spring", "wet": -9, "level": 0}]}]},
    "Melody": {"loose": 0.006, "voices": [
-    {"notes": "D5:3! C5:1 Bb4:4 -:8 | G4:3! A4:1 Bb4:4 -:2 C5:2 D5:4 | D5:3! C5:1 Bb4:4 -:8 | A4:3! Bb4:1 C5:4 -:2 A4:2 F4:4 | G5:4! F5:2 Eb5:6 -:4 | -:4 Eb5:2 D5:2 C5:4 Bb4:4 | D5:3! C5:1 Bb4:4 -:8 | A4:4! C5:4 F#4:6 -:2 |", "with": [{"play": "accordion", "hold": 0.92, "release": 0.06, "cut": [250, 5200], "echo": [3, -6, 3.4], "hall": "spring", "wet": -9, "level": 0}]}]}}},
+    {"notes": "D4:3! C4:1 Bb3:4 -:8 | G4:3! A4:1 Bb4:4 -:2 C4:2 D4:4 | D4:3! C4:1 Bb3:4 -:8 | A4:3! Bb4:1 A4:4 -:2 A3:2 F4:4 | G4:4! F4:2 Eb4:6 -:4 | -:4 Eb4:2 D4:2 C4:4 Bb3:4 | D4:3! C4:1 Bb3:4 -:8 | A4:4! C4:4 F#4:6 -:2 |", "with": [{"play": "melodica", "hold": 0.92, "release": 0.06, "cut": [250, 6000], "echo": [3, -6, 3.4], "hall": "spring", "wet": -9, "level": 0}]}]}}},
   {"name": "Dungeon", "bpm": 140, "key": "G#m", "bars": 8, "about": "cellos, a flute and something that breathes behind the third door", "swing": 0.1, "parts": {
    "Bass": {"drive": 6, "cut": [26, 3200], "voices": [
     {"notes": "G#1:6! -:2 G#1:3 -:5 | G#1:6! -:4 A1:6 | G#1:6! -:2 G#1:3 -:5 | E1:8! F#1:8 | G#1:6! -:2 G#1:3 -:5 | G#1:6! -:4 A1:6 | C#2:6! -:2 B1:6 -:2 | A1:8! F#1:4 E1:4 |", "with": [{"play": "clean sub", "hold": 0.95, "level": 1}, {"play": "deep growl", "hold": 0.95, "cut": [80, 1700], "wobble": [[0, 0.5, 170, 700], [12, 1, 170, 900], [16, 0.5, 170, 700], [24, 1.5, 170, 1000]], "sharp": 1.8, "drive": 9, "dense": 8, "hall": "bunker", "wet": -14, "level": 2}]}]},
@@ -1064,7 +1134,7 @@
     {"notes": "G#3+B3:16 | G#3+B3:16 | G#3+B3:16 | G#3+B3:16 | G#3+B3:16 | A3+C4:16 | G#3+C#4:16 | A3+B3:16 |", "with": [{"play": "violins trembling", "softly": true, "cut": [200, 4500], "hall": "cave", "wet": -5, "level": -7}]}]},
    "Melody": {"loose": 0.01, "voices": [
     {"notes": "D#5:6! E5:2 D#5:4 B4:4 | A#4:8? -:8 | G#4:4! A#4:2 B4:2 D#5:8 | -:16 | D#5:6! E5:2 F#5:4 D#5:4 | E5:8! D#5:2 C5:6? | B4:4! G#4:4 E5:8 | D#5:12? -:4 |", "with": [{"play": "flute", "hold": 0.98, "release": 0.2, "cut": [200, 6500], "echo": [3, -12, 4], "hall": "cave", "wet": -3, "level": 0}]}]}}},
-  {"name": "Future Garage", "bpm": 134, "key": "Bbm", "bars": 8, "about": "a voice in pieces, and streetlights going past the window", "swing": 0.42, "parts": {
+  {"name": "Future Garage", "bpm": 134, "key": "Bbm", "bars": 8, "about": "a voice in pieces, and streetlights going past the window", "swing": 0.26, "parts": {
    "Bass": {"cut": [24, null], "drive": 3, "duck": [16, 3, 3], "voices": [
     {"notes": "Bb1:3! -:5 Bb1:2 -:4 Db2:2 | Gb1:3! -:5 Gb1:2 -:4 Ab1:2 | Eb2:3! -:5 Eb2:2 -:4 Db2:2 | F1:3! -:5 F1:2 -:2 A1:4 | Bb1:3! -:5 Bb1:2 -:4 Db2:2 | Gb1:3! -:5 Gb1:2 -:4 Ab1:2 | Eb2:3! -:3 Db2:4 -:2 C2:4 | F1:6! -:4 Eb2:2 A1:4 |", "with": [{"play": "clean sub", "hold": 0.97, "level": 1}, {"play": "reese", "hold": 0.95, "cut": [90, null], "open": [[0, 300], [3.5, 900], [7.1, 320], [10.7, 1100], [14.3, 300]], "sharp": 1.1, "chorus": [0.3, 3], "level": -6}]}]},
    "Chords": {"duck": [16, 3, 4], "voices": [
@@ -1076,11 +1146,28 @@
     {"notes": "-:4 F4:1! -:1 F4:3 Db4:1? -:6 | -:6 Ab4:2! F4:4? -:4 | -:4 F4:1! -:1 Gb4:3 F4:1? -:6 | Eb4:6? -:10 | -:4 F4:1! -:1 F4:3 Ab4:1? -:6 | -:6 C5:2! Ab4:4? -:4 | -:2 Bb4:1! -:1 Db5:4 Bb4:2? -:6 | A4:4? F4:6? -:6 |", "with": [{"play": "voice", "hold": 0.9, "release": 0.08, "bands": [[2500, 4, "high"]], "drive": 3, "echo": [3, -8, 3.6], "hall": "cave", "wet": -6, "level": 0}]}]}}},
   {"name": "Grime", "bpm": 140, "key": "Dm", "bars": 8, "about": "a pirate radio station on the fourteenth floor, with the window open", "parts": {
    "Bass": {"drive": 5, "cut": [30, 8000], "voices": [
-    {"notes": "D2:2! -:1 D2:2 -:1 D2:2 -:1 C2:1! D2:2 -:1 F2:2 -:1 | D2:2! -:1 D2:2 -:1 Eb2:2 -:2 D2:1! -:1 C2:2 A1:2 | D2:2! -:1 D2:2 -:1 D2:2 -:1 C2:1! D2:2 -:1 F2:2 -:1 | Bb1:2! -:1 Bb1:2 -:1 A1:2 -:2 G1:1! -:1 A1:2 C2:2 | D2:2! -:1 D2:2 -:1 D2:2 -:1 C2:1! D2:2 -:1 F2:2 -:1 | D2:2! -:1 D2:2 -:1 Eb2:2 -:2 D2:1! -:1 C2:2 A1:2 | D2:2! -:1 F2:2 -:1 G2:2 -:1 F2:1! D2:2 -:1 C2:2 -:1 | Bb1:2! -:1 Bb1:2 -:1 A1:4! -:2 Eb2:2 -:2 |", "with": [{"play": "clean sub", "hold": 0.85, "level": -3}, {"play": "grime square", "hold": 0.88, "drive": 6, "bands": [[1500, 3, "high"]], "level": 2}]}]},
+    {"notes": "D2:2! -:1 D2:2 -:1 D2:3 -:1 C2:1~ D2:2 -:1 F2:2~ | D2:2! -:1 D2:2 -:1 Eb2:3~ D2:1 -:2 C2:2~ A1:2 | D2:2! -:1 D2:2 -:1 D2:3 -:1 C2:1~ D2:2 -:1 F2:2 | Bb1:2! -:1 Bb1:2 -:1 A1:3 -:1 G1:1~ A1:3~ C2:2 | D2:2! -:1 D2:2 -:1 D2:3 -:1 C2:1~ D2:2 -:1 F2:2~ | D2:2! -:1 D2:2 -:1 Eb2:3~ D2:1 -:2 C2:2~ A1:2 | D2:2! -:1 F2:2~ G2:3 -:1 F2:1~ D2:2 -:1 C2:3 | Bb1:2! -:1 Bb1:2 -:1 A1:4 -:2 Eb2:4 |", "with": [{"play": "gliding sub", "hold": 0.92, "level": -3}, {"play": "gliding square", "hold": 0.92, "drive": 6, "bands": [[1500, 3, "high"]], "level": 2}]}]},
    "Chords": {"drive": 5, "squash": 3, "voices": [
     {"notes": "D3+F3+A3+D4:2! -:4 D3+F3+A3+D4:1 -:3 C3+F3+A3+C4:2! -:4 | -:4 Bb2+F3+Bb3+D4:2! -:4 A2+Eb3+A3+C4:2! -:4 | D3+F3+A3+D4:2! -:4 D3+F3+A3+D4:1 -:3 C3+F3+A3+C4:2! -:4 | Bb2+D3+G3+Bb3:3! -:3 A2+C#3+G3+A3:3! -:7 | D3+F3+A3+D4:2! -:4 D3+F3+A3+D4:1 -:3 C3+F3+A3+C4:2! -:4 | -:4 Bb2+F3+Bb3+D4:2! -:4 A2+Eb3+A3+C4:2! -:4 | F3+A3+D4+F4:2! -:4 E3+G3+D4+E4:1 -:3 D3+F3+C4+D4:2! -:4 | Bb2+D3+G3+Bb3:3! -:3 A2+C#3+G3+A3:6! -:4 |", "with": [{"play": "grime strings", "hold": 0.9, "crush": [22050, 11], "level": 0}, {"play": "violins short", "up": 12, "hall": "room", "wet": -12, "level": 0}, {"play": "cellos short", "hall": "room", "wet": -12, "level": -3}]}]},
    "Lead": {"voices": [
     {"notes": "A5:1! -:2 D5:1 -:2 A5:1 -:1 Bb5:1! -:2 A5:1 -:4 | F5:1! -:2 D5:1 -:2 E5:1 -:1 Eb5:1! -:2 D5:1 -:4 | A5:1! -:2 D5:1 -:2 A5:1 -:1 Bb5:1! -:2 A5:1 -:1 C6:1 -:2 | D6:1! -:2 Bb5:1 -:2 G5:1 -:1 A5:1! -:2 E5:1 -:4 | A5:1! -:2 D5:1 -:2 A5:1 -:1 Bb5:1! -:2 A5:1 -:4 | F5:1! -:2 D5:1 -:2 E5:1 -:1 Eb5:1! -:2 D5:1 -:4 | F5:1! -:2 A5:1 -:2 D6:1 -:1 C6:1! -:2 A5:1 -:1 F5:1 -:2 | G5:1! -:2 Bb5:1 -:2 A5:1 -:1 C#6:1! -:2 E6:1 -:4 |", "with": [{"play": "cold pluck", "hold": 1.0, "crush": [24000, 12], "echo": [3, -10, 4], "hall": "room", "wet": -13, "level": 0}]}]}}},
+  {"name": "Grime Switch", "bpm": 140, "key": "Dm", "bars": 8, "about": "eight bars later: another bass, another riff, the same key, and the same MC who hasn't noticed", "parts": {
+   "Bass": {"drive": 5, "cut": [30, 9000], "voices": [
+    {"notes": "D2:1! -:2 D2:1 -:2 D3:1! -:2 D2:1 -:1 F2:1! -:2 C2:1 D2:1 | D2:1! -:2 D2:1 -:2 D3:1! -:2 D2:1 -:1 Ab2:1! -:2 G2:1 F2:1 | D2:1! -:2 D2:1 -:2 D3:1! -:2 D2:1 -:1 F2:1! -:2 C2:1 D2:1 | Bb1:1! -:2 Bb1:1 -:2 Bb2:1! -:2 A1:1 -:1 A2:1! -:2 A1:1 C2:1 | D2:1! -:2 D2:1 -:2 D3:1! -:2 D2:1 -:1 F2:1! -:2 C2:1 D2:1 | D2:1! -:2 D2:1 -:2 D3:1! -:2 D2:1 -:1 Ab2:1! -:2 G2:1 F2:1 | G1:1! -:2 G1:1 -:2 G2:1! -:2 G1:1 -:1 Bb1:1! -:2 G1:1 A1:1 | A1:2! -:4 A1:1! A1:1 -:4 A1:1! C#2:1 E2:1 G2:1 |", "with": [{"play": "kicked note", "hold": 1.7, "cut": [30, 5500], "squash": 4, "level": 0}]}]},
+   "Chords": {"drive": 4, "voices": [
+    {"notes": "-:8 D4+F4+A4:2! -:1 D4+F4+A4:2 -:3 | -:8 Eb4+Gb4+Bb4:2! -:1 C4+Eb4+G4:2 -:3 | -:8 D4+F4+A4:2! -:1 D4+F4+A4:2 -:3 | Bb3+D4+F4:3! -:3 A3+C#4+E4:3! -:7 | -:8 D4+F4+A4:2! -:1 D4+F4+A4:2 -:3 | -:8 Eb4+Gb4+Bb4:2! -:1 C4+Eb4+G4:2 -:3 | G3+Bb3+D4:3! -:3 Bb3+D4+F4:3! -:3 G3+Bb3+D4:4 | A3+C#4+E4:6! -:10 |", "with": [{"play": "grime brass", "hold": 0.9, "crush": [22050, 11], "hall": "room", "wet": -13, "level": 0}, {"play": "trumpets short", "hall": "room", "wet": -12, "level": -4}]}]},
+   "Lead": {"voices": [
+    {"notes": "D6:1! -:5 C6:1! -:2 A5:1 -:6 | D6:1! -:5 Eb6:1! -:2 D6:1 -:6 | D6:1! -:5 C6:1! -:2 A5:1 -:2 F5:1 -:3 | G5:1! -:5 A5:1! -:2 C#6:1 -:6 | D6:1! -:5 C6:1! -:2 A5:1 -:6 | D6:1! -:5 Eb6:1! -:2 D6:1 -:6 | Bb5:1! -:2 D6:1 -:2 G6:1! -:2 F6:1 -:2 D6:1 -:3 | E6:1! -:2 C#6:1 -:2 A5:1! -:9 |", "with": [{"play": "night bell", "hold": 1.0, "crush": [24000, 12], "echo": [3, -11, 4], "hall": "room", "wet": -13, "level": 0}]}]}}},
+  {"name": "Sinogrime", "bpm": 140, "key": "D#m", "bars": 8, "about": "five notes are plenty: a zither, a bamboo flute and two bowed strings over the bass of a tower block", "parts": {
+   "Bass": {"drive": 5, "cut": [28, 7000], "voices": [
+    {"notes": "D#2:3! -:1 D#2:2 F#2:2~ D#2:2 -:2 C#2:2~ D#2:2 | B1:3! -:1 B1:2 C#2:2~ B1:2 -:2 G#1:2~ B1:2 | D#2:3! -:1 D#2:2 F#2:2~ D#2:2 -:2 G#2:2~ F#2:2 | G#1:3! -:1 G#1:2 B1:2~ C#2:4 -:2 B1:2 | D#2:3! -:1 D#2:2 F#2:2~ D#2:2 -:2 C#2:2~ D#2:2 | B1:3! -:1 B1:2 C#2:2~ B1:2 -:2 G#1:2~ B1:2 | D#2:3! -:1 D#2:2 F#2:2~ G#2:4 -:2 F#2:2 | G#1:4! -:2 F#1:2 B1:4! C#2:4 |", "with": [{"play": "gliding sub", "hold": 0.93, "level": -2}, {"play": "gliding square", "hold": 0.93, "drive": 5, "level": 1}]}]},
+   "Chords": {"voices": [
+    {"notes": "D#3+G#3+D#4:16 | B2+F#3+B3:16 | D#3+G#3+D#4:16 | G#2+D#3+G#3:8 C#3+G#3+C#4:8 | D#3+G#3+D#4:16 | B2+F#3+B3:16 | F#3+B3+F#4:8 D#3+G#3+D#4:8 | G#2+D#3+G#3:8 C#3+G#3+C#4:8 |", "with": [{"play": "grime strings", "hold": 0.96, "crush": [22050, 11], "hall": "studio", "wet": -13, "level": 0}, {"play": "cellos", "hold": 0.96, "hall": "hall", "wet": -12, "level": -4}]}]},
+   "Lead": {"voices": [
+    {"notes": "D#5:1! -:1 F#5:1 D#5:1 C#5:1! -:1 B4:1 C#5:1 D#5:2! -:2 G#4:1 B4:1 C#5:2 | B4:1! -:1 C#5:1 B4:1 G#4:1! -:1 F#4:1 G#4:1 B4:2! -:2 F#4:1 G#4:1 B4:2 | D#5:1! -:1 F#5:1 D#5:1 C#5:1! -:1 B4:1 C#5:1 F#5:2! -:2 G#5:1 F#5:1 D#5:2 | G#4:1! B4:1 C#5:1 D#5:1 C#5:1! B4:1 G#4:1 F#4:1 G#4:4! -:4 | D#5:1! -:1 F#5:1 D#5:1 C#5:1! -:1 B4:1 C#5:1 D#5:2! -:2 G#4:1 B4:1 C#5:2 | B4:1! -:1 C#5:1 B4:1 G#4:1! -:1 F#4:1 G#4:1 B4:2! -:2 C#5:1 D#5:1 F#5:2 | G#5:1! -:1 F#5:1 D#5:1 C#5:1! -:1 D#5:1 F#5:1 D#5:2! -:2 C#5:1 B4:1 G#4:2 | F#4:1! G#4:1 B4:1 C#5:1 D#5:1! C#5:1 B4:1 G#4:1 D#5:4! -:4 |", "with": [{"play": "zither", "hold": 1.6, "release": 0.25, "echo": [3, -13, 3], "hall": "room", "wet": -12, "level": 0}]}]},
+   "Melody": {"loose": 0.005, "voices": [
+    {"notes": "-:16 | -:8 F#4:3~ G#4:1~ F#4:4 | -:16 | D#5:2!~ C#5:2~ B4:4 -:8 | -:16 | -:8 B4:3~ G#4:1~ F#4:4 | -:16 | G#4:3~ F#4:1~ D#4:10 -:2 |", "with": [{"play": "erhu", "hold": 0.97, "release": 0.12, "hall": "hall", "wet": -10, "level": 0}]},
+    {"notes": "B4:6 -:2 C#5:2~ B4:6 | -:16 | D#5:6 -:2 F#5:2~ D#5:6 | -:8 G#4:4 C#5:4 | B4:6 -:2 C#5:2~ D#5:6 | -:16 | F#5:4 D#5:2 C#5:2~ B4:8 | -:16 |", "with": [{"play": "dizi", "hold": 0.96, "release": 0.1, "echo": [3, -13, 4], "hall": "hall", "wet": -9, "level": -2}]}]}}},
   {"name": "Heavy", "bpm": 140, "key": "Em", "bars": 8, "about": "six machines take turns, and none of them waits to be asked", "parts": {
    "Bass": {"drive": 8, "cut": [28, 13000], "bands": [[2000, 3, "high"]], "squash": 5, "voices": [
     {"notes": "E1:3! -:1 E1:2 -:4 E1:2! G1:2 F1:2 | E1:6! -:4 Bb1:2! A1:1 G1:1 -:2 | E1:3! -:1 E1:2 -:4 E1:2! G1:2 Bb1:2 | E1:4! -:2 E1:1! E1:1 -:2 G1:1! G1:1 F1:2 E1:2 | E1:3! -:1 E1:2 -:4 E1:2! G1:2 F1:2 | C2:6! -:4 B1:2! Bb1:1 G1:1 -:2 | E1:3! -:1 G1:2 -:4 A1:2! Bb1:2 A1:2 | E1:6! -:4 E1:1! -:1 E1:1 E1:1 F1:1 E1:1 |", "with": [{"play": "clean sub", "hold": 0.9, "level": 0}]},
