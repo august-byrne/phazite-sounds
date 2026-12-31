@@ -69,8 +69,8 @@ SYNTH = {"waves": WAVES, "string": TABLE, "voices": WHOLE, "spread": NUMBER, "wi
          "fm": FOURS, "adsr": FOUR, "filter": THREE, "sweep": FIVE, "touch": NUMBER, "sway": TWO, "vibrato": THREE, "bend": TWO,
          "slide": NUMBER, "mono": FLAG, "level": NUMBER, **TONE}
 STRING = {"pluck": NUMBER, "pickup": NUMBER, "pick": NUMBER, "rings": TWO, "stiff": NUMBER, "scrape": NUMBER}
-COLLECTION = {"title": TEXT, "author": TEXT, "url": TEXT, "download": TEXT, "licenceEvidence": TEXT}
-RECORDING = {"take": TEXT, "start": NUMBER, "length": NUMBER, "title": TEXT, "author": TEXT, "page": TEXT, "note": TEXT}
+COLLECTION = {"title": TEXT, "author": TEXT, "url": TEXT, "download": TEXT, "inside": TEXT, "licenceEvidence": TEXT}
+RECORDING = {"take": TEXT, "start": NUMBER, "length": NUMBER, "title": TEXT, "author": TEXT, "page": TEXT, "row": TEXT, "note": TEXT}
 HALL = {"seconds": NUMBER, "size": NUMBER, "dark": NUMBER, "late": NUMBER, "early": NUMBER, "low_cut": NUMBER, "gate": NUMBER}
 PACK = {"name": TEXT, "word": TEXT, "version": WHOLE, "date": TEXT, "folders": TABLE}
 TOP = {"about": TEXT, "pack": TABLE, "collections": TABLE, "recordings": TABLE, "halls": TABLE, "instruments": TABLE,
@@ -126,6 +126,19 @@ def _look(table, allowed, where, needed=()):
     for key in needed:
         if key not in table:
             raise Mistake(f"{where}: needs \"{key}\"")
+
+
+def name_of(path):
+    """A file's name without its folder and its ending."""
+    return path.rsplit("/", 1)[-1].rsplit(".", 1)[0]
+
+
+def filled(address, path, recording=None):
+    """A collection's address completed for one of its files: with {file}, its name, and {row}, where a collection keeps it
+    whose files have no address of their own; or else with the file's path at its end."""
+    if "{file}" not in address and "{row}" not in address:
+        return address + quote(path)
+    return address.replace("{file}", quote(name_of(path))).replace("{row}", (recording or {}).get("row", ""))
 
 
 def midi(name):
@@ -327,7 +340,7 @@ class Pack:
         for folder, loud in self.pack["folders"].items():
             if not _right(loud, NUMBER):
                 raise Mistake(f"pack: \"folders\" gives the loudness of each folder's sounds, in LUFS, not {folder}'s")
-        for part, allowed, needed in (("collections", COLLECTION, tuple(COLLECTION)), ("recordings", RECORDING, ("take", "title", "author")),
+        for part, allowed, needed in (("collections", COLLECTION, tuple(key for key in COLLECTION if key != "inside")), ("recordings", RECORDING, ("take", "title", "author")),
                                       ("halls", HALL, ("seconds",)), ("kits", KIT, ("hard",)), ("breaks", BREAK, ("take", "bpm")),
                                       ("instruments", INSTRUMENT, ("take", "notes", "loud")),
                                       ("synths", SYNTH, ())):
@@ -574,16 +587,18 @@ class Pack:
             raise Mistake(f"\"{take}\" leaves its collection's folder")
         if "{page}" in self.collections[collection]["licenceEvidence"] and not (recording and "page" in recording):
             raise Mistake(f"\"{take}\" needs the \"page\" that shows its licence")
+        if "{row}" in self.collections[collection]["download"] and not (recording and "row" in recording):
+            raise Mistake(f"\"{take}\" needs the \"row\" where its collection keeps it")
         return collection, path, recording
 
     def source(self, take):
         """What sources.json says of a recording, but for its SHA-256."""
         collection, path, recording = self.place(take)
         about = self.collections[collection]
-        evidence = about["licenceEvidence"].replace("{file}", path.rsplit("/", 1)[-1].rsplit(".", 1)[0])
-        return {"title": f"{recording['title']}, from {about['title']}" if recording else f"{about['title']}: {path.rsplit('/', 1)[-1].rsplit('.', 1)[0]}",
+        evidence = about["licenceEvidence"].replace("{file}", name_of(path))
+        return {"title": f"{recording['title']}, from {about['title']}" if recording else f"{about['title']}: {name_of(path)}",
                 "author": recording["author"] if recording else about["author"],
-                "url": about["url"] + quote(path), "licence": "CC0-1.0",
+                "url": filled(about["url"], path), "licence": "CC0-1.0",
                 "licenceEvidence": evidence.replace("{page}", recording["page"]) if recording and "page" in recording else evidence}
 
     def sources(self, sound):
@@ -598,8 +613,8 @@ class Pack:
 
     def address(self, take):
         """Where a recording is downloaded from."""
-        collection, path, _ = self.place(take)
-        return self.collections[collection]["download"] + quote(path)
+        collection, path, recording = self.place(take)
+        return filled(self.collections[collection]["download"], path, recording)
 
     def strings(self, name, notes):
         """The notes of a chord that an instrument plays one by one: a recording of a "stroke" over all the strings is one

@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: CC0-1.0
 """Tests of the tools that make packs, which need no download: python tools/packs/test_tools.py"""
 import hashlib
+import io
 import json
 import tempfile
 import unittest
@@ -14,6 +15,7 @@ from scipy import ndimage
 
 import audio
 import check
+import fetch
 import recipes
 import render
 import sfz
@@ -783,6 +785,27 @@ class Packs(unittest.TestCase):
         self.refused(lambda pack: pack["sets"][0]["parts"]["Arp"]["voices"][0]["with"][0].update(gate="X.x"), "16 16ths")
         self.refused(lambda pack: pack["beats"][0]["lines"][0].update(gate="X.x"), "32 16ths")
         self.refused(lambda pack: pack["sounds"][0].update(bpm="fast"), "bpm")
+
+    def test_a_collection_can_keep_its_files_in_the_rows_of_a_table(self):
+        def rows(pack):
+            pack["collections"]["rows"] = {"title": "A table", "author": "Many", "url": "https://example.com/s/{file}/", "download": "https://example.com/rows?length=1&{row}",
+                                           "inside": "rows 0 audio src", "licenceEvidence": "Sound {file}: CC0"}
+            pack["recordings"] = {"a clap": {"take": "rows:1 2.flac", "row": "split=test&offset=7", "title": "Clap", "author": "Someone"}}
+            pack["kits"]["click"]["hard"] = ["a clap"]
+        self.refused(lambda pack: (rows(pack), pack["recordings"]["a clap"].pop("row")), "row")
+        self.refused(lambda pack: (rows(pack), pack["kits"]["click"].update(hard=["rows:1 2.flac"])), "row")
+        with tempfile.TemporaryDirectory() as folder:
+            pack = json.loads(json.dumps(self.RECIPES))
+            rows(pack)
+            (Path(folder) / "recipes.json").write_text(json.dumps(pack), encoding="utf-8")
+            pack = recipes.Pack(folder)
+        self.assertEqual(pack.address("a clap"), "https://example.com/rows?length=1&split=test&offset=7")
+        self.assertEqual([pack.source("a clap")[key] for key in ("url", "licenceEvidence")], ["https://example.com/s/1%202/", "Sound 1 2: CC0"])
+        self.assertEqual(pack.address("here:tone A3.wav"), "https://example.com/b/tone%20A3.wav")  # A collection of files still has the path at the end of its address
+        answer = {"rows": [{"audio": {"src": "https://example.com/clap.flac"}}]}
+        with mock.patch.object(fetch.urllib.request, "urlopen", lambda *_, **__: io.BytesIO(json.dumps(answer).encode())), mock.patch.object(fetch.time, "sleep"):
+            self.assertEqual(fetch.followed("https://example.com/rows", "rows 0 audio src"), "https://example.com/clap.flac")
+            self.assertRaises(OSError, fetch.followed, "https://example.com/rows", "rows 1 audio src")
 
     def test_a_licence_that_only_a_recordings_page_shows_needs_that_page(self):
         def seen(pack):

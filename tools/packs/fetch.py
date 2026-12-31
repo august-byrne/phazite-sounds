@@ -34,6 +34,23 @@ def digest(path):
         return hashlib.file_digest(file, "sha256").hexdigest()
 
 
+def followed(address, inside):
+    """The address of a file, from what a collection answers with that keeps its files in rows: `inside` says where in that
+    JSON it stands (README.md, "Recipes")."""
+    request = urllib.request.Request(address, headers={"User-Agent": "sound-fetch/1.0"})
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(request, timeout=60) as answer:
+                found = json.load(answer)
+            for key in inside.split():
+                found = found[int(key) if isinstance(found, list) else key]
+            return str(found)
+        except (OSError, ValueError, LookupError, TypeError) as error:
+            if attempt == 4:
+                raise OSError(f"{address}: it didn't answer with a file's address: {error}") from error
+            time.sleep(2**attempt)
+
+
 def download(address, path):
     """Writes what is at an https address to a file, whole or not at all."""
     if not address.startswith("https://"):
@@ -78,7 +95,8 @@ def main():
         try:
             missing = not file.is_file() or bool(right and digest(file) != right)
             if missing:
-                download(pack.address(take), file)
+                address, inside = pack.address(take), pack.collections[collection].get("inside")
+                download(followed(address, inside) if inside else address, file)
             if right and digest(file) != right:
                 return f"{file} isn't the file that sources.json lists: its SHA-256 is {digest(file)}, not {right}"
             return missing
