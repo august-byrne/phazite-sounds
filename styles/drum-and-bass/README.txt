@@ -76,8 +76,8 @@ The rest is made from recordings that people have dedicated to the public domain
     jayfrosting, maurolupo, stomachache, Heigh-hoo, CBeeching, pjcohen, shpira, bigjoedrummer, Matias.Reccius, Sajmund,
     zinzan_101, captain k man, folktelemetry, trivialAccapella, jokallset, musicvision31, Groschi, tvfs, lewis and
     bass-95), from FSD50K, a collection of Freesound's sounds by Eduardo Fonseca and others at the Music Technology
-    Group of Universitat Pompeu Fabra: https://zenodo.org/records/4060432 Each clip in FSD50K has a licence of its own,
-    and only clips under CC0 are used here.
+    Group of Universitat Pompeu Fabra: https://zenodo.org/records/4060432
+    Each clip in FSD50K has a licence of its own, and only clips under CC0 are used here.
   - the other voices, the gunshot and the gun's cock, by eight more of Freesound's authors (unfa, sorrentix, cognito
     perceptu, LadyImperatrix, dastudiospr, owstu, morganpurkis and krucifix): https://freesound.org
   - the drums of the played breaks from Phazite Drum Kits, whose README names the drummers and the people who recorded

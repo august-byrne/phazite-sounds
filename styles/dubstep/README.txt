@@ -85,11 +85,12 @@ The rest is made from recordings that people have dedicated to the public domain
     Heigh-hoo, crispydinner, pjcohen, CBeeching, folktelemetry, JonnyRuss, TechGeekMusic, waveplay, bigjoedrummer,
     RutgerMuller, zinzan_101, Matias.Reccius, Sajmund, trivialAccapella, shpira and Von-D, from FSD50K, a collection of
     Freesound's sounds by Eduardo Fonseca and others at the Music Technology Group of Universitat Pompeu Fabra:
-    https://zenodo.org/records/4060432 Each clip in FSD50K has a licence of its own, and only clips under CC0 are used
-    here.
-- the melodica of urlande, the two-string fiddle of tarane468, the bamboo flute of Hypnotriod, the spoken lines, the
-  gunshot and the gun cock, by nine of Freesound's authors (those three, mcthespian, cognito perceptu, Sami_Kullström,
-  Plaedo, morganpurkis and martian): https://freesound.org Credit isn't required, but they deserve it.
+    https://zenodo.org/records/4060432
+    Each clip in FSD50K has a licence of its own, and only clips under CC0 are used here.
+  - the melodica of urlande, the two-string fiddle of tarane468, the bamboo flute of Hypnotriod, the spoken lines, the
+    gunshot and the gun cock, by nine of Freesound's authors (those three, mcthespian, cognito perceptu, Sami_Kullström,
+    Plaedo, morganpurkis and martian): https://freesound.org
+Credit isn't required, but they deserve it.
 
 sources.json says how each sound was made. It links to every recording at the version it was taken from, and says what
 shows that it is CC0.
