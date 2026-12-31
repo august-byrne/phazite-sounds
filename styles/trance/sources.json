@@ -1813,6 +1813,14 @@
    "sources": []
   },
   {
+   "file": "Chords/Lead Trance Riot G.flac",
+   "licence": "CC0-1.0",
+   "about": "one sixteenth of a lead that has been through three distortions and wants to go again",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
    "file": "Chords/Lead Trance Soft G.flac",
    "licence": "CC0-1.0",
    "about": "nearly a flute, nearly a voice, neither",
@@ -1824,6 +1832,14 @@
    "file": "Chords/Lead Trance Super Saw G.flac",
    "licence": "CC0-1.0",
    "about": "one note, seven times, and an octave above it: hands in the air",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Lead Trance Twang G.flac",
+   "licence": "CC0-1.0",
+   "about": "a string that isn't there, pushed up by two semitones and let go",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -1884,6 +1900,39 @@
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
+  },
+  {
+   "file": "Chords/Pluck Trance Pizzicato G.flac",
+   "licence": "CC0-1.0",
+   "about": "violins and cellos, plucked, and a synthesizer that plucks along with them",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_Pizz_F#3_v2_rr1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Pizz/VlnEns_Pizz_F%233_v2_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2c6093daad3f6f7a977ac9775660b57227429651d35d489d6f98e617067e8ea6"
+    },
+    {
+     "title": "VSCO 2 Community Edition: VlnEns_Pizz_G4_v2_rr2",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Pizz/VlnEns_Pizz_G4_v2_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ac6f949c0f4882274371c49aecc29cf2e91c7e8d741c559dee60107bd25829ab"
+    },
+    {
+     "title": "VSCO 2 Community Edition: pizzT_F2_v2_RR1",
+     "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+     "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Cello%20Section/pizzT/pizzT_F2_v2_RR1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "eb5b95b1f7b22370ad00713db544f2eb3cae6b70a29fcaf673c54d485e73c8a3"
+    }
+   ]
   },
   {
    "file": "Chords/Pluck Trance Zither G.flac",
@@ -2183,6 +2232,57 @@
    ]
   },
   {
+   "file": "Vocals/Vocal Trance Come Back.flac",
+   "licence": "CC0-1.0",
+   "about": "\"Come back alive\", whispered at the darkest point of the night",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "come back alive whisper, from Freesound",
+     "author": "LadyImperatrix",
+     "url": "https://freesound.org/s/503270/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 503270 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "1cccf95029950ddd40b66527b2f4a406eeae5590afce0f911033bc25c75ac11a"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Trance Countdown 4 Bars 138 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "\"Eight, seven, six, five, four, three, two, one\", two to a bar, by somebody who has done this before",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "54321, from Freesound",
+     "author": "voiceoverpaul",
+     "url": "https://freesound.org/s/577876/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 577876 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "823dc4991ae110ec472dc71a47cf1c49d06cb841f2f46eeb5f04805db75d69d9"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Trance Dark Being 4 Bars 144 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "\"There was a time when I believed in humanity\", says something that no longer does",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "there was a time, from Freesound",
+     "author": "Zajo",
+     "url": "https://freesound.org/s/240734/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 240734 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "ebe02bbc8ed01c33b386d2be10b882624df6fa3207b8ba0dd550774763c7ad83"
+    }
+   ]
+  },
+  {
    "file": "Vocals/Vocal Trance Gate Breathing 138 BPM Gm.flac",
    "licence": "CC0-1.0",
    "about": "a chord of voices behind a gate that opens and shuts in sixteenths, and holds every other door open",
@@ -2242,6 +2342,23 @@
    ]
   },
   {
+   "file": "Vocals/Vocal Trance Moment 4 Bars 138 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "\"This is the moment. The moment you've all been waiting for\"",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "this is the moment w fx, from Freesound",
+     "author": ".Andre_Onate",
+     "url": "https://freesound.org/s/330865/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 330865 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "baaf9ba3f690514b59c42d34f636beb60ca913354af9e3250107b0be78833aa8"
+    }
+   ]
+  },
+  {
    "file": "Vocals/Vocal Trance Ooh G.flac",
    "licence": "CC0-1.0",
    "about": "one voice, close by, and a cathedral behind it",
@@ -2276,6 +2393,23 @@
    ]
   },
   {
+   "file": "Vocals/Vocal Trance Robot Waters 2 Bars 144 BPM F#m.flac",
+   "licence": "CC0-1.0",
+   "about": "\"Take a dive into the waters of life\", recommended by a machine that can't swim",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Ode 2 Tha Travelers Verse, from Freesound",
+     "author": "Plaedo",
+     "url": "https://freesound.org/s/182736/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 182736 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "e3b56330bed118545366d5126462b26d045046f03cdbe5eba8adad20ef319a39"
+    }
+   ]
+  },
+  {
    "file": "Vocals/Vocal Trance Throat.flac",
    "licence": "CC0-1.0",
    "about": "two notes at once out of one throat, a long way from any road",
@@ -2289,6 +2423,23 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 220058 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "bf8cb6303ff189a8ae1d842170ddf757eaa5c660e2988e1e1352e3a89d1f973a"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Trance Warrior 1 Bar 146 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "\"I'm a warrior of light\"",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Befriending Shadows Acapella 2014, from Freesound",
+     "author": "Plaedo",
+     "url": "https://freesound.org/s/250818/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 250818 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "b8ad2b0969c8f066e044e8e5e659f5fa96099ef2af1f6ae9d5db58c5de061867"
     }
    ]
   },
@@ -3114,6 +3265,39 @@
    ]
   },
   {
+   "file": "Textures/Trance Tanpura Drone G.flac",
+   "licence": "CC0-1.0",
+   "about": "a tanpura, its four strings one after the other, for as long as somebody wants to sing over them",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Tanpura D2, from Freesound",
+     "author": "MieliTietty",
+     "url": "https://freesound.org/s/535137/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 535137 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "819b07b710a6c588d3d90ee947e7d5a146a517ddf3350dabc4fcd2c087380e49"
+    },
+    {
+     "title": "Tanpura D2-2, from Freesound",
+     "author": "MieliTietty",
+     "url": "https://freesound.org/s/535124/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 535124 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "9c2b379d5448c5135b314be5592f6949b0f656a4702549dc82680d9a218674c0"
+    },
+    {
+     "title": "Tanpura G1, from Freesound",
+     "author": "MieliTietty",
+     "url": "https://freesound.org/s/535160/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 535160 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "fc8541efef4010e6ffcb0f68820032209e7d0bafa9644a34a3405692005edf91"
+    }
+   ]
+  },
+  {
    "file": "Loops/Drums/Trance Uplifting Percussion 138 BPM.flac",
    "licence": "CC0-1.0",
    "about": "four on the floor, an open hat between them, and nothing that could hold anybody back",
@@ -3389,6 +3573,169 @@
    ]
   },
   {
+   "file": "Loops/Drums/Trance Build Percussion 138 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "quarters, eighths, sixteenths, thirty-seconds, and one beat of nothing",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Kick - Heavy Electro.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "TechGeekMusic",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/353397.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 353397 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "31e831db07ada7cd82a617a8bbfb8b51593a24ca96c6fa899fdf4103d9c0b588"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4c9f3fe4a34733b9be6ed9ce5e5aad48b19c1029ae9c6dd1b96294a847539e3f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr3",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e8c13dc41f31b479f8e3ec49e9dfc49c17d299cce36eedb657fe170f0e6fcb44"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr4",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3415613351d0af8de674ebc3e8200784c2ffc691da60698cb81ba03704ad748a"
+    },
+    {
+     "title": "SNARE Pearl Masters 14''x5'' P.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104243.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104243 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6206fa9562b0c5f7133d386681e9fb0c2b726b8ca513f7f2b14f697bb1dfb685"
+    },
+    {
+     "title": "HHAT Paiste 302+ 14'' open FF.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104225.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104225 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6464a6f5db9a06960f67f87743236a559e19cf30820bdb935764a1594bad21d9"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trance Build Percussion Light 138 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "quarters, eighths, sixteenths, thirty-seconds, and one beat of nothing, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4c9f3fe4a34733b9be6ed9ce5e5aad48b19c1029ae9c6dd1b96294a847539e3f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr3",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e8c13dc41f31b479f8e3ec49e9dfc49c17d299cce36eedb657fe170f0e6fcb44"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr4",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3415613351d0af8de674ebc3e8200784c2ffc691da60698cb81ba03704ad748a"
+    },
+    {
+     "title": "SNARE Pearl Masters 14''x5'' P.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104243.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104243 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6206fa9562b0c5f7133d386681e9fb0c2b726b8ca513f7f2b14f697bb1dfb685"
+    },
+    {
+     "title": "HHAT Paiste 302+ 14'' open FF.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104225.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104225 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6464a6f5db9a06960f67f87743236a559e19cf30820bdb935764a1594bad21d9"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trance Build Percussion Fill 138 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "quarters, eighths, sixteenths, thirty-seconds, and one beat of nothing, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Kick - Heavy Electro.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "TechGeekMusic",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/353397.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 353397 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "31e831db07ada7cd82a617a8bbfb8b51593a24ca96c6fa899fdf4103d9c0b588"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4c9f3fe4a34733b9be6ed9ce5e5aad48b19c1029ae9c6dd1b96294a847539e3f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr3",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e8c13dc41f31b479f8e3ec49e9dfc49c17d299cce36eedb657fe170f0e6fcb44"
+    },
+    {
+     "title": "Versilian Community Sample Library: Clap_rr4",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3415613351d0af8de674ebc3e8200784c2ffc691da60698cb81ba03704ad748a"
+    },
+    {
+     "title": "SNARE Pearl Masters 14''x5'' P.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104243.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104243 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6206fa9562b0c5f7133d386681e9fb0c2b726b8ca513f7f2b14f697bb1dfb685"
+    },
+    {
+     "title": "HHAT Paiste 302+ 14'' open FF.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104225.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104225 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6464a6f5db9a06960f67f87743236a559e19cf30820bdb935764a1594bad21d9"
+    }
+   ]
+  },
+  {
    "file": "Loops/Drums/Trance Anthem Percussion 136 BPM.flac",
    "licence": "CC0-1.0",
    "about": "wide claps, a wide hat and a kick the size of the field it was made for",
@@ -3656,6 +4003,225 @@
    ]
   },
   {
+   "file": "Loops/Drums/Trance Riot Percussion 136 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a loop of hats, ghost notes and shakers that chugs along behind a big kick, as if from the next room",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Von D - Kick 2.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Von-D",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/387931.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 387931 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5df6fb8f37fa5d13e2e6971d3de9c3e9e325693515ef1776d3746da3fe6a76c1"
+    },
+    {
+     "title": "Handclap-08-ten.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterleise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377783.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 377783 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "d1001221867aa97605ad8ce5c4abad6eaad84c187608ec71424e067b88f2a292"
+    },
+    {
+     "title": "Handclap-05-six.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterleise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377780.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 377780 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1d8963999b78751c89ea597321d2c7f8406ac37601a6f2e683224d8fd19c7b43"
+    },
+    {
+     "title": "Handclap-04-four.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterleise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377781.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 377781 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1786ac89da50c5118a4955f4fe9ce92d5a2d93fd1f17bcc1718122bbef3cfb66"
+    },
+    {
+     "title": "electronic music snare, from FSD50K, a collection of Freesound's sounds",
+     "author": "waveplay",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/222061.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 222061 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "ba60efd4d500f56cd46632cb9800a541565ab480dd8d0b3d8c927766d9660f2d"
+    },
+    {
+     "title": "SkibaCustomHiHats1145Top1215BottomOpenEdgeShank.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "pjcohen",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/93913.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 93913 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "33e6b9cc80808f65eb58cb80f11cbcbb11d7da532b928b4bfe060b1e029b0bd3"
+    },
+    {
+     "title": "open_ghost_1.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "Heigh-hoo",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/9644.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 9644 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "d77d648b468a84372baa802ab112bc41d6ae69a34aa156c1fe76a8e1fc0bdb34"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Down_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Down_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cf4cb388ffcff5a042149e0645123b089ae85e8342876421e817dce55ce66a5a"
+    },
+    {
+     "title": "Versilian Community Sample Library: Tumba_HitN_v3_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Tumba_HitN_v3_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ac94b311b5e0f5cfbb27bda691cde3ef5bb8afb1b7c7bf5b7c736e6a1714f411"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trance Riot Percussion Light 136 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a loop of hats, ghost notes and shakers that chugs along behind a big kick, as if from the next room, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Handclap-08-ten.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterleise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377783.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 377783 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "d1001221867aa97605ad8ce5c4abad6eaad84c187608ec71424e067b88f2a292"
+    },
+    {
+     "title": "Handclap-05-six.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterleise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377780.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 377780 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1d8963999b78751c89ea597321d2c7f8406ac37601a6f2e683224d8fd19c7b43"
+    },
+    {
+     "title": "Handclap-04-four.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterleise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377781.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 377781 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1786ac89da50c5118a4955f4fe9ce92d5a2d93fd1f17bcc1718122bbef3cfb66"
+    },
+    {
+     "title": "electronic music snare, from FSD50K, a collection of Freesound's sounds",
+     "author": "waveplay",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/222061.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 222061 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "ba60efd4d500f56cd46632cb9800a541565ab480dd8d0b3d8c927766d9660f2d"
+    },
+    {
+     "title": "SkibaCustomHiHats1145Top1215BottomOpenEdgeShank.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "pjcohen",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/93913.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 93913 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "33e6b9cc80808f65eb58cb80f11cbcbb11d7da532b928b4bfe060b1e029b0bd3"
+    },
+    {
+     "title": "open_ghost_1.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "Heigh-hoo",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/9644.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 9644 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "d77d648b468a84372baa802ab112bc41d6ae69a34aa156c1fe76a8e1fc0bdb34"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Down_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Down_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cf4cb388ffcff5a042149e0645123b089ae85e8342876421e817dce55ce66a5a"
+    },
+    {
+     "title": "Versilian Community Sample Library: Tumba_HitN_v3_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Tumba_HitN_v3_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ac94b311b5e0f5cfbb27bda691cde3ef5bb8afb1b7c7bf5b7c736e6a1714f411"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trance Riot Percussion Fill 136 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a loop of hats, ghost notes and shakers that chugs along behind a big kick, as if from the next room, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Von D - Kick 2.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Von-D",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/387931.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 387931 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5df6fb8f37fa5d13e2e6971d3de9c3e9e325693515ef1776d3746da3fe6a76c1"
+    },
+    {
+     "title": "Handclap-08-ten.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterleise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377783.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 377783 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "d1001221867aa97605ad8ce5c4abad6eaad84c187608ec71424e067b88f2a292"
+    },
+    {
+     "title": "Handclap-05-six.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterleise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377780.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 377780 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1d8963999b78751c89ea597321d2c7f8406ac37601a6f2e683224d8fd19c7b43"
+    },
+    {
+     "title": "Handclap-04-four.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "meisterleise",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/377781.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 377781 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1786ac89da50c5118a4955f4fe9ce92d5a2d93fd1f17bcc1718122bbef3cfb66"
+    },
+    {
+     "title": "SkibaCustomHiHats1145Top1215BottomOpenEdgeShank.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "pjcohen",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/93913.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 93913 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "33e6b9cc80808f65eb58cb80f11cbcbb11d7da532b928b4bfe060b1e029b0bd3"
+    },
+    {
+     "title": "open_ghost_1.aif, from FSD50K, a collection of Freesound's sounds",
+     "author": "Heigh-hoo",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/9644.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 9644 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "d77d648b468a84372baa802ab112bc41d6ae69a34aa156c1fe76a8e1fc0bdb34"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Down_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Down_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cf4cb388ffcff5a042149e0645123b089ae85e8342876421e817dce55ce66a5a"
+    }
+   ]
+  },
+  {
    "file": "Loops/Drums/Trance Progressive Percussion 130 BPM.flac",
    "licence": "CC0-1.0",
    "about": "a patient kick and small things happening around it, in threes",
@@ -3871,6 +4437,260 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "The licence of clip 361736 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
      "sha256": "c2383431d7c15262c6455a28bb3117b483fbe046137a77914eba294101f52fcf"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trance Moon Percussion 138 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a soft kick, a snap, a shaker, and a block that counts to three while everybody else counts to four",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "bdlight.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/44856.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 44856 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6cc1a73531c0d2743fe5cf99fa67bf946ad52f20b96ee123c52393b7cc68737d"
+    },
+    {
+     "title": "Simple 33.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "lafashion",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361736.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 361736 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "c2383431d7c15262c6455a28bb3117b483fbe046137a77914eba294101f52fcf"
+    },
+    {
+     "title": "HHAT Paiste 302+ 14'' semi open F.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104229.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104229 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "ed9b92d429550deda96f6ef08ff5e2eb555a1332ce3f439338255ce1ad05afd6"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Down_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Down_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cf4cb388ffcff5a042149e0645123b089ae85e8342876421e817dce55ce66a5a"
+    },
+    {
+     "title": "Versilian Community Sample Library: wood_click_f_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "86b690a393ad62d65dc6832948adb0cc164fe22f544a8065809f000c65d615fc"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trance Moon Percussion Light 138 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a soft kick, a snap, a shaker, and a block that counts to three while everybody else counts to four, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Simple 33.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "lafashion",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361736.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 361736 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "c2383431d7c15262c6455a28bb3117b483fbe046137a77914eba294101f52fcf"
+    },
+    {
+     "title": "HHAT Paiste 302+ 14'' semi open F.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104229.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104229 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "ed9b92d429550deda96f6ef08ff5e2eb555a1332ce3f439338255ce1ad05afd6"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Down_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Down_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cf4cb388ffcff5a042149e0645123b089ae85e8342876421e817dce55ce66a5a"
+    },
+    {
+     "title": "Versilian Community Sample Library: wood_click_f_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Woodblock/wood_click_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "86b690a393ad62d65dc6832948adb0cc164fe22f544a8065809f000c65d615fc"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trance Moon Percussion Fill 138 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a soft kick, a snap, a shaker, and a block that counts to three while everybody else counts to four, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "bdlight.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/44856.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 44856 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6cc1a73531c0d2743fe5cf99fa67bf946ad52f20b96ee123c52393b7cc68737d"
+    },
+    {
+     "title": "Simple 33.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "lafashion",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361736.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 361736 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "c2383431d7c15262c6455a28bb3117b483fbe046137a77914eba294101f52fcf"
+    },
+    {
+     "title": "HHAT Paiste 302+ 14'' semi open F.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104229.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104229 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "ed9b92d429550deda96f6ef08ff5e2eb555a1332ce3f439338255ce1ad05afd6"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Down_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Down_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cf4cb388ffcff5a042149e0645123b089ae85e8342876421e817dce55ce66a5a"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trance Twang Percussion 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a plain kick, a clap and a hat, a shaker that rolls, and room in the middle for a tune",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Von D - Kick 2.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Von-D",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/387931.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 387931 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5df6fb8f37fa5d13e2e6971d3de9c3e9e325693515ef1776d3746da3fe6a76c1"
+    },
+    {
+     "title": "HHAT Paiste 302+ 14'' open FF.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104225.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104225 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6464a6f5db9a06960f67f87743236a559e19cf30820bdb935764a1594bad21d9"
+    },
+    {
+     "title": "Versilian Community Sample Library: LShaker_Shake1D_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Large/LShaker_Shake1D_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e83a95d7f1f493246afc77c2709d8093112342486efa92150e6fcf0a345871cb"
+    },
+    {
+     "title": "HHAT Paiste 302+ 14'' FF.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104222.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104222 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "2231ad917158a9fddb1a20b44c9f16650e1a2e6edfb6856a038ebcd7bc4fd048"
+    },
+    {
+     "title": "Versilian Community Sample Library: Quinto_HitN_v3_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Quinto_HitN_v3_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "07fe0922f97a57969a3cbb706126de2d09d23f42f6390a9a9adac027d7741c7e"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trance Twang Percussion Light 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a plain kick, a clap and a hat, a shaker that rolls, and room in the middle for a tune, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "HHAT Paiste 302+ 14'' open FF.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104225.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104225 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6464a6f5db9a06960f67f87743236a559e19cf30820bdb935764a1594bad21d9"
+    },
+    {
+     "title": "Versilian Community Sample Library: LShaker_Shake1D_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Large/LShaker_Shake1D_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e83a95d7f1f493246afc77c2709d8093112342486efa92150e6fcf0a345871cb"
+    },
+    {
+     "title": "HHAT Paiste 302+ 14'' FF.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104222.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104222 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "2231ad917158a9fddb1a20b44c9f16650e1a2e6edfb6856a038ebcd7bc4fd048"
+    },
+    {
+     "title": "Versilian Community Sample Library: Quinto_HitN_v3_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Conga/Quinto_HitN_v3_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "07fe0922f97a57969a3cbb706126de2d09d23f42f6390a9a9adac027d7741c7e"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trance Twang Percussion Fill 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a plain kick, a clap and a hat, a shaker that rolls, and room in the middle for a tune, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Von D - Kick 2.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "Von-D",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/387931.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 387931 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5df6fb8f37fa5d13e2e6971d3de9c3e9e325693515ef1776d3746da3fe6a76c1"
+    },
+    {
+     "title": "HHAT Paiste 302+ 14'' open FF.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "minorr",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/104225.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 104225 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6464a6f5db9a06960f67f87743236a559e19cf30820bdb935764a1594bad21d9"
+    },
+    {
+     "title": "Versilian Community Sample Library: LShaker_Shake1D_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Large/LShaker_Shake1D_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e83a95d7f1f493246afc77c2709d8093112342486efa92150e6fcf0a345871cb"
     }
    ]
   },
@@ -4682,6 +5502,105 @@
    ]
   },
   {
+   "file": "Loops/Drums/Trance Hard Build Percussion 150 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the same road in half the time, with the handbrake off",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Kick - Heavy Electro.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "TechGeekMusic",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/353397.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 353397 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "31e831db07ada7cd82a617a8bbfb8b51593a24ca96c6fa899fdf4103d9c0b588"
+    },
+    {
+     "title": "Simple 37.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "lafashion",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361740.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 361740 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5f53ff96224b145ec6be42f21610a40e010293c4cbc034e51c60976ef0721fb9"
+    },
+    {
+     "title": "Ride_01.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "CBeeching",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/117003.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 117003 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "9c956682f71170e929fe1bb187aafacd7f31b83ed21f80ef7225a1bf5d0410f4"
+    },
+    {
+     "title": "PPU-SNARE - Marker #106.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "crispydinner",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/208343.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 208343 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "62ac2d26871e61894c5ff100d7fa2d7cf1924c720b5b44e25ff28e646e18b793"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trance Hard Build Percussion Light 150 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the same road in half the time, with the handbrake off, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Simple 37.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "lafashion",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361740.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 361740 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5f53ff96224b145ec6be42f21610a40e010293c4cbc034e51c60976ef0721fb9"
+    },
+    {
+     "title": "Ride_01.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "CBeeching",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/117003.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 117003 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "9c956682f71170e929fe1bb187aafacd7f31b83ed21f80ef7225a1bf5d0410f4"
+    },
+    {
+     "title": "PPU-SNARE - Marker #106.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "crispydinner",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/208343.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 208343 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "62ac2d26871e61894c5ff100d7fa2d7cf1924c720b5b44e25ff28e646e18b793"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Trance Hard Build Percussion Fill 150 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the same road in half the time, with the handbrake off, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Kick - Heavy Electro.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "TechGeekMusic",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/353397.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 353397 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "31e831db07ada7cd82a617a8bbfb8b51593a24ca96c6fa899fdf4103d9c0b588"
+    },
+    {
+     "title": "Simple 37.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "lafashion",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361740.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 361740 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "5f53ff96224b145ec6be42f21610a40e010293c4cbc034e51c60976ef0721fb9"
+    }
+   ]
+  },
+  {
    "file": "Loops/Drums/Trance Sunrise Percussion 128 BPM.flac",
    "licence": "CC0-1.0",
    "about": "congas, seeds and bare feet, some time before breakfast",
@@ -4949,7 +5868,7 @@
    ]
   },
   {
-   "file": "Loops/Drums/Trance Dream Percussion 132 BPM.flac",
+   "file": "Loops/Drums/Trance Dream Percussion 136 BPM.flac",
    "licence": "CC0-1.0",
    "about": "a round kick, a small clap and a bell on the offbeat, for a piano to walk about on",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
@@ -4998,7 +5917,7 @@
    ]
   },
   {
-   "file": "Loops/Drums/Trance Dream Percussion Light 132 BPM.flac",
+   "file": "Loops/Drums/Trance Dream Percussion Light 136 BPM.flac",
    "licence": "CC0-1.0",
    "about": "a round kick, a small clap and a bell on the offbeat, for a piano to walk about on, without the low drums",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
@@ -5047,7 +5966,7 @@
    ]
   },
   {
-   "file": "Loops/Drums/Trance Dream Percussion Fill 132 BPM.flac",
+   "file": "Loops/Drums/Trance Dream Percussion Fill 136 BPM.flac",
    "licence": "CC0-1.0",
    "about": "a round kick, a small clap and a bell on the offbeat, for a piano to walk about on, as a fill",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
@@ -5371,6 +6290,30 @@
    "sources": []
   },
   {
+   "file": "Loops/Bass/Trance Riot Bass 136 BPM Em.flac",
+   "licence": "CC0-1.0",
+   "about": "one hoarse lead, sixteenth after sixteenth, and a filter that lets it out bar by bar: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Trance Riot Chords 136 BPM Em.flac",
+   "licence": "CC0-1.0",
+   "about": "one hoarse lead, sixteenth after sixteenth, and a filter that lets it out bar by bar: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Trance Riot Lead 136 BPM Em.flac",
+   "licence": "CC0-1.0",
+   "about": "one hoarse lead, sixteenth after sixteenth, and a filter that lets it out bar by bar: the lead",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
    "file": "Loops/Bass/Trance Progressive Bass 130 BPM Bm.flac",
    "licence": "CC0-1.0",
    "about": "a pluck that counts in threes while everybody else counts in fours: the bass",
@@ -5398,6 +6341,62 @@
    "file": "Loops/Melody/Trance Progressive Lead 130 BPM Bm.flac",
    "licence": "CC0-1.0",
    "about": "a pluck that counts in threes while everybody else counts in fours: the lead",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Trance Moon Bass 138 BPM F#m.flac",
+   "licence": "CC0-1.0",
+   "about": "the patient sister of psytrance: a bass between the kicks, and patterns that take three steps where the drums take four: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Trance Moon Chords 138 BPM F#m.flac",
+   "licence": "CC0-1.0",
+   "about": "the patient sister of psytrance: a bass between the kicks, and patterns that take three steps where the drums take four: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Trance Moon Arp 138 BPM F#m.flac",
+   "licence": "CC0-1.0",
+   "about": "the patient sister of psytrance: a bass between the kicks, and patterns that take three steps where the drums take four: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Trance Moon Lead 138 BPM F#m.flac",
+   "licence": "CC0-1.0",
+   "about": "the patient sister of psytrance: a bass between the kicks, and patterns that take three steps where the drums take four: the lead",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Trance Twang Bass 130 BPM Gm.flac",
+   "licence": "CC0-1.0",
+   "about": "a string that isn't there bends its way through a summer that was: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Trance Twang Chords 130 BPM Gm.flac",
+   "licence": "CC0-1.0",
+   "about": "a string that isn't there bends its way through a summer that was: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Trance Twang Lead 130 BPM Gm.flac",
+   "licence": "CC0-1.0",
+   "about": "a string that isn't there bends its way through a summer that was: the lead",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -5503,6 +6502,14 @@
    "file": "Loops/Melody/Trance Psy Lead 144 BPM F#m.flac",
    "licence": "CC0-1.0",
    "about": "one bass note, eight hundred times, and something from another planet trying to get a word in: the lead",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Trance Psy Melody 144 BPM F#m.flac",
+   "licence": "CC0-1.0",
+   "about": "one bass note, eight hundred times, and something from another planet trying to get a word in: the melody",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -6361,7 +7368,56 @@
    ]
   },
   {
-   "file": "Loops/Bass/Trance Dream Bass 132 BPM G#m.flac",
+   "file": "Loops/Melody/Trance Sunrise Lead 128 BPM D.flac",
+   "licence": "CC0-1.0",
+   "about": "a guitar, a warm bass and nowhere to be until the afternoon: the lead",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BrettTenor_Vib_Main_D3_var1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Vibrato/BrettTenor_Vib_Main_D3_var1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4375f5c5041751d8b8b4e977476785e58e09035182bca2462160258990e46abe"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrettTenor_Vib_Main_E3_var3",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Vibrato/BrettTenor_Vib_Main_E3_var3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "0b8964637191e7f51b1501bed1e1d461cc986547fc2d6227ac41910be59d4998"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrettTenor_Vib_Main_F#3_var2",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Vibrato/BrettTenor_Vib_Main_F%233_var2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5c7cfda8d55eacbfa206b6d66b98c682dc2f48891c0848078544a47f407994cc"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrettTenor_Vib_Main_A#3_var3",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Vibrato/BrettTenor_Vib_Main_A%233_var3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "479e0f48e92c78c002f24fefe05d21bcc6c60b27363549ff9b108c91eb8ee704"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrettTenor_Vib_Main_D4_var1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Vibrato/BrettTenor_Vib_Main_D4_var1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f34ee7f89a4b2e7a1aed3297c919431765ae82ab41196718bcdc0a6924e07cc9"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Bass/Trance Dream Bass 136 BPM G#m.flac",
    "licence": "CC0-1.0",
    "about": "a piano by itself in a very large room, until the kick comes in: the bass",
    "made": "synthesized by tools/packs/render.py",
@@ -6369,7 +7425,7 @@
    "sources": []
   },
   {
-   "file": "Loops/Chords/Trance Dream Chords 132 BPM G#m.flac",
+   "file": "Loops/Chords/Trance Dream Chords 136 BPM G#m.flac",
    "licence": "CC0-1.0",
    "about": "a piano by itself in a very large room, until the kick comes in: the chords",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
@@ -6482,7 +7538,7 @@
    ]
   },
   {
-   "file": "Loops/Melody/Trance Dream Arp 132 BPM G#m.flac",
+   "file": "Loops/Melody/Trance Dream Arp 136 BPM G#m.flac",
    "licence": "CC0-1.0",
    "about": "a piano by itself in a very large room, until the kick comes in: the arp",
    "made": "synthesized by tools/packs/render.py",
@@ -6490,7 +7546,7 @@
    "sources": []
   },
   {
-   "file": "Loops/Melody/Trance Dream Melody 132 BPM G#m.flac",
+   "file": "Loops/Melody/Trance Dream Melody 136 BPM G#m.flac",
    "licence": "CC0-1.0",
    "about": "a piano by itself in a very large room, until the kick comes in: the melody",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
