@@ -40,7 +40,7 @@ class Renderer:
     def render(self, sound):
         """A sound of the pack, how loud it is and how much its peaks were turned down."""
         random, self.hits, self.samples = audio.seeded(sound["file"]), {}, {}  # What a sound is made of, and nothing of the last one
-        self.step = 60.0 / sound.get("bpm", 120) / recipes.STEPS  # A 16th note, for what keeps time: echoes and wobbles
+        self.step = 60.0 / sound.get("bpm", 120) / recipes.STEPS  # A 16th note, for what keeps time: echoes, wobbles and gates
         folder = sound["file"].rpartition("/")[0]
         loud = sound.get("loudness", self.pack.pack["folders"][folder])
         if sound["kind"] == "sound":
@@ -332,6 +332,8 @@ class Renderer:
         if "pulse" in table:
             rate, depth = table["pulse"]
             sound = sound * gain(-depth * (0.5 - 0.5 * np.cos(2 * np.pi * rate * np.arange(len(sound)) / RATE)))[:, None]
+        if "gate" in table:
+            sound = audio.gated(sound, recipes.gates(table["gate"]), self.step)
         return audio.faded(sound, table.get("rise", 0.0), table.get("fall", 0.0))
 
     def put(self, sound, table):

@@ -188,6 +188,26 @@ class Sounds(unittest.TestCase):
         for second in (1.05, 1.25, 1.5, 1.95):  # In between it stays shut
             self.assertLess(level(second), level(0.125) - 30)
 
+    def test_a_wobble_can_breathe(self):
+        level = lambda second: audio.decibels(np.abs(breathing[audio.samples(second - 0.01) :][: RATE // 50]).max())
+        for low, high in ((3000, 9000), (9000, 3000)):  # A tone below both, so that the filter leaves it alone
+            breathing = audio.wobbled(sine(200), [[0, 1, low, high, 12], [2, 0, low, high, 0]], 0.5)
+            shut, opened = (0.5, 0.25) if low < high else (0.25, 0.5)
+            self.assertAlmostEqual(level(opened) - level(shut), 12, delta=0.7)
+            self.assertAlmostEqual(level(1.4), level(opened), delta=0.5)
+
+    def test_a_gate_opens_and_shuts_in_time(self):
+        self.assertEqual(recipes.gates("X.x- o|"), [1.0, 0, 0.65, None, 0.3])
+        chopped = np.abs(audio.gated(audio.noise(1.5, 0, audio.seeded("a gate")), recipes.gates("X.x-o"), 0.1)[:, 0])
+        level = lambda start, end: audio.decibels(np.sqrt((chopped[audio.samples(start) : audio.samples(end)] ** 2).mean()))
+        for turn in (0.0, 0.5):
+            loud = level(turn + 0.01, turn + 0.06)
+            self.assertLess(level(turn + 0.1, turn + 0.2), -90)
+            for start, end, less in ((0.21, 0.26, 3.7), (0.28, 0.32, 3.7), (0.31, 0.36, 3.7), (0.41, 0.46, 10.5)):
+                self.assertAlmostEqual(loud - level(turn + start, turn + end), less, delta=0.7)
+            self.assertLess(level(turn + 0.094, turn + 0.1), loud - 20)
+            self.assertLess(level(turn + 0.394, turn + 0.4), loud - 20)
+
     def test_a_mouth_can_move_in_time_too(self):
         said = audio.talking(audio.noise(3.0, 0, audio.seeded("a voice in time")), [[0, 1, "i", "a"], [2, 0, "a", "i"]], 1.0)
         level = lambda second, low, high: audio.decibels(np.sqrt((audio.cut(said, low, high, order=4)[audio.samples(second - 0.05) :][: RATE // 10] ** 2).mean()))
@@ -467,7 +487,7 @@ class Packs(unittest.TestCase):
                   {"name": "Early", "bpm": 120, "bars": 1, "feel": [0, 0, -0.2, -0.4], "about": "a feel of its own", "lines": [{"kit": "click", "hits": "X..X"}], "fill": [{"kit": "click", "hits": "X.X. X... X... X..."}]}],
         "sets": [{"name": "Even", "bpm": 120, "key": "D", "bars": 1, "about": "a tone", "parts": {
             "Bass": {"voices": [{"notes": "D4:16 |", "with": [{"play": "tone"}]}]},
-            "Arp": {"duck": [4, 6, 2], "voices": [{"notes": "D5:4 A5:4 D5:4 A5:4 |", "with": [{"play": "beep", "hold": 0.8, "chorus": [0.5, 3], "echo": [2, -12, 6]}]}]},
+            "Arp": {"duck": [4, 6, 2], "voices": [{"notes": "D5:4 A5:4 D5:4 A5:4 |", "with": [{"play": "beep", "hold": 0.8, "gate": "X-.x", "chorus": [0.5, 3], "echo": [2, -12, 6]}]}]},
             "Lead": {"voices": [{"notes": "A4:16 |", "with": [{"play": "beep"}]}]}}},
                  {"word": "Other", "name": "Late", "bpm": 120, "key": "D", "bars": 1, "swing": 0.4, "about": "a swung tone", "parts": {
             "Bass": {"voices": [{"notes": "D4:1 -:4 D4:3 -:8 |", "with": [{"play": "beep"}]}]}}},
@@ -727,9 +747,13 @@ class Packs(unittest.TestCase):
         self.refused(lambda pack: pack["beats"][4]["lines"][1].update(duck=[6, 2]), "its kick")
         self.refused(lambda pack: pack["breaks"]["late"].update(stretch=2), "stretch")
         self.refused(lambda pack: pack["sounds"][0]["layers"][0].update(vowels=[[0, "y"]]), "vowels")
-        for swings in ([], [[0, 1, 200]], [[0, -1, 200, 900]], [[0, 1, 0, 900]], [[4, 1, 200, 900], [2, 1, 200, 900]], [[0, 1, "a", "o"]]):
+        for swings in ([], [[0, 1, 200]], [[0, -1, 200, 900]], [[0, 1, 0, 900]], [[4, 1, 200, 900], [2, 1, 200, 900]], [[0, 1, "a", "o"]], [[0, 1, 200, 900, -6]], [[0, 1, 200, 900, 6, 6]]):
             self.refused(lambda pack: pack["sounds"][0]["layers"][0].update(wobble=swings), "wobble")
         self.refused(lambda pack: pack["sounds"][0]["layers"][0].update(talk=[[0, 1, "a", 900]]), "talk")
+        for marks in ("", "-X", "X.y.", 4):
+            self.refused(lambda pack: pack["sounds"][0]["layers"][0].update(gate=marks), "gate")
+        self.refused(lambda pack: pack["sets"][0]["parts"]["Arp"]["voices"][0]["with"][0].update(gate="X.x"), "16 16ths")
+        self.refused(lambda pack: pack["beats"][0]["lines"][0].update(gate="X.x"), "32 16ths")
         self.refused(lambda pack: pack["sounds"][0].update(bpm="fast"), "bpm")
 
     def test_a_licence_that_only_a_recordings_page_shows_needs_that_page(self):

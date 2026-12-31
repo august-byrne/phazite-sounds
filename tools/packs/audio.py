@@ -315,9 +315,15 @@ def _formed(sound, where):
 def wobbled(sound, swings, beat, sharp=0.8):
     """The sound through a low-pass that swings in time with the music, whose beats last `beat` seconds. `swings` holds
     [beat, times a beat, hertz, hertz], ...: from that beat on it goes from the one frequency to the other and back, so many
-    times a beat, or stays at the first if that is 0."""
-    line = _swinging(np.arange(len(sound)) / RATE, swings, beat, np.log([ends for _, _, *ends in swings]))
-    return sweep(sound, "lowpass", np.exp(ndimage.uniform_filter1d(line, samples(0.004))), sharp, steps=6)
+    times a beat, or stays at the first if that is 0. A fifth number is how many decibels quieter the sound is at the lower
+    one of the two, as if it breathed."""
+    time, smooth = np.arange(len(sound)) / RATE, lambda line: ndimage.uniform_filter1d(line, samples(0.004))
+    line = _swinging(time, swings, beat, np.log([swing[2:4] for swing in swings]))
+    swung = sweep(sound, "lowpass", np.exp(smooth(line)), sharp, steps=6)
+    if all(len(swing) == 4 for swing in swings):
+        return swung
+    levels = [[-less * (one < other), -less * (other < one)] for _, _, one, other, less in ((*swing, 0.0)[:5] for swing in swings)]
+    return swung * gain(smooth(_swinging(time, swings, beat, np.array(levels))))[:, None]
 
 
 def _swinging(time, swings, beat, ends):
@@ -326,6 +332,20 @@ def _swinging(time, swings, beat, ends):
     number = np.maximum(np.searchsorted(starts, time / beat, "right") - 1, 0)
     there = 0.5 - 0.5 * np.cos(2 * np.pi * often[number] * (time / beat - starts[number]))
     return ends[number, 0] + (ends[number, 1] - ends[number, 0]) * there
+
+
+def gated(sound, strengths, step):
+    """The sound chopped in time with the music: each of `strengths` says how much of it is heard for `step` seconds, or is
+    None where it goes on from the one before. They start again when they are through. It opens at once, and shuts within the
+    last third of a step."""
+    number, within = np.divmod(np.arange(len(sound)) / RATE, step)
+    number, goes_on, heard = number.astype(int) % len(strengths), np.array([strength is None for strength in strengths]), []
+    for strength in strengths:
+        heard.append(heard[-1] if strength is None else strength)
+    opens = np.where(goes_on[number], 1.0, np.clip(within / 0.003, 0.0, 1.0))
+    shuts = np.where(np.roll(goes_on, -1)[number], 1.0, np.clip((step - within) / (step / 3), 0.0, 1.0))
+    ways = opens * opens * (3.0 - 2.0 * opens) * shuts * shuts * (3.0 - 2.0 * shuts)
+    return sound * (np.array(heard)[number] * ways)[:, None]
 
 
 def crushed(sound, hertz, bits):
