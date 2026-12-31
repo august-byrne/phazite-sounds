@@ -62,7 +62,8 @@ Where they come from
 About one in six of the sounds is synthesized by the program that makes this pack: the 808s, the subs, most of the synth
 basses, pads and leads, the synthesizer that talks, the drum machine and some of the effects. Many of the drums have a
 synthesized layer too. Nothing was sampled from anybody's song: the old break of "Uptown" was played for this pack, on
-the drums of Phazite Drum Kits. The beats and all of the music were written for this pack.
+the drums of Phazite Drum Kits. The beats and all of the music were written for this pack. Sounds that you can make
+yourself from others in the pack, such as a hit played backwards or a loop cut into pieces, aren't in it.
 
 The rest is made from recordings that people have dedicated to the public domain under CC0:
   - a grand piano, a harpsichord, a piano and a clavinet that the library's makers programmed on an FM synthesizer, a

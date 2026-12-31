@@ -99,7 +99,8 @@ the organs, the strings and horns of old reggaeton, the ringing tone and most of
 The rhythms follow the traditions of each dance. For the tambora of the merengue and the low drum of the baiao we found
 none written down, so those two patterns are ours. Dembow, "Volt" and "Tamborzao" are rhythms that went from record to
 record as samples: here they are played anew on the sounds of this pack, and nothing of any record is in them. The music
-was written for Phazite. All of that is dedicated to the public domain under CC0 1.0 as well.
+was written for Phazite. All of that is dedicated to the public domain under CC0 1.0 as well. Sounds that you can make
+yourself from others in the pack, such as a hit played backwards or a loop cut into pieces, aren't in it.
 
 sources.json says how each sound was made. It names the author of every recording, links to it at the version it was
 taken from, and says what shows that it is CC0.

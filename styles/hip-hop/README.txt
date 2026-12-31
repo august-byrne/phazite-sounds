@@ -69,7 +69,8 @@ Where they come from
 One in six of the sounds, with half of the basses, are synthesized by the program that makes this pack. No drum machine,
 synthesizer or preset was recorded for them, and nothing was sampled from a record: what sounds as if it were was played
 for this pack and then worn down, and the scratches are made of the pack's own robot. The beats and the music were
-written for Phazite. All of that is dedicated to the public domain under CC0 1.0 as well.
+written for Phazite. All of that is dedicated to the public domain under CC0 1.0 as well. Sounds that you can make
+yourself from others in the pack, such as a hit played backwards or a loop cut into pieces, aren't in it.
 
 The rest is made from recordings that people have dedicated to the public domain under CC0:
   - pianos, a harp, a vibraphone, claps, congas, bongos, shakers, triangles, cowbells, agogo bells, claves, a guiro, a

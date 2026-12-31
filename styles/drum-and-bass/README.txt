@@ -60,7 +60,8 @@ RytmenPinnen (six of the nine, with their fills), RutgerMuller (Attic Break), ti
 
 A third of the sounds, with nearly all of the basses and the hoover, are synthesized by the program that makes this
 pack. No drum machine, synthesizer or preset was recorded for them. The other beats and the music were written for
-Phazite. All of that is dedicated to the public domain under CC0 1.0 as well.
+Phazite. All of that is dedicated to the public domain under CC0 1.0 as well. Sounds that you can make yourself from
+others in the pack, such as a hit played backwards or a loop cut into pieces, aren't in it.
 
 The rest is made from recordings that people have dedicated to the public domain under CC0:
   - claps, shakers, congas, bongos, toms, agogos, brake drums, a vibraphone and a grand piano from the Versilian

@@ -2,7 +2,7 @@
 
 Phazite Sounds, in `pack/`, is a small starter pack for every kind of music. Each folder here is a pack of its own for one style, downloaded alone, so that people get the sounds they want and no others. `shared/` has packs that fit every style.
 
-A folder holds what makes a pack and says where it comes from, and no sounds: `recipes.json` (how each sound is made), `sources.json` (the CC0 recordings behind each, which the renderer writes), and the `README.txt` and `LICENSE.txt` that go with the pack. [tools/packs](../tools/packs/README.md) makes the packs and explains the recipes.
+A folder holds what makes a pack and says where it comes from, and no sounds: `recipes.json` (how each sound is made), `sources.json` (the CC0 recordings behind each, which the renderer writes), and the `README.txt` and `LICENSE.txt` that go with the pack. Its `STYLES.md`, which stays here, says how the songs of each style in the pack are put together: tempo, drums with their patterns, bass, chords, voices, instruments and form, where that was read, and which loops and sounds of the pack follow it. Read it before you change a pack, and change it with the pack. [tools/packs](../tools/packs/README.md) makes the packs and explains the recipes.
 
 | Pack | Folder | Sounds | State |
 |---|---|---|---|

@@ -57,9 +57,10 @@ any song, sell what you make with them, and change them, without asking or givin
 Where they come from
 --------------------
 
-Over a third of the sounds are synthesized by the program that makes this pack: most of the basses, the super saws,
-the synths, the sounds of the video game and some of the effects. No drum machine, synthesizer, game or preset was
-recorded for them, and nothing was sampled from a record. The beats and all of the music were written for this pack.
+Over a third of the sounds are synthesized by the program that makes this pack: most of the basses, the super saws, the
+synths, the sounds of the video game and some of the effects. No drum machine, synthesizer, game or preset was recorded
+for them, and nothing was sampled from a record. The beats and all of the music were written for this pack. Sounds that
+you can make yourself from others in the pack, such as a hit played backwards or a loop cut into pieces, aren't in it.
 
 The rest is made from recordings that people have dedicated to the public domain under CC0:
   - a grand piano, a harp, a kalimba, a glockenspiel, a marimba, a xylophone, an ocarina, a toy train whistle, a mark

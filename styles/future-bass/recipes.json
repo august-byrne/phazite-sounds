@@ -250,7 +250,6 @@
   "soft lead": {"in_step": true, "waves": [["triangle", 0, 0, 0], ["sine", 0, 0, -3], ["saw", 0, 4, -14]], "voices": 2, "spread": 5, "wide": 0.4, "drift": 2, "adsr": [0.015, 0.4, 0.85, 0.2], "filter": [3000, 0.8, 0.5], "vibrato": [13, 5.2, 0.3], "slide": 0.07, "cut": [200, null]},
   "laser": {"in_step": true, "waves": [["pulse", 0, 0, 0], ["sine", 0, 0, 0]], "duty": [0.4, 0, 0], "drift": 0, "bend": [46, 0.5], "adsr": [0.001, 0.4, 0.4, 0.12], "cut": [110, 9000]},
   "zipper": {"in_step": true, "waves": [["sine", 0, 0, 0]], "drift": 0, "fm": [[1.5, 2.4, 0.3, 0.6], [4, 0.9, 0.1, 0.2]], "vibrato": [900, 11.2, -1], "adsr": [0.004, 0.3, 1.0, 0.04], "cut": [250, null]},
-  "robot": {"in_step": true, "waves": [["saw", 0, 0, 0], ["saw", 12, 0, -3], ["noise", 0, 0, -10]], "drift": 0, "adsr": [0.02, 0.3, 1.0, 0.05]},
   "clavinet": {"in_step": true, "waves": [["pulse", 0, 0, 0], ["pulse", 12, 3, -9]], "duty": [0.14, 0, 0], "drift": 1, "adsr": [0.001, 0.3, 0.12, 0.03], "filter": [800, 1.9, 0.5], "sweep": [2.6, 0.008, 0.11, 0.1, 0.04], "touch": 1.4, "drive": 5, "cut": [120, null]},
   "metal bass": {"in_step": true, "waves": [["sine", 0, 0, 0], ["sine", 12, 0, -9]], "drift": 0, "fm": [[3, 3.6, 0.1, 1.1], [7, 2.4, 0.05, 0.25]], "adsr": [0.001, 0.22, 0.6, 0.03], "bend": [12, 0.01], "drive": 8, "cut": [60, null]}
  },

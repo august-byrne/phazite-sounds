@@ -57,7 +57,8 @@ Where they come from
 A third of the sounds, with all of the basses, are synthesized by the program that makes this pack. No drum machine,
 synthesizer or preset was recorded for them, and nothing was sampled from a record: an 808 here is a sine that starts
 high, falls to its note in a hundredth of a second and is pushed until it has a sound. The beats and the music were
-written for Phazite. All of that is dedicated to the public domain under CC0 1.0 as well.
+written for Phazite. All of that is dedicated to the public domain under CC0 1.0 as well. Sounds that you can make
+yourself from others in the pack, such as a hit played backwards or a loop cut into pieces, aren't in it.
 
 The rest is made from recordings that people have dedicated to the public domain under CC0:
   - a grand piano, a pipe organ, hand chimes, tubular bells, kettledrums, congas, cowbells, shakers, a triangle, a

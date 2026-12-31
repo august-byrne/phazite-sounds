@@ -269,11 +269,11 @@
   "singing saxophone": {"take": "reeds:Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_{note}_var{layer}.wav", "notes": "A#1:2 A#2:4 A#3:3 A#4:2 C2:4 C3:1 C4:2 C5:2 D2:2 D3:1 D4:1 D5:3 E2:2 E3:3 E4:4 F#2:3 F#3:2 G4:3 G#4:3", "octave": 1, "loud": 1, "early": 0.02, "cut": [90, null], "bands": [[3000, 3, "high"]]},
   "voice": {"take": "voice {note}", "notes": "C3 C4 F#4 G#4", "loud": 1, "cut": [110, null], "bands": [[3500, 3, "high"]]},
   "hummed voice": {"take": "hum {note}", "notes": "C4 Bb3 Eb4", "loud": 1, "cut": [160, null], "bands": [[1200, 8, "high"]]},
-  "ooh singer": {"take": "ooh singer {note}", "notes": "F#4", "loud": 1, "untuned": true, "vibrato": [17, 5.2, 0.3], "slide": 0.1, "pitch": 0.19, "cut": [130, null], "bands": [[2500, 5, "high"]]},
+  "ooh singer": {"take": "ooh singer {note}", "notes": "F#4", "loud": 1, "untuned": true, "vibrato": [17, 5.2, 0.3], "slide": 0.1, "pitch": 0.31, "cut": [130, null], "bands": [[2500, 5, "high"]]},
   "aah singer": {"take": "aah singer {note}", "notes": "G#4", "loud": 1, "untuned": true, "vibrato": [18, 5.5, 0.25], "slide": 0.1, "pitch": -0.24, "cut": [190, null], "bands": [[3500, 4, "high"]]},
   "humming voice": {"take": "hum {note}", "notes": "C4 Bb3 Eb4", "loud": 1, "vibrato": [12, 5, 0.4], "slide": 0.08, "cut": [160, null], "bands": [[1200, 8, "high"]]},
   "chopped singer": {"take": "chopped singer {note}", "notes": "F#4", "loud": 1, "untuned": true, "cut": [200, null], "bands": [[4500, 4, "high"]]},
-  "singers": {"take": "singer {note}", "notes": "G#3 A#3 C4 D4 D#4 F4 G4 A#4", "loud": 1, "cut": [150, null], "bands": [[2600, 6, "high"]]},
+  "singers": {"take": "singer {note}", "notes": "G#3 A#3 C4 D4 D#4 F4 G4 A#4", "loud": 1, "cut": [150, null], "bands": [[2600, 6, "high"]], "early": 0.2},
   "sitar": {"take": "sitar {note}", "notes": "C#3", "loud": 1, "cut": [500, null]},
   "violins plucked": {"take": "strings:Violin Section/Pizz/VlnEns_Pizz_{note}_v{layer}_rr{turn}.wav", "notes": "G2 A2 B2 D3 F#3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "turns": [1, 2], "short": true, "cut": [140, null]},
   "cellos plucked": {"take": "strings:Cello Section/pizzT/pizzT_{note}_v{layer}_RR{turn}.wav", "notes": "C1 E1 G1 B1 D2 F2 A2 C3 E3 G3 B3 D4 F4", "octave": 1, "loud": 2, "soft": 1, "turns": [1, 2], "short": true, "cut": [60, null]}

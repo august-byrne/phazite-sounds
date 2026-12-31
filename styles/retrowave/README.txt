@@ -53,7 +53,8 @@ Where they come from
 
 107 of the 189 sounds are synthesized by the program that makes this pack, down to the last note. No drum machine,
 synthesizer, preset or record was recorded for them. The beats and the music were written for Phazite. All of that is
-dedicated to the public domain under CC0 1.0 as well.
+dedicated to the public domain under CC0 1.0 as well. Sounds that you can make yourself from others in the pack, such as
+a hit played backwards or a loop cut into pieces, aren't in it.
 
 The rest is made from recordings that people have dedicated to the public domain under CC0, some of them together with
 synthesized sounds:
