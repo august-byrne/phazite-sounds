@@ -668,6 +668,14 @@
    "sources": []
   },
   {
+   "file": "Chords/Bell Retrowave Crystal A5.flac",
+   "licence": "CC0-1.0",
+   "about": "a bell of bent sines, in a chorus",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
    "file": "Chords/Chord Retrowave Bells Am.flac",
    "licence": "CC0-1.0",
    "about": "a glassy chord that rings on",
@@ -703,6 +711,63 @@
    "file": "Chords/Chord Retrowave Brass G.flac",
    "licence": "CC0-1.0",
    "about": "the same brass on G major",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Chord Retrowave Clean Guitar Am9.flac",
+   "licence": "CC0-1.0",
+   "about": "a clean guitar through every chorus pedal in the shop",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Black And Green Guitars: twang_a3_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_a3_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2284a0af11c31c0b2a745d13f300b1fed822a7bd0e280af692bc05d61d60aaac"
+    },
+    {
+     "title": "Black And Green Guitars: twang_e4_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_e4_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c09b3dbd5ef6e49290aad9be7172befbb619b265b8b6a38be4a3e0171c4f93dc"
+    },
+    {
+     "title": "Black And Green Guitars: twang_b4_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_b4_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3a2cd0b2457e64cd4cc646daea8abe7844dc6db7ef2883e3fb69f193badcac12"
+    },
+    {
+     "title": "Black And Green Guitars: twang_c5_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_c5_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "a3778ef1c2434b200bb067e786838acd1af92bd481aa091ace4041c48077e99e"
+    },
+    {
+     "title": "Black And Green Guitars: twang_g5_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_g5_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4c47eedb20c8b65c02d619c7c0fa195ce5b02e8a2962a4e3565993ae79e30af8"
+    }
+   ]
+  },
+  {
+   "file": "Chords/Chord Retrowave Haze Am7.flac",
+   "licence": "CC0-1.0",
+   "about": "fat, dull saws that drift apart and back together, off a tape that has been in the sun",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -933,6 +998,31 @@
    "sources": []
   },
   {
+   "file": "Chords/Chord Retrowave Power A.flac",
+   "licence": "CC0-1.0",
+   "about": "two guitars, one on each side of a stage whose doors slam shut",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "11 A.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/181529.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 181529 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1930bdf1526ded22f21b78bc0bf86ce100348a798dc346a0f0a8c9fe2df57ec9"
+    },
+    {
+     "title": "12 A.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/181528.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 181528 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "bd6473778cd766a9349c4b667dc7177a800bcc3ba3d4ffb41bb67e5e35fdcd16"
+    }
+   ]
+  },
+  {
    "file": "Chords/Chord Retrowave Stab Am.flac",
    "licence": "CC0-1.0",
    "about": "a hollow, hard chord that is over before you can name it",
@@ -944,6 +1034,79 @@
    "file": "Chords/Chord Retrowave Strings Am.flac",
    "licence": "CC0-1.0",
    "about": "the thin, sweet strings of an ensemble machine",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Chord Retrowave Swell A.flac",
+   "licence": "CC0-1.0",
+   "about": "the same sun over a whole city: an open fifth, neither major nor minor",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Lead Retrowave Chip A5.flac",
+   "licence": "CC0-1.0",
+   "about": "a quarter of a pulse, as a game would say it",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Lead Retrowave Mean A3.flac",
+   "licence": "CC0-1.0",
+   "about": "low, driven and in no mood",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Lead Retrowave Mock Guitar A4.flac",
+   "licence": "CC0-1.0",
+   "about": "a synthesizer that has bought a guitar amplifier: it bends up into the note and won't let go of it",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Lead Retrowave Neon A4.flac",
+   "licence": "CC0-1.0",
+   "about": "the lead that you hear when you close your eyes: it slides up from below and shivers when it is held",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Lead Retrowave Saxophone A4.flac",
+   "licence": "CC0-1.0",
+   "about": "a scoop, a long high note and a fall, on a fire escape",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BrettTenor_Vib_Main_A#3_var3",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Vibrato/BrettTenor_Vib_Main_A%233_var3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "479e0f48e92c78c002f24fefe05d21bcc6c60b27363549ff9b108c91eb8ee704"
+    }
+   ]
+  },
+  {
+   "file": "Chords/Lead Retrowave Soft A4.flac",
+   "licence": "CC0-1.0",
+   "about": "the same evening, two streets away",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Chords/Lead Retrowave Swell A3.flac",
+   "licence": "CC0-1.0",
+   "about": "one golden note that rises like the sun behind a factory, and falls",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -963,6 +1126,64 @@
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
+  },
+  {
+   "file": "FX/Fx Retrowave Cassette.flac",
+   "licence": "CC0-1.0",
+   "about": "a cassette goes in, the door shuts, and somebody presses play",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "tape cassette machine Tascam 424mkiii insert eject, from Freesound",
+     "author": "AviZiv",
+     "url": "https://freesound.org/s/504514/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 504514 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "430148bf5b61bfb00e6b44b21e11a0daa6fcc597cdd30168ae1f73e80028cf0b"
+    },
+    {
+     "title": "tape cassette machine Tascam 424mkiii play stop, from Freesound",
+     "author": "AviZiv",
+     "url": "https://freesound.org/s/504513/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 504513 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "5a3d3f14a229fd75d3ed45e71bdfe5999f6b67bb4e51fd657fc14ca85b0e533e"
+    }
+   ]
+  },
+  {
+   "file": "FX/Fx Retrowave Coin.flac",
+   "licence": "CC0-1.0",
+   "about": "one more try",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Fx Retrowave Power Up.flac",
+   "licence": "CC0-1.0",
+   "about": "you are twice as tall now",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "FX/Fx Retrowave Telephone.flac",
+   "licence": "CC0-1.0",
+   "about": "nobody has this number",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Old Rotary Phone Ringing - Western Electric Bell 500 phone, from Freesound",
+     "author": "mycompasstv",
+     "url": "https://freesound.org/s/456433/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 456433 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "745913f37c1458a2921d4c170aed56edbba2e149f5739492aafa13930cd7a87d"
+    }
+   ]
   },
   {
    "file": "FX/Impact Retrowave Deep.flac",
@@ -1096,6 +1317,23 @@
    "sources": []
   },
   {
+   "file": "Textures/Retrowave Neon Sign.flac",
+   "licence": "CC0-1.0",
+   "about": "a tube of light that would like to be switched off",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Neon Lamp, Switch On, Hum, from Freesound",
+     "author": "Kinoton",
+     "url": "https://freesound.org/s/351430/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 351430 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "ee47dab263621042fadaaa7cc97b7164319ceaf5f4aa7bba8336d14ec418c388"
+    }
+   ]
+  },
+  {
    "file": "Textures/Retrowave Pad Horizon A.flac",
    "licence": "CC0-1.0",
    "about": "a wide, warm pad on an open fifth: neither major nor minor",
@@ -1128,6 +1366,150 @@
    "sources": []
   },
   {
+   "file": "Vocals/Vocal Retrowave Countdown 128 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "\"Five, four, three, two, one\": five beats, to put before the first one",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Countdown 5-1 by Jenni Nexus, from Freesound",
+     "author": "jenninexus",
+     "url": "https://freesound.org/s/372318/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 372318 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "0fa8ecb725ed54dc1f59c4b1a34b9ced82c36fc48c532c3acd678eb8691f18da"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Retrowave Fight 2 Bars 120 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "\"Three, two, one, fight!\"",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "three two one FIGHT (deep voice), from Freesound",
+     "author": "Audeption",
+     "url": "https://freesound.org/s/541822/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 541822 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "b1ad0b02ad2dd936183ee348c1a1104697fe18f180a607e0c6fd88e72869d669"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Retrowave Game Over.flac",
+   "licence": "CC0-1.0",
+   "about": "there are no more coins",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Game Over, from Freesound",
+     "author": "itinerantmonk108",
+     "url": "https://freesound.org/s/553503/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 553503 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "5818919870048c48aafde227513319b045c41e86a1a6b479cc200c7cd12ab42d"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Retrowave Radio Check.flac",
+   "licence": "CC0-1.0",
+   "about": "\"This is a radio check\", from a landing craft on its way to work",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Science fiction radio chatter male, from Freesound",
+     "author": "pushkin",
+     "url": "https://freesound.org/s/142923/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 142923 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "fef514ba65e21956ae8e38cafde95d402f8e02c4cf6391a7d258b61655716064"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Retrowave Sampler Ah A3.flac",
+   "licence": "CC0-1.0",
+   "about": "one breath out of a very early sampler: play it as a chord and everybody breathes at a different speed",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Aaahh, from FSD50K, a collection of Freesound's sounds",
+     "author": "maurolupo",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/211628.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 211628 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "500d114c54277602e7900d18090fdd1ac5bb6821c7b1fede5cfcd389d1c94ca9"
+    },
+    {
+     "title": "Uuuhh, from FSD50K, a collection of Freesound's sounds",
+     "author": "maurolupo",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/211629.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 211629 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "8e7f4fcff56c8eb8b4fab5c44ea5de71723a5f40936a0062c24a328a26291067"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Retrowave Vocoder Ah Am.flac",
+   "licence": "CC0-1.0",
+   "about": "a chord that opens its mouth",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Aaahh, from FSD50K, a collection of Freesound's sounds",
+     "author": "maurolupo",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/211628.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 211628 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "500d114c54277602e7900d18090fdd1ac5bb6821c7b1fede5cfcd389d1c94ca9"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Retrowave Vocoder Love 1 Bar 118 BPM Bm.flac",
+   "licence": "CC0-1.0",
+   "about": "\"I love you\", from something with a power cable",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "I Love You.1 01, from Freesound",
+     "author": "BigMFingT",
+     "url": "https://freesound.org/s/435019/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 435019 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "4b2585103a71c6a1e4ea90c7981a9fb6dad6dbbc704c2589ba28c326cdaa2bc9"
+    }
+   ]
+  },
+  {
+   "file": "Vocals/Vocal Retrowave Whisper Sentence 4 Bars 100 BPM Am.flac",
+   "licence": "CC0-1.0",
+   "about": "\"You have just begun hearing the sentence you have just finished listening to\"",
+   "made": "mixed by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Think about it, from Freesound",
+     "author": "carmsie",
+     "url": "https://freesound.org/s/343094/",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The page of sound 343094 on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)",
+     "sha256": "d730b75d06f07ceb7d25856948af4f8843faa2c9af510e505c1e831cb3615477"
+    }
+   ]
+  },
+  {
    "file": "Loops/Drums/Retrowave Arcade Percussion 120 BPM.flac",
    "licence": "CC0-1.0",
    "about": "four to the floor, with claps, a cowbell and stray shots",
@@ -1150,6 +1532,89 @@
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
+  },
+  {
+   "file": "Loops/Drums/Retrowave Riviera Percussion 118 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a dry kick, a row of hands, and a rimshot that is never where you put your foot",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "021ae3ad142c891d2f8422f74bbbff24d258a72edcc3d9c4ff0d8107f1686512"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomL_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Stick/TomL_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d1cb91ccf2817e4c6f2e839530980554f63c232a3fa98f84a383a6cb1c4a98bd"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Riviera Percussion Light 118 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a dry kick, a row of hands, and a rimshot that is never where you put your foot, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "021ae3ad142c891d2f8422f74bbbff24d258a72edcc3d9c4ff0d8107f1686512"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomL_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Stick/TomL_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d1cb91ccf2817e4c6f2e839530980554f63c232a3fa98f84a383a6cb1c4a98bd"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Riviera Percussion Fill 118 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a dry kick, a row of hands, and a rimshot that is never where you put your foot, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "021ae3ad142c891d2f8422f74bbbff24d258a72edcc3d9c4ff0d8107f1686512"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1a0774d0a255ffdd96610161be75003b7bb0d533b84aedc99ce3b567b21a051f"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomL_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Stick/TomL_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d1cb91ccf2817e4c6f2e839530980554f63c232a3fa98f84a383a6cb1c4a98bd"
+    }
+   ]
   },
   {
    "file": "Loops/Drums/Retrowave Blackout Percussion 110 BPM.flac",
@@ -1271,6 +1736,276 @@
      "licence": "CC0-1.0",
      "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
      "sha256": "1a0774d0a255ffdd96610161be75003b7bb0d533b84aedc99ce3b567b21a051f"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomL_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Stick/TomL_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d1cb91ccf2817e4c6f2e839530980554f63c232a3fa98f84a383a6cb1c4a98bd"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Overdrive Percussion 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "four to the floor with its fists shut",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2a522774cab32b7c8ad6ea8d40ce5a4a36720c9735a653b4ee9c1c0c5294e61d"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomL_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Stick/TomL_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d1cb91ccf2817e4c6f2e839530980554f63c232a3fa98f84a383a6cb1c4a98bd"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Overdrive Percussion Light 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "four to the floor with its fists shut, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2a522774cab32b7c8ad6ea8d40ce5a4a36720c9735a653b4ee9c1c0c5294e61d"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomL_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Stick/TomL_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d1cb91ccf2817e4c6f2e839530980554f63c232a3fa98f84a383a6cb1c4a98bd"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Overdrive Percussion Fill 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "four to the floor with its fists shut, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2a522774cab32b7c8ad6ea8d40ce5a4a36720c9735a653b4ee9c1c0c5294e61d"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "021ae3ad142c891d2f8422f74bbbff24d258a72edcc3d9c4ff0d8107f1686512"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomL_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Stick/TomL_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d1cb91ccf2817e4c6f2e839530980554f63c232a3fa98f84a383a6cb1c4a98bd"
+    },
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_fff1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_fff1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "993ceb041adaad19c88042e9d6e66707c30eda6e44a5a263d68bb4a3cdb2ca02"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Overdrive Half Percussion 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the same fists at half the speed",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2a522774cab32b7c8ad6ea8d40ce5a4a36720c9735a653b4ee9c1c0c5294e61d"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomL_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Stick/TomL_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d1cb91ccf2817e4c6f2e839530980554f63c232a3fa98f84a383a6cb1c4a98bd"
+    },
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_fff1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_fff1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "993ceb041adaad19c88042e9d6e66707c30eda6e44a5a263d68bb4a3cdb2ca02"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Overdrive Half Percussion Light 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the same fists at half the speed, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2a522774cab32b7c8ad6ea8d40ce5a4a36720c9735a653b4ee9c1c0c5294e61d"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomL_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%202/Stick/TomL_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d1cb91ccf2817e4c6f2e839530980554f63c232a3fa98f84a383a6cb1c4a98bd"
+    },
+    {
+     "title": "Versilian Community Sample Library: susCymb1_hit_fff1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%201/susCymb1_hit_fff1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "993ceb041adaad19c88042e9d6e66707c30eda6e44a5a263d68bb4a3cdb2ca02"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Overdrive Half Percussion Fill 130 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the same fists at half the speed, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr2_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr2_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fa4374b9ffdc3b9a3c85331ce96c447cf13e46d956cce9cfd9ba02801f71276f"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare3M_HitSN_v5_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2a522774cab32b7c8ad6ea8d40ce5a4a36720c9735a653b4ee9c1c0c5294e61d"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "021ae3ad142c891d2f8422f74bbbff24d258a72edcc3d9c4ff0d8107f1686512"
     },
     {
      "title": "Versilian Community Sample Library: TomL_HitS_v4_rr1_Mid",
@@ -1641,6 +2376,73 @@
    ]
   },
   {
+   "file": "Loops/Drums/Retrowave Ripple Percussion 126 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a kick, a hiss on every offbeat and very little else, for as long as the tape lasts",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr4",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3415613351d0af8de674ebc3e8200784c2ffc691da60698cb81ba03704ad748a"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Down_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Down_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cf4cb388ffcff5a042149e0645123b089ae85e8342876421e817dce55ce66a5a"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Ripple Percussion Light 126 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a kick, a hiss on every offbeat and very little else, for as long as the tape lasts, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr4",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3415613351d0af8de674ebc3e8200784c2ffc691da60698cb81ba03704ad748a"
+    },
+    {
+     "title": "Versilian Community Sample Library: Mid_ShakerHighFaster_Down_rr1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerHighFaster_Down_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cf4cb388ffcff5a042149e0645123b089ae85e8342876421e817dce55ce66a5a"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Ripple Percussion Fill 126 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "a kick, a hiss on every offbeat and very little else, for as long as the tape lasts, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Clap_rr4",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Claps/Clap_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3415613351d0af8de674ebc3e8200784c2ffc691da60698cb81ba03704ad748a"
+    }
+   ]
+  },
+  {
    "file": "Loops/Drums/Retrowave Midnight Percussion 100 BPM.flac",
    "licence": "CC0-1.0",
    "about": "a night drive: a punchy kick, the gated snare and steady hats",
@@ -1791,6 +2593,179 @@
    ]
   },
   {
+   "file": "Loops/Drums/Retrowave Haze Percussion 82 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "dull and dusty: hats that limp, and a clap that has forgotten what for",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v5_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v5_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "642aaf3375eaff1307973f7de3ccbf74d18e71fb3cf9412e021b08fc3bf1981c"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Haze Percussion Light 82 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "dull and dusty: hats that limp, and a clap that has forgotten what for, without the low drums",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Drums/Retrowave Haze Percussion Fill 82 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "dull and dusty: hats that limp, and a clap that has forgotten what for, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v5_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v5_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "642aaf3375eaff1307973f7de3ccbf74d18e71fb3cf9412e021b08fc3bf1981c"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Mall Percussion 76 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the drums of somebody else's holiday, a third slower than they were played",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7024054e68261d2cca0ee58fdf9d6f23b54370792d04aa2c1ccf41acc090bd2b"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ea0adea05227c09002fb7305613cb2877003dc3ba3467d3b2d60c20f5664d59a"
+    },
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitC_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ccaf3b3a353c22d7aac00c261229c42a1ef083285069f4c76dbafba454b46edd"
+    },
+    {
+     "title": "Versilian Community Sample Library: Tamb1_Hit_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Tambourine%201/Tamb1_Hit_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "885ebf1d70f8e888f576682e4e4112b92b69649162f392c83b3379c91a09cf41"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1a0774d0a255ffdd96610161be75003b7bb0d533b84aedc99ce3b567b21a051f"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Mall Percussion Light 76 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the drums of somebody else's holiday, a third slower than they were played, without the low drums",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ea0adea05227c09002fb7305613cb2877003dc3ba3467d3b2d60c20f5664d59a"
+    },
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitC_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ccaf3b3a353c22d7aac00c261229c42a1ef083285069f4c76dbafba454b46edd"
+    },
+    {
+     "title": "Versilian Community Sample Library: Tamb1_Hit_v2_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Tambourine%201/Tamb1_Hit_v2_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "885ebf1d70f8e888f576682e4e4112b92b69649162f392c83b3379c91a09cf41"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1a0774d0a255ffdd96610161be75003b7bb0d533b84aedc99ce3b567b21a051f"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Drums/Retrowave Mall Percussion Fill 76 BPM.flac",
+   "licence": "CC0-1.0",
+   "about": "the drums of somebody else's holiday, a third slower than they were played, as a fill",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BDrumNew_hit_v7_rr1_Sum",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v7_rr1_Sum.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7024054e68261d2cca0ee58fdf9d6f23b54370792d04aa2c1ccf41acc090bd2b"
+    },
+    {
+     "title": "Versilian Community Sample Library: Snare2_HitSN_v9_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v9_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ea0adea05227c09002fb7305613cb2877003dc3ba3467d3b2d60c20f5664d59a"
+    },
+    {
+     "title": "Versilian Community Sample Library: HiHat_HitC_v4_rr1_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v4_rr1_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ccaf3b3a353c22d7aac00c261229c42a1ef083285069f4c76dbafba454b46edd"
+    },
+    {
+     "title": "Versilian Community Sample Library: TomH_HitS_v4_rr2_Mid",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/Tom%201/Stick/TomH_HitS_v4_rr2_Mid.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1a0774d0a255ffdd96610161be75003b7bb0d533b84aedc99ce3b567b21a051f"
+    }
+   ]
+  },
+  {
    "file": "Loops/Bass/Retrowave Arcade Bass 120 BPM Em.flac",
    "licence": "CC0-1.0",
    "about": "coins, neon and one more life: bouncing octaves under a bright pulse: the bass",
@@ -1823,6 +2798,223 @@
    "sources": []
   },
   {
+   "file": "Loops/Bass/Retrowave Riviera Bass 118 BPM Bm.flac",
+   "licence": "CC0-1.0",
+   "about": "a sad song that everybody dances to, in white trousers: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Retrowave Riviera Chords 118 BPM Bm.flac",
+   "licence": "CC0-1.0",
+   "about": "a sad song that everybody dances to, in white trousers: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Riviera Arp 118 BPM Bm.flac",
+   "licence": "CC0-1.0",
+   "about": "a sad song that everybody dances to, in white trousers: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Riviera Lead 118 BPM Bm.flac",
+   "licence": "CC0-1.0",
+   "about": "a sad song that everybody dances to, in white trousers: the lead",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Riviera Melody 118 BPM Bm.flac",
+   "licence": "CC0-1.0",
+   "about": "a sad song that everybody dances to, in white trousers: the melody",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Black And Green Guitars: twang_gb5_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_gb5_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "830223d131b8d1584f71d411d2ebecb55ab7e664dd940f6a8558691ec36107ff"
+    },
+    {
+     "title": "Black And Green Guitars: twang_b5_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_b5_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b292a593e871fbb07112a2555126d6e5202738140c748ddc38a956a67dc9e388"
+    },
+    {
+     "title": "Black And Green Guitars: twang_d6_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_d6_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3e87fc2c08779bbfd9960b2fbaea6fec93573414988fec979e61e65353b99982"
+    },
+    {
+     "title": "Black And Green Guitars: twang_f5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_f5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1d61da938c8057b34412373bab33c5c371c79d49539175ec49ca91e25423e25f"
+    },
+    {
+     "title": "Black And Green Guitars: twang_bb5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_bb5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3ce26f90c14ac69ad9eb67994a64a9359badc34b583a4772ebb738b239e462f1"
+    },
+    {
+     "title": "Black And Green Guitars: twang_db6_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_db6_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "846a3d2be5e665eccf404dd50fdf99930c50adae5932bf5b9eaf8f5e99ef874b"
+    },
+    {
+     "title": "Black And Green Guitars: twang_g5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_g5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9622d7e6ed203cff5fbaa1c3a639fb62d0dbab2b5c8130ea0f12c4b893bedefe"
+    },
+    {
+     "title": "Black And Green Guitars: twang_c6_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_c6_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ac0ca44973efd05bc387b0b17d3b762eb6073a4ecbfb03a7e6a62258ded96f4d"
+    },
+    {
+     "title": "Black And Green Guitars: twang_eb6_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_eb6_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "b6f29dc120b2ef663f14beaafcb07f06e21bd611fdcb3c2ee999fe19cf3962cb"
+    },
+    {
+     "title": "Black And Green Guitars: twang_g5_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_g5_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4c47eedb20c8b65c02d619c7c0fa195ce5b02e8a2962a4e3565993ae79e30af8"
+    },
+    {
+     "title": "Black And Green Guitars: twang_c6_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_c6_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "676007166499cc7fa18839f4dfe900e2bca2c565f8b68efafccd54a674569601"
+    },
+    {
+     "title": "Black And Green Guitars: twang_eb6_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_eb6_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e2b8680632239216c3abcf5f63eda0bd23ee6cd01f31ae348b511c0ceabb8473"
+    },
+    {
+     "title": "Black And Green Guitars: twang_gb5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_gb5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "98537afa30e18b4189999493a000e4275b58f9b976301a65d57636bcb3c43d8d"
+    },
+    {
+     "title": "Black And Green Guitars: twang_b5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_b5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "10120575173c3545ac6fbab6974400256a2ae5116718017431f17b128422faa7"
+    },
+    {
+     "title": "Black And Green Guitars: twang_d6_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_d6_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4071d8613db4c27bcb7ef3e70fa717d144be1bdf4f4e11eb86146249d636c5fb"
+    },
+    {
+     "title": "Black And Green Guitars: twang_ab5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_ab5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f4b9b9396a5ead019d54adeb2bbae1e5ad34ee27dfe2528158abbeac2ce68183"
+    },
+    {
+     "title": "Black And Green Guitars: twang_e5_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_e5_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f39dd9676815cb42ee64d7957217c831531c6c7265adab63b3a80f170488f75f"
+    },
+    {
+     "title": "Black And Green Guitars: twang_a5_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_a5_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "be0ecb30ad6efcc78098b4d1c9654b791b9efd0dd910b72db0caf57f0542d156"
+    },
+    {
+     "title": "Black And Green Guitars: twang_db6_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_db6_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "e3024e51353edc36a5ea3c3fb4c55a4f475bff7f76f4248c9540a1769948a11a"
+    },
+    {
+     "title": "Black And Green Guitars: twang_eb5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_eb5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9a04391f1c4e9d3c8742557b0c095447a956610566539f185e97323b5b6a1644"
+    },
+    {
+     "title": "Black And Green Guitars: twang_bb5_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_bb5_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "33d56737ac016b37738beb19ada3c0924c9cf2f05e37a3c1265f21e6ffdec224"
+    },
+    {
+     "title": "Black And Green Guitars: twang_a5_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/twang_a5_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "76ad3f59309cc50130fc13906fe0dd2e9575ff787a6acdbab6b04f50167952dd"
+    }
+   ]
+  },
+  {
    "file": "Loops/Bass/Retrowave Blackout Bass 110 BPM Dm.flac",
    "licence": "CC0-1.0",
    "about": "the power is out and something is awake: a bass that never lets go and a low, angry lead: the bass",
@@ -1850,6 +3042,208 @@
    "file": "Loops/Melody/Retrowave Blackout Lead 110 BPM Dm.flac",
    "licence": "CC0-1.0",
    "about": "the power is out and something is awake: a bass that never lets go and a low, angry lead: the lead",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Blackout Melody 110 BPM Dm.flac",
+   "licence": "CC0-1.0",
+   "about": "the power is out and something is awake: a bass that never lets go and a low, angry lead: the melody",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "37 D.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/181511.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 181511 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "ecf03a03f09907426c21876b2dca4771fe2ec5b9f4744ba41a3e4a59d338e0aa"
+    },
+    {
+     "title": "35 C-Sharp.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/181498.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 181498 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "454a097fe0d4383d197769c4db5bc62d13f9a73b63e91cd7c503845227ed6646"
+    },
+    {
+     "title": "25 E.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/181522.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 181522 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "64b78ed5dd14d28340c69386b20f9e5d6ec5d6e6d7c623b4290df74a0988d6b7"
+    },
+    {
+     "title": "26 E.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/181527.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 181527 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "3fc24aad05246e3a1e9f8881c456532622693968523cbf6beaba91e03b3e3af1"
+    },
+    {
+     "title": "32 B.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/181507.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 181507 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "dcbee2a32eb488ac2155629519285b992bbf5b8fabb08f7712df4d9cf369d5fb"
+    },
+    {
+     "title": "31 B.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/181506.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 181506 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "d1b2439f6782bcc9c37991ceedb71b9a98cbd80c10ff8c4e986f7d743fd2d9e0"
+    },
+    {
+     "title": "11 A.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/181529.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 181529 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1930bdf1526ded22f21b78bc0bf86ce100348a798dc346a0f0a8c9fe2df57ec9"
+    },
+    {
+     "title": "12 A.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/181528.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 181528 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "bd6473778cd766a9349c4b667dc7177a800bcc3ba3d4ffb41bb67e5e35fdcd16"
+    },
+    {
+     "title": "Dist_Chr_Drock_pm.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "SpeedY",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/11966.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 11966 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "cd7c1e7c70b400c2b40b61b7a242ac55b080a42ca7255da36fab1305a01f5a8b"
+    },
+    {
+     "title": "Dist_Chr_Drock_up_pm.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "SpeedY",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/11968.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 11968 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "6355abd9a61970da4d2f3d56bd3809a5b0fb1cafb686dc6b6c6dc4e3fd89e13e"
+    },
+    {
+     "title": "Dist_Chr_C_pm.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "SpeedY",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/11942.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 11942 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "1f3c02058aeb43de9a507274dcf69b9000757513f7ad2012137e1b40809c57a5"
+    },
+    {
+     "title": "Dist_Chr_Crock_up_pm.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "SpeedY",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/11952.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 11952 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "d00ed4a0beff699f99075395da3041e91b3eb710fbf882cc352bc26fbbbc61d1"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Bass/Retrowave Overdrive Bass 130 BPM Cm.flac",
+   "licence": "CC0-1.0",
+   "about": "a riff that spits, two guitars that agree with it, and something cold ringing above them: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Retrowave Overdrive Chords 130 BPM Cm.flac",
+   "licence": "CC0-1.0",
+   "about": "a riff that spits, two guitars that agree with it, and something cold ringing above them: the chords",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "32 B.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/181507.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 181507 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "dcbee2a32eb488ac2155629519285b992bbf5b8fabb08f7712df4d9cf369d5fb"
+    },
+    {
+     "title": "31 B.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/181506.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 181506 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "d1b2439f6782bcc9c37991ceedb71b9a98cbd80c10ff8c4e986f7d743fd2d9e0"
+    },
+    {
+     "title": "37 D.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/181511.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 181511 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "ecf03a03f09907426c21876b2dca4771fe2ec5b9f4744ba41a3e4a59d338e0aa"
+    },
+    {
+     "title": "35 C-Sharp.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/181498.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 181498 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "454a097fe0d4383d197769c4db5bc62d13f9a73b63e91cd7c503845227ed6646"
+    },
+    {
+     "title": "26 E.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/181527.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 181527 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "3fc24aad05246e3a1e9f8881c456532622693968523cbf6beaba91e03b3e3af1"
+    },
+    {
+     "title": "8 G.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/181544.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 181544 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "3eea88fd093a2fc968b53aa869a6dad9a672f92d057b6f4b30efe6440eab0f04"
+    },
+    {
+     "title": "12 A.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/181528.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 181528 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "bd6473778cd766a9349c4b667dc7177a800bcc3ba3d4ffb41bb67e5e35fdcd16"
+    },
+    {
+     "title": "5 F-Sharp.wav, from FSD50K, a collection of Freesound's sounds",
+     "author": "stomachache",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/181541.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 181541 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "b967a625f2234c13a0e922788ee19fda6bf28a506268e140968a2815f273ef0d"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Melody/Retrowave Overdrive Arp 130 BPM Cm.flac",
+   "licence": "CC0-1.0",
+   "about": "a riff that spits, two guitars that agree with it, and something cold ringing above them: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Overdrive Lead 130 BPM Cm.flac",
+   "licence": "CC0-1.0",
+   "about": "a riff that spits, two guitars that agree with it, and something cold ringing above them: the lead",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -1887,6 +3281,47 @@
    "sources": []
   },
   {
+   "file": "Loops/Melody/Retrowave Boulevard Melody 92 BPM F#m.flac",
+   "licence": "CC0-1.0",
+   "about": "palm trees and slow cars: a wall of brass, plucked echoes and a lead that takes its time: the melody",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BrettTenor_Vib_Main_C3_var1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Vibrato/BrettTenor_Vib_Main_C3_var1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "20edadeef91e2c480c8a924bbd4b6c38d41f547f3e0e95a2f0f5a982bf216185"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrettTenor_Vib_Main_E3_var3",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Vibrato/BrettTenor_Vib_Main_E3_var3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "0b8964637191e7f51b1501bed1e1d461cc986547fc2d6227ac41910be59d4998"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrettTenor_Vib_Main_F#3_var2",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Vibrato/BrettTenor_Vib_Main_F%233_var2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5c7cfda8d55eacbfa206b6d66b98c682dc2f48891c0848078544a47f407994cc"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrettTenor_Vib_Main_A#2_var4",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Vibrato/BrettTenor_Vib_Main_A%232_var4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ad68f912ec92fb83e297e4ce1066a6c41189dfa3f1bd099db930330693e2accc"
+    }
+   ]
+  },
+  {
    "file": "Loops/Bass/Retrowave Comet Bass 128 BPM Gm.flac",
    "licence": "CC0-1.0",
    "about": "a dance floor in orbit: octaves that never touch the ground, strings and a glass lead: the bass",
@@ -1917,6 +3352,152 @@
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Comet Melody 128 BPM Gm.flac",
+   "licence": "CC0-1.0",
+   "about": "a dance floor in orbit: octaves that never touch the ground, strings and a glass lead: the melody",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Electric Guitar FSBS (dist1): C#4_s5_01.flac",
+     "author": "FreePats",
+     "url": "https://github.com/freepats/electric-guitar-FSBS-dist1/blob/bbae17f0ad16f5edd7ec22178d181f3e3f6696fa/samples/bridge/C%234_s5_01.flac",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE.txt at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "a5532c6e6bac6468f6d0ff655f246f801b497edb516314e065bb3d3da7fd642b"
+    },
+    {
+     "title": "Electric Guitar FSBS (dist1): E4_s6_01.flac",
+     "author": "FreePats",
+     "url": "https://github.com/freepats/electric-guitar-FSBS-dist1/blob/bbae17f0ad16f5edd7ec22178d181f3e3f6696fa/samples/bridge/E4_s6_01.flac",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE.txt at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "202ed63663c2849c9b1008c388ac620475ce9be03b86823105f785ad38dee28f"
+    },
+    {
+     "title": "Electric Guitar FSBS (dist1): B4_s6_01.flac",
+     "author": "FreePats",
+     "url": "https://github.com/freepats/electric-guitar-FSBS-dist1/blob/bbae17f0ad16f5edd7ec22178d181f3e3f6696fa/samples/bridge/B4_s6_01.flac",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE.txt at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f2b10d90862591c00c97291ba3ff63721f720e36878c5bf7e9f02d4d61801a42"
+    },
+    {
+     "title": "Electric Guitar FSBS (dist1): B4_s6_02.flac",
+     "author": "FreePats",
+     "url": "https://github.com/freepats/electric-guitar-FSBS-dist1/blob/bbae17f0ad16f5edd7ec22178d181f3e3f6696fa/samples/bridge/B4_s6_02.flac",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE.txt at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c0566a0c7fb81bea73db01a256cc0af02aac2098f311ac7999e03f2fee04c1bd"
+    },
+    {
+     "title": "Electric Guitar FSBS (dist1): G4_s6_01.flac",
+     "author": "FreePats",
+     "url": "https://github.com/freepats/electric-guitar-FSBS-dist1/blob/bbae17f0ad16f5edd7ec22178d181f3e3f6696fa/samples/bridge/G4_s6_01.flac",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE.txt at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d796a51997f681da8dc5e649ef15eda033fa45b3ab7a45578b5d17ce9cc9e72c"
+    },
+    {
+     "title": "Electric Guitar FSBS (dist1): G4_s6_02.flac",
+     "author": "FreePats",
+     "url": "https://github.com/freepats/electric-guitar-FSBS-dist1/blob/bbae17f0ad16f5edd7ec22178d181f3e3f6696fa/samples/bridge/G4_s6_02.flac",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE.txt at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7ee986dbadc05b7684bf2ea9b4547a8d72865d3329327b76e7e93d51a2c95e71"
+    },
+    {
+     "title": "Electric Guitar FSBS (dist1): C5_s6_01.flac",
+     "author": "FreePats",
+     "url": "https://github.com/freepats/electric-guitar-FSBS-dist1/blob/bbae17f0ad16f5edd7ec22178d181f3e3f6696fa/samples/bridge/C5_s6_01.flac",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE.txt at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "d4fab107bc39b3a1739d82fd04c6671f4b734fd58e577fc9830b0704b0eba0df"
+    },
+    {
+     "title": "Electric Guitar FSBS (dist1): C5_s6_02.flac",
+     "author": "FreePats",
+     "url": "https://github.com/freepats/electric-guitar-FSBS-dist1/blob/bbae17f0ad16f5edd7ec22178d181f3e3f6696fa/samples/bridge/C5_s6_02.flac",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE.txt at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "8328fdbdf1d93ce392baa2ad95bc36ae03403d3b02c4ef9890aa0a14025bd7f6"
+    },
+    {
+     "title": "Electric Guitar FSBS (dist1): E4_s6_02.flac",
+     "author": "FreePats",
+     "url": "https://github.com/freepats/electric-guitar-FSBS-dist1/blob/bbae17f0ad16f5edd7ec22178d181f3e3f6696fa/samples/bridge/E4_s6_02.flac",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE.txt at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "da3777f4fcd4477de003389333ceec8a9f0372f4feb2c4e87e44a6e3c999c023"
+    },
+    {
+     "title": "Electric Guitar FSBS (dist1): D5_s6_01.flac",
+     "author": "FreePats",
+     "url": "https://github.com/freepats/electric-guitar-FSBS-dist1/blob/bbae17f0ad16f5edd7ec22178d181f3e3f6696fa/samples/bridge/D5_s6_01.flac",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE.txt at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "01efc5172a323ff56a2186d2672a246448c034f04620b960e0a29008b9f6083c"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Bass/Retrowave Ripple Bass 126 BPM Bbm.flac",
+   "licence": "CC0-1.0",
+   "about": "a bass that answers itself from the other side of the room, and a voice that floats over it: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Retrowave Ripple Chords 126 BPM Bbm.flac",
+   "licence": "CC0-1.0",
+   "about": "a bass that answers itself from the other side of the room, and a voice that floats over it: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Ripple Lead 126 BPM Bbm.flac",
+   "licence": "CC0-1.0",
+   "about": "a bass that answers itself from the other side of the room, and a voice that floats over it: the lead",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Ripple Melody 126 BPM Bbm.flac",
+   "licence": "CC0-1.0",
+   "about": "a bass that answers itself from the other side of the room, and a voice that floats over it: the melody",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Singing one note, from FSD50K, a collection of Freesound's sounds",
+     "author": "davidkyoku",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/156553.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 156553 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "770e66c8b29df3c9183f9327e44f69c9ebb34ccfcaf5093c121f2942ef41511d"
+    },
+    {
+     "title": "Uuuhh, from FSD50K, a collection of Freesound's sounds",
+     "author": "maurolupo",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/211629.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 211629 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "8e7f4fcff56c8eb8b4fab5c44ea5de71723a5f40936a0062c24a328a26291067"
+    },
+    {
+     "title": "Aaahh, from FSD50K, a collection of Freesound's sounds",
+     "author": "maurolupo",
+     "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/211628.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "The licence of clip 211628 in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)",
+     "sha256": "500d114c54277602e7900d18090fdd1ac5bb6821c7b1fede5cfcd389d1c94ca9"
+    }
+   ]
   },
   {
    "file": "Loops/Bass/Retrowave Midnight Bass 100 BPM Am.flac",
@@ -1951,6 +3532,215 @@
    "sources": []
   },
   {
+   "file": "Loops/Melody/Retrowave Midnight Melody 100 BPM Am.flac",
+   "licence": "CC0-1.0",
+   "about": "the road at night: a rolling bass, a slow pad and a lead that looks back: the melody",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_a3_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_a3_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "19ba9226790536a6a81b0248003e7ac0df10f0b7e94f4d0bdadeaab12be0757e"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_a3_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_a3_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "bceaad26c591f503d7ad881580e8db34efa3ea1df89ea6810fb0deb65067ff2f"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_a3_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_a3_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "61474a608c8507a4a51e7bbaffb4c7f1ea3908ef5659ee534c62bbad42431b27"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_a3_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_a3_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "50c77fece1333156b0db73772ab8ec51c1ca4ec261ee169961a0acad08718750"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_e4_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_e4_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "10f38740b779ebad35ba40bee4e209f2c800bab9402e46526b7240194e60ab99"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_e4_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_e4_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5cbc35a669aea07ab1954c4d4f5ce916b85604242e74e21f01dd933ab027e1f2"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_e4_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_e4_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "0a9f6d79afea50c5421796a0e1df6260797dd66895a6ab722a78ca1025d71e42"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_f3_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_f3_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "1df6e81161d3995b02452c9f69280b864eea8ba8e3a564d013d49050a0f695f3"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_f3_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_f3_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "fe6905bec90f29161ca2b1671ed0e245ad7e6ea8189eda45e8038138dedb6819"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_f3_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_f3_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4de9d5ba7f388c95b23e03e0e5457d021780091c61b24c1b727974d71cffda96"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_f3_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_f3_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "6e344dd6d56b7b31a2f2df0ec211c046af4083ce74bf9ef3dd37a3c7c2bb369a"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_c4_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_c4_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "8773636691e280ba02ddc172174043fa49b70f902da26f7ceaa731da694cd063"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_c4_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_c4_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "8b249f6d3cb17aae23cec358449510270df307f2c68076e11246cb842f143f03"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_c4_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_c4_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "db9c690f09e6d9efa82656591b46dfe16081a434a09d3040cb8f655a46909623"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_d4_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_d4_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "811e3761199f0499ee43908decda05a2832d04c1f903e3cc2244c7cb8c456384"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_d4_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_d4_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "8f0e62fe60545411e891a1988ffe3310d843633c333ba6df5f309f2ac82fa26a"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_d4_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_d4_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "dd745ed4c4437b6d8424f041b1e26c0cfff3f22f29bda3f757c24195e046252a"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_d4_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_d4_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "361d813a1b902b7b6aee478f1db43270cb6bdae07bc548827729b0e3f2a8f865"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_a4_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_a4_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2fe737a3e3d9b8c37e6d0a60e343d1feaf586fe451bbf70f18052886c83c9372"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_a4_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_a4_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "578514e546adf9275407002c2edcc60bc23b08dd9a4ee8e2f3e821c82eadbb2f"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_a4_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_a4_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "6dae513b7e8a5276870fbcd7f55ce124fce7e3f3a960cf84b86718243ecb4f3d"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_e4_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_e4_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ddfd9d55a976db975ae97cb6248149bd06f5b7b9ffbf7c2589b86cb1763691b9"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_c5_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_c5_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9a170db2f98d0ca79b5edc2bb336115f3caa3efbcf7218b07601e30cc9ffd5e0"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_c5_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_c5_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "504737fabdd0d62c49a3d1e10fcc9e9a9affa991d6521fc276cff997ec33e33c"
+    },
+    {
+     "title": "Black And Green Guitars, its short notes: staccato_c5_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/staccato_c5_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7662d6ed1d4029e8df413eeb245d0c7bdb1db92b92252bd714958cb9a5be30e3"
+    }
+   ]
+  },
+  {
    "file": "Loops/Bass/Retrowave Sunset Bass 84 BPM F.flac",
    "licence": "CC0-1.0",
    "about": "the sea turns pink: electric keys, glass drops and a soft lead: the bass",
@@ -1981,6 +3771,272 @@
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
+  },
+  {
+   "file": "Loops/Bass/Retrowave Haze Bass 82 BPM Cm.flac",
+   "licence": "CC0-1.0",
+   "about": "a memory of a video of a beach: chords that swim, a bass that closes its eyes: the bass",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Chords/Retrowave Haze Chords 82 BPM Cm.flac",
+   "licence": "CC0-1.0",
+   "about": "a memory of a video of a beach: chords that swim, a bass that closes its eyes: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Haze Arp 82 BPM Cm.flac",
+   "licence": "CC0-1.0",
+   "about": "a memory of a video of a beach: chords that swim, a bass that closes its eyes: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Haze Lead 82 BPM Cm.flac",
+   "licence": "CC0-1.0",
+   "about": "a memory of a video of a beach: chords that swim, a bass that closes its eyes: the lead",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Bass/Retrowave Mall Bass 76 BPM Eb.flac",
+   "licence": "CC0-1.0",
+   "about": "music for a shopping center that closed in 1991, played from a tape that runs too slowly: the bass",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Black And Blue Basses: darkblack_db3_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_db3_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "7d919dd127bea4055f6df33ac403d7b34c9cdf8024e2a1c30ee6cfdfd8252bde"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_db3_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_db3_mf_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "338114887914419bb2417f4b93313a97aea94dc2cb139b86937fc3abbbd444fb"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_ab3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_ab3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f49083d482d900d543a2bd0c58acdef07cec0624d2efbd7cba152b972ec79904"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_db3_mf_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_db3_mf_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5692d9e5879547871cb93505f9bdade80ecbea78cb4eaf384dc36efb5ca7a1c1"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_f3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_f3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "943bf165bcc47f6c4bddba3573146c6e297fd135fd572bec7306abcbfdc271df"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_eb3_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_eb3_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "9cbf5bb930da29842351875be68fbf4c2dfc630b3bde26444fc2614d54d05fea"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_eb3_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_eb3_mf_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "06616d6a32d99b4fedd759c66837a4abb5ba1cae91b5f89a25677fe993224e05"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_bb3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_bb3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "8d2db1a7a16665fafce92ab59ae739871834561f39b18b3693b3a8303d010092"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_eb3_mf_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_eb3_mf_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f8654ad1112f4546610a1e67904b599c40446c7a1313299824f793c1dbd1f152"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_g3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_g3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "83f1778bcf15a4fa73b3460ce4fd039079e62aad134bd1ddc25dbd76691cb378"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_c3_f_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_c3_f_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "2475b600fae4653310a7c9da3313c333cb9733a5b508e3b8708d0bd78f839c22"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_c3_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_c3_mf_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "cb1624cd8b7528ef127504ccc295565802d4aa7b702f24a83494bd4d7d5c8e78"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_g3_mf_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_g3_mf_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "855521454c455aac6bbc21d09ea5f81331f05bebf137ffd5af0b267cca30a771"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_c3_mf_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_c3_mf_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "32a14f51d49db3e4d1f09a88c3c9faeb1bd7c30b72f57b0f1c21dc5e253c6065"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_e3_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_e3_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "89da37087d0d2e42a6ed04e77f766442c19fdf84e681e0863bb240eaa36b06a8"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_f3_f_rr2.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_f3_f_rr2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "46b85742f524eba20fee34ccbfd7b703f62b0ec2cf7c4d2a0c3a22bc88bb7b9b"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_f3_mf_rr3.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_f3_mf_rr3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "c1f1e0532b485dfbcbfbd16314e2ac1735a5af512d4b98ea8709cf2f94fe486c"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_c4_mf_rr1.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_c4_mf_rr1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "f0223ed8b0516fda87e03fb0a70b3bb27749d900ef43be6b5b831a741b9c4b73"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_f3_mf_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_f3_mf_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "ad541caea1ff096efcd8aeaef779d1b13800b142720a973d51f4ef7bf99bca6b"
+    },
+    {
+     "title": "Black And Blue Basses: darkblack_eb3_mf_rr4.wav",
+     "author": "Drogomir Smolken (Karoryfer Samples)",
+     "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/darkblack_eb3_mf_rr4.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "55850a048bd6619bd6e69baa85ebb0ef3408c8d0696aba7f6c39a07762fca52b"
+    }
+   ]
+  },
+  {
+   "file": "Loops/Chords/Retrowave Mall Chords 76 BPM Eb.flac",
+   "licence": "CC0-1.0",
+   "about": "music for a shopping center that closed in 1991, played from a tape that runs too slowly: the chords",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Mall Arp 76 BPM Eb.flac",
+   "licence": "CC0-1.0",
+   "about": "music for a shopping center that closed in 1991, played from a tape that runs too slowly: the arp",
+   "made": "synthesized by tools/packs/render.py",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": []
+  },
+  {
+   "file": "Loops/Melody/Retrowave Mall Melody 76 BPM Eb.flac",
+   "licence": "CC0-1.0",
+   "about": "music for a shopping center that closed in 1991, played from a tape that runs too slowly: the melody",
+   "made": "played by tools/packs/render.py from the CC0 recordings below",
+   "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
+   "sources": [
+    {
+     "title": "Versilian Community Sample Library: BrettTenor_Vib_Main_F#3_var2",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Vibrato/BrettTenor_Vib_Main_F%233_var2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "5c7cfda8d55eacbfa206b6d66b98c682dc2f48891c0848078544a47f407994cc"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrettTenor_Vib_Main_C4_var2",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Vibrato/BrettTenor_Vib_Main_C4_var2.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "3af58ad97bfaddf59a0303f658a36dfd74e829ed3360ed24d96dc7c521b53e7f"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrettTenor_Vib_Main_E3_var3",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Vibrato/BrettTenor_Vib_Main_E3_var3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "0b8964637191e7f51b1501bed1e1d461cc986547fc2d6227ac41910be59d4998"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrettTenor_Vib_Main_D3_var1",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Vibrato/BrettTenor_Vib_Main_D3_var1.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "4375f5c5041751d8b8b4e977476785e58e09035182bca2462160258990e46abe"
+    },
+    {
+     "title": "Versilian Community Sample Library: BrettTenor_Vib_Main_A#3_var3",
+     "author": "Versilian Studios",
+     "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Vibrato/BrettTenor_Vib_Main_A%233_var3.wav",
+     "licence": "CC0-1.0",
+     "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code",
+     "sha256": "479e0f48e92c78c002f24fefe05d21bcc6c60b27363549ff9b108c91eb8ee704"
+    }
+   ]
   }
  ]
 }
