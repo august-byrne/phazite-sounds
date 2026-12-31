@@ -144,7 +144,7 @@
   "rap movement": {"take": "freesound:207623.flac", "row": "split=train&offset=190049", "title": "The Movement Vocals", "author": "Plaedo"},
   "gunshot": {"take": "freesound:377787.flac", "row": "split=train&offset=434352", "title": "gun 9mm 5m left side m10", "author": "johanwestling"},
   "lighter": {"take": "freesound:319797.flac", "row": "split=train&offset=335467", "title": "Zippo Lighter 1 - Closing", "author": "zmobie"},
-  "tyres": {"take": "freesound:71738.flac", "row": "split=train&offset=84765", "title": "Chrysler LHS tire squeal 03 (04-25-2009)", "author": "audible-edge"}
+  "tires": {"take": "freesound:71738.flac", "row": "split=train&offset=84765", "title": "Chrysler LHS tire squeal 03 (04-25-2009)", "author": "audible-edge"}
  },
  "halls": {
   "room": {"seconds": 0.4, "size": 0.3, "dark": 5000, "late": 0.003, "early": -3, "low_cut": 200},
@@ -928,8 +928,8 @@
    {"take": "gunshot", "length": 1.2, "fall": 0.3, "cut": [50, null], "drive": 7, "squash": 6, "level": 0, "echo": [3, -9, 5], "hall": "club", "wet": -11}]},
   {"file": "FX/Fx UKG Lighter", "about": "a flint wheel, a flame: the smallest percussion in garage", "seconds": 1.0, "fade": 0.2, "layers": [
    {"take": "lighter", "length": 0.8, "fall": 0.2, "cut": [250, null], "bands": [[3500, 3, "high"]], "squash": 6, "level": 0, "hall": "room", "wet": -14}]},
-  {"file": "FX/Fx UKG Tyres", "about": "a car that leaves the car park faster than it came", "seconds": 2.4, "fade": 0.8, "layers": [
-   {"take": "tyres", "start": 8.0, "length": 1.7, "fall": 0.4, "cut": [200, null], "drive": 4, "squash": 5, "level": 0, "echo": [3, -12, 6], "hall": "club", "wet": -12}]},
+  {"file": "FX/Fx UKG Tires", "about": "a car that leaves the car park faster than it came", "seconds": 2.4, "fade": 0.8, "layers": [
+   {"take": "tires", "start": 8.0, "length": 1.7, "fall": 0.4, "cut": [200, null], "drive": 4, "squash": 5, "level": 0, "echo": [3, -12, 6], "hall": "club", "wet": -12}]},
   {"file": "FX/Horn UKG Air", "about": "a real air horn, held out of a car window", "seconds": 1.9, "fade": 0.8, "drive": 4, "cut": [60, null], "layers": [
    {"take": "air horn", "start": 0.27, "length": 1.0, "pitch": 2, "fall": 0.12, "cut": [200, null], "drive": 4, "hall": "club", "wet": -11, "level": 0}]},
   {"file": "FX/Impact House Big", "about": "the drop itself: a kick, a crash and an arena", "seconds": 3.8, "fade": 1.7, "drive": 6, "layers": [
@@ -1289,7 +1289,7 @@
    {"kit": "snare dirty", "hits": "................ ........x.xxXXXX", "level": -7},
    {"kit": "tom rude", "hits": "................ .........x..x...", "low": true, "level": -7},
    {"kit": "perc pipe", "hits": "...x..x......... ...x..x.x.x.xxx.", "level": -12, "pan": -0.35}]},
-  {"name": "Rude", "bpm": 128, "bars": 4, "about": "turned up until the neighbours join in", "swing": 0.06, "drive": 9, "squash": 5, "lines": [
+  {"name": "Rude", "bpm": 128, "bars": 4, "about": "turned up until the neighbors join in", "swing": 0.06, "drive": 9, "squash": 5, "lines": [
    {"kit": "kick dirty", "hits": "X...X...X...X... X...X...X..X.... X...X...X...X... X...X..XX...X.X.", "low": true, "level": 0},
    {"kit": "snare dirty", "hits": "....X.......X...", "level": -2},
    {"kit": "clap crushed", "hits": "....X.......X...", "level": -7},
@@ -1322,7 +1322,7 @@
     {"notes": "G4:1! -:1 D5:1 -:1 Bb4:1 F5:1! -:1 D5:1 -:1 G4:1 Bb4:1? -:1 F5:1! -:1 D5:1 Bb4:1 | G4:1! -:1 D5:1 -:1 Bb4:1 F5:1! -:1 D5:1 -:1 G4:1 Bb4:1? -:1 F5:1! -:1 D5:1 Bb4:1 | G4:1! -:1 C5:1 -:1 Bb4:1 Eb5:1! -:1 C5:1 -:1 G4:1 Bb4:1? -:1 Eb5:1! -:1 C5:1 Bb4:1 | G4:1! -:1 C5:1 -:1 Bb4:1 Eb5:1! -:1 C5:1 -:1 G4:1 Bb4:1? -:1 Eb5:1! -:1 C5:1 Bb4:1 | G4:1! -:1 D5:1 -:1 Bb4:1 Eb5:1! -:1 D5:1 -:1 G4:1 Bb4:1? -:1 Eb5:1! -:1 D5:1 Bb4:1 | G4:1! -:1 D5:1 -:1 Bb4:1 Eb5:1! -:1 D5:1 -:1 G4:1 Bb4:1? -:1 Eb5:1! -:1 D5:1 Bb4:1 | F4:1! -:1 C5:1 -:1 A4:1 D5:1! -:1 C5:1 -:1 F4:1 A4:1? -:1 D5:1! -:1 C5:1 A4:1 | F#4:1! -:1 C5:1 -:1 A4:1 Eb5:1! -:1 C5:1 -:1 F#4:1 A4:1? -:1 Eb5:1! -:1 C5:1 A4:1 |", "with": [{"play": "garage pluck", "hold": 0.8, "echo": [3, -10, 4.5], "hall": "studio", "wet": -12, "level": 0}]}]},
    "Melody": {"loose": 0.005, "voices": [
     {"notes": "-:6 A4:1 Bb4:1 D5:4! C5:1 Bb4:3? | -:2 F4:2 G4:2 A4:2? -:8 | -:6 Bb4:1 C5:1 D5:4! Eb5:1 D5:3? | -:2 G4:2 Bb4:2 C5:2? -:8 | -:4 F5:2! Eb5:1 D5:3 Bb4:2 C5:2 D5:2 | G4:6? -:10 | -:4 F5:2! D5:1 C5:3 A4:2 C5:2 F4:2 | F#4:4? -:2 A4:2 C5:2 F5:3! -:3 |", "with": [{"play": "vibraphone", "hold": 1.1, "release": 0.5, "pulse": [5.2, 2.5], "echo": [3, -11, 5], "hall": "plate", "wet": -12, "level": 0}]}]}}},
-  {"name": "Chicago", "bpm": 124, "key": "Em", "bars": 4, "about": "one chord in the sampler, moved up and down until the neighbours joined in", "swing": 0.08, "parts": {
+  {"name": "Chicago", "bpm": 124, "key": "Em", "bars": 4, "about": "one chord in the sampler, moved up and down until the neighbors joined in", "swing": 0.08, "parts": {
    "Bass": {"cut": [24, null], "duck": [4, 3, 2], "voices": [
     {"notes": "E1:1! -:2 E1:1 -:1 E2:1! -:1 E1:1 G1:1! -:1 E1:1 -:1 D2:1! -:1 B1:1 D2:1 | E1:1! -:2 E1:1 -:1 E2:1! -:1 E1:1 G1:1! -:1 A1:1 -:1 B1:1! -:1 A1:1 G1:1 | A1:1! -:2 A1:1 -:1 A2:1! -:1 A1:1 C2:1! -:1 A1:1 -:1 G2:1! -:1 E2:1 G2:1 | B1:1! -:2 B1:1 -:1 B2:1! -:1 B1:1 D2:1! -:1 B1:1 -:1 A1:1! -:1 B1:1 D#2:1 |", "with": [{"play": "rubber bass", "hold": 0.85, "level": 0}]}]},
    "Chords": {"drive": 3, "duck": [4, 4, 3], "voices": [

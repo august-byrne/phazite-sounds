@@ -8547,7 +8547,7 @@
   {
    "file": "Loops/Drums/Latin Bossa Percussion 132 BPM.flac",
    "licence": "CC0-1.0",
-   "about": "a bossa nova, played so that the neighbours can sleep: a cross stick, a felt kick and a shaker",
+   "about": "a bossa nova, played so that the neighbors can sleep: a cross stick, a felt kick and a shaker",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -8660,7 +8660,7 @@
   {
    "file": "Loops/Drums/Latin Bossa Percussion Light 132 BPM.flac",
    "licence": "CC0-1.0",
-   "about": "a bossa nova, played so that the neighbours can sleep: a cross stick, a felt kick and a shaker, without the low drums",
+   "about": "a bossa nova, played so that the neighbors can sleep: a cross stick, a felt kick and a shaker, without the low drums",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -8765,7 +8765,7 @@
   {
    "file": "Loops/Drums/Latin Bossa Percussion Fill 132 BPM.flac",
    "licence": "CC0-1.0",
-   "about": "a bossa nova, played so that the neighbours can sleep: a cross stick, a felt kick and a shaker, as a fill",
+   "about": "a bossa nova, played so that the neighbors can sleep: a cross stick, a felt kick and a shaker, as a fill",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [

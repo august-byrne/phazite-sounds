@@ -6900,7 +6900,7 @@
   {
    "file": "Loops/Bass/Trap Rage Bass 155 BPM Ebm.flac",
    "licence": "CC0-1.0",
-   "about": "one finger, five loudspeakers and a neighbour with a broom: the bass",
+   "about": "one finger, five loudspeakers and a neighbor with a broom: the bass",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -6908,7 +6908,7 @@
   {
    "file": "Loops/Chords/Trap Rage Chords 155 BPM Ebm.flac",
    "licence": "CC0-1.0",
-   "about": "one finger, five loudspeakers and a neighbour with a broom: the chords",
+   "about": "one finger, five loudspeakers and a neighbor with a broom: the chords",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -6916,7 +6916,7 @@
   {
    "file": "Loops/Melody/Trap Rage Lead 155 BPM Ebm.flac",
    "licence": "CC0-1.0",
-   "about": "one finger, five loudspeakers and a neighbour with a broom: the lead",
+   "about": "one finger, five loudspeakers and a neighbor with a broom: the lead",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []

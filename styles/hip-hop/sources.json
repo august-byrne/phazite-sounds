@@ -1618,7 +1618,7 @@
   {
    "file": "Drums/Percussion/Tambourine Hip-Hop Hit.flac",
    "licence": "CC0-1.0",
-   "about": "the backbeat's jewellery",
+   "about": "the backbeat's jewelry",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -3555,7 +3555,7 @@
   {
    "file": "FX/Crowd Hip-Hop Block Party.flac",
    "licence": "CC0-1.0",
-   "about": "the whole street, and the neighbours",
+   "about": "the whole street, and the neighbors",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [

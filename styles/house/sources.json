@@ -3577,7 +3577,7 @@
    ]
   },
   {
-   "file": "FX/Fx UKG Tyres.flac",
+   "file": "FX/Fx UKG Tires.flac",
    "licence": "CC0-1.0",
    "about": "a car that leaves the car park faster than it came",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
@@ -9880,7 +9880,7 @@
   {
    "file": "Loops/Drums/House Rude Percussion 128 BPM.flac",
    "licence": "CC0-1.0",
-   "about": "turned up until the neighbours join in",
+   "about": "turned up until the neighbors join in",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -9985,7 +9985,7 @@
   {
    "file": "Loops/Drums/House Rude Percussion Light 128 BPM.flac",
    "licence": "CC0-1.0",
-   "about": "turned up until the neighbours join in, without the low drums",
+   "about": "turned up until the neighbors join in, without the low drums",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -10082,7 +10082,7 @@
   {
    "file": "Loops/Drums/House Rude Percussion Fill 128 BPM.flac",
    "licence": "CC0-1.0",
-   "about": "turned up until the neighbours join in, as a fill",
+   "about": "turned up until the neighbors join in, as a fill",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -11480,7 +11480,7 @@
   {
    "file": "Loops/Bass/House Chicago Bass 124 BPM Em.flac",
    "licence": "CC0-1.0",
-   "about": "one chord in the sampler, moved up and down until the neighbours joined in: the bass",
+   "about": "one chord in the sampler, moved up and down until the neighbors joined in: the bass",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -11488,7 +11488,7 @@
   {
    "file": "Loops/Chords/House Chicago Chords 124 BPM Em.flac",
    "licence": "CC0-1.0",
-   "about": "one chord in the sampler, moved up and down until the neighbours joined in: the chords",
+   "about": "one chord in the sampler, moved up and down until the neighbors joined in: the chords",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []
@@ -11496,7 +11496,7 @@
   {
    "file": "Loops/Melody/House Chicago Lead 124 BPM Em.flac",
    "licence": "CC0-1.0",
-   "about": "one chord in the sampler, moved up and down until the neighbours joined in: the lead",
+   "about": "one chord in the sampler, moved up and down until the neighbors joined in: the lead",
    "made": "synthesized by tools/packs/render.py",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": []

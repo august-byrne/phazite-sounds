@@ -95,7 +95,7 @@ The rest is made from recordings that people have dedicated to the public domain
     Sajmund, crispydinner, waveplay and TechGeekMusic, from FSD50K, a collection of Freesound's sounds by Eduardo
     Fonseca and others at the Music Technology Group of Universitat Pompeu Fabra: https://zenodo.org/records/4060432
     Each clip in FSD50K has a licence of its own, and only clips under CC0 are used here.
-  - the spoken and the sung lines, the shouts of UK garage, the gunshot, the lighter and the tyres, by thirteen of
+  - the spoken and the sung lines, the shouts of UK garage, the gunshot, the lighter and the tires, by thirteen of
     Freesound's authors (befreezz, SVProducties, Sami_Kullström, Fabrizio84, unfa, owstu, Department64, elynch0901,
     chrystal.jean, Plaedo, johanwestling, zmobie and audible-edge): https://freesound.org
   - the soft strokes of the snare in some of the beats from Phazite Drum Kits, whose README names the drummers and the

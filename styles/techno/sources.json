@@ -1509,7 +1509,7 @@
   {
    "file": "Chords/Stab Techno Piano Am.flac",
    "licence": "CC0-1.0",
-   "about": "a grand piano, hit as hard as the neighbours allow",
+   "about": "a grand piano, hit as hard as the neighbors allow",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [

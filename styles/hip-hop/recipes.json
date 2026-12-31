@@ -645,7 +645,7 @@
    {"takes": ["snap one", "snap two", "snap three", "snap four"], "loose": 0.009, "wide": 0.9, "length": 0.15, "fall": 0.08, "cut": [400, null], "hall": "studio", "wet": -10, "level": 0}]},
   {"file": "Drums/Percussion/Snap Hip-Hop Lo-Fi", "about": "a snap, heard through a coat", "loudness": -18, "seconds": 0.3, "fade": 0.14, "drive": 8, "squash": 3, "layers": [
    {"take": "snap three", "pitch": -3, "length": 0.15, "fall": 0.08, "cut": [300, 4500], "crush": [18000, 10], "hall": "room", "wet": -8, "level": 0}]},
-  {"file": "Drums/Percussion/Tambourine Hip-Hop Hit", "about": "the backbeat's jewellery", "loudness": -18, "seconds": 0.4, "fade": 0.18, "drive": 3, "layers": [
+  {"file": "Drums/Percussion/Tambourine Hip-Hop Hit", "about": "the backbeat's jewelry", "loudness": -18, "seconds": 0.4, "fade": 0.18, "drive": 3, "layers": [
    {"take": "tambourine hit", "start": 0.184, "length": 0.34, "rise": 0.002, "fall": 0.17, "cut": [800, null], "width": 0.4, "hall": "room", "wet": -14, "level": 0}]},
   {"file": "Drums/Percussion/Tambourine Hip-Hop Shake", "about": "there and back, once", "loudness": -20, "seconds": 0.26, "fade": 0.1, "layers": [
    {"take": "tambourine back", "length": 0.24, "fall": 0.1, "cut": [1000, null], "width": 0.4, "level": 0}]},
@@ -814,7 +814,7 @@
    {"take": "shout yeah", "length": 1.1, "fall": 0.35, "cut": [180, null], "bands": [[3500, 3, "high"]], "crush": [26000, 12], "level": 0}]},
   {"file": "Vocals/Vocal Hip-Hop Yo", "about": "\"Yo\", from somebody who knows you", "seconds": 0.61, "fade": 0.12, "layers": [
    {"take": "yo", "start": 1.12, "length": 0.36, "fall": 0.05, "cut": [110, null], "bands": [[3200, 4, 0.8], [6000, 4, "high"]], "drive": 3, "squash": 7, "hall": "room", "wet": -17, "level": 0}]},
-  {"file": "FX/Crowd Hip-Hop Block Party", "about": "the whole street, and the neighbours", "seconds": 5.2, "fade": 2.0, "squash": 5, "drive": 3, "layers": [
+  {"file": "FX/Crowd Hip-Hop Block Party", "about": "the whole street, and the neighbors", "seconds": 5.2, "fade": 2.0, "squash": 5, "drive": 3, "layers": [
    {"take": "whooping", "start": 1.0, "length": 5.0, "rise": 0.12, "fall": 2.2, "cut": [180, null], "bands": [[3000, 3, "high"]], "width": 1.0, "crush": [28000, 12], "hall": "studio", "wet": -14, "level": 0}]},
   {"file": "FX/Fall Hip-Hop Horns", "about": "the horn section slides off its chairs", "seconds": 1.2, "fade": 0.5, "drive": 6, "squash": 4, "hall": "studio", "wet": -11, "layers": [
    {"play": "trumpets short", "notes": "C5 E5 G5", "seconds": 0.7, "players": 2, "glide": [[0, 0], [0.18, -0.5], [0.7, -7]], "shape": [[0, 0], [0.2, 0], [0.7, -26]], "level": 0},

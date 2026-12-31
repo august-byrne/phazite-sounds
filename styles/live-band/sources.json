@@ -789,7 +789,7 @@
   {
    "file": "Drums/Snares/Snare Live Soul.flac",
    "licence": "CC0-1.0",
-   "about": "a snare as an old studio heard it: from two metres away",
+   "about": "a snare as an old studio heard it: from two meters away",
    "made": "mixed by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -29908,7 +29908,7 @@
   {
    "file": "Loops/Bass/Live Heavy Bass 140 BPM Em.flac",
    "licence": "CC0-1.0",
-   "about": "the palm of one hand does most of the work, and the neighbours do the rest: the bass",
+   "about": "the palm of one hand does most of the work, and the neighbors do the rest: the bass",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -30205,7 +30205,7 @@
   {
    "file": "Loops/Chords/Live Heavy Chords 140 BPM Em.flac",
    "licence": "CC0-1.0",
-   "about": "the palm of one hand does most of the work, and the neighbours do the rest: the chords",
+   "about": "the palm of one hand does most of the work, and the neighbors do the rest: the chords",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
@@ -30558,7 +30558,7 @@
   {
    "file": "Loops/Melody/Live Heavy Lead 140 BPM Em.flac",
    "licence": "CC0-1.0",
-   "about": "the palm of one hand does most of the work, and the neighbours do the rest: the lead",
+   "about": "the palm of one hand does most of the work, and the neighbors do the rest: the lead",
    "made": "played by tools/packs/render.py from the CC0 recordings below",
    "processing": "cut, tuned, filtered, leveled and mixed as recipes.json says; 44.1 kHz 16-bit FLAC with triangular dither",
    "sources": [
