@@ -706,7 +706,7 @@
       "processing": "trimmed from where it is first heard to -60 dB, faded out over 10 ms, peak-normalized to -1 dBFS, and written as 44.1 kHz 16-bit FLAC with triangular dither by phazite_soundkit"
     },
     {
-      "file": "Drums/Hats/Hat House Open.flac",
+      "file": "Drums/Hats/Hat Open House.flac",
       "licence": "CC0-1.0",
       "made": "synthesized by phazite_soundkit (the drum sampler's House Open Hat: a drum machine's hat over one made again from measurements of a real hat (Virtuosity Drums, by Versilian Studios, CC0)), dedicated to the public domain",
       "processing": "trimmed from where it is first heard to -60 dB, faded out over 10 ms, peak-normalized to -1 dBFS, and written as 44.1 kHz 16-bit FLAC with triangular dither by phazite_soundkit"

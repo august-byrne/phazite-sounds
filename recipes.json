@@ -2415,7 +2415,7 @@
       "layers": [{"drum": "House Closed Hat", "level": 0}]
     },
     {
-      "file": "Drums/Hats/Hat House Open.flac",
+      "file": "Drums/Hats/Hat Open House.flac",
       "description": "the drum sampler's House Open Hat: a drum machine's hat over one made again from measurements of a real hat (Virtuosity Drums, by Versilian Studios, CC0)",
       "layers": [{"drum": "House Open Hat", "level": 0}]
     },
