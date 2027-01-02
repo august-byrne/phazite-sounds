@@ -171,7 +171,7 @@ def page(release, file):
         lines += ["", table(readme["What is in it"])]
     lines += [
         "",
-        f"- **In Phazite:** download the zip below and unzip it. {'Then drop one of its SFZ files on a Sampler.' if release.plays_notes else 'Then add its folder to the browser, with **Add Folder...**.'}",
+        f"- **In Phazite:** install it from **Get More Sound Packs...**, the last row under the browser's **Sounds**. Or download the zip below and unzip it, and {'drop one of its SFZ files on a Sampler' if release.plays_notes else 'add its folder to the browser, with **Add Folder...**'}.",
         f"- **Use it in anything:** all of it is in the public domain, under [CC0 1.0]({address}/blob/{release.tag}/{release.folder}/LICENSE.txt). You can use it in any song, sell what you make with it and change it, without asking or giving credit. `sources.json` in the zip says where each sound comes from.",
         f"- **How it is made:** [its recipe]({address}/tree/{release.tag}/{release.folder}) and [the tools]({address}/blob/{release.tag}/tools/{'instruments' if release.plays_notes else 'packs'}/README.md).",
         "",

@@ -129,6 +129,7 @@ GitHub makes the packs that are released, so nobody has to upload them:
 1. If a pack is out already, raise `version` and set `date` in its recipe, make it again and listen to what changed. Commit, and bring the commit to `main`.
 2. On GitHub, open **Actions > Make packs > Run workflow**. Name the packs' folders (`styles/house basses`, or `all`), turn on the draft releases, and run it on `main`. It downloads their recordings, makes each pack, checks that it is the one that is committed, and makes a draft release of it with its zip.
 3. Only people who can write to this repository see a draft. Listen to its zip, change its words if you like, and publish it. GitHub then tags the commit that the pack was made from, as in `house-v1` or `basses-v1`. Never replace a released zip.
+4. In Phazite, put the release into the pack's entry in `resources/catalogue/catalogue.json`: its `version`, its zip's `url`, `size` and `sha256`, which its page says, and the numbers in its sentence. Phazite then offers it under **Get More Sound Packs...**, and as an update to whoever has the pack.
 
 `tools/release.py` zips a pack, writes its release's page and makes the drafts. The same pack always makes the same zip.
 
