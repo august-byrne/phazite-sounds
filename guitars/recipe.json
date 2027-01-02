@@ -1,0 +1,161 @@
+{
+ "about": "How Phazite Guitars is made: tools/instruments/make.py makes it from this recipe, and tools/instruments/README.md explains the words.",
+ "pack": {"name": "Phazite Guitars", "version": 1, "date": "2026-12-30"},
+ "instruments": [
+  {
+   "file": "Steel-String Guitar.sfz",
+   "about": "An acoustic guitar with steel strings, played with a pick at three strengths: every note, on the string where it lies lowest on the neck.",
+   "folder": "Steel",
+   "source": {
+    "title": "Meta Steel Guitar", "author": "Meta (Meta Open Sound)",
+    "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-steel-guitar-v1.0.1",
+    "download": "https://github.com/facebookincubator/Meta-open-sound/releases/download/meta-steel-guitar-v1.0.1/meta-open-sound-meta-steel-guitar-wav.zip",
+    "zip": "c48be95e9caf6eea324e6f60022b118b5097537765243b243dbd7af0a4952928",
+    "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code"
+   },
+   "take": "INSGuitarSteel_String{string}_Vel0{strength}_{note}_01.wav", "spelled": "C Cs D Ds E F Fs G Gs A As B",
+   "strings": {"LowE": ["E2", "G#2"], "A": ["A2", "C#3"], "D": ["D3", "F#3"], "G": ["G3", "A#3"], "B": ["B3", "D#4"], "HighE": ["E4", "C6"]},
+   "strengths": {"P": ["1", 1], "MF": ["2", 70], "F": ["3", 106]}, "takes": 1,
+   "notes": ["E2", "C6"], "keys": ["C2", "E6"], "neighbours": true,
+   "loudness": -19.5, "peak": 15, "velocity": 75, "release": 0.15,
+   "start": [0.004, 0.002], "rumble": 50, "longest": 9,
+   "processing": "its two channels made one, started 4 ms before the pluck, what is under 50 Hz taken out, faded out where it has died away or by 9 s, peaks more than 15 dB over its loudness turned down; 44.1 kHz 16-bit FLAC with triangular dither"
+  },
+  {
+   "file": "Twelve-String Guitar.sfz",
+   "about": "The same guitar as if it had twelve strings, in pairs: beside each low string its octave, and beside each high one the same note again, a moment later and a little out of tune.",
+   "folder": "Twelve",
+   "source": {
+    "title": "Meta Steel Guitar", "author": "Meta (Meta Open Sound)",
+    "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-steel-guitar-v1.0.1",
+    "download": "https://github.com/facebookincubator/Meta-open-sound/releases/download/meta-steel-guitar-v1.0.1/meta-open-sound-meta-steel-guitar-wav.zip",
+    "zip": "c48be95e9caf6eea324e6f60022b118b5097537765243b243dbd7af0a4952928",
+    "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code"
+   },
+   "take": "INSGuitarSteel_String{string}_Vel0{strength}_{note}_01.wav", "spelled": "C Cs D Ds E F Fs G Gs A As B",
+   "strings": {"LowE": ["E2", "G#2"], "A": ["A2", "C#3"], "D": ["D3", "F#3"], "G": ["G3", "A#3"], "B": ["B3", "D#4"], "HighE": ["E4", "C6"]},
+   "strengths": {"P": ["1", 1], "MF": ["2", 70], "F": ["3", 106]}, "takes": 1,
+   "notes": ["E2", "C6"], "keys": ["C2", "E6"], "neighbours": true,
+   "pairs": {"octave_below": "B3", "cents": 5, "later": 0.005, "level": -2},
+   "loudness": -20, "peak": 14, "velocity": 75, "release": 0.15,
+   "start": [0.004, 0.002], "rumble": 50, "longest": 8,
+   "processing": "two strings, each tuned, started 4 ms before its pluck and what is under 50 Hz taken out, the second 5 cents higher, 5 ms later and 2 dB quieter; faded out where they have died away or by 8 s, peaks more than 14 dB over the loudness turned down; 44.1 kHz 16-bit FLAC with triangular dither"
+  },
+  {
+   "file": "Nylon-String Guitar.sfz",
+   "about": "A classical guitar with nylon strings: played with the fingers, and by the hardest velocities with a pick. Every note, on the string where it lies lowest on the neck.",
+   "folder": "Nylon",
+   "source": {
+    "title": "Meta Nylon Guitar", "author": "Meta (Meta Open Sound)",
+    "url": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.1",
+    "download": "https://github.com/facebookincubator/Meta-open-sound/releases/download/meta-nylon-guitar-v1.0.1/meta-open-sound-meta-nylon-guitar-wav.zip",
+    "zip": "3bf96ab82c6577077135210fe1c8696dbb98a562bff2dafe0fe9cf8ba56ca0dc",
+    "licenceEvidence": "LICENSE in that zip: the CC0 1.0 Universal legal code"
+   },
+   "take": "INSGuitarNylon_String{string}_{strength}_{note}_01.wav", "spelled": "C Cs D Ds E F Fs G Gs A As B",
+   "strings": {"LowE": ["E2", "G#2"], "A": ["A2", "C#3"], "D": ["D3", "F#3"], "G": ["G3", "A#3"], "B": ["B3", "D#4"], "HighE": ["E4", "B5"]},
+   "strengths": {"Finger": ["Vel01Finger", 1], "Pick": ["Vel02Pick", 106], "Hard": ["Vel03Pick", 118]}, "takes": 1,
+   "notes": ["E2", "B5"], "keys": ["C2", "E6"], "neighbours": true,
+   "loudness": -19.5, "peak": 15, "velocity": 75, "release": 0.13,
+   "start": [0.004, 0.002], "rumble": 45, "longest": 8,
+   "processing": "its two channels made one, started 4 ms before the pluck, what is under 45 Hz taken out, faded out where it has died away or by 8 s, peaks more than 15 dB over its loudness turned down; 44.1 kHz 16-bit FLAC with triangular dither"
+  },
+  {
+   "file": "Jazz Guitar.sfz",
+   "about": "An archtop, a hollow guitar with a pickup, as jazz players have it: the pickup through a dark amplifier with a little of the microphone in front of the guitar, a note about every minor third at four strengths, twice at each.",
+   "folder": "Jazz",
+   "source": {
+    "title": "Shinyguitar", "author": "Drogomir Smolken (Karoryfer Samples)",
+    "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/blob/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/",
+    "download": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.shinyguitar/57243cca85277dbcc120ce17c6178032f93c80f3/Samples/",
+    "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"
+   },
+   "take": "electric/{note}_{strength}_rr{take}_2.wav", "spelled": "c db d eb e f gb g ab a bb b",
+   "strengths": {"P": ["vl1", 1], "MP": ["vl2", 45], "MF": ["vl3", 73], "F": ["vl4", 106]}, "takes": 2,
+   "notes": ["C#2", "E2", "F#2", "A2", "C3", "D#3", "F#3", "A3", "C4", "D#4", "F#4", "A4", "C5", "D#5", "F#5", "A5", "C6"], "keys": ["C2", "D#6"],
+   "loudness": -19.5, "peak": 11, "velocity": 75, "release": 0.12,
+   "start": [0.004, 0.002], "rumble": 50, "longest": 8,
+   "amplifier": {"loudspeaker": [[110, 2, 1.0], [350, 1, 0.7], [1500, -2, 0.8]], "range": [70, 4500]},
+   "beside": {"take": "acoustic/{note}_{strength}_rr{take}_1.wav", "level": -6, "above": 150},
+   "processing": "started 4 ms before the pluck, what is under 50 Hz taken out, the pickup heard through a dark loudspeaker and the microphone mixed in above 150 Hz and 6 dB quieter, faded out where it has died away or by 8 s, peaks more than 11 dB over its loudness turned down; 44.1 kHz 16-bit FLAC with triangular dither"
+  },
+  {
+   "file": "Clean Electric Guitar.sfz",
+   "about": "A hollow electric guitar through a clean amplifier, played with a pick at two strengths: every note of its neck.",
+   "folder": "Clean",
+   "source": {
+    "title": "Black And Green Guitars", "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+    "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/",
+    "download": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.black-and-green-guitars/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/ord/",
+    "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"
+   },
+   "take": "twang_{note}_{strength}_rr{take}.wav", "spelled": "c db d eb e f gb g ab a bb b", "octaves_up": 1,
+   "strengths": {"MF": ["mf", 1], "F": ["f", 96]}, "takes": 1,
+   "notes": ["E2", "D6"], "keys": ["C2", "F6"], "neighbours": true,
+   "loudness": -20, "peak": 10, "velocity": 75, "release": 0.1,
+   "start": [0.004, 0.002], "rumble": 50, "longest": 8,
+   "amplifier": {"valves": [[6, 0.2, 20, 12000]], "loudspeaker": [[105, 3, 1.2], [420, -3, 0.8], [1250, -3, 1.6], [2700, 5, 1.0], [4200, 3, 2.0]], "range": [75, 5200]},
+   "processing": "started 4 ms before the pluck, what is under 50 Hz taken out, played through a clean amplifier and its loudspeaker (tools/instruments/amplifier.py), faded out over its last third, peaks more than 10 dB over its loudness turned down; 44.1 kHz 16-bit FLAC with triangular dither"
+  },
+  {
+   "file": "Muted Electric Guitar.sfz",
+   "about": "The same electric guitar played short, for the ticking lines between the chords of funk, disco and pop: every note but one, four times.",
+   "folder": "Muted",
+   "source": {
+    "title": "Black And Green Guitars, its short notes", "author": "Drogomir Smolken (Karoryfer Samples), recorded by Brian Wood",
+    "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/blob/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/",
+    "download": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.black-and-green-guitars/b3b3249d37dc977a1a297bd2dc053e6d9b6b805c/Samples/black/stac/",
+    "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"
+   },
+   "take": "staccato_{note}_rr{take}.wav", "spelled": "c db d eb e f gb g ab a bb b", "octaves_up": 1,
+   "strengths": {"Short": ["short", 1]}, "takes": 4,
+   "notes": ["E2", "F2", "F#2", "G2", "G#2", "A2", "A#2", "B2", "C3", "C#3", "D3", "D#3", "E3", "F3", "F#3", "G3", "G#3", "A3", "A#3", "C4", "C#4", "D4", "D#4", "E4", "F4", "F#4", "G4", "G#4", "A4", "A#4", "B4", "C5", "C#5", "D5", "D#5", "E5", "F5", "F#5", "G5", "G#5", "A5", "A#5", "B5", "C6", "C#6", "D6"], "keys": ["C2", "F6"],
+   "loudness": -21.5, "peak": 12, "velocity": 75, "release": 0.08,
+   "start": [0.004, 0.002], "rumble": 50, "tuned": [0.01, 0.35], "longest": 1,
+   "amplifier": {"valves": [[6, 0.2, 20, 12000]], "loudspeaker": [[105, 3, 1.2], [420, -3, 0.8], [1250, -3, 1.6], [2700, 5, 1.0], [4200, 3, 2.0]], "range": [75, 5200]},
+   "processing": "started 4 ms before the pluck, what is under 50 Hz taken out, played through a clean amplifier and its loudspeaker (tools/instruments/amplifier.py), ended where it has died away, peaks more than 12 dB over its loudness turned down; 44.1 kHz 16-bit FLAC with triangular dither"
+  },
+  {
+   "file": "Lead Guitar.sfz",
+   "about": "An electric guitar through a distorted amplifier, for melodies and solos: nineteen notes over four octaves, twice each, which sing on for seconds.",
+   "folder": "Lead",
+   "source": {
+    "title": "Electric Guitar FSBS (dist1)", "author": "FreePats",
+    "url": "https://github.com/freepats/electric-guitar-FSBS-dist1/blob/bbae17f0ad16f5edd7ec22178d181f3e3f6696fa/samples/bridge/",
+    "download": "https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-dist1/bbae17f0ad16f5edd7ec22178d181f3e3f6696fa/samples/bridge/",
+    "licenceEvidence": "LICENSE.txt at that commit: the CC0 1.0 Universal legal code"
+   },
+   "take": "{note}_s{string}_{take:02}.flac", "spelled": "C C# D D# E F F# G G# A A# B",
+   "strings": {"1": ["C2", "F2"], "2": ["A2", "C3"], "3": ["D3", "E3"], "4": ["G3", "G3"], "5": ["B3", "C#4"], "6": ["E4", "C#6"]},
+   "strengths": {"F": ["hard", 1]}, "takes": 2,
+   "notes": ["C2", "E2", "F2", "A2", "C3", "D3", "E3", "G3", "B3", "C#4", "E4", "G4", "B4", "C5", "D5", "F5", "G#5", "A#5", "C#6"], "keys": ["C2", "E6"],
+   "loudness": -14.3, "peak": 10, "velocity": 40, "release": 0.1,
+   "start": [0.004, 0.002], "rumble": 60, "longest": 8,
+   "processing": "started 4 ms before the pluck, what is under 60 Hz taken out, faded out by 8 s, peaks more than 10 dB over its loudness turned down; 44.1 kHz 16-bit FLAC with triangular dither"
+  },
+  {
+   "file": "Rock Rhythm Guitar.sfz",
+   "about": "Power chords through a distorted amplifier, recorded string by string and played twice, once on each side: each key is a whole chord, its note with the fifth and the octave. Softer keys, up to velocity 69, are strokes that a hand stops at once.",
+   "folder": "Rhythm",
+   "source": {
+    "title": "Electric Guitar FSBS (direct)", "author": "FreePats",
+    "url": "https://github.com/freepats/electric-guitar-FSBS-direct/blob/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/",
+    "download": "https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/",
+    "licenceEvidence": "LICENSE.txt at that commit: the CC0 1.0 Universal legal code"
+   },
+   "take": "{note}_s{string}_{take:02}.wav", "spelled": "C C# D D# E F F# G G# A A# B",
+   "strings": {"1": ["C2", "F2"], "2": ["A2", "C3"], "3": ["D3", "E3"], "4": ["G3", "G3"], "5": ["B3", "C#4"], "6": ["E4", "C#6"]},
+   "strengths": {"Stopped": ["hard", 1], "Ringing": ["hard", 70]}, "takes": 3, "sides": true,
+   "notes": ["C2", "E2", "F2", "A2", "C3", "D3", "E3", "G3", "B3", "C#4", "E4", "G4", "B4", "C5", "D5", "F5", "G#5", "A#5", "C#6"], "keys": ["G1", "A4"],
+   "chord": {"lowest": ["A1", "E4"], "strings": [[0, 0], [7, -0.9], [12, -1.4]], "strum": 0.005},
+   "stopped": {"strengths": "Stopped", "after": 0.15, "seconds": 0.05},
+   "loudness": -14.8, "peak": 10, "velocity": 40, "release": 0.07,
+   "start": [0.004, 0.002], "rumble": 50, "longest": 7,
+   "amplifier": {
+    "before": [[750, 6, 0.6]], "valves": [[28, 0.25, 140, 7000], [20, 0.15, 90, 6500]],
+    "loudspeaker": [[120, 3, 0.8], [480, -3, 0.8], [110, 4, 1.1], [430, -4, 0.9], [900, -1.5, 1.4], [1600, 2, 1.4], [2600, 5, 1.3], [3700, 3, 2.2], [4900, -3, 2.0]], "range": [70, 5000]
+   },
+   "processing": "three strings, each tuned, made a chord with 5 ms from one to the next, what is under 50 Hz taken out, the soft strokes stopped after 0.15 s, played through a distorted amplifier and its loudspeaker (tools/instruments/amplifier.py), faded out by 7 s, peaks more than 10 dB over its loudness turned down; 44.1 kHz 16-bit FLAC with triangular dither"
+  }
+ ]
+}

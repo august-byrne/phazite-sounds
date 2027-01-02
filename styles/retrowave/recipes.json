@@ -1,0 +1,739 @@
+{
+ "about": "How each sound of Phazite Retrowave is made. tools/packs/README.md explains the format; tools/packs/render.py makes the sounds from it. Pitched one-shots are in A minor, so that they fit together; a beat and a set of music loops with the same name go together, and the beats are played on this pack's own drums.",
+ "pack": {
+  "name": "Phazite Retrowave", "word": "Retrowave", "version": 1, "date": "2026-12-29",
+  "folders": {
+   "Drums/Kicks": -12, "Drums/Snares": -14, "Drums/Claps": -17, "Drums/Hats": -21, "Drums/Cymbals": -16, "Drums/Percussion": -15,
+   "Bass": -15, "Chords": -16, "Vocals": -17, "FX": -15, "Textures": -24,
+   "Loops/Drums": -14, "Loops/Bass": -17, "Loops/Chords": -19, "Loops/Melody": -19
+  }
+ },
+ "collections": {
+  "skins": {"title": "Versilian Community Sample Library", "author": "Versilian Studios",
+   "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/",
+   "download": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Membranophones/Struck%20Membranophones/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "metals": {"title": "Versilian Community Sample Library", "author": "Versilian Studios",
+   "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/",
+   "download": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Idiophones/Struck%20Idiophones/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "strings": {"title": "VSCO 2 Community Edition", "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+   "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/",
+   "download": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "brass": {"title": "VSCO 2 Community Edition", "author": "Versilian Studios: Sam Gossner and Simon Dalzell",
+   "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/",
+   "download": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "reeds": {"title": "Versilian Community Sample Library", "author": "Versilian Studios",
+   "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/",
+   "download": "https://raw.githubusercontent.com/sgossner/VCSL/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/Aerophones/Reed%20Aerophones/",
+   "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"},
+  "clips": {"title": "FSD50K, a collection of Freesound's sounds", "author": "The authors that each sound names",
+   "url": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/",
+   "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/",
+   "licenceEvidence": "The licence of clip {file} in FSD50K's metadata (FSD50K.metadata, https://zenodo.org/records/4060432): http://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0)"},
+  "freesound": {"title": "Freesound", "author": "The authors that each sound names",
+   "url": "https://freesound.org/s/{file}/",
+   "download": "https://datasets-server.huggingface.co/rows?dataset=benjamin-paine/freesound-laion-640k&config=default&length=1&{row}",
+   "inside": "rows 0 row audio 0 src",
+   "licenceEvidence": "The page of sound {file} on Freesound, and its licence in the collection benjamin-paine/freesound-laion-640k: Creative Commons 0 (CC0 1.0)"}
+ },
+ "halls": {
+  "gate": {"seconds": 2.6, "size": 0.5, "dark": 6500, "late": 0.002, "early": -4, "low_cut": 130, "gate": 0.24},
+  "long gate": {"seconds": 3.5, "size": 0.6, "dark": 6000, "late": 0.002, "early": -5, "low_cut": 110, "gate": 0.42},
+  "plate": {"seconds": 1.5, "size": 0.4, "dark": 6500, "late": 0.008, "early": -9, "low_cut": 220},
+  "arena": {"seconds": 3.4, "size": 1.4, "dark": 5000, "late": 0.02, "early": -7, "low_cut": 140},
+  "night": {"seconds": 4.2, "size": 1.3, "dark": 4200, "late": 0.03, "early": -14, "low_cut": 260},
+  "room": {"seconds": 0.5, "size": 0.3, "dark": 5000, "late": 0.003, "low_cut": 180},
+  "longest gate": {"seconds": 4.5, "size": 0.7, "dark": 5500, "late": 0.002, "early": -6, "low_cut": 110, "gate": 0.6},
+  "vast": {"seconds": 6.5, "size": 1.6, "dark": 4600, "late": 0.04, "early": -15, "low_cut": 180}
+ },
+ "recordings": {
+  "voice C4": {"take": "clips:dev/156553.wav", "title": "Singing one note", "author": "davidkyoku"},
+  "voice F#4": {"take": "clips:eval/211629.wav", "title": "Uuuhh", "author": "maurolupo"},
+  "voice G#4": {"take": "clips:eval/211628.wav", "title": "Aaahh", "author": "maurolupo"},
+  "power left F2": {"take": "clips:dev/181500.wav", "title": "3 F.wav", "author": "stomachache"},
+  "power left G2": {"take": "clips:dev/181544.wav", "title": "8 G.wav", "author": "stomachache"},
+  "power left A2": {"take": "clips:dev/181529.wav", "title": "11 A.wav", "author": "stomachache"},
+  "power left B2": {"take": "clips:dev/181507.wav", "title": "32 B.wav", "author": "stomachache"},
+  "power left D3": {"take": "clips:dev/181511.wav", "title": "37 D.wav", "author": "stomachache"},
+  "power left E3": {"take": "clips:dev/181522.wav", "title": "25 E.wav", "author": "stomachache"},
+  "power right F2": {"take": "clips:dev/181512.wav", "title": "4 F.wav", "author": "stomachache"},
+  "power right F#2": {"take": "clips:dev/181541.wav", "title": "5 F-Sharp.wav", "author": "stomachache"},
+  "power right A2": {"take": "clips:dev/181528.wav", "title": "12 A.wav", "author": "stomachache"},
+  "power right B2": {"take": "clips:dev/181506.wav", "title": "31 B.wav", "author": "stomachache"},
+  "power right C#3": {"take": "clips:dev/181498.wav", "title": "35 C-Sharp.wav", "author": "stomachache"},
+  "power right E3": {"take": "clips:dev/181527.wav", "title": "26 E.wav", "author": "stomachache"},
+  "power right G3": {"take": "clips:dev/181540.wav", "title": "48 G.wav", "author": "stomachache"},
+  "chug E2 1": {"take": "clips:dev/11970.wav", "title": "Dist_Chr_E5th_pm.wav", "author": "SpeedY"},
+  "chug E2 2": {"take": "clips:dev/11971.wav", "title": "Dist_Chr_E5th_pm_up.wav", "author": "SpeedY"},
+  "chug C3 1": {"take": "clips:dev/11942.wav", "title": "Dist_Chr_C_pm.wav", "author": "SpeedY"},
+  "chug C3 2": {"take": "clips:dev/11952.wav", "title": "Dist_Chr_Crock_up_pm.wav", "author": "SpeedY"},
+  "chug D3 1": {"take": "clips:dev/11966.wav", "title": "Dist_Chr_Drock_pm.wav", "author": "SpeedY"},
+  "chug D3 2": {"take": "clips:dev/11968.wav", "title": "Dist_Chr_Drock_up_pm.wav", "author": "SpeedY"},
+  "radio check": {"take": "freesound:142923.flac", "row": "split=train&offset=3725", "title": "Science fiction radio chatter male", "author": "pushkin"},
+  "sentence": {"take": "freesound:343094.flac", "row": "split=train&offset=439214", "title": "Think about it", "author": "carmsie"},
+  "i love you": {"take": "freesound:435019.flac", "row": "split=train&offset=268584", "title": "I Love You.1 01", "author": "BigMFingT"},
+  "five to one": {"take": "freesound:372318.flac", "row": "split=train&offset=240978", "title": "Countdown 5-1 by Jenni Nexus", "author": "jenninexus"},
+  "three two one": {"take": "freesound:541822.flac", "row": "split=test&offset=23051", "title": "three two one FIGHT (deep voice)", "author": "Audeption"},
+  "game over": {"take": "freesound:553503.flac", "row": "split=train&offset=76400", "title": "Game Over", "author": "itinerantmonk108"},
+  "cassette in": {"take": "freesound:504514.flac", "row": "split=train&offset=186650", "title": "tape cassette machine Tascam 424mkiii insert eject", "author": "AviZiv"},
+  "cassette play": {"take": "freesound:504513.flac", "row": "split=train&offset=276382", "title": "tape cassette machine Tascam 424mkiii play stop", "author": "AviZiv"},
+  "neon lamp": {"take": "freesound:351430.flac", "row": "split=train&offset=185912", "title": "Neon Lamp, Switch On, Hum", "author": "Kinoton"},
+  "telephone": {"take": "freesound:456433.flac", "row": "split=train&offset=31408", "title": "Old Rotary Phone Ringing - Western Electric Bell 500 phone", "author": "mycompasstv"}
+ },
+ "instruments": {
+  "violins short": {"take": "strings:Violin Section/Spic/VlnEns_Spic_{note}_v{layer}_rr{turn}.wav", "notes": "G2 A2 B2 D3 F#3 A3 C4 E4 G4 B4 D5", "octave": 1, "loud": 2, "soft": 1, "turns": [1, 2], "short": true, "cut": [140, null]},
+  "cellos short": {"take": "strings:Cello Section/spic/spic_{note}_v{layer}_RR{turn}.wav", "notes": "C1 E1 G1 B1 D2 F2 A2 C3 E3 G3 B3 D4 F4", "octave": 1, "loud": 2, "soft": 1, "turns": [1, 2], "short": true, "cut": [45, null]},
+  "horns short": {"take": "brass:F Horn/stac/MOHorn_stac_{note}_v{layer}_rr{turn}.wav", "notes": "C1:2 D#1:2 G1:2 A#1:3 D2:3 F2:3 A2:3 C3:3 D4:3", "octave": 1, "loud": 3, "turns": [1, 2], "short": true, "cut": [70, null]},
+  "trombones short": {"take": "brass:Tenor Trombone/stac/tenortbn_stac_{note}_v{layer}_rr{turn}.wav", "notes": "A#0 F1 A#1 F2 A#2:3 D3 F3", "octave": 1, "loud": 4, "turns": [1, 2], "short": true, "cut": [40, null]},
+  "trumpets short": {"take": "brass:Trumpet/stac/Sum_SHTrumpet_stac_{note}_v{layer}_rr{turn}.wav", "notes": "F2 A2 C3 D#3 F3 G3 A#3 D4 F4 A4 C5", "octave": 1, "loud": 3, "turns": [1, 2], "short": true, "cut": [140, null]},
+  "voice": {"take": "voice {note}", "notes": "C4 F#4 G#4", "loud": 1, "cut": [110, null], "bands": [[3500, 3, "high"]]},
+  "singing saxophone": {"take": "reeds:Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_{note}_var{layer}.wav", "notes": "A#1:2 A#2:4 A#3:3 A#4:2 C2:4 C3:1 C4:2 C5:2 D2:2 D3:1 D4:1 D5:3 E2:2 E3:3 E4:4 F#2:3 F#3:2 G4:3 G#4:3", "octave": 1, "loud": 1, "early": 0.02, "cut": [90, null], "bands": [[3000, 3, "high"]]},
+  "power left": {"take": "power left {note}", "notes": "F2 G2 A2 B2 D3 E3", "loud": 1, "short": true, "cut": [75, null]},
+  "power right": {"take": "power right {note}", "notes": "F2 F#2 A2 B2 C#3 E3 G3", "loud": 1, "short": true, "cut": [75, null]},
+  "chug": {"take": "chug {note} {turn}", "notes": "E2 C3 D3", "loud": 1, "turns": [1, 2], "short": true, "cut": [70, null], "bands": [[330, -4, 1.0], [1500, 8, 0.7], [2200, 16, "high"]]},
+  "muted guitar": {"pack": "guitars", "file": "Muted Electric Guitar.sfz"},
+  "clean guitar": {"pack": "guitars", "file": "Clean Electric Guitar.sfz"},
+  "electric bass": {"pack": "basses", "file": "Electric Bass.sfz", "velocities": [60, 90, 115]},
+  "lead guitar": {"pack": "guitars", "file": "Lead Guitar.sfz", "vibrato": [16, 5.6, 0.3]}
+ },
+ "synths": {
+  "rolling bass": {"in_step": true, "waves": [["saw", 0, -5, 0], ["saw", 0, 5, 0], ["pulse", 0, 0, -4], ["sine", 0, 0, -2]], "drift": 2, "adsr": [0.002, 0.18, 0.55, 0.04], "filter": [950, 1.1, 0.35], "sweep": [1.9, 0.001, 0.13, 0.0, 0.05], "touch": 1.2, "drive": 4, "cut": [32, null]},
+  "octave bass": {"in_step": true, "waves": [["pulse", 0, 0, 0], ["saw", 0, 4, -3], ["sine", 0, 0, -3]], "duty": [0.42, 0, 0], "drift": 1, "adsr": [0.002, 0.16, 0.42, 0.04], "filter": [1200, 1.5, 0.4], "sweep": [2.0, 0.001, 0.1, 0.0, 0.05], "touch": 1.2, "drive": 3, "cut": [32, null]},
+  "rubber bass": {"waves": [["sine", 0, 0, 0]], "fm": [[1, 2.0, 0.4, 0.55], [2, 1.4, 0.12, 0.1], [5, 0.5, 0.03, 0]], "drift": 0, "adsr": [0.002, 0.7, 0.35, 0.06], "drive": 3, "cut": [32, null]},
+  "slap bass": {"waves": [["sine", 0, 0, 0]], "fm": [[1, 2.6, 0.16, 0.5], [3, 2.2, 0.06, 0.05], [7, 1.1, 0.02, 0]], "drift": 0, "adsr": [0.001, 0.4, 0.2, 0.05], "drive": 5, "cut": [38, null]},
+  "dark bass": {"in_step": true, "waves": [["saw", 0, -9, 0], ["saw", 0, 9, 0], ["pulse", 0, 0, -2], ["sine", 0, 0, 0]], "drift": 3, "adsr": [0.002, 0.25, 0.7, 0.04], "filter": [650, 1.9, 0.35], "sweep": [2.5, 0.002, 0.2, 0.1, 0.05], "touch": 1.2, "drive": 13, "cut": [34, 6500]},
+  "warm bass": {"in_step": true, "waves": [["triangle", 0, 0, 0], ["saw", 0, 3, -3], ["sine", 0, 0, -2]], "adsr": [0.006, 0.7, 0.75, 0.1], "filter": [900, 0.9, 0.4], "sweep": [1.4, 0.005, 0.3, 0.25, 0.1], "slide": 0.05, "drive": 6, "cut": [30, null]},
+  "night pad": {"waves": [["saw", 0, -6, 0], ["saw", 0, 7, -1], ["pulse", 0, 0, -5]], "voices": 2, "spread": 8, "wide": 0.85, "drift": 5, "duty": [0.5, 0.2, 0.35], "adsr": [0.35, 1.5, 0.85, 0.7], "filter": [950, 0.9, 0.5], "sweep": [0.9, 0.6, 2.0, 0.6, 0.7], "sway": [0.25, 0.15], "cut": [140, null]},
+  "string machine": {"waves": [["saw", 0, 0, 0], ["saw", 12, 3, -2]], "voices": 3, "spread": 10, "wide": 0.9, "drift": 4, "adsr": [0.14, 0.8, 0.9, 0.4], "filter": [4200, 0.7, 0.3], "cut": [260, 9500]},
+  "brass": {"in_step": true, "waves": [["saw", 0, -7, 0], ["saw", 0, 7, 0]], "voices": 2, "spread": 5, "wide": 0.75, "drift": 4, "adsr": [0.012, 0.5, 0.8, 0.2], "filter": [800, 1.0, 0.5], "sweep": [2.3, 0.05, 0.5, 0.55, 0.22], "touch": 1.5, "bend": [-0.3, 0.05], "cut": [95, null]},
+  "electric keys": {"in_step": true, "waves": [["sine", 0, -2, 0]], "voices": 2, "spread": 4, "wide": 0.5, "fm": [[1, 1.5, 1.6, 0.35]], "drift": 1, "adsr": [0.002, 2.6, 0.08, 0.25], "cut": [80, null]},
+  "crystal": {"in_step": true, "waves": [["sine", 0, 0, 0], ["sine", 12, 4, -9]], "voices": 2, "spread": 6, "wide": 0.8, "fm": [[3.5, 1.7, 0.9, 0.15], [7.07, 0.6, 0.25, 0.0]], "drift": 1, "adsr": [0.002, 2.8, 0.0, 0.6], "cut": [200, null]},
+  "pluck": {"in_step": true, "waves": [["saw", 0, -5, 0], ["pulse", 0, 6, -2]], "voices": 2, "spread": 8, "wide": 0.7, "adsr": [0.002, 0.5, 0.0, 0.12], "filter": [750, 1.3, 0.6], "sweep": [2.7, 0.001, 0.22, 0.0, 0.1], "touch": 1.2, "cut": [120, null]},
+  "arp": {"in_step": true, "waves": [["pulse", 0, 0, 0], ["saw", 0, 6, -5]], "voices": 2, "spread": 6, "wide": 0.7, "duty": [0.3, 0.12, 0.4], "adsr": [0.002, 0.22, 0.25, 0.07], "filter": [1400, 1.4, 0.5], "sweep": [1.6, 0.001, 0.16, 0.0, 0.08], "touch": 1.5, "cut": [200, null]},
+  "chip": {"waves": [["pulse", 0, 0, 0]], "duty": [0.25, 0, 0], "drift": 0, "adsr": [0.001, 0.15, 0.6, 0.03], "vibrato": [12, 6, 0.2], "cut": [180, 11000]},
+  "hard stab": {"in_step": true, "waves": [["pulse", 0, -7, 0], ["pulse", 12, 6, -5], ["saw", 0, 8, -4], ["pulse", -12, 0, -9]], "voices": 2, "spread": 7, "wide": 0.8, "duty": [0.22, 0, 0], "drift": 2, "adsr": [0.001, 0.13, 0.12, 0.04], "filter": [900, 2.2, 0.5], "sweep": [3.0, 0.001, 0.09, 0.0, 0.05], "touch": 1.2, "drive": 6, "cut": [110, null]},
+  "lead": {"in_step": true, "waves": [["saw", 0, -8, 0], ["saw", 0, 8, 0], ["pulse", -12, 0, -7]], "voices": 2, "spread": 4, "wide": 0.45, "drift": 3, "adsr": [0.008, 0.4, 0.85, 0.16], "filter": [2300, 1.2, 0.5], "sweep": [1.2, 0.01, 0.5, 0.45, 0.2], "vibrato": [15, 5.4, 0.3], "slide": 0.05, "touch": 1.0, "drive": 3, "cut": [170, null]},
+  "soft lead": {"in_step": true, "waves": [["triangle", 0, 0, 0], ["saw", 0, 5, -5], ["sine", 12, 0, -14]], "voices": 2, "spread": 5, "wide": 0.4, "drift": 3, "adsr": [0.03, 0.5, 0.85, 0.25], "filter": [3000, 0.9, 0.5], "sweep": [0.7, 0.05, 0.6, 0.3, 0.3], "vibrato": [13, 5.0, 0.35], "slide": 0.08, "cut": [180, null]},
+  "mean lead": {"in_step": true, "waves": [["saw", 0, -10, 0], ["saw", 0, 10, 0], ["pulse", -12, 0, -3]], "voices": 2, "spread": 4, "wide": 0.45, "drift": 3, "adsr": [0.005, 0.3, 0.9, 0.1], "filter": [1500, 1.9, 0.5], "sweep": [1.8, 0.005, 0.3, 0.4, 0.1], "vibrato": [18, 5.8, 0.35], "slide": 0.04, "drive": 9, "cut": [150, 8000]},
+  "growling bass": {"in_step": true, "waves": [["saw", 0, -6, 0], ["saw", 0, 6, 0], ["sine", 0, 0, 1]], "drift": 2, "adsr": [0.004, 0.4, 0.9, 0.1], "filter": [420, 2.4, 0.3], "sweep": [1.0, 0.004, 0.4, 0.4, 0.1], "sway": [1.15, 3.33], "drive": 8, "cut": [34, 7000]},
+  "wide bass": {"waves": [["saw", 0, 0, 0], ["pulse", 0, 0, -6]], "voices": 5, "spread": 16, "wide": 0.9, "drift": 3, "adsr": [0.004, 0.6, 0.8, 0.12], "filter": [1100, 1.0, 0.4], "sweep": [1.6, 0.004, 0.5, 0.35, 0.12]},
+  "engine": {"waves": [["saw", 0, -7, 0], ["saw", 0, 7, 0], ["sine", 0, 0, 0]], "voices": 3, "spread": 10, "wide": 0.7, "drift": 6, "adsr": [0.3, 1, 1, 0.5], "filter": [420, 1.4, 0.3], "sway": [0.7, 0.083], "drive": 5, "cut": [34, null]},
+  "electric tines": {"in_step": true, "waves": [["sine", 0, 2, 0]], "voices": 2, "spread": 4, "wide": 0.7, "fm": [[14, 0.75, 0.3, 0.04]], "drift": 1, "adsr": [0.001, 1.5, 0.0, 0.25], "cut": [200, null]},
+  "laser": {"waves": [["pulse", 0, 0, 0], ["sine", 0, 0, 0]], "duty": [0.4, 0, 0], "drift": 0, "bend": [44, 0.2], "adsr": [0.001, 0.2, 0.2, 0.08], "cut": [120, 9000]},
+  "long laser": {"waves": [["pulse", 0, 0, 0], ["saw", 0, 9, -3]], "voices": 2, "spread": 10, "wide": 0.7, "drift": 0, "bend": [50, 1.1], "adsr": [0.001, 0.8, 0.3, 0.15], "cut": [110, 9000]},
+  "machine": {"waves": [["pulse", 0, 0, 0], ["saw", 0, 6, -3], ["pulse", 12, -4, -8]], "duty": [0.35, 0, 0], "voices": 2, "spread": 6, "wide": 0.6, "drift": 1, "adsr": [0.05, 1, 1, 0.3], "filter": [1500, 0.9, 0.3], "cut": [60, null]},
+  "golden brass": {"waves": [["saw", 0, -4, 0], ["pulse", 0, 4, -4]], "duty": [0.42, 0.12, 0.4], "voices": 2, "spread": 6, "wide": 0.7, "drift": 4, "adsr": [0.13, 1.2, 0.92, 0.95], "filter": [230, 1.0, 0.5], "sweep": [3.5, 0.3, 1.8, 0.72, 0.9], "vibrato": [13, 4.8, 0.9], "cut": [90, null]},
+  "mock guitar": {"mono": true, "in_step": true, "waves": [["pulse", 0, 0, 0], ["saw", 0, 7, -3]], "duty": [0.32, 0.18, 0.5], "drift": 0, "adsr": [0.002, 1.5, 0.75, 0.08], "filter": [1500, 0.35, 0.6], "sweep": [1.3, 0.002, 0.3, 0.45, 0.1], "slide": 0.05, "cut": [140, null]},
+  "haze chord": {"waves": [["saw", 0, 0, 0]], "voices": 6, "spread": 24, "wide": 0.45, "drift": 9, "adsr": [0.004, 2.0, 0.0, 0.5], "filter": [430, 1.3, 0.3], "sweep": [2.1, 0.053, 0.9, 0.0, 0.4], "touch": 0.8, "drive": 6, "cut": [90, null]},
+  "closing bass": {"mono": true, "in_step": true, "waves": [["pulse", 0, 0, 0], ["sine", 0, 0, -1]], "duty": [0.34, 0.1, 0.3], "drift": 0, "adsr": [0.004, 1.4, 0.55, 0.12], "filter": [300, 0.3, 0.4], "sweep": [2.6, 0.004, 1.0, 0.0, 0.1], "slide": 0.07, "drive": 4, "cut": [32, null]},
+  "haze lead": {"mono": true, "in_step": true, "waves": [["pulse", 0, 0, 0], ["triangle", 0, 6, -4]], "duty": [0.48, 0.04, 0.3], "drift": 0, "adsr": [0.03, 0.6, 0.8, 0.2], "filter": [1700, 0.15, 0.5], "sweep": [0.6, 0.02, 0.5, 0.4, 0.2], "slide": 0.13, "cut": [170, null]},
+  "overdriven bass": {"in_step": true, "waves": [["saw", 0, -11, 0], ["saw", 0, 11, 0], ["pulse", 0, 0, -3], ["sine", 0, 0, 1]], "duty": [0.28, 0, 0], "drift": 2, "adsr": [0.001, 0.2, 0.75, 0.03], "filter": [540, 2.1, 0.35], "sweep": [3.0, 0.001, 0.11, 0.1, 0.04], "touch": 1.2, "drive": 17, "cut": [34, 7500]},
+  "ripple bass": {"in_step": true, "waves": [["saw", 0, 0, 0], ["pulse", 0, 0, -2]], "duty": [0.5, 0, 0], "drift": 0, "adsr": [0.001, 0.24, 0.0, 0.03], "filter": [420, 1.4, 0.4], "sweep": [2.6, 0.001, 0.19, 0.0, 0.04], "drive": 3, "cut": [34, null]}
+ },
+ "sounds": [
+  {"file": "Drums/Kicks/Kick Retrowave Arena", "about": "a kick in an empty stadium", "seconds": 2.4, "fade": 1.2, "drive": 3, "layers": [
+   {"thump": [185, 50], "bend": 0.026, "seconds": 0.7, "level": 2},
+   {"take": "skins:Bass Drum 1/BDrumNew_hit_v7_rr1_Sum.wav", "length": 0.4, "fall": 0.25, "cut": [70, null], "bands": [[230, -5, 0.9], [2500, 9, "high"]], "level": -7, "hall": "arena", "wet": 1},
+   {"noise": 0, "seconds": 0.014, "cut": [1800, 9000], "fall": 0.01, "level": -11, "hall": "arena", "wet": 1}]},
+  {"file": "Drums/Kicks/Kick Retrowave Club", "about": "a round kick for four to the floor", "seconds": 0.6, "fade": 0.12, "drive": 4, "layers": [
+   {"thump": [240, 52], "bend": 0.022, "seconds": 0.62, "level": 0},
+   {"noise": 3, "seconds": 0.03, "cut": [250, 1400], "fall": 0.025, "level": -13},
+   {"noise": 0, "seconds": 0.01, "cut": [3000, 11000], "fall": 0.008, "level": -17}]},
+  {"file": "Drums/Kicks/Kick Retrowave Dark", "about": "a kick driven until it growls", "seconds": 0.7, "fade": 0.15, "cut": [30, 7500], "layers": [
+   {"thump": [185, 47], "bend": 0.035, "seconds": 0.75, "drive": 15, "level": 0},
+   {"take": "skins:Bass Drum 1/BDrumNew_hit_v7_rr2_Sum.wav", "length": 0.35, "fall": 0.2, "cut": [90, null], "bands": [[2500, 8, "high"]], "drive": 14, "level": -9},
+   {"noise": 1, "seconds": 0.02, "cut": [1200, 8000], "fall": 0.016, "level": -15}]},
+  {"file": "Drums/Kicks/Kick Retrowave Deep", "about": "a soft knock and a long, low tail", "seconds": 1.1, "fade": 0.3, "drive": 2, "layers": [
+   {"thump": [130, 44], "bend": 0.045, "seconds": 1.1, "level": 0},
+   {"noise": 2, "seconds": 0.02, "cut": [600, 5000], "fall": 0.016, "level": -17}]},
+  {"file": "Drums/Kicks/Kick Retrowave Gated", "about": "a big drum in a room whose door slams shut", "seconds": 0.3, "fade": 0.025, "drive": 4, "layers": [
+   {"thump": [210, 53], "bend": 0.021, "seconds": 0.55, "level": 2},
+   {"take": "skins:Bass Drum 1/BDrumNew_hit_v7_rr1_Sum.wav", "length": 0.3, "fall": 0.2, "cut": [80, null], "bands": [[230, -4, 0.9], [2500, 9, "high"]], "level": -6, "hall": "long gate", "wet": 2},
+   {"noise": 0, "seconds": 0.016, "cut": [1500, 9000], "fall": 0.012, "level": -11, "hall": "long gate", "wet": 3}]},
+  {"file": "Drums/Kicks/Kick Retrowave Punch", "about": "a short, hard kick with a knock in it", "seconds": 0.42, "fade": 0.1, "drive": 6, "layers": [
+   {"thump": [290, 58], "bend": 0.017, "seconds": 0.42, "level": 0},
+   {"take": "skins:Bass Drum 1/BDrumNew_hit_v7_rr2_Sum.wav", "length": 0.25, "fall": 0.15, "cut": [110, null], "bands": [[3000, 9, "high"]], "level": -6},
+   {"noise": 0, "seconds": 0.012, "cut": [2500, 10000], "fall": 0.009, "level": -13}]},
+  {"file": "Drums/Kicks/Kick Retrowave Soft", "about": "a muffled kick for slow songs", "seconds": 0.7, "fade": 0.2, "cut": [30, 2200], "layers": [
+   {"thump": [105, 48], "bend": 0.04, "seconds": 0.75, "level": 0},
+   {"take": "skins:Bass Drum 1/BDrumNew_hit_v5_rr1_Sum.wav", "length": 0.4, "fall": 0.25, "cut": [60, 1500], "level": -7}]},
+  {"file": "Drums/Kicks/Kick Retrowave Tight", "about": "a dry tap of a kick that leaves room for the bass", "seconds": 0.24, "fade": 0.06, "drive": 7, "layers": [
+   {"thump": [230, 62], "bend": 0.016, "seconds": 0.28, "level": 0},
+   {"noise": 1, "seconds": 0.012, "cut": [1800, 9000], "fall": 0.009, "level": -15}]},
+  {"file": "Drums/Snares/Snare Retrowave Arena", "about": "a snare that rolls round an empty stadium", "seconds": 3.2, "fade": 1.6, "drive": 2, "layers": [
+   {"take": "skins:Snare Drum, Modern 1/Snare2_HitSN_v9_rr1_Mid.wav", "pitch": -2, "bands": [[4000, 9, "high"]], "level": 0, "hall": "arena", "wet": 1},
+   {"noise": 0.5, "seconds": 0.22, "cut": [1500, 12000], "shape": [[0, 0], [0.22, -32]], "level": -3, "hall": "arena", "wet": 2},
+   {"thump": [270, 180], "bend": 0.02, "seconds": 0.2, "level": -5}]},
+  {"file": "Drums/Snares/Snare Retrowave Crisp", "about": "a thin, bright snare made of two tones and hiss", "seconds": 0.35, "fade": 0.1, "drive": 7, "layers": [
+   {"thump": [240, 196], "bend": 0.015, "seconds": 0.18, "level": -2},
+   {"thump": [410, 335], "bend": 0.012, "seconds": 0.12, "level": -6},
+   {"noise": 0, "seconds": 0.32, "cut": [1800, 14000], "shape": [[0, 0], [0.32, -38]], "level": 0}]},
+  {"file": "Drums/Snares/Snare Retrowave Electric", "about": "an electronic drum: a falling tone and hiss that closes", "seconds": 0.55, "fade": 0.15, "drive": 3, "layers": [
+   {"thump": [390, 165], "bend": 0.045, "seconds": 0.42, "level": 0},
+   {"noise": 0.5, "seconds": 0.5, "cut": [500, null], "open": [[0, 12000], [0.12, 5000], [0.5, 1200]], "shape": [[0, 0], [0.5, -34]], "level": 0, "hall": "plate", "wet": -9}]},
+  {"file": "Drums/Snares/Snare Retrowave Gated", "about": "the snare of a thousand ballads: a huge room, cut off short", "seconds": 0.33, "fade": 0.025, "drive": 5, "layers": [
+   {"take": "skins:Snare Drum, Modern 1/Snare2_HitSN_v9_rr1_Mid.wav", "pitch": -1, "bands": [[210, 2, 1.2], [450, -4, 1.0], [3500, 11, "high"]], "level": 0, "hall": "long gate", "wet": 1},
+   {"noise": 0.5, "seconds": 0.15, "cut": [1200, 13000], "shape": [[0, 0], [0.02, -6], [0.15, -24]], "level": 1, "hall": "long gate", "wet": 0},
+   {"thump": [300, 186], "bend": 0.016, "seconds": 0.2, "level": -3}]},
+  {"file": "Drums/Snares/Snare Retrowave Gated Deep", "about": "a low, wide snare whose room is cut off late", "seconds": 0.5, "fade": 0.03, "drive": 5, "layers": [
+   {"take": "skins:Snare Drum, Modern 2/Snare3M_HitSN_v5_rr1_Mid.wav", "pitch": -4, "bands": [[400, -4, 1.0], [3000, 13, "high"]], "level": -1, "hall": "longest gate", "wet": 1},
+   {"take": "skins:Snare Drum, Modern 1/Snare2_HitSN_v9_rr2_Mid.wav", "pitch": -4, "bands": [[400, -4, 1.0], [3500, 11, "high"]], "level": -2, "hall": "longest gate", "wet": 1},
+   {"noise": 1, "seconds": 0.2, "cut": [900, 11000], "shape": [[0, 0], [0.02, -5], [0.2, -24]], "level": 1, "hall": "longest gate", "wet": 0},
+   {"thump": [230, 142], "bend": 0.02, "seconds": 0.3, "level": -2}]},
+  {"file": "Drums/Snares/Snare Retrowave Tight", "about": "a dry, dampened snare", "seconds": 0.22, "fade": 0.06, "drive": 3, "layers": [
+   {"take": "skins:Snare Drum, Modern 3/Snare4_HitSN_v5_rr1_Mid.wav", "length": 0.2, "fall": 0.1, "bands": [[4000, 9, "high"]], "level": 0},
+   {"noise": 0, "seconds": 0.13, "cut": [2000, 12000], "shape": [[0, 0], [0.13, -34]], "level": -4},
+   {"thump": [260, 200], "bend": 0.012, "seconds": 0.12, "level": -5}]},
+  {"file": "Drums/Snares/Snare Retrowave Wide", "about": "a snare and hands together, spread out by a chorus", "seconds": 0.9, "fade": 0.4, "drive": 3, "layers": [
+   {"take": "skins:Snare Drum, Modern 1/Snare2_HitSN_v7_rr1_Mid.wav", "bands": [[4000, 9, "high"]], "level": 0, "chorus": [0.9, 4], "hall": "plate", "wet": -3},
+   {"take": "metals:Claps/Clap_rr2.wav", "level": -4, "chorus": [0.7, 5], "hall": "plate", "wet": -2},
+   {"noise": 0.5, "seconds": 0.16, "cut": [1500, 12000], "shape": [[0, 0], [0.16, -28]], "level": -5, "chorus": [0.9, 4]}]},
+  {"file": "Drums/Claps/Clap Retrowave Electric", "about": "a drum machine's clap: hiss in four quick bursts", "seconds": 0.5, "fade": 0.15, "layers": [
+   {"noise": 1, "seconds": 0.03, "cut": [700, 7000], "bands": [[1150, 8, 1.4]], "shape": [[0, 0], [0.03, -24]], "times": [[0, -3], [0.0105, -2], [0.0215, -1]], "width": 0.5, "level": 0},
+   {"noise": 1, "seconds": 0.35, "cut": [700, 7000], "bands": [[1150, 8, 1.4]], "shape": [[0, 0], [0.35, -40]], "delay": 0.032, "width": 0.6, "level": 0, "hall": "plate", "wet": -8}]},
+  {"file": "Drums/Claps/Clap Retrowave Gated", "about": "a row of hands in the room with the slamming door", "seconds": 0.36, "fade": 0.04, "drive": 3, "layers": [
+   {"takes": ["metals:Claps/Clap_rr1.wav", "metals:Claps/Clap_rr3.wav", "metals:Claps/Clap_rr5.wav"], "loose": 0.012, "wide": 0.6, "level": 0, "hall": "gate", "wet": 3}]},
+  {"file": "Drums/Claps/Clap Retrowave Tight", "about": "one dry clap", "seconds": 0.18, "fade": 0.06, "drive": 6, "layers": [
+   {"take": "metals:Claps/Clap_rr4.wav", "length": 0.16, "fall": 0.08, "bands": [[3000, 3, "high"]], "level": 0},
+   {"noise": 1, "seconds": 0.1, "cut": [900, 8000], "shape": [[0, 0], [0.1, -34]], "level": -5}]},
+  {"file": "Drums/Claps/Clap Retrowave Wide", "about": "claps from every side, with a bright tail", "seconds": 1.4, "fade": 0.7, "layers": [
+   {"takes": ["metals:Claps/Clap_rr1.wav", "metals:Claps/Clap_rr2.wav", "metals:Claps/Clap_rr5.wav", "metals:Claps/Clap_rr6.wav"], "loose": 0.022, "wide": 0.9, "level": 0, "chorus": [0.6, 5], "hall": "plate", "wet": 0},
+   {"noise": 1, "seconds": 0.12, "cut": [900, 9000], "shape": [[0, 0], [0.12, -24]], "level": -6, "hall": "plate", "wet": 0}]},
+  {"file": "Drums/Hats/Hat Retrowave Closed", "about": "a drum machine's closed hat", "seconds": 0.09, "fade": 0.03, "layers": [
+   {"metal": [317, 465, 529, 684, 791, 1013], "width": 0.5, "seconds": 0.09, "cut": [6800, null], "shape": [[0, 0], [0.09, -44]], "level": 0},
+   {"noise": -1, "seconds": 0.06, "rise": 0.0004, "width": 0.5, "cut": [8000, null], "shape": [[0, 0], [0.06, -40]], "level": -5}]},
+  {"file": "Drums/Hats/Hat Retrowave Closed Soft", "about": "the closed hat, darker and shorter", "hidden": true, "seconds": 0.06, "fade": 0.02, "layers": [
+   {"metal": [317, 465, 529, 684, 791, 1013], "width": 0.5, "seconds": 0.06, "cut": [5000, 11000], "shape": [[0, 0], [0.06, -40]], "level": 0},
+   {"noise": 0, "seconds": 0.05, "cut": [6000, 13000], "shape": [[0, 0], [0.05, -40]], "level": -6}]},
+  {"file": "Drums/Hats/Hat Retrowave Half Open", "about": "the same hat, not quite closed", "hidden": true, "seconds": 0.26, "fade": 0.08, "layers": [
+   {"metal": [317, 465, 529, 684, 791, 1013], "width": 0.5, "seconds": 0.26, "cut": [6500, null], "shape": [[0, 0], [0.26, -40]], "level": 0},
+   {"noise": -1, "seconds": 0.2, "cut": [8000, null], "shape": [[0, 0], [0.2, -40]], "level": -7}]},
+  {"file": "Drums/Hats/Hat Retrowave Open", "about": "a drum machine's open hat", "seconds": 0.55, "fade": 0.12, "layers": [
+   {"metal": [317, 465, 529, 684, 791, 1013], "width": 0.5, "seconds": 0.55, "cut": [6500, null], "shape": [[0, 0], [0.55, -38]], "level": 0},
+   {"noise": -1, "seconds": 0.5, "cut": [8000, null], "shape": [[0, 0], [0.5, -40]], "level": -8}]},
+  {"file": "Drums/Hats/Hat Retrowave Stick", "about": "a real hi-hat, closed and played with a stick", "seconds": 0.16, "fade": 0.05, "layers": [
+   {"take": "metals:Hi-Hat Cymbal/HiHat_HitC_v4_rr1_Mid.wav", "length": 0.16, "fall": 0.08, "cut": [900, null], "bands": [[9000, 3, "high"]], "width": 0.6, "level": 0}]},
+  {"file": "Drums/Hats/Hat Retrowave Stick Open", "about": "a real hi-hat, open and splashy", "seconds": 0.8, "fade": 0.4, "layers": [
+   {"take": "metals:Hi-Hat Cymbal/HiHat_HitO_rr1_Mid.wav", "length": 0.8, "fall": 0.4, "cut": [900, null], "bands": [[9000, 3, "high"]], "width": 0.6, "level": 0}]},
+  {"file": "Drums/Cymbals/Cymbal Retrowave Crash", "about": "a bright, hissing crash", "seconds": 2.8, "fade": 1.6, "layers": [
+   {"take": "metals:Suspended Cymbal 1/susCymb1_hit_fff1.wav", "length": 2.8, "cut": [350, null], "bands": [[700, -4, 0.8], [6000, 7, "high"]], "shape": [[0, 0], [2.8, -12]], "level": 0, "chorus": [0.5, 3]},
+   {"noise": -0.5, "seconds": 2.0, "cut": [3500, null], "shape": [[0, 0], [0.08, -7], [2.0, -40]], "level": -1},
+   {"metal": [407, 563, 641, 823, 997, 1259], "seconds": 1.6, "cut": [4500, null], "shape": [[0, -2], [1.6, -36]], "level": -11}]},
+  {"file": "Drums/Cymbals/Cymbal Retrowave Crash Gated", "about": "a crash that the mixing desk cuts off short", "seconds": 0.6, "fade": 0.06, "layers": [
+   {"take": "metals:Clash Cymbals 2/cymbal_crash2_fff1.wav", "length": 0.58, "fall": 0.04, "cut": [300, null], "bands": [[6000, 5, "high"]], "level": 0},
+   {"noise": -1, "seconds": 0.58, "cut": [4500, null], "shape": [[0, 0], [0.1, -7], [0.58, -12]], "fall": 0.04, "level": -5}]},
+  {"file": "Drums/Cymbals/Cymbal Retrowave Ride", "about": "a glassy ride made of pulses", "seconds": 1.6, "fade": 0.8, "layers": [
+   {"metal": [523, 779, 951, 1187, 1423, 1871], "seconds": 1.6, "cut": [3500, null], "shape": [[0, 0], [0.03, -7], [1.6, -38]], "level": 0, "chorus": [0.4, 2]},
+   {"noise": -1, "seconds": 0.04, "cut": [6000, null], "fall": 0.035, "level": -8}]},
+  {"file": "Drums/Cymbals/Cymbal Retrowave Splash", "about": "a small, quick crash", "seconds": 0.9, "fade": 0.5, "layers": [
+   {"take": "metals:Suspended Cymbal 2/susCymb2_hit_f1.wav", "pitch": 7, "length": 0.9, "cut": [700, null], "bands": [[7000, 5, "high"]], "shape": [[0, 0], [0.9, -30]], "level": 0},
+   {"noise": -0.5, "seconds": 0.6, "cut": [4500, null], "shape": [[0, 0], [0.06, -6], [0.6, -38]], "level": -3}]},
+  {"file": "Drums/Percussion/Perc Retrowave Clave", "about": "a clean, high tick", "seconds": 0.14, "fade": 0.05, "drive": 4, "layers": [
+   {"thump": [2350, 2320], "bend": 0.01, "seconds": 0.13, "level": 0, "hall": "room", "wet": -12},
+   {"noise": 0, "seconds": 0.004, "cut": [3000, null], "fall": 0.003, "level": -18}]},
+  {"file": "Drums/Percussion/Perc Retrowave Conga", "about": "a drum machine's idea of a conga", "seconds": 0.36, "fade": 0.12, "drive": 5, "layers": [
+   {"thump": [470, 372], "bend": 0.012, "seconds": 0.36, "level": 0, "hall": "room", "wet": -12},
+   {"noise": 1, "seconds": 0.012, "cut": [700, 6000], "fall": 0.01, "level": -15}]},
+  {"file": "Drums/Percussion/Perc Retrowave Cowbell", "about": "two pulses that make a cowbell", "seconds": 0.5, "fade": 0.15, "drive": 5, "layers": [
+   {"metal": [587, 871], "seconds": 0.5, "cut": [450, 5500], "bands": [[880, 5, 1.0]], "shape": [[0, 0], [0.04, -7], [0.5, -40]], "level": 0, "width": 0.3}]},
+  {"file": "Drums/Percussion/Perc Retrowave Rimshot", "about": "a hard, short knock on a rim", "seconds": 0.16, "fade": 0.06, "drive": 8, "layers": [
+   {"thump": [1800, 1690], "bend": 0.004, "seconds": 0.08, "level": 0},
+   {"thump": [560, 450], "bend": 0.006, "seconds": 0.1, "level": -1},
+   {"noise": 0, "seconds": 0.03, "cut": [2000, 9000], "shape": [[0, 0], [0.03, -26]], "level": -8, "hall": "room", "wet": -6}]},
+  {"file": "Drums/Percussion/Perc Retrowave Shaker", "about": "one stroke of a shaker, crisp and small", "seconds": 0.2, "fade": 0.06, "drive": 4, "layers": [
+   {"take": "metals:Shaker, Small/Mid_ShakerHighFaster_Down_rr1.wav", "length": 0.2, "fall": 0.08, "cut": [2500, null], "bands": [[8000, 3, "high"]], "level": 0},
+   {"noise": 0, "seconds": 0.12, "cut": [5000, 13000], "rise": 0.03, "fall": 0.07, "level": -7, "width": 0.6}]},
+  {"file": "Drums/Percussion/Perc Retrowave Tambourine", "about": "a tambourine in a bright plate", "seconds": 0.9, "fade": 0.5, "layers": [
+   {"take": "metals:Tambourine 1/Tamb1_Hit_v2_rr1_Mid.wav", "length": 0.6, "fall": 0.3, "cut": [900, null], "width": 0.5, "level": 0, "hall": "plate", "wet": -8}]},
+  {"file": "Drums/Percussion/Perc Retrowave Zap", "about": "a tone that falls from high to low in an instant", "seconds": 0.24, "fade": 0.06, "layers": [
+   {"play": "laser", "notes": "E3", "seconds": 0.12, "level": 0, "hall": "room", "wet": -12}]},
+  {"file": "Drums/Percussion/Tom Retrowave Electric Floor", "about": "the lowest of four electronic toms", "seconds": 1.0, "fade": 0.3, "drive": 2, "layers": [
+   {"thump": [150, 66], "bend": 0.11, "seconds": 0.95, "level": 0, "hall": "plate", "wet": -12},
+   {"noise": 1, "seconds": 0.12, "cut": [300, 5000], "shape": [[0, 0], [0.12, -30]], "level": -10, "hall": "plate", "wet": -8}]},
+  {"file": "Drums/Percussion/Tom Retrowave Electric High", "about": "an electronic tom: a tone that falls as it fades", "seconds": 0.65, "fade": 0.2, "drive": 2, "layers": [
+   {"thump": [395, 176], "bend": 0.09, "seconds": 0.6, "level": 0, "hall": "plate", "wet": -11},
+   {"noise": 1, "seconds": 0.08, "cut": [600, 8000], "shape": [[0, 0], [0.08, -30]], "level": -9, "hall": "plate", "wet": -8}]},
+  {"file": "Drums/Percussion/Tom Retrowave Electric Low", "about": "the third of four electronic toms", "seconds": 0.85, "fade": 0.25, "drive": 2, "layers": [
+   {"thump": [212, 93], "bend": 0.1, "seconds": 0.8, "level": 0, "hall": "plate", "wet": -12},
+   {"noise": 1, "seconds": 0.1, "cut": [400, 6000], "shape": [[0, 0], [0.1, -30]], "level": -10, "hall": "plate", "wet": -8}]},
+  {"file": "Drums/Percussion/Tom Retrowave Electric Mid", "about": "the second of four electronic toms", "seconds": 0.75, "fade": 0.2, "drive": 2, "layers": [
+   {"thump": [290, 128], "bend": 0.095, "seconds": 0.7, "level": 0, "hall": "plate", "wet": -11},
+   {"noise": 1, "seconds": 0.09, "cut": [500, 7000], "shape": [[0, 0], [0.09, -30]], "level": -9, "hall": "plate", "wet": -8}]},
+  {"file": "Drums/Percussion/Tom Retrowave Gated High", "about": "a real tom in the room with the slamming door", "seconds": 0.4, "fade": 0.03, "drive": 4, "layers": [
+   {"take": "skins:Tom 1/Stick/TomH_HitS_v4_rr1_Mid.wav", "pitch": 5, "length": 0.4, "bands": [[2500, 11, "high"]], "level": 0, "hall": "long gate", "wet": 2},
+   {"thump": [185, 145], "bend": 0.03, "seconds": 0.4, "level": -4},
+   {"noise": 1, "seconds": 0.03, "cut": [800, 8000], "shape": [[0, 0], [0.03, -24]], "level": -9, "hall": "long gate", "wet": 3}]},
+  {"file": "Drums/Percussion/Tom Retrowave Gated Low", "about": "the floor tom of the same three", "seconds": 0.48, "fade": 0.03, "drive": 4, "layers": [
+   {"take": "skins:Tom 2/Stick/TomL_HitS_v4_rr1_Mid.wav", "pitch": -3, "length": 0.48, "bands": [[2500, 12, "high"]], "level": 0, "hall": "long gate", "wet": 1},
+   {"thump": [100, 74], "bend": 0.04, "seconds": 0.6, "level": -2},
+   {"noise": 1, "seconds": 0.03, "cut": [600, 6000], "shape": [[0, 0], [0.03, -24]], "level": -9, "hall": "long gate", "wet": 3}]},
+  {"file": "Drums/Percussion/Tom Retrowave Gated Mid", "about": "the middle tom of the same three", "seconds": 0.44, "fade": 0.03, "drive": 4, "layers": [
+   {"take": "skins:Tom 1/Stick/TomH_HitS_v4_rr2_Mid.wav", "pitch": 0, "length": 0.44, "bands": [[2500, 11, "high"]], "level": 0, "hall": "long gate", "wet": 1},
+   {"thump": [140, 106], "bend": 0.035, "seconds": 0.5, "level": -3},
+   {"noise": 1, "seconds": 0.03, "cut": [700, 7000], "shape": [[0, 0], [0.03, -24]], "level": -9, "hall": "long gate", "wet": 3}]},
+  {"file": "Bass/Bass Retrowave Bounce A1", "about": "a short, round pulse for octaves that bounce", "seconds": 0.34, "fade": 0.06, "layers": [
+   {"play": "octave bass", "notes": "A1", "seconds": 0.24}]},
+  {"file": "Bass/Bass Retrowave Dark A1", "about": "two saws driven hard, with a filter that snaps shut", "seconds": 1.6, "fade": 0.2, "layers": [
+   {"play": "dark bass", "notes": "A1", "seconds": 1.4}]},
+  {"file": "Bass/Bass Retrowave Growl A1", "about": "a bass whose filter opens and closes as it is held", "seconds": 2.6, "fade": 0.3, "layers": [
+   {"play": "growling bass", "notes": "A1", "seconds": 2.3}]},
+  {"file": "Bass/Bass Retrowave Rolling A1", "about": "one of the sixteen short notes in a bar that rolls", "seconds": 0.3, "fade": 0.05, "layers": [
+   {"play": "rolling bass", "notes": "A1", "seconds": 0.2}]},
+  {"file": "Bass/Bass Retrowave Rubber A1", "about": "a bass made of bent sines, soft and elastic", "seconds": 1.1, "fade": 0.2, "layers": [
+   {"play": "rubber bass", "notes": "A1", "seconds": 0.9}]},
+  {"file": "Bass/Bass Retrowave Slap A1", "about": "a digital slap: a hard front and a hollow tail", "seconds": 0.75, "fade": 0.15, "layers": [
+   {"play": "slap bass", "notes": "A1", "seconds": 0.55}]},
+  {"file": "Bass/Bass Retrowave Sub A1", "about": "almost a sine, to go under another bass", "seconds": 2.0, "fade": 0.25, "layers": [
+   {"tones": "A1", "partials": [[1, 0], [2, -20], [3, -26]], "seconds": 2, "rise": 0.006, "drive": 3}]},
+  {"file": "Bass/Bass Retrowave Warm A1", "about": "a soft triangle for slow lines", "seconds": 2.0, "fade": 0.25, "layers": [
+   {"play": "warm bass", "notes": "A1", "seconds": 1.7}]},
+  {"file": "Bass/Bass Retrowave Wide A1", "about": "many saws beside each other over one steady low tone", "seconds": 2.4, "fade": 0.3, "layers": [
+   {"play": "wide bass", "notes": "A1", "seconds": 2.1, "cut": [110, null], "chorus": [0.5, 4], "level": 0},
+   {"tones": "A1", "partials": [[1, 0], [2, -14]], "seconds": 2.1, "rise": 0.004, "fall": 0.1, "level": 1}]},
+  {"file": "Chords/Bell Retrowave Crystal A5", "about": "a bell of bent sines, in a chorus", "seconds": 2.8, "fade": 1.2, "hall": "night", "wet": -11, "layers": [
+   {"play": "crystal", "notes": "A5", "seconds": 1.4, "chorus": [0.6, 3], "level": 0}]},
+  {"file": "Chords/Chord Retrowave Bells Am", "about": "a glassy chord that rings on", "seconds": 5.5, "fade": 2.5, "layers": [
+   {"play": "crystal", "notes": "A4 C5 E5 A5", "seconds": 3.5, "strum": 0.012, "chorus": [0.6, 3], "hall": "night", "wet": -7},
+   {"play": "crystal", "notes": "A3 E4", "seconds": 3.5, "level": -6, "hall": "night", "wet": -9}]},
+  {"file": "Chords/Chord Retrowave Brass Am", "about": "a synthesizer playing the brass section, held", "seconds": 3.0, "fade": 1.0, "layers": [
+   {"play": "brass", "notes": "A2 E3 A3 C4 E4", "seconds": 1.6, "chorus": [0.6, 4], "hall": "plate", "wet": -8}]},
+  {"file": "Chords/Chord Retrowave Brass C", "about": "the same brass on C major", "seconds": 3.0, "fade": 1.0, "layers": [
+   {"play": "brass", "notes": "C3 G3 C4 E4 G4", "seconds": 1.6, "chorus": [0.6, 4], "hall": "plate", "wet": -8}]},
+  {"file": "Chords/Chord Retrowave Brass F", "about": "the same brass on F major", "seconds": 3.0, "fade": 1.0, "layers": [
+   {"play": "brass", "notes": "F2 C3 A3 C4 F4", "seconds": 1.6, "chorus": [0.6, 4], "hall": "plate", "wet": -8}]},
+  {"file": "Chords/Chord Retrowave Brass G", "about": "the same brass on G major", "seconds": 3.0, "fade": 1.0, "layers": [
+   {"play": "brass", "notes": "G2 D3 B3 D4 G4", "seconds": 1.6, "chorus": [0.6, 4], "hall": "plate", "wet": -8}]},
+  {"file": "Chords/Chord Retrowave Clean Guitar Am9", "about": "a clean guitar through every chorus pedal in the shop", "seconds": 4.0, "fade": 1.6, "squash": 4, "hall": "plate", "wet": -9, "layers": [
+   {"play": "clean guitar", "notes": "A2 E3 B3 C4 G4", "seconds": 2.6, "strum": 0.022, "release": 0.4, "chorus": [0.7, 6], "echo": [3, -14, 5], "bands": [[4000, 4, "high"]], "level": 0}]},
+  {"file": "Chords/Chord Retrowave Haze Am7", "about": "fat, dull saws that drift apart and back together, off a tape that has been in the sun", "seconds": 2.6, "fade": 1.0, "squash": 6, "cut": [null, 5200], "bands": [[2400, 3, 0.8]], "hall": "plate", "wet": -12, "layers": [
+   {"play": "haze chord", "notes": "A2 E3 G3 C4", "seconds": 1.6, "wow": [16, 0.7], "chorus": [0.4, 4], "echo": [1, -15, 5], "level": 0}]},
+  {"file": "Chords/Chord Retrowave Keys Am", "about": "a digital electric piano, soft and bright at once", "seconds": 4.0, "fade": 1.5, "layers": [
+   {"play": "electric keys", "notes": "A2 G3 C4 E4 B4", "seconds": 3.0, "strum": 0.006, "chorus": [0.7, 3], "hall": "plate", "wet": -11},
+   {"play": "electric tines", "notes": "A2 G3 C4 E4 B4", "seconds": 3.0, "strum": 0.006, "level": -7, "chorus": [0.7, 3], "hall": "plate", "wet": -11}]},
+  {"file": "Chords/Chord Retrowave Orchestra Hit Am", "about": "a real orchestra on one short chord, squeezed into an old sampler and gated", "seconds": 0.7, "fade": 0.05, "drive": 5, "cut": [60, 9000], "layers": [
+   {"play": "violins short", "notes": "E4 A4 C5 E5 A5", "seconds": 1, "players": 2, "level": 0, "hall": "long gate", "wet": -1},
+   {"play": "cellos short", "notes": "A2 E3 A3", "seconds": 1, "players": 2, "level": 0, "hall": "long gate", "wet": -2},
+   {"play": "horns short", "notes": "A3 C4 E4 A4", "seconds": 1, "level": -1, "hall": "long gate", "wet": -1},
+   {"play": "trumpets short", "notes": "A4 C5 E5", "seconds": 1, "level": -2, "hall": "long gate", "wet": -1},
+   {"play": "trombones short", "notes": "A2 E3 A3", "seconds": 1, "level": -1, "hall": "long gate", "wet": -2},
+   {"thump": [120, 55], "bend": 0.03, "seconds": 0.5, "level": -4}]},
+  {"file": "Chords/Chord Retrowave Pad Am", "about": "a warm pad that opens slowly", "seconds": 7.0, "fade": 2.5, "layers": [
+   {"play": "night pad", "notes": "A2 E3 A3 C4 E4 B4", "seconds": 4.5, "chorus": [0.4, 5], "hall": "night", "wet": -7}]},
+  {"file": "Chords/Chord Retrowave Pluck Am", "about": "a plucked chord and its echoes, from side to side", "seconds": 3.0, "fade": 1.0, "layers": [
+   {"play": "pluck", "notes": "A3 C4 E4 A4", "seconds": 0.4, "echo": [3, -7, 4.5], "hall": "plate", "wet": -9}]},
+  {"file": "Chords/Chord Retrowave Power A", "about": "two guitars, one on each side of a stage whose doors slam shut", "seconds": 2.4, "fade": 0.4, "drive": 3, "hall": "longest gate", "wet": -7, "cut": [60, null], "layers": [
+   {"play": "power left", "notes": "A2", "seconds": 1.7, "pan": -0.85, "release": 0.1, "level": 0},
+   {"play": "power right", "notes": "A2", "seconds": 1.7, "pan": 0.85, "release": 0.1, "level": 0},
+   {"play": "wide bass", "notes": "A1", "seconds": 1.6, "level": -7}]},
+  {"file": "Chords/Chord Retrowave Stab Am", "about": "a hollow, hard chord that is over before you can name it", "seconds": 0.45, "fade": 0.05, "drive": 3, "layers": [
+   {"play": "hard stab", "notes": "A2 E3 A3 C4 E4 A4", "seconds": 0.16, "chorus": [0.8, 3], "hall": "gate", "wet": -5}]},
+  {"file": "Chords/Chord Retrowave Strings Am", "about": "the thin, sweet strings of an ensemble machine", "seconds": 4.5, "fade": 1.6, "layers": [
+   {"play": "string machine", "notes": "A3 E4 A4 C5 E5", "seconds": 2.8, "ensemble": true, "hall": "night", "wet": -9}]},
+  {"file": "Chords/Chord Retrowave Swell A", "about": "the same sun over a whole city: an open fifth, neither major nor minor", "seconds": 6.5, "fade": 2.8, "hall": "vast", "wet": -8, "layers": [
+   {"play": "golden brass", "notes": "A2 E3 A3 E4", "seconds": 3.6, "chorus": [0.4, 3], "level": 0}]},
+  {"file": "Chords/Lead Retrowave Chip A5", "about": "a quarter of a pulse, as a game would say it", "seconds": 1.0, "fade": 0.15, "hall": "room", "wet": -20, "layers": [
+   {"play": "chip", "notes": "A5", "seconds": 0.8, "crush": [22050, 6], "level": 0}]},
+  {"file": "Chords/Lead Retrowave Mean A3", "about": "low, driven and in no mood", "seconds": 2.2, "fade": 0.8, "hall": "plate", "wet": -13, "layers": [
+   {"play": "mean lead", "notes": "A3", "seconds": 1.2, "glide": [[0, 7], [0.05, 0.4], [0.09, 0]], "chorus": [0.5, 2], "level": 0}]},
+  {"file": "Chords/Lead Retrowave Mock Guitar A4", "about": "a synthesizer that has bought a guitar amplifier: it bends up into the note and won't let go of it", "seconds": 3.0, "fade": 1.0, "cut": [130, 4300], "bands": [[2400, 5, 0.9]], "hall": "arena", "wet": -12, "layers": [
+   {"play": "mock guitar", "notes": "A4", "seconds": 1.9, "glide": [[0, -2], [0.1, -2], [0.24, 0], [0.7, 0.0], [0.7446, 0.42], [0.7893, 0.0], [0.8339, -0.42], [0.8786, -0.0], [0.9232, 0.42], [0.9679, 0.0], [1.0125, -0.42], [1.0571, -0.0], [1.1018, 0.42], [1.1464, 0.0], [1.1911, -0.42], [1.2357, -0.0], [1.2804, 0.42], [1.325, 0.0], [1.3696, -0.42], [1.4143, -0.0], [1.4589, 0.42], [1.5036, 0.0], [1.5482, -0.42], [1.5929, -0.0], [1.6375, 0.42], [1.6821, 0.0], [1.7268, -0.42], [1.8, 0], [1.98, -7]], "bands": [[900, 4, 0.8]], "phaser": [900, 1.5, 0.35, 0.5], "drive": 19, "squash": 4, "level": 0}]},
+  {"file": "Chords/Lead Retrowave Neon A4", "about": "the lead that you hear when you close your eyes: it slides up from below and shivers when it is held", "seconds": 2.8, "fade": 1.0, "hall": "night", "wet": -12, "layers": [
+   {"play": "lead", "notes": "A4", "seconds": 1.3, "glide": [[0, -5], [0.045, -5], [0.12, 0]], "chorus": [0.5, 2], "echo": [3, -13, 5], "level": 0}]},
+  {"file": "Chords/Lead Retrowave Saxophone A4", "about": "a scoop, a long high note and a fall, on a fire escape", "seconds": 3.4, "fade": 1.2, "hall": "plate", "wet": -12, "layers": [
+   {"play": "singing saxophone", "notes": "A4", "seconds": 2.0, "release": 0.16, "glide": [[0, -1.2], [0.07, -0.2], [0.11, 0], [1.75, 0], [2.05, -2.5]], "squash": 4, "echo": [3, -17, 4], "level": 0}]},
+  {"file": "Chords/Lead Retrowave Soft A4", "about": "the same evening, two streets away", "seconds": 2.8, "fade": 1.0, "hall": "night", "wet": -10, "layers": [
+   {"play": "soft lead", "notes": "A4", "seconds": 1.3, "chorus": [0.5, 2], "echo": [3, -13, 5], "level": 0}]},
+  {"file": "Chords/Lead Retrowave Swell A3", "about": "one golden note that rises like the sun behind a factory, and falls", "seconds": 6.0, "fade": 2.6, "hall": "vast", "wet": -7, "layers": [
+   {"play": "golden brass", "notes": "A3", "seconds": 3.0, "glide": [[0, 0], [2.7, 0], [3.7, -5]], "chorus": [0.4, 3], "level": 0}]},
+  {"file": "FX/Downlifter Retrowave Long", "about": "hiss and saws falling for two bars, into a wide room", "seconds": 6.5, "fade": 3, "layers": [
+   {"saws": "A3 A4 E4", "voices": 5, "spread": 18, "seconds": 5, "glide": [[0, 0], [4.5, -24]], "open": [[0, 6000], [4.5, 250]], "shape": [[0, 0], [4.8, -26]], "level": -3, "chorus": [0.4, 5], "hall": "arena", "wet": -4},
+   {"noise": 0, "seconds": 5, "cut": [200, null], "open": [[0, 14000], [4.5, 400]], "shape": [[0, 0], [4.8, -22]], "sharp": 1.2, "level": 0, "hall": "arena", "wet": -5}]},
+  {"file": "FX/Downlifter Retrowave Power", "about": "a machine losing its power", "seconds": 3.4, "fade": 0.6, "drive": 4, "layers": [
+   {"play": "machine", "notes": "A2", "seconds": 4, "glide": [[0, 0], [0.5, 0], [1.1, -5], [3.2, -34]], "shape": [[0, 0], [2.2, -3], [3.3, -40]], "level": 0, "chorus": [0.4, 3], "hall": "plate", "wet": -11},
+   {"noise": 1.5, "seconds": 3.2, "cut": [180, 5000], "open": [[0, 4500], [0.5, 4500], [3.1, 220]], "sharp": 1.6, "shape": [[0, 0], [0.5, 0], [3.2, -36]], "level": -8}]},
+  {"file": "FX/Fx Retrowave Cassette", "about": "a cassette goes in, the door shuts, and somebody presses play", "seconds": 2.2, "fade": 0.2, "drive": 2, "layers": [
+   {"take": "cassette in", "start": 2.45, "length": 1.4, "fall": 0.1, "cut": [60, null], "level": 0},
+   {"take": "cassette play", "start": 0.2, "length": 0.6, "fall": 0.15, "delay": 1.45, "level": 0}]},
+  {"file": "FX/Fx Retrowave Coin", "about": "one more try", "seconds": 0.7, "fade": 0.2, "layers": [
+   {"play": "chip", "notes": "A5", "seconds": 0.05, "level": -2},
+   {"play": "chip", "notes": "E6", "seconds": 0.05, "delay": 0.055, "level": -1},
+   {"play": "chip", "notes": "A6", "seconds": 0.45, "fall": 0.4, "delay": 0.11, "level": 0}]},
+  {"file": "FX/Fx Retrowave Power Up", "about": "you are twice as tall now", "seconds": 1.0, "fade": 0.2, "layers": [
+   {"play": "chip", "notes": "A4", "seconds": 0.045, "delay": 0.0, "level": -6.0},
+   {"play": "chip", "notes": "C#5", "seconds": 0.045, "delay": 0.045, "level": -5.5},
+   {"play": "chip", "notes": "F#5", "seconds": 0.045, "delay": 0.09, "level": -5.0},
+   {"play": "chip", "notes": "B4", "seconds": 0.045, "delay": 0.135, "level": -4.5},
+   {"play": "chip", "notes": "D#5", "seconds": 0.045, "delay": 0.18, "level": -4.0},
+   {"play": "chip", "notes": "G#5", "seconds": 0.045, "delay": 0.225, "level": -3.5},
+   {"play": "chip", "notes": "C#5", "seconds": 0.045, "delay": 0.27, "level": -3.0},
+   {"play": "chip", "notes": "F5", "seconds": 0.045, "delay": 0.315, "level": -2.5},
+   {"play": "chip", "notes": "A#5", "seconds": 0.045, "delay": 0.36, "level": -2.0},
+   {"play": "chip", "notes": "D#5", "seconds": 0.045, "delay": 0.405, "level": -1.5},
+   {"play": "chip", "notes": "G5", "seconds": 0.045, "delay": 0.45, "level": -1.0},
+   {"play": "chip", "notes": "C6", "seconds": 0.045, "delay": 0.495, "level": -0.5},
+   {"play": "chip", "notes": "C6", "seconds": 0.35, "fall": 0.3, "delay": 0.54, "level": 0}]},
+  {"file": "FX/Fx Retrowave Telephone", "about": "nobody has this number", "seconds": 3.2, "fade": 0.6, "hall": "room", "wet": -14, "layers": [
+   {"take": "telephone", "start": 6.85, "length": 2.6, "fall": 0.5, "cut": [250, null], "level": 0}]},
+  {"file": "FX/Impact Retrowave Deep", "about": "a drop to the floor under a slammed door", "seconds": 5.0, "fade": 2.8, "drive": 4, "layers": [
+   {"thump": [140, 31], "bend": 0.14, "seconds": 4.0, "level": 4},
+   {"take": "skins:Snare Drum, Modern 2/Snare3M_HitSN_v5_rr1_Mid.wav", "pitch": -9, "bands": [[2500, 8, "high"]], "level": -5, "hall": "arena", "wet": 4},
+   {"take": "skins:Bass Drum 1/BDrumNew_hit_v7_rr1_Sum.wav", "pitch": -3, "length": 1.5, "fall": 0.8, "bands": [[2500, 7, "high"]], "level": -2, "hall": "arena", "wet": 3},
+   {"noise": 3, "seconds": 1.6, "cut": [60, 3500], "shape": [[0, 0], [1.6, -34]], "level": -5, "hall": "arena", "wet": 2}]},
+  {"file": "FX/Impact Retrowave Neon", "about": "a crash, a low note and a chord of light", "seconds": 6.0, "fade": 3.5, "drive": 3, "layers": [
+   {"play": "crystal", "notes": "A4 E5 A5 C6", "seconds": 2.5, "level": -3, "echo": [3, -8, 4], "hall": "night", "wet": -3},
+   {"play": "wide bass", "notes": "A1 A2", "seconds": 2.2, "fall": 1.4, "level": -2, "hall": "arena", "wet": -10},
+   {"thump": [170, 42], "bend": 0.06, "seconds": 1.6, "level": 1},
+   {"take": "metals:Suspended Cymbal 1/susCymb1_hit_fff1.wav", "length": 5, "fall": 3, "cut": [400, null], "bands": [[6000, 5, "high"]], "level": -5, "hall": "arena", "wet": -5}]},
+  {"file": "FX/Laser Retrowave Fall", "about": "a long shot that rings from side to side", "seconds": 2.6, "fade": 0.9, "layers": [
+   {"play": "long laser", "notes": "A2", "seconds": 0.75, "echo": [1.5, -6, 4], "hall": "plate", "wet": -10}]},
+  {"file": "FX/Laser Retrowave Quick", "about": "three quick shots", "seconds": 0.75, "fade": 0.2, "layers": [
+   {"play": "laser", "notes": "A3", "seconds": 0.16, "times": [[0, 0], [0.12, -2], [0.24, -4]], "hall": "plate", "wet": -12}]},
+  {"file": "FX/Riser Retrowave Long 4 Bars 100 BPM", "about": "saws climbing an octave through an opening filter, for four bars at 100 BPM", "seconds": 9.6, "fade": 0.02, "layers": [
+   {"saws": "A2 E3 A3 E4", "voices": 5, "spread": 16, "seconds": 15.5, "glide": [[0, 0], [2, 0.3], [9.6, 12]], "open": [[0, 180], [5, 900], [9.6, 9000]], "sharp": 1.3, "shape": [[0, -26], [5, -9], [9.6, 0]], "level": 0, "chorus": [0.4, 4], "hall": "plate", "wet": -10},
+   {"noise": 0, "seconds": 9.6, "cut": [300, null], "open": [[0, 400], [5, 2500], [9.6, 15000]], "shape": [[0, -34], [5, -12], [9.6, 0]], "level": -5, "hall": "plate", "wet": -9}]},
+  {"file": "FX/Riser Retrowave Pulse 2 Bars 120 BPM", "about": "a pulsing climb for two bars at 120 BPM", "seconds": 4.0, "fade": 0.015, "layers": [
+   {"saws": "A3 E4 A4", "voices": 3, "spread": 12, "seconds": 6.5, "glide": [[0, 0], [4, 12]], "open": [[0, 400], [4, 9000]], "sharp": 1.6, "pulse": [8, 20], "shape": [[0, -16], [4, 0]], "level": 0, "chorus": [0.5, 3], "hall": "plate", "wet": -11},
+   {"noise": 0, "seconds": 4, "cut": [600, null], "open": [[0, 900], [4, 15000]], "pulse": [8, 9], "shape": [[0, -24], [4, 0]], "level": -6, "hall": "plate", "wet": -10}]},
+  {"file": "FX/Stinger Retrowave Title Am", "about": "the title comes up: toms, a crash and a wall of brass", "seconds": 6.5, "fade": 3.2, "drive": 3, "layers": [
+   {"play": "brass", "notes": "A2 E3 A3 C4 E4 A4", "seconds": 2.6, "chorus": [0.6, 4], "level": 0, "delay": 0.6, "hall": "arena", "wet": -5},
+   {"play": "wide bass", "notes": "A1", "seconds": 2.6, "fall": 0.8, "level": -1, "delay": 0.6, "hall": "arena", "wet": -12},
+   {"take": "metals:Suspended Cymbal 1/susCymb1_hit_fff1.wav", "length": 5, "fall": 3, "cut": [400, null], "bands": [[6000, 5, "high"]], "level": -7, "delay": 0.6, "hall": "arena", "wet": -6},
+   {"thump": [170, 46], "bend": 0.05, "seconds": 1.1, "level": 0, "delay": 0.6},
+   {"thump": [330, 150], "bend": 0.09, "seconds": 0.6, "times": [[0, -1], [0.15, 0]], "level": -4, "pan": -0.4, "hall": "long gate", "wet": -2},
+   {"thump": [230, 104], "bend": 0.1, "seconds": 0.7, "times": [[0.3, 0], [0.45, 1]], "level": -4, "pan": 0.4, "hall": "long gate", "wet": -2}]},
+  {"file": "FX/Sweep Retrowave Down 1 Bar 100 BPM", "about": "a filter closing on hiss, for one bar at 100 BPM", "seconds": 2.4, "fade": 0.5, "layers": [
+   {"noise": 0, "seconds": 2.4, "cut": [150, null], "open": [[0, 15000], [2.4, 250]], "sharp": 2.2, "shape": [[0, 0], [2.4, -14]], "level": 0, "chorus": [0.4, 6], "hall": "plate", "wet": -12}]},
+  {"file": "FX/Sweep Retrowave Up 1 Bar 100 BPM", "about": "a filter opening on hiss, for one bar at 100 BPM", "seconds": 2.4, "fade": 0.015, "layers": [
+   {"noise": 0, "seconds": 2.4, "cut": [150, null], "open": [[0, 250], [2.4, 15000]], "sharp": 2.2, "shape": [[0, -16], [2.4, 0]], "level": 0, "chorus": [0.4, 6], "hall": "plate", "wet": -12}]},
+  {"file": "FX/Whoosh Retrowave Passing Car", "about": "a fast car goes by in the night, from left to right", "seconds": 4.2, "fade": 1.6, "layers": [
+   {"noise": 1.5, "seconds": 7, "cut": [120, null], "bands": [[900, 6, 0.8]], "glide": [[0, 2], [1.75, 1.4], [2.25, -1.6], [4.2, -2.4]], "open": [[0, 500], [1.95, 6500], [4.2, 450]], "shape": [[0, -32], [1.2, -13], [1.9, 0], [2.2, -5], [3, -16], [4.2, -36]], "pan": -0.7, "level": 1, "hall": "plate", "wet": -14},
+   {"noise": 1.5, "seconds": 7, "cut": [120, null], "bands": [[900, 6, 0.8]], "glide": [[0, 2], [1.75, 1.4], [2.25, -1.6], [4.2, -2.4]], "open": [[0, 450], [2.05, 6500], [4.2, 500]], "shape": [[0, -40], [1.2, -20], [1.8, -5], [2.1, 0], [3, -13], [4.2, -32]], "pan": 0.7, "level": 1, "hall": "plate", "wet": -14},
+   {"saws": "D2 D3", "voices": 3, "spread": 9, "seconds": 7, "cut": [70, null], "glide": [[0, 2], [1.75, 1.4], [2.25, -1.6], [4.2, -2.4]], "open": [[0, 200], [2, 1300], [4.2, 200]], "shape": [[0, -34], [1.9, 0], [4.2, -36]], "level": -6}]},
+  {"file": "Textures/Retrowave Drone Engine A", "about": "a big machine idling under the floor", "loop": 24, "cross": 4, "layers": [
+   {"play": "engine", "notes": "A1 E2 A2", "seconds": 29, "level": 0, "chorus": [0.23, 5]},
+   {"noise": 4, "seconds": 29, "cut": [60, 900], "level": -12}]},
+  {"file": "Textures/Retrowave Empty Channel", "about": "the snow and buzz of a television with nothing on", "loop": 14, "cross": 2, "layers": [
+   {"noise": 0.8, "seconds": 16.5, "cut": [220, 11000], "bands": [[2600, 4, 0.8]], "level": 0, "width": 0.8},
+   {"noise": 0, "seconds": 16.5, "cut": [2500, 9000], "pulse": [11.7, 7], "level": -9},
+   {"tones": "B1", "partials": [[1, -4], [2, 0], [3, -3], [4, -6], [6, -8], [8, -12]], "seconds": 16.5, "level": -17}]},
+  {"file": "Textures/Retrowave Neon Sign", "about": "a tube of light that would like to be switched off", "loop": 12, "cross": 5, "apart": [1.7, 0.7], "layers": [
+   {"take": "neon lamp", "start": 6.0, "length": 18.0, "cut": [70, null], "bands": [[2500, 5, "high"]], "level": 0}]},
+  {"file": "Textures/Retrowave Pad Horizon A", "about": "a wide, warm pad on an open fifth: neither major nor minor", "loop": 26, "cross": 5, "layers": [
+   {"play": "night pad", "notes": "A2 E3 A3 E4 B4", "seconds": 32, "chorus": [0.31, 6], "hall": "night", "wet": -7},
+   {"play": "string machine", "notes": "E5 A5", "seconds": 32, "ensemble": true, "level": -13, "hall": "night", "wet": -5}]},
+  {"file": "Textures/Retrowave Pad Stars A", "about": "small glass notes that come and go in the dark", "loop": 24, "cross": 4, "layers": [
+   {"play": "crystal", "notes": "E5", "seconds": 1.5, "times": [[0.5, -3], [8.6, -6], [15.4, -2], [23.1, -5]], "pan": -0.4, "level": -2, "echo": [5, -5, 3.5], "hall": "night", "wet": 0},
+   {"play": "crystal", "notes": "B5", "seconds": 1.5, "times": [[3.1, -4], [11.9, -2], [19.4, -5], [26.6, -4]], "pan": 0.5, "level": -4, "echo": [5, -5, 3.5], "hall": "night", "wet": 1},
+   {"play": "crystal", "notes": "A5", "seconds": 1.5, "times": [[6.2, -2], [13.7, -5], [21.6, -3]], "pan": 0.1, "level": -3, "echo": [7, -5, 3.5], "hall": "night", "wet": 0},
+   {"play": "crystal", "notes": "E6", "seconds": 1.5, "times": [[5.0, -6], [17.3, -4], [25.2, -6]], "pan": -0.6, "level": -7, "echo": [7, -6, 3.5], "hall": "night", "wet": 2},
+   {"play": "night pad", "notes": "A3 E4", "seconds": 28.5, "level": -9, "hall": "night", "wet": -4}]},
+  {"file": "Textures/Retrowave Pulse 100 BPM A", "about": "a low note that beats in eighths at 100 BPM, darker and brighter by turns", "loop": 19.2, "cross": 2.4, "layers": [
+   {"play": "engine", "notes": "A1 A2", "seconds": 22, "pulse": [3.33333333, 22], "level": 0, "echo": [2.4, -10, 6]},
+   {"play": "night pad", "notes": "A3 E4", "seconds": 22, "level": -14, "hall": "night", "wet": -4}]},
+  {"file": "Textures/Retrowave Tape Hiss", "about": "a worn cassette with nothing on it: hiss, a little hum and dust", "loudness": -30, "loop": 16, "cross": 2, "layers": [
+   {"noise": 0.5, "seconds": 18.5, "cut": [300, 13000], "bands": [[7000, 3, "high"]], "level": 0},
+   {"noise": 5, "seconds": 18.5, "cut": [40, 200], "level": -14},
+   {"tones": "B1", "partials": [[1, 0], [2, -6], [3, -9]], "seconds": 18.5, "level": -20}]},
+  {"file": "Vocals/Vocal Retrowave Countdown 128 BPM", "about": "\"Five, four, three, two, one\": five beats, to put before the first one", "bpm": 128, "seconds": 2.34375, "fade": 0.03, "hall": "plate", "wet": -16, "layers": [
+   {"take": "five to one", "start": 0.0, "length": 0.68, "rise": 0.004, "grains": [0.045, 0.68], "fall": 0.04, "cut": [320, 4200], "bands": [[1800, 4, 0.8]], "drive": 7, "squash": 5, "level": 0},
+   {"take": "five to one", "start": 1.79, "length": 0.68, "rise": 0.004, "grains": [0.045, 0.68], "fall": 0.04, "cut": [320, 4200], "bands": [[1800, 4, 0.8]], "drive": 7, "squash": 5, "level": 0, "delay": 0.46875},
+   {"take": "five to one", "start": 3.69, "length": 0.68, "rise": 0.004, "grains": [0.045, 0.68], "fall": 0.04, "cut": [320, 4200], "bands": [[1800, 4, 0.8]], "drive": 7, "squash": 5, "level": 0, "delay": 0.9375},
+   {"take": "five to one", "start": 5.39, "length": 0.66, "rise": 0.004, "grains": [0.045, 0.68], "fall": 0.04, "cut": [320, 4200], "bands": [[1800, 4, 0.8]], "drive": 7, "squash": 5, "level": 0, "delay": 1.40625},
+   {"take": "five to one", "start": 7.33, "length": 0.7, "rise": 0.004, "grains": [0.045, 0.68], "fall": 0.04, "cut": [320, 4200], "bands": [[1800, 4, 0.8]], "drive": 7, "squash": 5, "level": 0, "delay": 1.875}]},
+  {"file": "Vocals/Vocal Retrowave Fight 2 Bars 120 BPM", "about": "\"Three, two, one, fight!\"", "bpm": 120, "seconds": 4.0, "fade": 0.05, "hall": "long gate", "wet": -12, "layers": [
+   {"take": "three two one", "start": 0.0, "length": 0.85, "fall": 0.06, "cut": [70, 7500], "drive": 6, "squash": 6, "crush": [22050, 9], "level": 0},
+   {"take": "three two one", "start": 1.02, "length": 0.8, "fall": 0.06, "cut": [70, 7500], "drive": 6, "squash": 6, "crush": [22050, 9], "level": 0, "delay": 1.0},
+   {"take": "three two one", "start": 2.02, "length": 0.75, "fall": 0.06, "cut": [70, 7500], "drive": 6, "squash": 6, "crush": [22050, 9], "level": 0, "delay": 2.0},
+   {"take": "three two one", "start": 2.84, "length": 0.95, "fall": 0.06, "cut": [70, 7500], "drive": 6, "squash": 6, "crush": [22050, 9], "level": 0, "delay": 3.0}]},
+  {"file": "Vocals/Vocal Retrowave Game Over", "about": "there are no more coins", "seconds": 2.4, "fade": 0.6, "hall": "arena", "wet": -17, "layers": [
+   {"take": "game over", "start": 13.44, "length": 1.5, "fall": 0.1, "bands": [[2600, 5, 0.8]], "drive": 4, "squash": 5, "crush": [16000, 8], "cut": [80, 7000], "level": 0}]},
+  {"file": "Vocals/Vocal Retrowave Radio Check", "about": "\"This is a radio check\", from a landing craft on its way to work", "seconds": 1.8, "fade": 0.03, "hall": "room", "wet": -22, "layers": [
+   {"take": "radio check", "start": 12.36, "length": 1.3, "fall": 0.06, "cut": [380, 3300], "bands": [[1500, 5, 0.8]], "drive": 10, "squash": 6, "level": 0},
+   {"noise": 1.0, "seconds": 1.75, "cut": [900, 3600], "rise": 0.01, "fall": 0.02, "level": -26}]},
+  {"file": "Vocals/Vocal Retrowave Sampler Ah A3", "about": "one breath out of a very early sampler: play it as a chord and everybody breathes at a different speed", "seconds": 2.4, "fade": 0.8, "cut": [null, 6500], "hall": "plate", "wet": -14, "layers": [
+   {"take": "voice G#4", "start": 0.3, "length": 2.0, "pitch": -11.28, "fall": 0.5, "cut": [160, null], "crush": [16000, 8], "level": 0},
+   {"take": "voice F#4", "start": 0.4, "length": 1.8, "pitch": 3.32, "fall": 0.5, "cut": [500, null], "crush": [16000, 8], "level": -7},
+   {"noise": 1.0, "seconds": 1.9, "cut": [1500, 5000], "shape": [[0, -8], [0.12, 0], [0.6, -7], [1.9, -20]], "fall": 0.4, "crush": [16000, 8], "level": -21}]},
+  {"file": "Vocals/Vocal Retrowave Vocoder Ah Am", "about": "a chord that opens its mouth", "seconds": 3.8, "fade": 1.0, "hall": "night", "wet": -12, "layers": [
+   {"take": "voice G#4", "start": 0.35, "length": 2.3, "rise": 0.03, "fall": 0.35, "vowels": [[0, "a"], [2.3, "a"]], "vocoder": "A2 E3 A3 C4 E4", "bands": [[1300, 10, "high"], [3000, 9, "high"]], "drive": 4, "squash": 5, "chorus": [0.6, 4], "echo": [3, -13, 4], "level": 0}]},
+  {"file": "Vocals/Vocal Retrowave Vocoder Love 1 Bar 118 BPM Bm", "about": "\"I love you\", from something with a power cable", "bpm": 118, "seconds": 2.0339, "fade": 0.03, "hall": "plate", "wet": -13, "layers": [
+   {"take": "i love you", "start": 0.0, "length": 0.52, "grains": [0.05, 2.5], "fall": 0.06, "vocoder": "B1 F#2 B2 D3 F#3 B3", "bands": [[2500, 8, "high"]], "drive": 3, "squash": 7, "chorus": [0.6, 3], "echo": [3, -12, 4], "level": 0},
+   {"take": "i love you", "start": 0.0, "length": 0.52, "grains": [0.05, 2.5], "fall": 0.06, "cut": [2200, null], "level": -11}]},
+  {"file": "Vocals/Vocal Retrowave Whisper Sentence 4 Bars 100 BPM Am", "about": "\"You have just begun hearing the sentence you have just finished listening to\"", "bpm": 100, "seconds": 9.6, "fade": 0.04, "hall": "plate", "wet": -14, "layers": [
+   {"take": "sentence", "start": 0.35, "length": 9.1, "fall": 0.2, "vocoder": "A2 E3 A3 C4 G4", "bands": [[2500, 6, "high"]], "drive": 3, "squash": 8, "chorus": [0.5, 4], "level": -3},
+   {"take": "sentence", "start": 0.35, "length": 9.1, "fall": 0.2, "cut": [250, null], "squash": 8, "level": 0}]}
+ ],
+ "kits": {
+  "punch kick": {"hard": ["Drums/Kicks/Kick Retrowave Punch"]},
+  "club kick": {"hard": ["Drums/Kicks/Kick Retrowave Club"]},
+  "dark kick": {"hard": ["Drums/Kicks/Kick Retrowave Dark"]},
+  "gated kick": {"hard": ["Drums/Kicks/Kick Retrowave Gated"]},
+  "soft kick": {"hard": ["Drums/Kicks/Kick Retrowave Soft"]},
+  "gated snare": {"hard": ["Drums/Snares/Snare Retrowave Gated"]},
+  "deep snare": {"hard": ["Drums/Snares/Snare Retrowave Gated Deep"]},
+  "electric snare": {"hard": ["Drums/Snares/Snare Retrowave Electric"]},
+  "crisp snare": {"hard": ["Drums/Snares/Snare Retrowave Crisp"]},
+  "tight snare": {"hard": ["Drums/Snares/Snare Retrowave Tight"]},
+  "electric clap": {"hard": ["Drums/Claps/Clap Retrowave Electric"]},
+  "wide clap": {"hard": ["Drums/Claps/Clap Retrowave Wide"]},
+  "closed hat": {"hard": ["Drums/Hats/Hat Retrowave Closed"], "soft": ["Drums/Hats/Hat Retrowave Closed Soft"]},
+  "half open hat": {"hard": ["Drums/Hats/Hat Retrowave Half Open"]},
+  "open hat": {"hard": ["Drums/Hats/Hat Retrowave Open"]},
+  "stick hat": {"hard": ["Drums/Hats/Hat Retrowave Stick"]},
+  "crash": {"hard": ["Drums/Cymbals/Cymbal Retrowave Crash"]},
+  "ride": {"hard": ["Drums/Cymbals/Cymbal Retrowave Ride"]},
+  "high tom": {"hard": ["Drums/Percussion/Tom Retrowave Electric High"]},
+  "mid tom": {"hard": ["Drums/Percussion/Tom Retrowave Electric Mid"]},
+  "low tom": {"hard": ["Drums/Percussion/Tom Retrowave Electric Low"]},
+  "floor tom": {"hard": ["Drums/Percussion/Tom Retrowave Electric Floor"]},
+  "gated high tom": {"hard": ["Drums/Percussion/Tom Retrowave Gated High"]},
+  "gated mid tom": {"hard": ["Drums/Percussion/Tom Retrowave Gated Mid"]},
+  "gated low tom": {"hard": ["Drums/Percussion/Tom Retrowave Gated Low"]},
+  "conga": {"hard": ["Drums/Percussion/Perc Retrowave Conga"]},
+  "cowbell": {"hard": ["Drums/Percussion/Perc Retrowave Cowbell"]},
+  "rimshot": {"hard": ["Drums/Percussion/Perc Retrowave Rimshot"]},
+  "shaker": {"hard": ["Drums/Percussion/Perc Retrowave Shaker"]},
+  "tambourine": {"hard": ["Drums/Percussion/Perc Retrowave Tambourine"]},
+  "zap": {"hard": ["Drums/Percussion/Perc Retrowave Zap"]},
+  "clipped kick": {"hard": ["Drums/Kicks/Kick Retrowave Dark"], "drive": 10, "squash": 4, "cut": [32, null]},
+  "clap": {"hard": ["Drums/Claps/Clap Retrowave Tight"]},
+  "slowed kick": {"hard": ["Drums/Kicks/Kick Retrowave Gated"], "pitch": -4},
+  "slowed snare": {"hard": ["Drums/Snares/Snare Retrowave Gated"], "pitch": -4},
+  "slowed hat": {"hard": ["Drums/Hats/Hat Retrowave Stick"], "pitch": -4},
+  "slowed tom": {"hard": ["Drums/Percussion/Tom Retrowave Gated Mid"], "pitch": -4},
+  "slowed tambourine": {"hard": ["Drums/Percussion/Perc Retrowave Tambourine"], "pitch": -4}
+ },
+ "beats": [
+  {"name": "Arcade", "bpm": 120, "bars": 4, "about": "four to the floor, with claps, a cowbell and stray shots", "drive": 2, "squash": 3, "lines": [
+   {"kit": "club kick", "hits": "X...X...X...X... X...X...X...X... X...X...X...X... X...X...X...X.x.", "low": true, "level": 0},
+   {"kit": "crisp snare", "hits": "....X.......X...", "level": -4},
+   {"kit": "electric clap", "hits": "....X.......X...", "level": -6},
+   {"kit": "open hat", "hits": "..X...X...X...X.", "level": -11},
+   {"kit": "closed hat", "hits": "x.oxx.oxx.oxx.ox", "level": -15, "pan": 0.15},
+   {"kit": "cowbell", "hits": "x..x..x...x..... x..x..x...x..x..", "level": -14, "pan": -0.35},
+   {"kit": "zap", "hits": "................ ..............x. ................ ..........x..x..", "level": -12, "pan": 0.4}], "fill": [
+   {"kit": "club kick", "hits": "X...X...X...X... X...X...X.......", "low": true, "level": 0},
+   {"kit": "crisp snare", "hits": "....X.......X..x ....X..xX.X.XxXX", "level": -3},
+   {"kit": "electric clap", "hits": "....X.......X... ....X...........", "level": -6},
+   {"kit": "open hat", "hits": "..X...X...X...X. ..X...X.........", "level": -11},
+   {"kit": "closed hat", "hits": "x.oxx.oxx.oxx.ox x.oxx.ox........", "level": -15, "pan": 0.15},
+   {"kit": "high tom", "hits": "................ ........X.x.....", "level": -5, "pan": -0.3},
+   {"kit": "low tom", "hits": "................ ............X.x.", "level": -4, "pan": 0.3},
+   {"kit": "zap", "hits": "..............x. ............x...", "level": -11, "pan": 0.4}]},
+  {"name": "Riviera", "bpm": 118, "bars": 4, "about": "a dry kick, a row of hands, and a rimshot that is never where you put your foot", "drive": 2, "squash": 3, "lines": [{"kit": "club kick", "hits": "X...X...X...X...", "level": 0, "low": true}, {"kit": "electric snare", "hits": "....X.......X...", "level": -6}, {"kit": "electric clap", "hits": "....X.......X... ....X.......X... ....X.......X... ....X.......XxXx", "level": -5}, {"kit": "open hat", "hits": "..X...X...X...X.", "level": -11}, {"kit": "closed hat", "hits": "xxoxxxoxxxoxxxox", "level": -16, "pan": 0.15}, {"kit": "rimshot", "hits": "...x..x....x..x. ...x..x...x..x..", "level": -11, "pan": -0.35}, {"kit": "cowbell", "hits": "................ ................ ................ x..x..x.x..x..x.", "level": -15, "pan": 0.35}, {"kit": "gated high tom", "hits": "................ ................ ................ ........xx......", "level": -7, "pan": -0.4}, {"kit": "gated low tom", "hits": "................ ................ ................ ..........xx....", "level": -6, "pan": 0.4}], "fill": [{"kit": "club kick", "hits": "X...X...X...X... X...X...........", "level": 0, "low": true}, {"kit": "electric clap", "hits": "....X.......X... ....X...XxXxXXXX", "level": -5}, {"kit": "open hat", "hits": "..X...X...X...X. ..X...X.........", "level": -11}, {"kit": "closed hat", "hits": "xxoxxxoxxxoxxxox xxoxxxox........", "level": -16, "pan": 0.15}, {"kit": "rimshot", "hits": "...x..x....x..x. ...x..x.........", "level": -11, "pan": -0.35}, {"kit": "gated high tom", "hits": "................ ........X.x.....", "level": -4, "pan": -0.4}, {"kit": "gated mid tom", "hits": "................ ..........X.x...", "level": -4}, {"kit": "gated low tom", "hits": "................ ............X.x.", "level": -3, "pan": 0.4}]},
+  {"name": "Blackout", "bpm": 110, "bars": 4, "about": "a heavy march of a dark kick and a deep gated snare", "drive": 5, "squash": 4, "lines": [
+   {"kit": "dark kick", "hits": "X...X...X...X... X...X...X...X.x. X...X...X...X... X...X...X..xX.x.", "low": true, "level": 1},
+   {"kit": "deep snare", "hits": "....X.......X...", "level": 0},
+   {"kit": "half open hat", "hits": "..X...X...X...X.", "level": -11},
+   {"kit": "closed hat", "hits": "xoxxxoxxxoxxxoxx", "level": -15, "pan": -0.1},
+   {"kit": "ride", "hits": "X...x...X...x...", "level": -17, "pan": 0.3},
+   {"kit": "gated low tom", "hits": "................ ..............x. ................ ..........x..x..", "level": -7, "pan": -0.2}], "fill": [
+   {"kit": "dark kick", "hits": "X...X...X...X... X..X..X.X.......", "low": true, "level": 1},
+   {"kit": "deep snare", "hits": "....X.......X... ....X.......X...", "level": 0},
+   {"kit": "half open hat", "hits": "..X...X...X...X. ................", "level": -11},
+   {"kit": "closed hat", "hits": "xoxxxoxxxoxxxoxx xoxxxoxx........", "level": -15, "pan": -0.1},
+   {"kit": "gated high tom", "hits": "................ X.xx............", "level": -3, "pan": -0.4},
+   {"kit": "gated mid tom", "hits": "................ ....X.xx........", "level": -3, "pan": 0.0},
+   {"kit": "gated low tom", "hits": "................ ........X.xxX.X.", "level": -2, "pan": 0.4}]},
+  {"name": "Overdrive", "bpm": 130, "bars": 4, "about": "four to the floor with its fists shut", "drive": 8, "squash": 5, "lines": [{"kit": "clipped kick", "hits": "X...X...X...X... X...X...X...X.x.", "level": 0, "low": true}, {"kit": "deep snare", "hits": "....X.......X...", "level": -1}, {"kit": "half open hat", "hits": "..X...X...X...X.", "level": -10, "drive": 6}, {"kit": "closed hat", "hits": "xxoxxxoxxxoxxxox", "level": -13, "pan": -0.15, "crush": [16000, 7]}, {"kit": "zap", "hits": "................ ..............x.", "level": -13, "pan": 0.4}, {"kit": "gated low tom", "hits": "...........x..x. ................ ...........x..x. .......x..x..x..", "level": -7, "pan": -0.3}], "fill": [{"kit": "clipped kick", "hits": "X...X...X...X... X..X..X.........", "level": 0, "low": true}, {"kit": "deep snare", "hits": "....X.......X... ....X.......XXXX", "level": -1}, {"kit": "closed hat", "hits": "xxoxxxoxxxoxxxox xxoxxxox........", "level": -13, "pan": -0.15, "crush": [16000, 7]}, {"kit": "gated high tom", "hits": "................ ........XX......", "level": -3, "pan": -0.4}, {"kit": "gated low tom", "hits": "................ ..........XX....", "level": -2, "pan": 0.4}, {"kit": "crash", "hits": "X............... ................", "level": -8}]},
+  {"name": "Overdrive Half", "bpm": 130, "bars": 4, "about": "the same fists at half the speed", "drive": 8, "squash": 5, "lines": [{"kit": "clipped kick", "hits": "X.........X..... X..x......X..x..", "level": 0, "low": true}, {"kit": "deep snare", "hits": "........X.......", "level": 1}, {"kit": "half open hat", "hits": "X...x...x...x...", "level": -10, "drive": 6}, {"kit": "closed hat", "hits": "..x...x...x...x. ..x...x...xxxxxx", "level": -13, "pan": -0.15, "crush": [16000, 7]}, {"kit": "gated low tom", "hits": "................ ..............x. ................ ............x.x.", "level": -5, "pan": -0.3}, {"kit": "crash", "hits": "X............... ................ ................ ................", "level": -9}], "fill": [{"kit": "clipped kick", "hits": "X.........X..... X..x............", "level": 0, "low": true}, {"kit": "deep snare", "hits": "........X....... ........X...X.X.", "level": 1}, {"kit": "half open hat", "hits": "X...x...x...x... X...x...........", "level": -10, "drive": 6}, {"kit": "gated high tom", "hits": "................ .........xX.....", "level": -3, "pan": -0.4}, {"kit": "gated low tom", "hits": "................ ...........x...X", "level": -2, "pan": 0.4}]},
+  {"name": "Boulevard", "bpm": 92, "bars": 4, "about": "slow and wide, with real toms that answer the snare", "loose": 0.004, "drive": 3, "squash": 3, "lines": [
+   {"kit": "gated kick", "hits": "X......xX....... X......xX..x.... X......xX....... X......xX.x.....", "low": true, "level": 0},
+   {"kit": "deep snare", "hits": "....X.......X...", "level": 0},
+   {"kit": "stick hat", "hits": "X.x.X.x.X.x.X.xo", "level": -13, "pan": 0.15},
+   {"kit": "tambourine", "hits": "....x.......x...", "level": -12, "pan": -0.3},
+   {"kit": "gated high tom", "hits": "................ .............xx. ................ ...........x....", "level": -5, "pan": -0.4},
+   {"kit": "gated mid tom", "hits": "................ ................ ................ .............x..", "level": -5, "pan": 0.1},
+   {"kit": "gated low tom", "hits": "................ ...............x ................ ..............x.", "level": -4, "pan": 0.4}], "fill": [
+   {"kit": "gated kick", "hits": "X......xX....... X.......X.......", "low": true, "level": 0},
+   {"kit": "deep snare", "hits": "....X.......X... ....X...........", "level": 0},
+   {"kit": "stick hat", "hits": "X.x.X.x.X.x.X.xo X.x.............", "level": -13, "pan": 0.15},
+   {"kit": "gated high tom", "hits": "................ ......X.X.......", "level": -2, "pan": -0.4},
+   {"kit": "gated mid tom", "hits": "................ ..........X.X...", "level": -2, "pan": 0.0},
+   {"kit": "gated low tom", "hits": "................ .............xX.", "level": -1, "pan": 0.4},
+   {"kit": "crash", "hits": "X............... ................", "level": -9}]},
+  {"name": "Comet", "bpm": 128, "bars": 4, "about": "fast and light: a dance floor in orbit", "drive": 2, "squash": 3, "lines": [
+   {"kit": "club kick", "hits": "X...X...X...X...", "low": true, "level": 0},
+   {"kit": "wide clap", "hits": "....X.......X...", "level": -5},
+   {"kit": "tight snare", "hits": "....X.......X... ....X.......X..o ....X.......X... ....X.......X.ox", "level": -5},
+   {"kit": "open hat", "hits": "..X...X...X...X.", "level": -11},
+   {"kit": "closed hat", "hits": "xoxoxoxoxoxoxoxo", "level": -15, "pan": 0.15},
+   {"kit": "conga", "hits": "...x..x....x..x. ...x..x....x.xx.", "level": -12, "pan": -0.35},
+   {"kit": "high tom", "hits": "................ ................ ................ ..........xx....", "level": -7, "pan": -0.3},
+   {"kit": "mid tom", "hits": "................ ................ ................ ............xx..", "level": -7, "pan": 0.3}], "fill": [
+   {"kit": "club kick", "hits": "X...X...X...X... X...X...X...X...", "low": true, "level": 0},
+   {"kit": "wide clap", "hits": "....X.......X... ....X.......X...", "level": -5},
+   {"kit": "tight snare", "hits": "....X.......X... X.x.X.x.XxXxXXXX", "level": -4},
+   {"kit": "open hat", "hits": "..X...X...X...X. ..X...X...X...X.", "level": -11},
+   {"kit": "closed hat", "hits": "xoxoxoxoxoxoxoxo", "level": -15, "pan": 0.15},
+   {"kit": "high tom", "hits": "................ ....xx......xx..", "level": -6, "pan": -0.3},
+   {"kit": "mid tom", "hits": "................ ......xx......xx", "level": -6, "pan": 0.3}]},
+  {"name": "Ripple", "bpm": 126, "bars": 4, "about": "a kick, a hiss on every offbeat and very little else, for as long as the tape lasts", "drive": 2, "squash": 3, "lines": [{"kit": "club kick", "hits": "X...X...X...X...", "level": 0, "low": true}, {"kit": "clap", "hits": "....x.......x...", "level": -10, "hall": "plate", "wet": -8}, {"kit": "open hat", "hits": "..x...x...x...x.", "level": -10}, {"kit": "closed hat", "hits": "x.x.x.x.x.x.x.x. x.x.x.x.x.x.x.xx", "level": -13, "pan": 0.2}, {"kit": "shaker", "hits": "xoxoxoxoxoxoxoxo", "level": -16, "pan": -0.3}, {"kit": "conga", "hits": "................ .......x..x...x.", "level": -14, "pan": 0.4, "hall": "plate", "wet": -9}], "fill": [{"kit": "club kick", "hits": "X...X...X...X... X...X...........", "level": 0, "low": true}, {"kit": "clap", "hits": "....x.......x... ....x.......xxxx", "level": -9, "hall": "plate", "wet": -8}, {"kit": "open hat", "hits": "..x...x...x...x. ..x...x.........", "level": -10}, {"kit": "closed hat", "hits": "x.x.x.x.x.x.x.x. x.x.x.x.xxxxxxxx", "level": -13, "pan": 0.2}, {"kit": "conga", "hits": "................ ........x.xx.x.x", "level": -11, "pan": 0.4, "hall": "plate", "wet": -9}]},
+  {"name": "Midnight", "bpm": 100, "bars": 4, "about": "a night drive: a punchy kick, the gated snare and steady hats", "drive": 3, "squash": 3, "lines": [
+   {"kit": "punch kick", "hits": "X.......X.....x. X.......X..x.... X.......X.....x. X.......X.x.....", "low": true, "level": 0},
+   {"kit": "gated snare", "hits": "....X.......X...", "level": -1},
+   {"kit": "closed hat", "hits": "x.o.x.oox.o.x.oo", "level": -13, "pan": 0.12},
+   {"kit": "open hat", "hits": "......x......... ..............x.", "level": -13},
+   {"kit": "tambourine", "hits": "....x.......x...", "level": -13, "pan": -0.3},
+   {"kit": "high tom", "hits": "................ ................ ................ ..............x.", "level": -7, "pan": -0.3},
+   {"kit": "mid tom", "hits": "................ ................ ................ ...............x", "level": -7, "pan": 0.3}], "fill": [
+   {"kit": "punch kick", "hits": "X.......X.....x. X...X...X...X...", "low": true, "level": 0},
+   {"kit": "gated snare", "hits": "....X.......X... ....X.......X...", "level": -1},
+   {"kit": "closed hat", "hits": "x.o.x.oox.o.x.oo x.o.............", "level": -13, "pan": 0.12},
+   {"kit": "high tom", "hits": "................ X.xx............", "level": -3, "pan": -0.4},
+   {"kit": "mid tom", "hits": "................ ....X.xx........", "level": -3, "pan": -0.1},
+   {"kit": "low tom", "hits": "................ ........X.xx....", "level": -3, "pan": 0.2},
+   {"kit": "floor tom", "hits": "................ ............X.X.", "level": -2, "pan": 0.4}]},
+  {"name": "Sunset", "bpm": 84, "bars": 4, "loose": 0.006, "about": "a soft kick, an electric snare and a shaker by the sea", "drive": 1, "squash": 2, "hall": "plate", "wet": -20, "lines": [
+   {"kit": "soft kick", "hits": "X.....x.X....... X.....x.X..x.... X.....x.X....... X..x..x.X......x", "low": true, "level": 0},
+   {"kit": "electric snare", "hits": "....X.......X...", "level": -3},
+   {"kit": "closed hat", "hits": "o.x.o.x.o.x.o.xo", "level": -14, "pan": 0.15},
+   {"kit": "shaker", "hits": "x.oxx.oxx.oxx.ox", "level": -15, "pan": -0.3},
+   {"kit": "conga", "hits": "..........x..x.. .......x......x. ..........x..x.. .......x..x...x.", "level": -11, "pan": 0.35},
+   {"kit": "rimshot", "hits": "................ ..........x..... ................ ..........x..x..", "level": -13, "pan": -0.35}], "fill": [
+   {"kit": "soft kick", "hits": "X.....x.X....... X.....x.X.......", "low": true, "level": 0},
+   {"kit": "electric snare", "hits": "....X.......X... ....X..x..x.X...", "level": -3},
+   {"kit": "closed hat", "hits": "o.x.o.x.o.x.o.xo o.x.o.x.........", "level": -14, "pan": 0.15},
+   {"kit": "shaker", "hits": "x.oxx.oxx.oxx.ox", "level": -15, "pan": -0.3},
+   {"kit": "conga", "hits": "..........x..x.. .......x..x...x.", "level": -11, "pan": 0.35},
+   {"kit": "high tom", "hits": "................ ........x.......", "level": -7, "pan": -0.3},
+   {"kit": "mid tom", "hits": "................ ..........x..x..", "level": -7, "pan": 0.0},
+   {"kit": "low tom", "hits": "................ ..............X.", "level": -6, "pan": 0.3}]},
+  {"name": "Haze", "bpm": 82, "bars": 4, "about": "dull and dusty: hats that limp, and a clap that has forgotten what for", "swing": 0.24, "loose": 0.006, "drive": 6, "squash": 6, "cut": [null, 11000], "hall": "plate", "wet": -19, "lines": [{"kit": "soft kick", "hits": "X.....x.X....... X.....x.X.x.....", "level": 0, "low": true}, {"kit": "electric clap", "hits": "....X.......X...", "level": -4, "cut": [null, 5200]}, {"kit": "electric snare", "hits": "....x.......x... ....x.......x..o", "level": -8, "cut": [null, 4200]}, {"kit": "closed hat", "hits": "x.oox.oox.oox.oo x.oox.oox.ooxxoo", "level": -13, "pan": 0.15, "cut": [null, 7000]}, {"kit": "rimshot", "hits": "..........x..... ...x......x..x..", "level": -14, "pan": -0.35, "hall": "plate", "wet": -10}, {"kit": "high tom", "hits": "................ ..............x.", "level": -10, "pan": -0.7}, {"kit": "mid tom", "hits": "................ ...............x", "level": -10, "pan": 0.6}], "fill": [{"kit": "soft kick", "hits": "X.....x.X....... X.....x.X.......", "level": 0, "low": true}, {"kit": "electric clap", "hits": "....X.......X... ....X...........", "level": -4, "cut": [null, 5200]}, {"kit": "closed hat", "hits": "x.oox.oox.oox.oo x.oox.oox.......", "level": -13, "pan": 0.15, "cut": [null, 7000]}, {"kit": "high tom", "hits": "................ ..........x.x...", "level": -8, "pan": -0.7}, {"kit": "mid tom", "hits": "................ ............x.x.", "level": -8, "pan": 0.6}, {"kit": "low tom", "hits": "................ ...............x", "level": -7}]},
+  {"name": "Mall", "bpm": 76, "bars": 4, "about": "the drums of somebody else's holiday, a third slower than they were played", "loose": 0.008, "drive": 5, "squash": 6, "cut": [null, 7500], "hall": "arena", "wet": -15, "lines": [{"kit": "slowed kick", "hits": "X.......x.X..... X.....x...X.....", "level": 0, "low": true}, {"kit": "slowed snare", "hits": "....X.......X...", "level": -2}, {"kit": "slowed hat", "hits": "x.x.x.x.x.x.x.x. x.x.x.x.x.x.xxx.", "level": -13, "pan": 0.2}, {"kit": "slowed tambourine", "hits": "....x.......x...", "level": -13, "pan": -0.3}, {"kit": "slowed tom", "hits": "................ .............x.x", "level": -7, "pan": 0.3}], "fill": [{"kit": "slowed kick", "hits": "X.......x.X..... X.......X.......", "level": 0, "low": true}, {"kit": "slowed snare", "hits": "....X.......X... ....X.......X.x.", "level": -2}, {"kit": "slowed hat", "hits": "x.x.x.x.x.x.x.x. x.x.x.x.........", "level": -13, "pan": 0.2}, {"kit": "slowed tom", "hits": "................ ..........x.x..x", "level": -5, "pan": 0.3}]}
+ ],
+ "sets": [
+  {"name": "Arcade", "bpm": 120, "key": "Em", "bars": 4, "about": "coins, neon and one more life: bouncing octaves under a bright pulse", "parts": {
+   "Bass": {"voices": [
+    {"notes": "E2:2! E3:2 E2:2 E3:2 E2:2! E3:2 E2:1 E2:1 E3:2 | C2:2! C3:2 C2:2 C3:2 C2:2! C3:2 C2:1 C2:1 C3:2 | G1:2! G2:2 G1:2 G2:2 G1:2! G2:2 G1:1 G1:1 G2:2 | D2:2! D3:2 D2:2 D3:2 D2:2! D3:2 F#2:2 D2:2 |", "with": [
+     {"play": "octave bass", "hold": 0.8}]}]},
+   "Chords": {"duck": [4, 6, 3.5], "voices": [
+    {"notes": "E3+B3+E4+G4:16 | E3+G3+C4+E4:16 | D3+G3+B3+D4:16 | D3+F#3+A3+D4:16 |", "with": [
+     {"play": "night pad", "chorus": [0.4, 5], "level": -2, "hall": "night", "wet": -10}]},
+    {"notes": "E4+G4+B4:3! E4+G4+B4:3 E4+G4+B4:2 -:8 | E4+G4+C5:3! E4+G4+C5:3 E4+G4+C5:2 -:8 | D4+G4+B4:3! D4+G4+B4:3 D4+G4+B4:2 -:8 | D4+F#4+A4:3! D4+F#4+A4:3 D4+F#4+A4:2 A4+D5:4! -:4 |", "with": [
+     {"play": "brass", "hold": 0.55, "chorus": [0.7, 3], "level": -2, "echo": [3, -11, 6], "hall": "plate", "wet": -9}]}]},
+   "Arp": {"voices": [
+    {"notes": "E5:1! B4:1 G4:1 E5:1! B4:1 G4:1 E5:1! B4:1 G5:1! E5:1 B4:1 G5:1! E5:1 B4:1 G4:1 B4:1 | E5:1! C5:1 G4:1 E5:1! C5:1 G4:1 E5:1! C5:1 G5:1! E5:1 C5:1 G5:1! E5:1 C5:1 G4:1 C5:1 | D5:1! B4:1 G4:1 D5:1! B4:1 G4:1 D5:1! B4:1 G5:1! D5:1 B4:1 G5:1! D5:1 B4:1 G4:1 B4:1 | D5:1! A4:1 F#4:1 D5:1! A4:1 F#4:1 D5:1! A4:1 F#5:1! D5:1 A4:1 F#5:1! D5:1 A4:1 F#4:1 A4:1 |", "with": [
+     {"play": "chip", "hold": 0.7, "echo": [3, -9, 5], "hall": "plate", "wet": -13}]}]},
+   "Lead": {"voices": [
+    {"notes": "B4:3! E5:3 F#5:2 G5:4 F#5:2 E5:2 | E5:6! D5:2 C5:4 E5:4 | D5:3! G5:3 A5:2 B5:4 A5:2 G5:2 | A5:6! G5:2 F#5:4 D5:4 |", "with": [
+     {"play": "lead", "hold": 0.95, "chorus": [0.5, 2], "echo": [3, -11, 5], "hall": "plate", "wet": -11}]}]}}},
+  {"name": "Riviera", "bpm": 118, "key": "Bm", "bars": 4, "about": "a sad song that everybody dances to, in white trousers", "parts": {
+   "Bass": {"voices": [
+    {"notes": "B1:1! B1:1 B2:1 B1:1 B1:1! B2:1 B1:1 B1:1 B1:1! B1:1 B2:1 B1:1 D2:1 D3:1 F#2:1 A2:1 | G1:1! G1:1 G2:1 G1:1 G1:1! G2:1 G1:1 G1:1 G1:1! G1:1 G2:1 G1:1 B1:1 B2:1 D2:1 G2:1 | A1:1! A1:1 A2:1 A1:1 A1:1! A2:1 A1:1 A1:1 A1:1! A1:1 A2:1 A1:1 C#2:1 C#3:1 E2:1 A2:1 | F#1:1! F#1:1 F#2:1 F#1:1 F#1:1! F#2:1 F#1:1 F#1:1 F#1:1! F#1:1 F#2:1 F#1:1 A#1:1 A#2:1 C#2:1 F#2:1 |", "with": [{"play": "octave bass", "hold": 0.7}]}]},
+   "Chords": {"voices": [
+    {"notes": "D4+F#4+B4:2! -:4 D4+F#4+B4:2 -:3 D4+F#4+B4:2! -:3 | D4+G4+B4:2! -:4 D4+G4+B4:2 -:3 D4+G4+B4:2! -:3 | C#4+E4+A4:2! -:4 C#4+E4+A4:2 -:3 C#4+E4+A4:2! -:3 | C#4+F#4+A#4:2! -:4 C#4+F#4+A#4:2 -:3 C#4+F#4+A#4:2! -:3 |", "with": [{"play": "brass", "hold": 0.8, "chorus": [0.5, 4], "hall": "plate", "wet": -10, "level": 0}, {"play": "hard stab", "hold": 0.7, "hall": "plate", "wet": -11, "level": -6}]},
+    {"notes": "F#4+B4:16 | G4+B4:16 | E4+A4:16 | F#4+A#4:16 |", "with": [{"play": "string machine", "ensemble": true, "hall": "night", "wet": -9, "level": -7}]}]},
+   "Arp": {"voices": [
+    {"notes": "-:1 B4:1! -:1 F#5:1 -:1 D5:1! -:1 F#5:1 -:1 B4:1! -:1 F#5:1 -:1 D5:1! F#5:1 B4:1 | -:1 B4:1! -:1 G5:1 -:1 D5:1! -:1 G5:1 -:1 B4:1! -:1 G5:1 -:1 D5:1! G5:1 B4:1 | -:1 A4:1! -:1 E5:1 -:1 C#5:1! -:1 E5:1 -:1 A4:1! -:1 E5:1 -:1 C#5:1! E5:1 A4:1 | -:1 A#4:1! -:1 F#5:1 -:1 C#5:1! -:1 F#5:1 -:1 A#4:1! -:1 F#5:1 -:1 C#5:1! F#5:1 A#4:1 |", "with": [{"play": "pluck", "hold": 0.6, "echo": [3, -9, 4], "hall": "plate", "wet": -11}]}]},
+   "Lead": {"voices": [
+    {"notes": "F#5:3! E5:3 D5:2 C#5:2 D5:6 | B4:3! D5:3 G5:2 F#5:8 | E5:3! D5:3 C#5:2 E5:2 A5:6 | F#5:8! E5:2 D5:2 C#5:4 |", "with": [{"play": "lead", "hold": 0.97, "chorus": [0.5, 2], "echo": [3, -11, 5], "hall": "night", "wet": -11, "level": 0}, {"play": "crystal", "hold": 0.9, "hall": "night", "wet": -9, "level": -8}]}]},
+   "Melody": {"squash": 4, "voices": [
+    {"notes": "F#4+B4+D5:0.6! -:1.4 F#4+B4+D5:0.6 F#4+B4+D5:0.6? -:0.8 F#4+B4+D5:1! -:1 F#4+B4+D5:0.6 F#4+B4+D5:0.6? -:0.8 F#4+B4+D5:0.6! -:1.4 F#4+B4+D5:0.6 F#4+B4+D5:0.6? -:0.8 F#4+B4+D5:1! -:1 F#4+B4+D5:1? -:1 | G4+B4+D5:0.6! -:1.4 G4+B4+D5:0.6 G4+B4+D5:0.6? -:0.8 G4+B4+D5:1! -:1 G4+B4+D5:0.6 G4+B4+D5:0.6? -:0.8 G4+B4+D5:0.6! -:1.4 G4+B4+D5:0.6 G4+B4+D5:0.6? -:0.8 G4+B4+D5:1! -:1 G4+B4+D5:1? -:1 | E4+A4+C#5:0.6! -:1.4 E4+A4+C#5:0.6 E4+A4+C#5:0.6? -:0.8 E4+A4+C#5:1! -:1 E4+A4+C#5:0.6 E4+A4+C#5:0.6? -:0.8 E4+A4+C#5:0.6! -:1.4 E4+A4+C#5:0.6 E4+A4+C#5:0.6? -:0.8 E4+A4+C#5:1! -:1 E4+A4+C#5:1? -:1 | F#4+A#4+C#5:0.6! -:1.4 F#4+A#4+C#5:0.6 F#4+A#4+C#5:0.6? -:0.8 F#4+A#4+C#5:1! -:1 F#4+A#4+C#5:0.6 F#4+A#4+C#5:0.6? -:0.8 F#4+A#4+C#5:0.6! -:1.4 F#4+A#4+C#5:0.6 F#4+A#4+C#5:0.6? -:0.8 F#4+A#4+C#5:1! -:1 F#4+A#4+C#5:1? -:1 |", "with": [{"play": "clean guitar", "hold": 0.9, "release": 0.03, "strum": 0.006, "chorus": [0.7, 4], "bands": [[300, -4, 0.8], [3500, 5, "high"]], "cut": [180, null], "hall": "plate", "wet": -14, "level": 0}]}]}}},
+  {"name": "Blackout", "bpm": 110, "key": "Dm", "bars": 4, "about": "the power is out and something is awake: a bass that never lets go and a low, angry lead", "parts": {
+   "Bass": {"duck": [4, 4, 2.5], "voices": [
+    {"notes": "D2:1! D2:1 D2:1 D2:1 F2:1! D2:1 D2:1 D2:1 D2:1! D2:1 D2:1 D2:1 C2:1! D2:1 F2:1 D2:1 | D2:1! D2:1 D2:1 D2:1 A2:1! D2:1 D2:1 G2:1 D2:1! D2:1 D2:1 F2:1 D2:1! E2:1 C2:1 D2:1 | Bb1:1! Bb1:1 Bb1:1 Bb1:1 D2:1! Bb1:1 Bb1:1 Bb1:1 Bb1:1! Bb1:1 Bb1:1 Bb1:1 F2:1! D2:1 C2:1 Bb1:1 | A1:1! A1:1 A1:1 A1:1 C#2:1! A1:1 A1:1 A1:1 A1:1! A1:1 A1:1 A1:1 E2:1! C#2:1 A1:1 C#2:1 |", "with": [{"play": "dark bass", "hold": 0.8}]}]},
+   "Chords": {"duck": [4, 5, 3], "voices": [
+    {"notes": "D3+A3+D4+F4:16! | C3+A3+D4+F4:16! | Bb2+Bb3+D4+F4:16! | A2+A3+C#4+E4:16! |", "with": [{"play": "brass", "level": 0, "chorus": [0.5, 5], "hall": "night", "wet": -9}]},
+    {"notes": "A4+D5:16 | A4+D5:16 | Bb4+D5:16 | A4+C#5:8 A4+E5:8 |", "with": [{"play": "string machine", "ensemble": true, "level": -7, "hall": "night", "wet": -7}]}]},
+   "Arp": {"voices": [
+    {"notes": "D4:1! F4:1 A4:1 D5:1 E5:1! D5:1 A4:1 F4:1 D4:1! F4:1 A4:1 D5:1 F5:1! D5:1 A4:1 F4:1 | D4:1! F4:1 A4:1 C5:1 E5:1! C5:1 A4:1 F4:1 D4:1! F4:1 A4:1 C5:1 F5:1! C5:1 A4:1 F4:1 | D4:1! F4:1 Bb4:1 D5:1 E5:1! D5:1 Bb4:1 F4:1 D4:1! F4:1 Bb4:1 D5:1 F5:1! D5:1 Bb4:1 F4:1 | C#4:1! E4:1 A4:1 C#5:1 E5:1! C#5:1 A4:1 E4:1 C#4:1! E4:1 A4:1 C#5:1 G5:1! E5:1 C#5:1 A4:1 |", "with": [{"play": "arp", "hold": 0.6, "echo": [3, -9, 5], "hall": "plate", "wet": -12}]}]},
+   "Lead": {"voices": [
+    {"notes": "D4:6! F4:2 A4:4 G4:2 F4:2 | A4:10! G4:2 F4:2 E4:2 | D4:6! F4:2 Bb4:4 A4:2 F4:2 | E4:8! C#4:4 A3:4 |", "with": [{"play": "mean lead", "hold": 0.97, "chorus": [0.5, 2], "echo": [3, -12, 5], "hall": "plate", "wet": -11}]}]},
+   "Melody": {"drive": 5, "squash": 3, "hall": "room", "wet": -14, "cut": [60, null], "voices": [
+    {"notes": "D3:3! -:3 D3:2 -:4 F3:2 E3:2 | D3:3! -:3 D3:2 -:4 C3:2 D3:2 | Bb2:3! -:3 Bb2:2 -:4 D3:2 C3:2 | A2:3! -:3 A2:2 -:2 C#3:2 E3:4! |", "with": [{"play": "power left", "pan": -0.8, "hold": 1.0, "release": 0.05, "cut": [85, 4600], "level": 0}, {"play": "power right", "pan": 0.8, "hold": 1.0, "release": 0.05, "cut": [85, 4600], "level": 0}]},
+    {"notes": "-:1 -:1 -:1 D3:1 D3:1 D3:1 -:1 -:1 D3:1 D3:1 D3:1 D3:1 -:1 -:1 -:1 -:1 | -:1 -:1 -:1 D3:1 D3:1 D3:1 -:1 -:1 D3:1 D3:1 D3:1 D3:1 -:1 -:1 -:1 -:1 | -:1 -:1 -:1 Bb2:1 Bb2:1 Bb2:1 -:1 -:1 Bb2:1 Bb2:1 Bb2:1 Bb2:1 -:1 -:1 -:1 -:1 | -:1 -:1 -:1 A2:1 A2:1 A2:1 -:1 -:1 A2:1 A2:1 -:1 -:1 -:1 -:1 -:1 -:1 |", "with": [{"play": "chug", "hold": 0.9, "release": 0.03, "pan": -0.6, "drive": 8, "cut": [90, 6500], "level": -2}, {"play": "chug", "hold": 0.9, "release": 0.03, "pan": 0.6, "drive": 8, "pitch": 0.08, "delay": 0.011, "cut": [90, 6500], "level": -2}]}]}}},
+  {"name": "Overdrive", "bpm": 130, "key": "Cm", "bars": 4, "about": "a riff that spits, two guitars that agree with it, and something cold ringing above them", "parts": {
+   "Bass": {"duck": [4, 4, 2.2], "cut": [36, null], "voices": [
+    {"notes": "C2:1! C2:1 C2:1 Eb2:1! C2:1 C2:1 F2:1! Gb2:1 C2:1! C2:1 C2:1 Eb2:1! C2:1 Bb1:1 Db2:1! C2:1 | C2:1! C2:1 C2:1 Eb2:1! C2:1 C2:1 F2:1! Gb2:1 G2:1! F2:1 Eb2:1 C2:1! Bb1:1 C2:1 Db2:1! C2:1 | Ab1:1! Ab1:1 Ab1:1 C2:1! Ab1:1 Ab1:1 Eb2:1! Ab1:1 Ab1:1! Ab1:1 Ab1:1 C2:1! Ab1:1 G1:1 Ab1:1! C2:1 | Db2:1! Db2:1 Db2:1 F2:1! Db2:1 Db2:1 Ab2:1! F2:1 G1:1! G1:1 B1:1 D2:1! F2:1 D2:1 B1:1! G1:1 |", "with": [{"play": "overdriven bass", "hold": 0.8}]}]},
+   "Chords": {"drive": 5, "squash": 3, "cut": [60, null], "voices": [
+    {"notes": "C3:2! -:6 C3:2! -:4 Db3:2 | C3:2! -:6 Eb3:2! -:2 Db3:4 | Ab2:2! -:6 Ab2:2! -:6 | Db3:8! G2:8! |", "with": [{"play": "power left", "pan": -0.8, "hold": 1.0, "release": 0.05, "cut": [85, 4600], "hall": "gate", "wet": -11, "level": 0}, {"play": "power right", "pan": 0.8, "hold": 1.0, "release": 0.05, "cut": [85, 4600], "hall": "gate", "wet": -11, "level": 0}]},
+    {"notes": "C3+G3+C4:16 | C3+G3+C4:16 | Ab2+Eb3+C4:16 | Db3+Ab3+Db4:8 G2+D3+B3:8 |", "with": [{"play": "brass", "chorus": [0.5, 5], "hall": "night", "wet": -9, "level": -6}]}]},
+   "Arp": {"voices": [
+    {"notes": "C5:2! G5:2 Ab5:2 G5:2 C5:2! G5:2 Eb5:2 D5:2 | C5:2! G5:2 Ab5:2 G5:2 C5:2! G5:2 F5:2 Eb5:2 | C5:2! Ab5:2 Bb5:2 Ab5:2 C5:2! Ab5:2 G5:2 Eb5:2 | Db5:2! Ab5:2 F5:2 Db5:2 B4:2! G5:2 F5:2 D5:2 |", "with": [{"play": "crystal", "hold": 0.6, "drive": 3, "echo": [3, -11, 4], "hall": "arena", "wet": -10}, {"play": "arp", "hold": 0.5, "up": -12, "level": -6, "hall": "plate", "wet": -12}]}]},
+   "Lead": {"voices": [
+    {"notes": "C4:6! Db4:2 C4:8 | Eb4:6! D4:2 C4:4 G3:4 | Ab3:6! C4:2 Eb4:8 | F4:6! Eb4:2 D4:4 B3:4 |", "with": [{"play": "mean lead", "hold": 0.97, "cut": [70, null], "chorus": [0.5, 2], "echo": [3, -13, 5], "hall": "plate", "wet": -12}]}]}}},
+  {"name": "Boulevard", "bpm": 92, "key": "F#m", "bars": 4, "loose": 0.004, "about": "palm trees and slow cars: a wall of brass, plucked echoes and a lead that takes its time", "parts": {
+   "Bass": {"voices": [
+    {"notes": "F#1:3! F#1:3 F#1:2 -:4 C#2:2 E2:2 | D2:3! D2:3 D2:2 -:4 A1:2 D2:2 | A1:3! A1:3 A1:2 -:4 E2:2 A2:2 | E2:3! E2:3 E2:2 -:2 E2:2 D2:2 G#1:2 |", "with": [{"play": "wide bass", "hold": 0.9, "cut": [100, null], "level": -3, "chorus": [0.4, 3]}, {"play": "warm bass", "hold": 0.92, "level": 0}]}]},
+   "Chords": {"voices": [
+    {"notes": "C#4+F#4+A4:6! C#4+F#4+A4:6 C#4+E4+A4:4 | D4+F#4+A4:6! D4+F#4+A4:6 D4+E4+A4:4 | C#4+E4+A4:6! C#4+E4+A4:6 C#4+E4+B4:4 | B3+E4+G#4:6! B3+E4+G#4:6 B3+D4+G#4:4 |", "with": [{"play": "brass", "hold": 0.85, "chorus": [0.5, 4], "level": 0, "hall": "plate", "wet": -8}]},
+    {"notes": "F#3+C#4:16 | F#3+D4:16 | E3+C#4:16 | E3+B3:16 |", "with": [{"play": "night pad", "chorus": [0.4, 5], "level": -5, "hall": "night", "wet": -8}]}]},
+   "Arp": {"voices": [
+    {"notes": "F#4:3! C#5:3 A4:2 F#4:3! C#5:3 E5:2 | F#4:3! D5:3 A4:2 F#4:3! D5:3 E5:2 | E4:3! C#5:3 A4:2 E4:3! C#5:3 B4:2 | E4:3! B4:3 G#4:2 E4:3! B4:3 D5:2 |", "with": [{"play": "pluck", "hold": 0.6, "echo": [3, -7, 4], "hall": "plate", "wet": -9}]}]},
+   "Lead": {"voices": [
+    {"notes": "C#5:4! F#5:6 E5:2 C#5:4 | D5:10! C#5:2 A4:4 | C#5:4! E5:6 A5:2 G#5:4 | E5:8! F#5:4 G#5:4 |", "with": [{"play": "lead", "hold": 0.98, "chorus": [0.5, 2], "echo": [3, -10, 5], "hall": "night", "wet": -11}]}]},
+   "Melody": {"loose": 0.008, "squash": 4, "voices": [
+    {"notes": "-:4 C#4:2 E4:2~ F#4:6! E4:2 | F#4:2~ A4:6! -:4 F#4:2 E4:2 | E4:3!~ F#4:1 E4:2 C#4:2 A3:4 -:4 | B3:2 C#4:2~ E4:8! -:4 |", "with": [{"play": "singing saxophone", "up": 0, "release": 0.12, "echo": [3, -11, 4], "hall": "plate", "wet": -7, "level": 0}]}]}}},
+  {"name": "Comet", "bpm": 128, "key": "Gm", "bars": 4, "about": "a dance floor in orbit: octaves that never touch the ground, strings and a glass lead", "parts": {
+   "Bass": {"voices": [
+    {"notes": "G1:2! G2:1 G1:1 G1:2 G2:1 G1:1 G1:2! G2:1 G1:1 G1:2 Bb2:1 G2:1 | Eb2:2! Eb3:1 Eb2:1 Eb2:2 Eb3:1 Eb2:1 Eb2:2! Eb3:1 Eb2:1 Eb2:2 G2:1 Eb2:1 | F2:2! F3:1 F2:1 F2:2 F3:1 F2:1 F2:2! F3:1 F2:1 F2:2 A2:1 F2:1 | D2:2! D3:1 D2:1 D2:2 D3:1 D2:1 D2:2! D3:1 D2:1 D2:1 F2:1 A2:1 F2:1 |", "with": [{"play": "octave bass", "hold": 0.75}]}]},
+   "Chords": {"duck": [4, 6, 3.5], "voices": [
+    {"notes": "Bb4+D5:16 | Bb4+Eb5:16 | A4+C5:16 | A4+D5:16 |", "with": [{"play": "string machine", "ensemble": true, "level": -1, "hall": "night", "wet": -9}]},
+    {"notes": "-:2 D4+G4+Bb4:2! -:2 D4+G4+Bb4:2 -:2 D4+G4+Bb4:2! -:2 D4+G4+Bb4:2 | -:2 Eb4+G4+Bb4:2! -:2 Eb4+G4+Bb4:2 -:2 Eb4+G4+Bb4:2! -:2 Eb4+G4+Bb4:2 | -:2 C4+F4+A4:2! -:2 C4+F4+A4:2 -:2 C4+F4+A4:2! -:2 C4+F4+A4:2 | -:2 D4+F4+A4:2! -:2 D4+F4+A4:2 -:2 D4+F4+A4:2! -:2 D4+F4+A4:2 |", "with": [{"play": "pluck", "hold": 0.5, "chorus": [0.7, 3], "level": -2, "hall": "plate", "wet": -9}]}]},
+   "Arp": {"voices": [
+    {"notes": "G4:1! D5:1 Bb4:1 G4:1 D5:1! Bb4:1 G5:1 D5:1 Bb4:1! G4:1 D5:1 Bb4:1 F5:1! D5:1 Bb4:1 G4:1 | G4:1! Eb5:1 Bb4:1 G4:1 Eb5:1! Bb4:1 G5:1 Eb5:1 Bb4:1! G4:1 Eb5:1 Bb4:1 F5:1! Eb5:1 Bb4:1 G4:1 | F4:1! C5:1 A4:1 F4:1 C5:1! A4:1 F5:1 C5:1 A4:1! F4:1 C5:1 A4:1 G5:1! F5:1 C5:1 A4:1 | F4:1! D5:1 A4:1 F4:1 D5:1! A4:1 F5:1 D5:1 A4:1! F4:1 D5:1 A4:1 C5:1! D5:1 A4:1 F4:1 |", "with": [{"play": "arp", "hold": 0.55, "echo": [3, -10, 5], "hall": "plate", "wet": -13}]}]},
+   "Lead": {"voices": [
+    {"notes": "D5:3! G5:3 F5:2 D5:2 Bb4:2 C5:4 | Bb4:8! G4:4 Bb4:4 | C5:3! F5:3 Eb5:2 C5:2 A4:2 G4:4 | A4:8! D5:4 F5:4 |", "with": [{"play": "crystal", "hold": 0.9, "level": 0, "chorus": [0.6, 3], "echo": [3, -9, 5], "hall": "night", "wet": -10}, {"play": "soft lead", "hold": 0.9, "level": -4, "chorus": [0.5, 2], "echo": [3, -11, 5], "hall": "night", "wet": -11}]}]},
+   "Melody": {"squash": 4, "drive": 2, "cut": [90, null], "voices": [
+    {"notes": "D4:1! F4:1~ G4:4! A4:2~ Bb4:4! A4:2~ G4:2 | Bb4:2! G4:2 Eb4:2 G4:2 Bb4:4!~ C5:4 | C5:3!~ D5:1 C5:2~ A4:2 F4:2 A4:2 C5:4! | D5:8!~ C5:2 A4:2~ D4:4 |", "with": [{"play": "lead guitar", "hold": 1.02, "chorus": [0.5, 3], "echo": [3, -10, 4], "hall": "arena", "wet": -10, "level": 0}]}]}}},
+  {"name": "Ripple", "bpm": 126, "key": "Bbm", "bars": 4, "about": "a bass that answers itself from the other side of the room, and a voice that floats over it", "parts": {
+   "Bass": {"voices": [
+    {"notes": "Bb1:2! Bb1:2 F2:2 Bb1:2 Ab2:2! F2:2 Bb1:2 Ab1:2 | Bb1:2! Bb1:2 F2:2 Bb1:2 Ab2:2! F2:2 Bb1:2 Db2:2 | Eb2:2! Eb2:2 Bb2:2 Eb2:2 Db3:2! Bb2:2 Eb2:2 Db2:2 | F2:2! F2:2 C3:2 F2:2 Eb3:2! C3:2 F2:2 Eb2:2 |", "with": [{"play": "ripple bass", "hold": 0.5, "pan": -1, "level": 0}, {"play": "ripple bass", "hold": 0.5, "pan": 1, "delay": 0.11905, "level": 0}]}]},
+   "Chords": {"voices": [
+    {"notes": "Bb4+Db5+F5:16 | Ab4+Db5+F5:16 | Bb4+Eb5+Gb5:16 | Ab4+C5+F5:16 |", "with": [{"play": "string machine", "ensemble": true, "phaser": [1400, 1.5, 0.132, 0.5], "hall": "night", "wet": -9}]}]},
+   "Lead": {"voices": [
+    {"notes": "F5:12! -:4 | Eb5:4! Db5:4 Bb4:8 | Db5:12! -:4 | C5:4! Db5:4 F5:8 |", "with": [{"play": "soft lead", "hold": 0.98, "chorus": [0.5, 3], "echo": [3, -10, 4], "hall": "night", "wet": -8}]}]},
+   "Melody": {"cut": [160, 7000], "voices": [
+    {"notes": "Db4+F4+Bb4:12! -:4 | -:16 | Eb4+Gb4+Bb4:12! -:4 | C4+F4+Ab4:12! -:4 |", "with": [{"play": "voice", "hold": 1.0, "release": 0.4, "crush": [16000, 8], "chorus": [0.5, 5], "hall": "night", "wet": -6}]}]}}},
+  {"name": "Midnight", "bpm": 100, "key": "Am", "bars": 4, "about": "the road at night: a rolling bass, a slow pad and a lead that looks back", "parts": {
+   "Bass": {"voices": [
+    {"notes": "A1:2! A1:1 A1:1 A1:2 A2:1 A1:1 A1:2! A1:1 A1:1 A1:2 G1:1 A1:1 | F1:2! F1:1 F1:1 F1:2 F2:1 F1:1 F1:2! F1:1 F1:1 F1:2 C2:1 F1:1 | D2:2! D2:1 D2:1 D2:2 A2:1 D2:1 D2:2! D2:1 D2:1 D2:2 F2:1 D2:1 | E2:2! E2:1 E2:1 E2:2 B1:1 E2:1 E2:2! E2:1 E2:1 D2:2 B1:1 G1:1 |", "with": [{"play": "rolling bass", "hold": 0.75}]}]},
+   "Chords": {"voices": [
+    {"notes": "A3+C4+E4+G4:16 | F3+A3+C4+E4:16 | F3+A3+C4+D4:16 | G3+B3+D4+E4:16 |", "with": [{"play": "night pad", "chorus": [0.4, 5], "level": 0, "hall": "night", "wet": -8}]},
+    {"notes": "-:6 A4+E5:2! -:8 | -:6 C5+E5:2! -:8 | -:6 A4+D5:2! -:8 | -:6 B4+D5:2! -:4 B4+E5:4 |", "with": [{"play": "brass", "hold": 0.8, "chorus": [0.6, 3], "level": -4, "echo": [3, -8, 5], "hall": "plate", "wet": -8}]}]},
+   "Arp": {"voices": [
+    {"notes": "A3:1! E4:1 A4:1 B4:1 C5:1! B4:1 A4:1 E4:1 A3:1! E4:1 A4:1 B4:1 C5:1! E5:1 C5:1 A4:1 | F3:1! C4:1 E4:1 G4:1 A4:1! G4:1 E4:1 C4:1 F3:1! C4:1 E4:1 G4:1 A4:1! C5:1 A4:1 E4:1 | D3:1! A3:1 D4:1 E4:1 F4:1! E4:1 D4:1 A3:1 D3:1! A3:1 D4:1 E4:1 F4:1! A4:1 F4:1 D4:1 | E3:1! B3:1 E4:1 G4:1 B4:1! G4:1 E4:1 B3:1 E3:1! B3:1 E4:1 G4:1 B4:1! D5:1 B4:1 G4:1 |", "with": [{"play": "arp", "hold": 0.7, "echo": [3, -9, 5], "hall": "plate", "wet": -11}]}]},
+   "Lead": {"voices": [
+    {"notes": "E5:6! D5:2 C5:4 B4:2 C5:2 | A4:10! G4:2 A4:2 C5:2 | D5:6! E5:2 F5:4 E5:2 D5:2 | E5:4! G5:4 B4:8 |", "with": [{"play": "lead", "hold": 0.98, "chorus": [0.5, 2], "echo": [3, -10, 5], "hall": "night", "wet": -10}]}]},
+   "Melody": {"squash": 4, "voices": [
+    {"notes": "A2:1! A2:1? A2:1 A2:1! A2:1? A2:1 E3:1! A2:1? A2:1! A2:1? A2:1 A2:1! A2:1? A2:1 E3:1! E3:1? | F2:1! F2:1? F2:1 F2:1! F2:1? F2:1 C3:1! F2:1? F2:1! F2:1? F2:1 F2:1! F2:1? F2:1 C3:1! C3:1? | D3:1! D3:1? D3:1 D3:1! D3:1? D3:1 A3:1! D3:1? D3:1! D3:1? D3:1 D3:1! D3:1? D3:1 A3:1! A3:1? | E3:1! E3:1? E3:1 E3:1! E3:1? E3:1 B3:1! E3:1? E3:1! E3:1? E3:1 E3:1! E3:1? E3:1 B3:1! B3:1? |", "with": [{"play": "muted guitar", "hold": 0.95, "pan": -0.85, "chorus": [0.5, 3], "bands": [[2800, 6, "high"]], "drive": 5, "hall": "plate", "wet": -15, "level": 0}, {"play": "muted guitar", "hold": 0.95, "pan": 0.85, "softly": true, "pitch": 0.07, "delay": 0.013, "bands": [[2800, 6, "high"]], "drive": 5, "hall": "plate", "wet": -15, "level": 0}]}]}}},
+  {"name": "Sunset", "bpm": 84, "key": "F", "bars": 4, "loose": 0.006, "about": "the sea turns pink: electric keys, glass drops and a soft lead", "parts": {
+   "Bass": {"voices": [
+    {"notes": "F2:6! C2:2 F2:4 A2:4 | A1:6! E2:2 A2:4 G2:4 | Bb1:6! F2:2 Bb2:4 F2:4 | C2:6! G2:2 C2:4 E2:4 |", "with": [
+     {"play": "warm bass", "hold": 0.95}]}]},
+   "Chords": {"voices": [
+    {"notes": "A3+C4+E4+G4:6! A3+C4+E4+G4:6 C4+E4+G4:4 | G3+C4+E4+A4:6! G3+C4+E4+A4:6 C4+E4+G4:4 | A3+D4+F4:6! A3+D4+F4:6 Bb3+D4+F4:4 | G3+C4+F4:6! G3+C4+F4:4 G3+C4+E4:6 |", "with": [
+     {"play": "electric keys", "chorus": [0.7, 3], "level": 0, "hall": "plate", "wet": -11}]},
+    {"notes": "F3+C4:16 | E3+C4:16 | F3+D4:16 | G3+C4:16 |", "with": [
+     {"play": "night pad", "chorus": [0.4, 5], "level": -7, "hall": "night", "wet": -7}]}]},
+   "Arp": {"voices": [
+    {"notes": "C5:2! A4:2 G4:2 A4:2 C5:2! E5:2 C5:2 A4:2 | C5:2! A4:2 G4:2 E4:2 G4:2! A4:2 C5:2 E5:2 | D5:2! A4:2 F4:2 A4:2 D5:2! F5:2 D5:2 A4:2 | C5:2! G4:2 F4:2 G4:2 C5:2! G4:2 E4:2 G4:2 |", "with": [
+     {"play": "crystal", "hold": 0.8, "chorus": [0.6, 3], "echo": [3, -8, 5], "hall": "night", "wet": -8}]}]},
+   "Lead": {"voices": [
+    {"notes": "A4:6! C5:2 G5:6 E5:2 | E5:8! D5:2 C5:2 A4:4 | D5:6! F5:2 A5:6 F5:2 | G5:10! E5:2 C5:4 |", "with": [
+     {"play": "soft lead", "hold": 0.98, "chorus": [0.5, 2], "echo": [3, -10, 5], "hall": "night", "wet": -8}]}]}}},
+  {"name": "Haze", "bpm": 82, "key": "Cm", "bars": 4, "about": "a memory of a video of a beach: chords that swim, a bass that closes its eyes", "swing": 0.24, "parts": {
+   "Bass": {"voices": [
+    {"notes": "Ab1:6! -:2 Eb2:2~ Ab1:6 | Bb1:6! -:2 F2:2~ Bb1:6 | G1:6! -:2 D2:2~ G1:4 Bb1:2 | C2:8! G1:2~ C2:6 |", "with": [{"play": "closing bass", "hold": 0.95, "wow": [7, 0.6]}]}]},
+   "Chords": {"squash": 6, "cut": [null, 5200], "bands": [[2400, 3, 0.8]], "duck": [4, 3, 3], "voices": [
+    {"notes": "Ab2+Eb3+G3+C4:6! Ab2+Eb3+G3+C4:4 Ab2+Eb3+G3+C4:6? | Bb2+D3+F3+C4:6! Bb2+D3+F3+C4:4 Bb2+D3+F3+C4:6? | G2+D3+F3+Bb3:6! G2+D3+F3+Bb3:4 G2+D3+F3+Bb3:6? | C3+G3+Bb3+Eb4:6! C3+G3+Bb3+Eb4:4 C3+G3+Bb3+Eb4:6? |", "with": [{"play": "haze chord", "hold": 0.95, "wow": [18, 0.7], "chorus": [0.4, 4], "echo": [1, -15, 5], "hall": "plate", "wet": -12}]}]},
+   "Arp": {"cut": [null, 7000], "voices": [
+    {"notes": "G5:2! -:4 Eb5:2 C5:2 -:6 | F5:2! -:4 D5:2 C5:2 -:4 Bb4:2 | D5:2! -:4 F5:2 G5:2 -:6 | Eb5:2! -:2 G5:2 -:2 Bb5:2 -:6 |", "with": [{"play": "crystal", "hold": 1.0, "wow": [16, 0.5], "echo": [3, -8, 4], "hall": "night", "wet": -9}]}]},
+   "Lead": {"cut": [null, 6000], "voices": [
+    {"notes": "G4:4!~ Eb4:2~ F4:6 -:4 | D4:4!~ F4:4~ G4:6 -:2 | Bb4:6!~ G4:2~ F4:4~ D4:4 | Eb4:12 -:4 |", "with": [{"play": "haze lead", "hold": 0.98, "wow": [15, 0.6], "chorus": [0.5, 3], "echo": [2, -11, 4], "hall": "plate", "wet": -9}]}]}}},
+  {"name": "Mall", "bpm": 76, "key": "Eb", "bars": 4, "about": "music for a shopping center that closed in 1991, played from a tape that runs too slowly", "parts": {
+   "Bass": {"squash": 4, "voices": [
+    {"notes": "Ab1:5! Ab1:1 Eb2:4 Ab1:2 C2:4 | Bb1:5! Bb1:1 F2:4 Bb1:2 D2:4 | G1:5! G1:1 D2:4 G1:2 B1:4 | C2:5! C2:1 G2:4 C2:2 Bb1:4 |", "with": [{"play": "electric bass", "hold": 0.72, "release": 0.05, "up": 5, "pitch": -5, "wow": [17, 0.4], "cut": [null, 3500]}]}]},
+   "Chords": {"squash": 3, "cut": [null, 6500], "voices": [
+    {"notes": "C4+Eb4+G4+Bb4:6! C4+Eb4+G4+Bb4:10? | C4+D4+F4+Ab4:6! C4+D4+F4+Ab4:10? | Bb3+D4+F4+A4:6! Bb3+D4+F4+G4:10? | Bb3+D4+Eb4+G4:6! Bb3+D4+Eb4+G4:10? |", "with": [{"play": "electric keys", "hold": 0.74, "up": 5, "pitch": -5, "wow": [17, 0.4], "chorus": [0.7, 4], "hall": "arena", "wet": -10, "level": 0}]},
+    {"notes": "Eb3+Bb3:16 | F3+C4:16 | D3+A3:8 D3+G3:8 | Eb3+Bb3:16 |", "with": [{"play": "night pad", "hold": 0.74, "up": 5, "pitch": -5, "wow": [17, 0.4], "hall": "night", "wet": -8, "level": -8}]}]},
+   "Arp": {"cut": [null, 7000], "voices": [
+    {"notes": "-:12 G5:2 Bb5:2 | -:12 F5:2 C6:2 | -:12 D5:2 A5:2 | -:8 G5:2 Bb5:2 D6:4 |", "with": [{"play": "crystal", "hold": 0.8, "up": 5, "pitch": -5, "wow": [17, 0.4], "echo": [3, -9, 4], "hall": "arena", "wet": -7}]}]},
+   "Melody": {"squash": 4, "cut": [null, 5500], "loose": 0.01, "voices": [
+    {"notes": "-:4 Eb4:2 G4:2~ F4:3! Eb4:3 C4:2 | D4:6! C4:2~ Bb3:4 -:4 | -:4 Bb3:2 D4:2~ F4:3! G4:3 F4:2 | G4:5!~ F4:1 Eb4:6 -:4 |", "with": [{"play": "singing saxophone", "hold": 0.74, "up": 5, "pitch": -5, "wow": [17, 0.4], "release": 0.1, "echo": [4, -10, 4], "hall": "arena", "wet": -6}]}]}}}
+ ]
+}

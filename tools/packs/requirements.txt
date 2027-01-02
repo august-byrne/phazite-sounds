@@ -1,0 +1,4 @@
+# What render.py and test_tools.py need, besides Python 3.12 or newer. fetch.py and check.py need Python alone.
+numpy==2.5.3
+scipy==1.18.1
+soundfile==0.14.0

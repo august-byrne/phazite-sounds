@@ -1,0 +1,934 @@
+// Electric Bass, an instrument of Phazite Basses 1.
+//
+// A five-string electric bass played with the fingers and recorded from its neck pickup: every note of its 21 frets
+// but two that die early on it, plucked at four strengths, four times at each. Held notes ring on until they have died
+// away. From Black And Blue Basses, by Drogomir Smolken (Karoryfer Samples):
+// https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/
+// Written by tools/instruments/make.py in https://github.com/august-byrne/phazite-sounds from recipe.json.
+// Public domain: CC0 1.0 (LICENSE.txt).
+
+<control>
+default_path=Samples/Electric/
+
+<global>
+amp_veltrack=75
+ampeg_release=0.2
+seq_length=4
+ampeg_sustain=0
+loop_mode=loop_continuous
+
+// P, velocities 1 to 44
+<group>
+lovel=1
+hivel=44
+<region> lokey=16 hikey=16 pitch_keycenter=23 seq_position=1 tune=1 volume=0.52 loop_start=175671 loop_end=202859 ampeg_hold=4.345 ampeg_decay=37.41 sample=P B0 1.flac
+<region> lokey=16 hikey=16 pitch_keycenter=23 seq_position=2 tune=0 volume=0.73 loop_start=175686 loop_end=202859 ampeg_hold=4.345 ampeg_decay=39.04 sample=P B0 2.flac
+<region> lokey=16 hikey=16 pitch_keycenter=23 seq_position=3 tune=2 volume=0.96 loop_start=175709 loop_end=202859 ampeg_hold=4.345 ampeg_decay=56.02 sample=P B0 3.flac
+<region> lokey=16 hikey=16 pitch_keycenter=23 seq_position=4 tune=1 volume=1.02 loop_start=175683 loop_end=202859 ampeg_hold=4.345 ampeg_decay=39.74 sample=P B0 4.flac
+<region> lokey=17 hikey=17 pitch_keycenter=23 seq_position=1 tune=1 volume=0.52 loop_start=175671 loop_end=202859 ampeg_hold=4.101 ampeg_decay=35.31 sample=P B0 1.flac
+<region> lokey=17 hikey=17 pitch_keycenter=23 seq_position=2 tune=0 volume=0.73 loop_start=175686 loop_end=202859 ampeg_hold=4.101 ampeg_decay=36.84 sample=P B0 2.flac
+<region> lokey=17 hikey=17 pitch_keycenter=23 seq_position=3 tune=2 volume=0.96 loop_start=175709 loop_end=202859 ampeg_hold=4.101 ampeg_decay=52.88 sample=P B0 3.flac
+<region> lokey=17 hikey=17 pitch_keycenter=23 seq_position=4 tune=1 volume=1.02 loop_start=175683 loop_end=202859 ampeg_hold=4.101 ampeg_decay=37.51 sample=P B0 4.flac
+<region> lokey=18 hikey=18 pitch_keycenter=23 seq_position=1 tune=1 volume=0.52 loop_start=175671 loop_end=202859 ampeg_hold=3.871 ampeg_decay=33.33 sample=P B0 1.flac
+<region> lokey=18 hikey=18 pitch_keycenter=23 seq_position=2 tune=0 volume=0.73 loop_start=175686 loop_end=202859 ampeg_hold=3.871 ampeg_decay=34.78 sample=P B0 2.flac
+<region> lokey=18 hikey=18 pitch_keycenter=23 seq_position=3 tune=2 volume=0.96 loop_start=175709 loop_end=202859 ampeg_hold=3.871 ampeg_decay=49.91 sample=P B0 3.flac
+<region> lokey=18 hikey=18 pitch_keycenter=23 seq_position=4 tune=1 volume=1.02 loop_start=175683 loop_end=202859 ampeg_hold=3.871 ampeg_decay=35.4 sample=P B0 4.flac
+<region> lokey=19 hikey=19 pitch_keycenter=23 seq_position=1 tune=1 volume=0.52 loop_start=175671 loop_end=202859 ampeg_hold=3.654 ampeg_decay=31.46 sample=P B0 1.flac
+<region> lokey=19 hikey=19 pitch_keycenter=23 seq_position=2 tune=0 volume=0.73 loop_start=175686 loop_end=202859 ampeg_hold=3.654 ampeg_decay=32.83 sample=P B0 2.flac
+<region> lokey=19 hikey=19 pitch_keycenter=23 seq_position=3 tune=2 volume=0.96 loop_start=175709 loop_end=202859 ampeg_hold=3.654 ampeg_decay=47.11 sample=P B0 3.flac
+<region> lokey=19 hikey=19 pitch_keycenter=23 seq_position=4 tune=1 volume=1.02 loop_start=175683 loop_end=202859 ampeg_hold=3.654 ampeg_decay=33.42 sample=P B0 4.flac
+<region> lokey=20 hikey=20 pitch_keycenter=23 seq_position=1 tune=1 volume=0.52 loop_start=175671 loop_end=202859 ampeg_hold=3.449 ampeg_decay=29.69 sample=P B0 1.flac
+<region> lokey=20 hikey=20 pitch_keycenter=23 seq_position=2 tune=0 volume=0.73 loop_start=175686 loop_end=202859 ampeg_hold=3.449 ampeg_decay=30.98 sample=P B0 2.flac
+<region> lokey=20 hikey=20 pitch_keycenter=23 seq_position=3 tune=2 volume=0.96 loop_start=175709 loop_end=202859 ampeg_hold=3.449 ampeg_decay=44.47 sample=P B0 3.flac
+<region> lokey=20 hikey=20 pitch_keycenter=23 seq_position=4 tune=1 volume=1.02 loop_start=175683 loop_end=202859 ampeg_hold=3.449 ampeg_decay=31.54 sample=P B0 4.flac
+<region> lokey=21 hikey=21 pitch_keycenter=23 seq_position=1 tune=1 volume=0.52 loop_start=175671 loop_end=202859 ampeg_hold=3.255 ampeg_decay=28.03 sample=P B0 1.flac
+<region> lokey=21 hikey=21 pitch_keycenter=23 seq_position=2 tune=0 volume=0.73 loop_start=175686 loop_end=202859 ampeg_hold=3.255 ampeg_decay=29.24 sample=P B0 2.flac
+<region> lokey=21 hikey=21 pitch_keycenter=23 seq_position=3 tune=2 volume=0.96 loop_start=175709 loop_end=202859 ampeg_hold=3.255 ampeg_decay=41.97 sample=P B0 3.flac
+<region> lokey=21 hikey=21 pitch_keycenter=23 seq_position=4 tune=1 volume=1.02 loop_start=175683 loop_end=202859 ampeg_hold=3.255 ampeg_decay=29.77 sample=P B0 4.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 seq_position=1 tune=1 volume=0.52 loop_start=175671 loop_end=202859 ampeg_hold=3.072 ampeg_decay=26.45 sample=P B0 1.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 seq_position=2 tune=0 volume=0.73 loop_start=175686 loop_end=202859 ampeg_hold=3.072 ampeg_decay=27.6 sample=P B0 2.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 seq_position=3 tune=2 volume=0.96 loop_start=175709 loop_end=202859 ampeg_hold=3.072 ampeg_decay=39.61 sample=P B0 3.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 seq_position=4 tune=1 volume=1.02 loop_start=175683 loop_end=202859 ampeg_hold=3.072 ampeg_decay=28.1 sample=P B0 4.flac
+<region> key=23 seq_position=1 tune=1 volume=0.52 loop_start=175671 loop_end=202859 ampeg_hold=2.9 ampeg_decay=24.97 sample=P B0 1.flac
+<region> key=23 seq_position=2 tune=0 volume=0.73 loop_start=175686 loop_end=202859 ampeg_hold=2.9 ampeg_decay=26.05 sample=P B0 2.flac
+<region> key=23 seq_position=3 tune=2 volume=0.96 loop_start=175709 loop_end=202859 ampeg_hold=2.9 ampeg_decay=37.39 sample=P B0 3.flac
+<region> key=23 seq_position=4 tune=1 volume=1.02 loop_start=175683 loop_end=202859 ampeg_hold=2.9 ampeg_decay=26.52 sample=P B0 4.flac
+<region> key=24 seq_position=1 tune=-3 volume=1.17 loop_start=175936 loop_end=202859 ampeg_hold=2.9 ampeg_decay=46.34 sample=P C1 1.flac
+<region> key=24 seq_position=2 tune=-1 volume=1.21 loop_start=175875 loop_end=202859 ampeg_hold=2.9 ampeg_decay=30.37 sample=P C1 2.flac
+<region> key=24 seq_position=3 tune=-1 volume=0.92 loop_start=175900 loop_end=202859 ampeg_hold=2.9 ampeg_decay=29.48 sample=P C1 3.flac
+<region> key=24 seq_position=4 tune=-1 volume=1.04 loop_start=175924 loop_end=202859 ampeg_hold=2.9 ampeg_decay=49.12 sample=P C1 4.flac
+<region> key=25 seq_position=1 tune=1 volume=1.2 loop_start=176133 loop_end=202859 ampeg_hold=2.9 ampeg_decay=46.54 sample=P C#1 1.flac
+<region> key=25 seq_position=2 tune=-2 volume=0.9 loop_start=176192 loop_end=202859 ampeg_hold=2.9 ampeg_decay=40.21 sample=P C#1 2.flac
+<region> key=25 seq_position=3 tune=-2 volume=0.54 loop_start=176146 loop_end=202859 ampeg_hold=2.9 ampeg_decay=44.62 sample=P C#1 3.flac
+<region> key=25 seq_position=4 tune=-3 volume=1.33 loop_start=176127 loop_end=202859 ampeg_hold=2.9 ampeg_decay=51.87 sample=P C#1 4.flac
+<region> key=26 seq_position=1 tune=-1 volume=1.61 loop_start=175214 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.7 sample=P D1 1.flac
+<region> key=26 seq_position=2 tune=0 volume=1.62 loop_start=175230 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.81 sample=P D1 2.flac
+<region> key=26 seq_position=3 tune=-1 volume=1.53 loop_start=175231 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.17 sample=P D1 3.flac
+<region> key=26 seq_position=4 tune=0 volume=1.68 loop_start=175236 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.09 sample=P D1 4.flac
+<region> key=27 seq_position=1 tune=2 volume=1.32 loop_start=152901 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.84 sample=P D#1 1.flac
+<region> key=27 seq_position=2 tune=2 volume=1.4 loop_start=175632 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.12 sample=P D#1 2.flac
+<region> key=27 seq_position=3 tune=2 volume=1.53 loop_start=175626 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.93 sample=P D#1 3.flac
+<region> key=27 seq_position=4 tune=2 volume=1.4 loop_start=151776 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.31 sample=P D#1 4.flac
+<region> key=28 seq_position=1 tune=-2 volume=0.93 loop_start=176067 loop_end=202859 ampeg_hold=2.9 ampeg_decay=52.14 sample=P E1 1.flac
+<region> key=28 seq_position=2 tune=0 volume=0.99 loop_start=176100 loop_end=202859 ampeg_hold=2.9 ampeg_decay=48.93 sample=P E1 2.flac
+<region> key=28 seq_position=3 tune=-2 volume=1 loop_start=176095 loop_end=202859 ampeg_hold=2.9 ampeg_decay=45.74 sample=P E1 3.flac
+<region> key=28 seq_position=4 tune=0 volume=1.05 loop_start=176059 loop_end=202859 ampeg_hold=2.9 ampeg_decay=65.7 sample=P E1 4.flac
+<region> key=29 seq_position=1 tune=-1 volume=1.23 loop_start=175546 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.69 sample=P F1 1.flac
+<region> key=29 seq_position=2 tune=0 volume=0.51 loop_start=175576 loop_end=202859 ampeg_hold=2.9 ampeg_decay=26.62 sample=P F1 2.flac
+<region> key=29 seq_position=3 tune=-1 volume=-0.17 loop_start=175538 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.9 sample=P F1 3.flac
+<region> key=29 seq_position=4 tune=0 volume=-0.04 loop_start=175564 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.65 sample=P F1 4.flac
+<region> key=30 seq_position=1 tune=1 volume=0.1 loop_start=176129 loop_end=202859 ampeg_hold=2.9 ampeg_decay=33.36 sample=P F#1 1.flac
+<region> key=30 seq_position=2 tune=0 volume=0.88 loop_start=176116 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.3 sample=P F#1 2.flac
+<region> key=30 seq_position=3 tune=0 volume=0.5 loop_start=176142 loop_end=202859 ampeg_hold=2.9 ampeg_decay=30.09 sample=P F#1 3.flac
+<region> key=30 seq_position=4 tune=2 volume=-0 loop_start=176129 loop_end=202859 ampeg_hold=2.9 ampeg_decay=31.59 sample=P F#1 4.flac
+<region> key=31 seq_position=1 tune=2 volume=1.37 loop_start=175804 loop_end=202859 ampeg_hold=2.9 ampeg_decay=27.6 sample=P G1 1.flac
+<region> key=31 seq_position=2 tune=2 volume=1.12 loop_start=175808 loop_end=202859 ampeg_hold=2.9 ampeg_decay=28.28 sample=P G1 2.flac
+<region> key=31 seq_position=3 tune=1 volume=1.16 loop_start=175807 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.81 sample=P G1 3.flac
+<region> key=31 seq_position=4 tune=1 volume=0.48 loop_start=175800 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.1 sample=P G1 4.flac
+<region> key=32 seq_position=1 tune=5 volume=1.17 loop_start=175585 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.49 sample=P G#1 1.flac
+<region> key=32 seq_position=2 tune=3 volume=1.24 loop_start=162842 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.03 sample=P G#1 2.flac
+<region> key=32 seq_position=3 tune=2 volume=1.16 loop_start=175594 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.02 sample=P G#1 3.flac
+<region> key=32 seq_position=4 tune=4 volume=1.21 loop_start=175592 loop_end=202859 ampeg_hold=2.9 ampeg_decay=21.49 sample=P G#1 4.flac
+<region> key=33 seq_position=1 tune=4 volume=-0.12 loop_start=176310 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.74 sample=P A1 1.flac
+<region> key=33 seq_position=2 tune=4 volume=-0.49 loop_start=176325 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.54 sample=P A1 2.flac
+<region> key=33 seq_position=3 tune=4 volume=-0.42 loop_start=176315 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.01 sample=P A1 3.flac
+<region> key=33 seq_position=4 tune=4 volume=-0.58 loop_start=168260 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.02 sample=P A1 4.flac
+<region> key=34 seq_position=1 tune=-2 volume=0.3 loop_start=176400 loop_end=202859 ampeg_hold=2.9 ampeg_decay=26.75 sample=P A#1 1.flac
+<region> key=34 seq_position=2 tune=-3 volume=0.52 loop_start=176376 loop_end=202859 ampeg_hold=2.9 ampeg_decay=26.59 sample=P A#1 2.flac
+<region> key=34 seq_position=3 tune=-3 volume=0.39 loop_start=176378 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.38 sample=P A#1 3.flac
+<region> key=34 seq_position=4 tune=-2 volume=0.78 loop_start=176384 loop_end=202859 ampeg_hold=2.9 ampeg_decay=28.43 sample=P A#1 4.flac
+<region> key=35 seq_position=1 tune=1 volume=0.74 loop_start=175743 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.85 sample=P B1 1.flac
+<region> key=35 seq_position=2 tune=0 volume=0.64 loop_start=175732 loop_end=202859 ampeg_hold=2.9 ampeg_decay=28.17 sample=P B1 2.flac
+<region> key=35 seq_position=3 tune=0 volume=-0.21 loop_start=175704 loop_end=202859 ampeg_hold=2.9 ampeg_decay=37.87 sample=P B1 3.flac
+<region> key=35 seq_position=4 tune=0 volume=0.72 loop_start=175720 loop_end=202859 ampeg_hold=2.9 ampeg_decay=31.01 sample=P B1 4.flac
+<region> key=36 seq_position=1 tune=1 volume=0.41 loop_start=175888 loop_end=202859 ampeg_hold=2.9 ampeg_decay=33.49 sample=P C2 1.flac
+<region> key=36 seq_position=2 tune=1 volume=0.64 loop_start=175898 loop_end=202859 ampeg_hold=2.9 ampeg_decay=30.32 sample=P C2 2.flac
+<region> key=36 seq_position=3 tune=1 volume=0.41 loop_start=175907 loop_end=202859 ampeg_hold=2.9 ampeg_decay=31.69 sample=P C2 3.flac
+<region> key=36 seq_position=4 tune=0 volume=-0.23 loop_start=175898 loop_end=202859 ampeg_hold=2.9 ampeg_decay=28.98 sample=P C2 4.flac
+<region> key=37 seq_position=1 tune=2 volume=0.89 loop_start=137207 loop_end=202859 ampeg_hold=2.9 ampeg_decay=32.87 sample=P C#2 1.flac
+<region> key=37 seq_position=2 tune=2 volume=0.83 loop_start=137251 loop_end=202859 ampeg_hold=2.9 ampeg_decay=34.23 sample=P C#2 2.flac
+<region> key=37 seq_position=3 tune=2 volume=0.43 loop_start=137264 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.78 sample=P C#2 3.flac
+<region> key=37 seq_position=4 tune=2 volume=0.58 loop_start=170359 loop_end=202859 ampeg_hold=2.9 ampeg_decay=31.07 sample=P C#2 4.flac
+<region> key=38 seq_position=1 tune=4 volume=0.22 loop_start=176382 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.8 sample=P D2 1.flac
+<region> key=38 seq_position=2 tune=4 volume=-0.66 loop_start=176395 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.96 sample=P D2 2.flac
+<region> key=38 seq_position=3 tune=3 volume=-0.42 loop_start=176400 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.84 sample=P D2 3.flac
+<region> key=38 seq_position=4 tune=4 volume=-0.52 loop_start=176384 loop_end=202859 ampeg_hold=2.9 ampeg_decay=21.68 sample=P D2 4.flac
+<region> key=39 seq_position=1 tune=3 volume=0.17 loop_start=140977 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.81 sample=P D#2 1.flac
+<region> key=39 seq_position=2 tune=2 volume=-0.35 loop_start=176176 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.54 sample=P D#2 2.flac
+<region> key=39 seq_position=3 tune=3 volume=0.17 loop_start=176173 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.4 sample=P D#2 3.flac
+<region> key=39 seq_position=4 tune=3 volume=0.26 loop_start=176165 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.61 sample=P D#2 4.flac
+<region> key=40 seq_position=1 tune=3 volume=-0.1 loop_start=176082 loop_end=202859 ampeg_hold=2.9 ampeg_decay=22.98 sample=P E2 1.flac
+<region> key=40 seq_position=2 tune=2 volume=-0.76 loop_start=176067 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.61 sample=P E2 2.flac
+<region> key=40 seq_position=3 tune=3 volume=-0.84 loop_start=176082 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.88 sample=P E2 3.flac
+<region> key=40 seq_position=4 tune=2 volume=-0.15 loop_start=176082 loop_end=202859 ampeg_hold=2.9 ampeg_decay=22.18 sample=P E2 4.flac
+<region> key=41 seq_position=1 tune=5 volume=-0.9 loop_start=176011 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.76 sample=P F2 1.flac
+<region> key=41 seq_position=2 tune=5 volume=-1.13 loop_start=176008 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.88 sample=P F2 2.flac
+<region> key=41 seq_position=3 tune=5 volume=-1.36 loop_start=158386 loop_end=185219 ampeg_hold=2.9 ampeg_decay=16.78 sample=P F2 3.flac
+<region> key=41 seq_position=4 tune=5 volume=-1.01 loop_start=176012 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.87 sample=P F2 4.flac
+<region> key=42 seq_position=1 tune=7 volume=-1.56 loop_start=176059 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.1 sample=P F#2 1.flac
+<region> key=42 seq_position=2 tune=8 volume=-1.66 loop_start=176054 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.99 sample=P F#2 2.flac
+<region> key=42 seq_position=3 tune=7 volume=-1.86 loop_start=176057 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.87 sample=P F#2 3.flac
+<region> key=42 seq_position=4 tune=7 volume=-1.8 loop_start=176052 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.92 sample=P F#2 4.flac
+<region> key=43 seq_position=1 tune=8 volume=-2.31 loop_start=176207 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.05 sample=P G2 1.flac
+<region> key=43 seq_position=2 tune=7 volume=-2.33 loop_start=176211 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.07 sample=P G2 2.flac
+<region> key=43 seq_position=3 tune=9 volume=-2.22 loop_start=176191 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.76 sample=P G2 3.flac
+<region> key=43 seq_position=4 tune=9 volume=-2.34 loop_start=176189 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.22 sample=P G2 4.flac
+<region> key=44 seq_position=1 tune=2 volume=-1.51 loop_start=176085 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.23 sample=P G#2 1.flac
+<region> key=44 seq_position=2 tune=1 volume=-1.89 loop_start=176073 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.69 sample=P G#2 2.flac
+<region> key=44 seq_position=3 tune=2 volume=-1.36 loop_start=176092 loop_end=202859 ampeg_hold=2.9 ampeg_decay=22.3 sample=P G#2 3.flac
+<region> key=44 seq_position=4 tune=1 volume=-1.57 loop_start=176078 loop_end=202859 ampeg_hold=2.9 ampeg_decay=22.21 sample=P G#2 4.flac
+<region> key=45 seq_position=1 tune=3 volume=-1.75 loop_start=176372 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.94 sample=P A2 1.flac
+<region> key=45 seq_position=2 tune=2 volume=-1.67 loop_start=176386 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.91 sample=P A2 2.flac
+<region> key=45 seq_position=3 tune=2 volume=-1.69 loop_start=176389 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.87 sample=P A2 3.flac
+<region> key=45 seq_position=4 tune=1 volume=-2.03 loop_start=176383 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.25 sample=P A2 4.flac
+<region> key=46 seq_position=1 tune=4 volume=-2.07 loop_start=176339 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.25 sample=P A#2 1.flac
+<region> key=46 seq_position=2 tune=3 volume=-2.03 loop_start=176344 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.3 sample=P A#2 2.flac
+<region> key=46 seq_position=3 tune=3 volume=-2.23 loop_start=176345 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.51 sample=P A#2 3.flac
+<region> key=46 seq_position=4 tune=3 volume=-2.02 loop_start=176343 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.56 sample=P A#2 4.flac
+<region> key=47 seq_position=1 tune=4 volume=-1.88 loop_start=176381 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.96 sample=P B2 1.flac
+<region> key=47 seq_position=2 tune=4 volume=-1.69 loop_start=176383 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.48 sample=P B2 2.flac
+<region> key=47 seq_position=3 tune=4 volume=-1.78 loop_start=176389 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.32 sample=P B2 3.flac
+<region> key=47 seq_position=4 tune=4 volume=-1.73 loop_start=176393 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.7 sample=P B2 4.flac
+<region> key=48 seq_position=1 tune=4 volume=-1.83 loop_start=176169 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.37 sample=P C3 1.flac
+<region> key=48 seq_position=2 tune=3 volume=-2.26 loop_start=175842 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18 sample=P C3 2.flac
+<region> key=48 seq_position=3 tune=3 volume=-2.1 loop_start=176172 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.26 sample=P C3 3.flac
+<region> key=48 seq_position=4 tune=4 volume=-1.87 loop_start=175839 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.12 sample=P C3 4.flac
+<region> key=49 seq_position=1 tune=6 volume=-2.24 loop_start=175416 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.81 sample=P C#3 1.flac
+<region> key=49 seq_position=2 tune=5 volume=-2.29 loop_start=158185 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.09 sample=P C#3 2.flac
+<region> key=49 seq_position=3 tune=6 volume=-2.32 loop_start=176388 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.18 sample=P C#3 3.flac
+<region> key=49 seq_position=4 tune=8 volume=-2.78 loop_start=171947 loop_end=198449 ampeg_hold=2.9 ampeg_decay=13.97 sample=P C#3 4.flac
+<region> key=50 seq_position=1 tune=7 volume=-2.16 loop_start=137002 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.36 sample=P D3 1.flac
+<region> key=50 seq_position=2 tune=7 volume=-2.26 loop_start=136710 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.27 sample=P D3 2.flac
+<region> key=50 seq_position=3 tune=7 volume=-2.29 loop_start=176337 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.94 sample=P D3 3.flac
+<region> key=50 seq_position=4 tune=7 volume=-2.35 loop_start=176331 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.84 sample=P D3 4.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=1 tune=7 volume=-2.62 loop_start=176258 loop_end=202859 ampeg_hold=3.072 ampeg_decay=11.52 sample=P E3 1.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=2 tune=8 volume=-2.2 loop_start=176246 loop_end=202859 ampeg_hold=3.072 ampeg_decay=12.78 sample=P E3 2.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=3 tune=8 volume=-2.72 loop_start=176249 loop_end=202859 ampeg_hold=3.072 ampeg_decay=10.63 sample=P E3 3.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=4 tune=8 volume=-2.49 loop_start=176249 loop_end=202859 ampeg_hold=3.072 ampeg_decay=11.01 sample=P E3 4.flac
+<region> key=52 seq_position=1 tune=7 volume=-2.62 loop_start=176258 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.87 sample=P E3 1.flac
+<region> key=52 seq_position=2 tune=8 volume=-2.2 loop_start=176246 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.06 sample=P E3 2.flac
+<region> key=52 seq_position=3 tune=8 volume=-2.72 loop_start=176249 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.03 sample=P E3 3.flac
+<region> key=52 seq_position=4 tune=8 volume=-2.49 loop_start=176249 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.39 sample=P E3 4.flac
+<region> key=53 seq_position=1 tune=9 volume=-3.66 loop_start=139379 loop_end=202859 ampeg_hold=2.9 ampeg_decay=22.62 sample=P F3 1.flac
+<region> key=53 seq_position=2 tune=8 volume=-4.09 loop_start=176202 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.82 sample=P F3 2.flac
+<region> key=53 seq_position=3 tune=8 volume=-3.98 loop_start=136830 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.5 sample=P F3 3.flac
+<region> key=53 seq_position=4 tune=9 volume=-3.57 loop_start=137091 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.16 sample=P F3 4.flac
+<region> key=54 seq_position=1 tune=11 volume=-4.26 loop_start=176233 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.6 sample=P F#3 1.flac
+<region> key=54 seq_position=2 tune=10 volume=-4.17 loop_start=176244 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.15 sample=P F#3 2.flac
+<region> key=54 seq_position=3 tune=10 volume=-4.25 loop_start=176238 loop_end=202859 ampeg_hold=2.9 ampeg_decay=26.93 sample=P F#3 3.flac
+<region> key=54 seq_position=4 tune=10 volume=-4.25 loop_start=176236 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.46 sample=P F#3 4.flac
+<region> key=55 seq_position=1 tune=10 volume=-4.62 loop_start=176380 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.84 sample=P G3 1.flac
+<region> key=55 seq_position=2 tune=10 volume=-4.31 loop_start=176381 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.49 sample=P G3 2.flac
+<region> key=55 seq_position=3 tune=10 volume=-5.16 loop_start=176388 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.85 sample=P G3 3.flac
+<region> key=55 seq_position=4 tune=11 volume=-4.5 loop_start=176384 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.9 sample=P G3 4.flac
+<region> key=56 seq_position=1 tune=10 volume=-4.89 loop_start=176375 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.64 sample=P G#3 1.flac
+<region> key=56 seq_position=2 tune=10 volume=-4.9 loop_start=176375 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.94 sample=P G#3 2.flac
+<region> key=56 seq_position=3 tune=10 volume=-5.24 loop_start=176373 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.71 sample=P G#3 3.flac
+<region> key=56 seq_position=4 tune=9 volume=-4.7 loop_start=176374 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.54 sample=P G#3 4.flac
+<region> key=57 seq_position=1 tune=11 volume=-4.98 loop_start=175236 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.68 sample=P A3 1.flac
+<region> key=57 seq_position=2 tune=10 volume=-5.4 loop_start=160712 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.26 sample=P A3 2.flac
+<region> key=57 seq_position=3 tune=10 volume=-4.92 loop_start=159302 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.04 sample=P A3 3.flac
+<region> key=57 seq_position=4 tune=10 volume=-5.27 loop_start=159298 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.08 sample=P A3 4.flac
+<region> key=58 seq_position=1 tune=15 volume=-4.81 loop_start=137934 loop_end=202859 ampeg_hold=2.9 ampeg_decay=6.19 sample=P A#3 1.flac
+<region> key=58 seq_position=2 tune=15 volume=-4.96 loop_start=136825 loop_end=202859 ampeg_hold=2.9 ampeg_decay=5.12 sample=P A#3 2.flac
+<region> key=58 seq_position=3 tune=14 volume=-5.37 loop_start=136872 loop_end=202859 ampeg_hold=2.9 ampeg_decay=6 sample=P A#3 3.flac
+<region> key=58 seq_position=4 tune=13 volume=-4.32 loop_start=137234 loop_end=202859 ampeg_hold=2.9 ampeg_decay=6.75 sample=P A#3 4.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=1 tune=16 volume=-5.53 loop_start=136710 loop_end=202859 ampeg_hold=3.072 ampeg_decay=7.42 sample=P C4 1.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=2 tune=16 volume=-5.67 loop_start=176331 loop_end=202859 ampeg_hold=3.072 ampeg_decay=7.43 sample=P C4 2.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=3 tune=16 volume=-5.45 loop_start=136713 loop_end=202859 ampeg_hold=3.072 ampeg_decay=7.29 sample=P C4 3.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=4 tune=15 volume=-5.38 loop_start=165622 loop_end=202859 ampeg_hold=3.072 ampeg_decay=7.34 sample=P C4 4.flac
+<region> key=60 seq_position=1 tune=16 volume=-5.53 loop_start=136710 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7 sample=P C4 1.flac
+<region> key=60 seq_position=2 tune=16 volume=-5.67 loop_start=176331 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.01 sample=P C4 2.flac
+<region> key=60 seq_position=3 tune=16 volume=-5.45 loop_start=136713 loop_end=202859 ampeg_hold=2.9 ampeg_decay=6.88 sample=P C4 3.flac
+<region> key=60 seq_position=4 tune=15 volume=-5.38 loop_start=165622 loop_end=202859 ampeg_hold=2.9 ampeg_decay=6.93 sample=P C4 4.flac
+<region> key=61 seq_position=1 tune=16 volume=-5.07 loop_start=166085 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.26 sample=P C#4 1.flac
+<region> key=61 seq_position=2 tune=16 volume=-5.78 loop_start=169457 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.39 sample=P C#4 2.flac
+<region> key=61 seq_position=3 tune=17 volume=-5.8 loop_start=168170 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.41 sample=P C#4 3.flac
+<region> key=61 seq_position=4 tune=17 volume=-5.9 loop_start=168814 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.41 sample=P C#4 4.flac
+<region> key=62 seq_position=1 tune=21 volume=-5.39 loop_start=136734 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.85 sample=P D4 1.flac
+<region> key=62 seq_position=2 tune=21 volume=-5.9 loop_start=136739 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.95 sample=P D4 2.flac
+<region> key=62 seq_position=3 tune=21 volume=-5.92 loop_start=136732 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.91 sample=P D4 3.flac
+<region> key=62 seq_position=4 tune=21 volume=-5.89 loop_start=136727 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.82 sample=P D4 4.flac
+<region> key=63 seq_position=1 tune=20 volume=-5.88 loop_start=175608 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.26 sample=P D#4 1.flac
+<region> key=63 seq_position=2 tune=20 volume=-6.07 loop_start=176184 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.49 sample=P D#4 2.flac
+<region> key=63 seq_position=3 tune=21 volume=-5.76 loop_start=136741 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.34 sample=P D#4 3.flac
+<region> key=63 seq_position=4 tune=21 volume=-5.49 loop_start=137168 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.08 sample=P D#4 4.flac
+<region> key=64 seq_position=1 tune=19 volume=-4.85 loop_start=146466 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.25 sample=P E4 1.flac
+<region> key=64 seq_position=2 tune=19 volume=-4.48 loop_start=146064 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.25 sample=P E4 2.flac
+<region> key=64 seq_position=3 tune=19 volume=-4.97 loop_start=146739 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.23 sample=P E4 3.flac
+<region> key=64 seq_position=4 tune=19 volume=-4.74 loop_start=145248 loop_end=202859 ampeg_hold=2.9 ampeg_decay=6.99 sample=P E4 4.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=1 tune=19 volume=-4.85 loop_start=146466 loop_end=202859 ampeg_hold=2.737 ampeg_decay=6.84 sample=P E4 1.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=2 tune=19 volume=-4.48 loop_start=146064 loop_end=202859 ampeg_hold=2.737 ampeg_decay=6.84 sample=P E4 2.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=3 tune=19 volume=-4.97 loop_start=146739 loop_end=202859 ampeg_hold=2.737 ampeg_decay=6.83 sample=P E4 3.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=4 tune=19 volume=-4.74 loop_start=145248 loop_end=202859 ampeg_hold=2.737 ampeg_decay=6.6 sample=P E4 4.flac
+<region> lokey=66 hikey=66 pitch_keycenter=64 seq_position=1 tune=19 volume=-4.85 loop_start=146466 loop_end=202859 ampeg_hold=2.584 ampeg_decay=6.46 sample=P E4 1.flac
+<region> lokey=66 hikey=66 pitch_keycenter=64 seq_position=2 tune=19 volume=-4.48 loop_start=146064 loop_end=202859 ampeg_hold=2.584 ampeg_decay=6.46 sample=P E4 2.flac
+<region> lokey=66 hikey=66 pitch_keycenter=64 seq_position=3 tune=19 volume=-4.97 loop_start=146739 loop_end=202859 ampeg_hold=2.584 ampeg_decay=6.44 sample=P E4 3.flac
+<region> lokey=66 hikey=66 pitch_keycenter=64 seq_position=4 tune=19 volume=-4.74 loop_start=145248 loop_end=202859 ampeg_hold=2.584 ampeg_decay=6.23 sample=P E4 4.flac
+<region> lokey=67 hikey=67 pitch_keycenter=64 seq_position=1 tune=19 volume=-4.85 loop_start=146466 loop_end=202859 ampeg_hold=2.439 ampeg_decay=6.09 sample=P E4 1.flac
+<region> lokey=67 hikey=67 pitch_keycenter=64 seq_position=2 tune=19 volume=-4.48 loop_start=146064 loop_end=202859 ampeg_hold=2.439 ampeg_decay=6.09 sample=P E4 2.flac
+<region> lokey=67 hikey=67 pitch_keycenter=64 seq_position=3 tune=19 volume=-4.97 loop_start=146739 loop_end=202859 ampeg_hold=2.439 ampeg_decay=6.08 sample=P E4 3.flac
+<region> lokey=67 hikey=67 pitch_keycenter=64 seq_position=4 tune=19 volume=-4.74 loop_start=145248 loop_end=202859 ampeg_hold=2.439 ampeg_decay=5.88 sample=P E4 4.flac
+<region> lokey=68 hikey=68 pitch_keycenter=64 seq_position=1 tune=19 volume=-4.85 loop_start=146466 loop_end=202859 ampeg_hold=2.302 ampeg_decay=5.75 sample=P E4 1.flac
+<region> lokey=68 hikey=68 pitch_keycenter=64 seq_position=2 tune=19 volume=-4.48 loop_start=146064 loop_end=202859 ampeg_hold=2.302 ampeg_decay=5.75 sample=P E4 2.flac
+<region> lokey=68 hikey=68 pitch_keycenter=64 seq_position=3 tune=19 volume=-4.97 loop_start=146739 loop_end=202859 ampeg_hold=2.302 ampeg_decay=5.74 sample=P E4 3.flac
+<region> lokey=68 hikey=68 pitch_keycenter=64 seq_position=4 tune=19 volume=-4.74 loop_start=145248 loop_end=202859 ampeg_hold=2.302 ampeg_decay=5.55 sample=P E4 4.flac
+<region> lokey=69 hikey=69 pitch_keycenter=64 seq_position=1 tune=19 volume=-4.85 loop_start=146466 loop_end=202859 ampeg_hold=2.173 ampeg_decay=5.43 sample=P E4 1.flac
+<region> lokey=69 hikey=69 pitch_keycenter=64 seq_position=2 tune=19 volume=-4.48 loop_start=146064 loop_end=202859 ampeg_hold=2.173 ampeg_decay=5.43 sample=P E4 2.flac
+<region> lokey=69 hikey=69 pitch_keycenter=64 seq_position=3 tune=19 volume=-4.97 loop_start=146739 loop_end=202859 ampeg_hold=2.173 ampeg_decay=5.42 sample=P E4 3.flac
+<region> lokey=69 hikey=69 pitch_keycenter=64 seq_position=4 tune=19 volume=-4.74 loop_start=145248 loop_end=202859 ampeg_hold=2.173 ampeg_decay=5.24 sample=P E4 4.flac
+<region> lokey=70 hikey=70 pitch_keycenter=64 seq_position=1 tune=19 volume=-4.85 loop_start=146466 loop_end=202859 ampeg_hold=2.051 ampeg_decay=5.12 sample=P E4 1.flac
+<region> lokey=70 hikey=70 pitch_keycenter=64 seq_position=2 tune=19 volume=-4.48 loop_start=146064 loop_end=202859 ampeg_hold=2.051 ampeg_decay=5.12 sample=P E4 2.flac
+<region> lokey=70 hikey=70 pitch_keycenter=64 seq_position=3 tune=19 volume=-4.97 loop_start=146739 loop_end=202859 ampeg_hold=2.051 ampeg_decay=5.11 sample=P E4 3.flac
+<region> lokey=70 hikey=70 pitch_keycenter=64 seq_position=4 tune=19 volume=-4.74 loop_start=145248 loop_end=202859 ampeg_hold=2.051 ampeg_decay=4.95 sample=P E4 4.flac
+<region> lokey=71 hikey=71 pitch_keycenter=64 seq_position=1 tune=19 volume=-4.85 loop_start=146466 loop_end=202859 ampeg_hold=1.936 ampeg_decay=4.84 sample=P E4 1.flac
+<region> lokey=71 hikey=71 pitch_keycenter=64 seq_position=2 tune=19 volume=-4.48 loop_start=146064 loop_end=202859 ampeg_hold=1.936 ampeg_decay=4.84 sample=P E4 2.flac
+<region> lokey=71 hikey=71 pitch_keycenter=64 seq_position=3 tune=19 volume=-4.97 loop_start=146739 loop_end=202859 ampeg_hold=1.936 ampeg_decay=4.83 sample=P E4 3.flac
+<region> lokey=71 hikey=71 pitch_keycenter=64 seq_position=4 tune=19 volume=-4.74 loop_start=145248 loop_end=202859 ampeg_hold=1.936 ampeg_decay=4.67 sample=P E4 4.flac
+
+// MP, velocities 45 to 72
+<group>
+lovel=45
+hivel=72
+<region> lokey=16 hikey=16 pitch_keycenter=23 seq_position=1 tune=-1 volume=1.71 loop_start=175686 loop_end=202859 ampeg_hold=4.345 ampeg_decay=29.33 sample=MP B0 1.flac
+<region> lokey=16 hikey=16 pitch_keycenter=23 seq_position=2 tune=0 volume=1.74 loop_start=175713 loop_end=202859 ampeg_hold=4.345 ampeg_decay=30.86 sample=MP B0 2.flac
+<region> lokey=16 hikey=16 pitch_keycenter=23 seq_position=3 tune=2 volume=1.66 loop_start=175712 loop_end=202859 ampeg_hold=4.345 ampeg_decay=40.31 sample=MP B0 3.flac
+<region> lokey=16 hikey=16 pitch_keycenter=23 seq_position=4 tune=0 volume=1.91 loop_start=175705 loop_end=202859 ampeg_hold=4.345 ampeg_decay=59.31 sample=MP B0 4.flac
+<region> lokey=17 hikey=17 pitch_keycenter=23 seq_position=1 tune=-1 volume=1.71 loop_start=175686 loop_end=202859 ampeg_hold=4.101 ampeg_decay=27.68 sample=MP B0 1.flac
+<region> lokey=17 hikey=17 pitch_keycenter=23 seq_position=2 tune=0 volume=1.74 loop_start=175713 loop_end=202859 ampeg_hold=4.101 ampeg_decay=29.12 sample=MP B0 2.flac
+<region> lokey=17 hikey=17 pitch_keycenter=23 seq_position=3 tune=2 volume=1.66 loop_start=175712 loop_end=202859 ampeg_hold=4.101 ampeg_decay=38.05 sample=MP B0 3.flac
+<region> lokey=17 hikey=17 pitch_keycenter=23 seq_position=4 tune=0 volume=1.91 loop_start=175705 loop_end=202859 ampeg_hold=4.101 ampeg_decay=55.98 sample=MP B0 4.flac
+<region> lokey=18 hikey=18 pitch_keycenter=23 seq_position=1 tune=-1 volume=1.71 loop_start=175686 loop_end=202859 ampeg_hold=3.871 ampeg_decay=26.13 sample=MP B0 1.flac
+<region> lokey=18 hikey=18 pitch_keycenter=23 seq_position=2 tune=0 volume=1.74 loop_start=175713 loop_end=202859 ampeg_hold=3.871 ampeg_decay=27.49 sample=MP B0 2.flac
+<region> lokey=18 hikey=18 pitch_keycenter=23 seq_position=3 tune=2 volume=1.66 loop_start=175712 loop_end=202859 ampeg_hold=3.871 ampeg_decay=35.91 sample=MP B0 3.flac
+<region> lokey=18 hikey=18 pitch_keycenter=23 seq_position=4 tune=0 volume=1.91 loop_start=175705 loop_end=202859 ampeg_hold=3.871 ampeg_decay=52.84 sample=MP B0 4.flac
+<region> lokey=19 hikey=19 pitch_keycenter=23 seq_position=1 tune=-1 volume=1.71 loop_start=175686 loop_end=202859 ampeg_hold=3.654 ampeg_decay=24.66 sample=MP B0 1.flac
+<region> lokey=19 hikey=19 pitch_keycenter=23 seq_position=2 tune=0 volume=1.74 loop_start=175713 loop_end=202859 ampeg_hold=3.654 ampeg_decay=25.95 sample=MP B0 2.flac
+<region> lokey=19 hikey=19 pitch_keycenter=23 seq_position=3 tune=2 volume=1.66 loop_start=175712 loop_end=202859 ampeg_hold=3.654 ampeg_decay=33.9 sample=MP B0 3.flac
+<region> lokey=19 hikey=19 pitch_keycenter=23 seq_position=4 tune=0 volume=1.91 loop_start=175705 loop_end=202859 ampeg_hold=3.654 ampeg_decay=49.87 sample=MP B0 4.flac
+<region> lokey=20 hikey=20 pitch_keycenter=23 seq_position=1 tune=-1 volume=1.71 loop_start=175686 loop_end=202859 ampeg_hold=3.449 ampeg_decay=23.28 sample=MP B0 1.flac
+<region> lokey=20 hikey=20 pitch_keycenter=23 seq_position=2 tune=0 volume=1.74 loop_start=175713 loop_end=202859 ampeg_hold=3.449 ampeg_decay=24.49 sample=MP B0 2.flac
+<region> lokey=20 hikey=20 pitch_keycenter=23 seq_position=3 tune=2 volume=1.66 loop_start=175712 loop_end=202859 ampeg_hold=3.449 ampeg_decay=31.99 sample=MP B0 3.flac
+<region> lokey=20 hikey=20 pitch_keycenter=23 seq_position=4 tune=0 volume=1.91 loop_start=175705 loop_end=202859 ampeg_hold=3.449 ampeg_decay=47.07 sample=MP B0 4.flac
+<region> lokey=21 hikey=21 pitch_keycenter=23 seq_position=1 tune=-1 volume=1.71 loop_start=175686 loop_end=202859 ampeg_hold=3.255 ampeg_decay=21.97 sample=MP B0 1.flac
+<region> lokey=21 hikey=21 pitch_keycenter=23 seq_position=2 tune=0 volume=1.74 loop_start=175713 loop_end=202859 ampeg_hold=3.255 ampeg_decay=23.12 sample=MP B0 2.flac
+<region> lokey=21 hikey=21 pitch_keycenter=23 seq_position=3 tune=2 volume=1.66 loop_start=175712 loop_end=202859 ampeg_hold=3.255 ampeg_decay=30.2 sample=MP B0 3.flac
+<region> lokey=21 hikey=21 pitch_keycenter=23 seq_position=4 tune=0 volume=1.91 loop_start=175705 loop_end=202859 ampeg_hold=3.255 ampeg_decay=44.43 sample=MP B0 4.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 seq_position=1 tune=-1 volume=1.71 loop_start=175686 loop_end=202859 ampeg_hold=3.072 ampeg_decay=20.74 sample=MP B0 1.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 seq_position=2 tune=0 volume=1.74 loop_start=175713 loop_end=202859 ampeg_hold=3.072 ampeg_decay=21.82 sample=MP B0 2.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 seq_position=3 tune=2 volume=1.66 loop_start=175712 loop_end=202859 ampeg_hold=3.072 ampeg_decay=28.5 sample=MP B0 3.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 seq_position=4 tune=0 volume=1.91 loop_start=175705 loop_end=202859 ampeg_hold=3.072 ampeg_decay=41.94 sample=MP B0 4.flac
+<region> key=23 seq_position=1 tune=-1 volume=1.71 loop_start=175686 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.57 sample=MP B0 1.flac
+<region> key=23 seq_position=2 tune=0 volume=1.74 loop_start=175713 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.59 sample=MP B0 2.flac
+<region> key=23 seq_position=3 tune=2 volume=1.66 loop_start=175712 loop_end=202859 ampeg_hold=2.9 ampeg_decay=26.9 sample=MP B0 3.flac
+<region> key=23 seq_position=4 tune=0 volume=1.91 loop_start=175705 loop_end=202859 ampeg_hold=2.9 ampeg_decay=39.58 sample=MP B0 4.flac
+<region> key=24 seq_position=1 tune=-1 volume=1.45 loop_start=175907 loop_end=202859 ampeg_hold=2.9 ampeg_decay=62.85 sample=MP C1 1.flac
+<region> key=24 seq_position=2 tune=-3 volume=1.53 loop_start=175905 loop_end=202859 ampeg_hold=2.9 ampeg_decay=40.17 sample=MP C1 2.flac
+<region> key=24 seq_position=3 tune=-5 volume=1.46 loop_start=175924 loop_end=202859 ampeg_hold=2.9 ampeg_decay=43.47 sample=MP C1 3.flac
+<region> key=24 seq_position=4 tune=-4 volume=1.52 loop_start=175901 loop_end=202859 ampeg_hold=2.9 ampeg_decay=42.85 sample=MP C1 4.flac
+<region> key=25 seq_position=1 tune=1 volume=1.31 loop_start=176123 loop_end=202859 ampeg_hold=2.9 ampeg_decay=32.52 sample=MP C#1 1.flac
+<region> key=25 seq_position=2 tune=-2 volume=1.26 loop_start=176097 loop_end=202859 ampeg_hold=2.9 ampeg_decay=43.05 sample=MP C#1 2.flac
+<region> key=25 seq_position=3 tune=0 volume=1.3 loop_start=176142 loop_end=202859 ampeg_hold=2.9 ampeg_decay=41.51 sample=MP C#1 3.flac
+<region> key=25 seq_position=4 tune=-2 volume=1.24 loop_start=176118 loop_end=202859 ampeg_hold=2.9 ampeg_decay=45.32 sample=MP C#1 4.flac
+<region> key=26 seq_position=1 tune=-1 volume=1.89 loop_start=175219 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.98 sample=MP D1 1.flac
+<region> key=26 seq_position=2 tune=0 volume=1.98 loop_start=171990 loop_end=198449 ampeg_hold=2.9 ampeg_decay=13.69 sample=MP D1 2.flac
+<region> key=26 seq_position=3 tune=0 volume=1.65 loop_start=175233 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.27 sample=MP D1 3.flac
+<region> key=26 seq_position=4 tune=-1 volume=1.54 loop_start=175218 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.69 sample=MP D1 4.flac
+<region> key=27 seq_position=1 tune=2 volume=1.49 loop_start=164269 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.78 sample=MP D#1 1.flac
+<region> key=27 seq_position=2 tune=2 volume=1.58 loop_start=164238 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.1 sample=MP D#1 2.flac
+<region> key=27 seq_position=3 tune=3 volume=1.64 loop_start=174472 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.28 sample=MP D#1 3.flac
+<region> key=27 seq_position=4 tune=2 volume=1.75 loop_start=155201 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.51 sample=MP D#1 4.flac
+<region> key=28 seq_position=1 tune=-1 volume=1.41 loop_start=176095 loop_end=202859 ampeg_hold=2.9 ampeg_decay=43.15 sample=MP E1 1.flac
+<region> key=28 seq_position=2 tune=1 volume=1.42 loop_start=139694 loop_end=202859 ampeg_hold=2.9 ampeg_decay=49.99 sample=MP E1 2.flac
+<region> key=28 seq_position=3 tune=-3 volume=1.46 loop_start=176094 loop_end=202859 ampeg_hold=2.9 ampeg_decay=40.17 sample=MP E1 3.flac
+<region> key=28 seq_position=4 tune=1 volume=1.19 loop_start=176091 loop_end=202859 ampeg_hold=2.9 ampeg_decay=35.17 sample=MP E1 4.flac
+<region> key=29 seq_position=1 tune=-1 volume=0.94 loop_start=175577 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.49 sample=MP F1 1.flac
+<region> key=29 seq_position=2 tune=-1 volume=0.84 loop_start=175573 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.2 sample=MP F1 2.flac
+<region> key=29 seq_position=3 tune=0 volume=0.92 loop_start=175574 loop_end=202859 ampeg_hold=2.9 ampeg_decay=27.29 sample=MP F1 3.flac
+<region> key=29 seq_position=4 tune=1 volume=1.03 loop_start=175558 loop_end=202859 ampeg_hold=2.9 ampeg_decay=28.66 sample=MP F1 4.flac
+<region> key=30 seq_position=1 tune=0 volume=1.1 loop_start=176155 loop_end=202859 ampeg_hold=2.9 ampeg_decay=28.98 sample=MP F#1 1.flac
+<region> key=30 seq_position=2 tune=-1 volume=1.03 loop_start=176154 loop_end=202859 ampeg_hold=2.9 ampeg_decay=28 sample=MP F#1 2.flac
+<region> key=30 seq_position=3 tune=-1 volume=0.97 loop_start=176152 loop_end=202859 ampeg_hold=2.9 ampeg_decay=26.5 sample=MP F#1 3.flac
+<region> key=30 seq_position=4 tune=1 volume=1.1 loop_start=176154 loop_end=202859 ampeg_hold=2.9 ampeg_decay=28.37 sample=MP F#1 4.flac
+<region> key=31 seq_position=1 tune=0 volume=0.65 loop_start=175814 loop_end=202859 ampeg_hold=2.9 ampeg_decay=26.1 sample=MP G1 1.flac
+<region> key=31 seq_position=2 tune=1 volume=0.57 loop_start=175815 loop_end=202859 ampeg_hold=2.9 ampeg_decay=26.54 sample=MP G1 2.flac
+<region> key=31 seq_position=3 tune=1 volume=0.68 loop_start=175816 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.6 sample=MP G1 3.flac
+<region> key=31 seq_position=4 tune=1 volume=0.53 loop_start=175825 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.05 sample=MP G1 4.flac
+<region> key=32 seq_position=1 tune=2 volume=1.04 loop_start=175599 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.82 sample=MP G#1 1.flac
+<region> key=32 seq_position=2 tune=3 volume=0.72 loop_start=175603 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.89 sample=MP G#1 2.flac
+<region> key=32 seq_position=3 tune=2 volume=1.03 loop_start=175591 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.26 sample=MP G#1 3.flac
+<region> key=32 seq_position=4 tune=4 volume=0.87 loop_start=175592 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.19 sample=MP G#1 4.flac
+<region> key=33 seq_position=1 tune=4 volume=0.84 loop_start=176316 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.93 sample=MP A1 1.flac
+<region> key=33 seq_position=2 tune=4 volume=0.76 loop_start=176317 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.65 sample=MP A1 2.flac
+<region> key=33 seq_position=3 tune=4 volume=0.91 loop_start=176311 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.35 sample=MP A1 3.flac
+<region> key=33 seq_position=4 tune=4 volume=0.74 loop_start=176326 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.81 sample=MP A1 4.flac
+<region> key=34 seq_position=1 tune=-1 volume=0.4 loop_start=176366 loop_end=202859 ampeg_hold=2.9 ampeg_decay=27.04 sample=MP A#1 1.flac
+<region> key=34 seq_position=2 tune=-1 volume=0.26 loop_start=176368 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.7 sample=MP A#1 2.flac
+<region> key=34 seq_position=3 tune=-2 volume=0.51 loop_start=176379 loop_end=202859 ampeg_hold=2.9 ampeg_decay=24.18 sample=MP A#1 3.flac
+<region> key=34 seq_position=4 tune=-1 volume=0.26 loop_start=176391 loop_end=202859 ampeg_hold=2.9 ampeg_decay=24.9 sample=MP A#1 4.flac
+<region> key=35 seq_position=1 tune=-1 volume=0.17 loop_start=175728 loop_end=202859 ampeg_hold=2.9 ampeg_decay=28.18 sample=MP B1 1.flac
+<region> key=35 seq_position=2 tune=0 volume=0.18 loop_start=175742 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.21 sample=MP B1 2.flac
+<region> key=35 seq_position=3 tune=-1 volume=0.18 loop_start=175739 loop_end=202859 ampeg_hold=2.9 ampeg_decay=31.28 sample=MP B1 3.flac
+<region> key=35 seq_position=4 tune=-1 volume=0.3 loop_start=175735 loop_end=202859 ampeg_hold=2.9 ampeg_decay=30.71 sample=MP B1 4.flac
+<region> key=36 seq_position=1 tune=1 volume=0.61 loop_start=167119 loop_end=202859 ampeg_hold=2.9 ampeg_decay=27.03 sample=MP C2 1.flac
+<region> key=36 seq_position=2 tune=1 volume=0.8 loop_start=165077 loop_end=202859 ampeg_hold=2.9 ampeg_decay=27.51 sample=MP C2 2.flac
+<region> key=36 seq_position=3 tune=1 volume=0.71 loop_start=163753 loop_end=202859 ampeg_hold=2.9 ampeg_decay=29.66 sample=MP C2 3.flac
+<region> key=36 seq_position=4 tune=1 volume=0.79 loop_start=175902 loop_end=202859 ampeg_hold=2.9 ampeg_decay=29.33 sample=MP C2 4.flac
+<region> key=37 seq_position=1 tune=2 volume=0.48 loop_start=176127 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.56 sample=MP C#2 1.flac
+<region> key=37 seq_position=2 tune=2 volume=0.64 loop_start=176124 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.46 sample=MP C#2 2.flac
+<region> key=37 seq_position=3 tune=1 volume=0.51 loop_start=176119 loop_end=202859 ampeg_hold=2.9 ampeg_decay=28.25 sample=MP C#2 3.flac
+<region> key=37 seq_position=4 tune=3 volume=0.48 loop_start=172287 loop_end=202859 ampeg_hold=2.9 ampeg_decay=22.2 sample=MP C#2 4.flac
+<region> key=38 seq_position=1 tune=3 volume=0.85 loop_start=176386 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.54 sample=MP D2 1.flac
+<region> key=38 seq_position=2 tune=4 volume=0.61 loop_start=176381 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.79 sample=MP D2 2.flac
+<region> key=38 seq_position=3 tune=3 volume=0.4 loop_start=176388 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.36 sample=MP D2 3.flac
+<region> key=38 seq_position=4 tune=4 volume=0.4 loop_start=176400 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17 sample=MP D2 4.flac
+<region> key=39 seq_position=1 tune=2 volume=0.74 loop_start=176183 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.03 sample=MP D#2 1.flac
+<region> key=39 seq_position=2 tune=2 volume=0.48 loop_start=176173 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.87 sample=MP D#2 2.flac
+<region> key=39 seq_position=3 tune=2 volume=-0.13 loop_start=176187 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.92 sample=MP D#2 3.flac
+<region> key=39 seq_position=4 tune=2 volume=0.54 loop_start=176173 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.66 sample=MP D#2 4.flac
+<region> key=40 seq_position=1 tune=2 volume=0.28 loop_start=176081 loop_end=202859 ampeg_hold=2.9 ampeg_decay=22.16 sample=MP E2 1.flac
+<region> key=40 seq_position=2 tune=1 volume=0.21 loop_start=176094 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.88 sample=MP E2 2.flac
+<region> key=40 seq_position=3 tune=2 volume=0.25 loop_start=176078 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.47 sample=MP E2 3.flac
+<region> key=40 seq_position=4 tune=2 volume=-0.37 loop_start=176085 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.86 sample=MP E2 4.flac
+<region> key=41 seq_position=1 tune=5 volume=-0.26 loop_start=176003 loop_end=202859 ampeg_hold=2.9 ampeg_decay=21.62 sample=MP F2 1.flac
+<region> key=41 seq_position=2 tune=4 volume=-0.57 loop_start=176009 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.18 sample=MP F2 2.flac
+<region> key=41 seq_position=3 tune=5 volume=-0.23 loop_start=176019 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.24 sample=MP F2 3.flac
+<region> key=41 seq_position=4 tune=5 volume=-0.67 loop_start=175999 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.4 sample=MP F2 4.flac
+<region> key=42 seq_position=1 tune=7 volume=-1.06 loop_start=176060 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.5 sample=MP F#2 1.flac
+<region> key=42 seq_position=2 tune=6 volume=-1.27 loop_start=176079 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.27 sample=MP F#2 2.flac
+<region> key=42 seq_position=3 tune=6 volume=-1.37 loop_start=176071 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.77 sample=MP F#2 3.flac
+<region> key=42 seq_position=4 tune=6 volume=-1.11 loop_start=176065 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.74 sample=MP F#2 4.flac
+<region> key=43 seq_position=1 tune=8 volume=-1.91 loop_start=176196 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.11 sample=MP G2 1.flac
+<region> key=43 seq_position=2 tune=8 volume=-1.92 loop_start=176196 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.88 sample=MP G2 2.flac
+<region> key=43 seq_position=3 tune=7 volume=-2.25 loop_start=176207 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.36 sample=MP G2 3.flac
+<region> key=43 seq_position=4 tune=7 volume=-2.17 loop_start=176203 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.14 sample=MP G2 4.flac
+<region> key=44 seq_position=1 tune=2 volume=-1.88 loop_start=176070 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.95 sample=MP G#2 1.flac
+<region> key=44 seq_position=2 tune=2 volume=-2.23 loop_start=176069 loop_end=202859 ampeg_hold=2.9 ampeg_decay=22.77 sample=MP G#2 2.flac
+<region> key=44 seq_position=3 tune=2 volume=-2.14 loop_start=176081 loop_end=202859 ampeg_hold=2.9 ampeg_decay=21.8 sample=MP G#2 3.flac
+<region> key=44 seq_position=4 tune=2 volume=-1.84 loop_start=176083 loop_end=202859 ampeg_hold=2.9 ampeg_decay=22.97 sample=MP G#2 4.flac
+<region> key=45 seq_position=1 tune=2 volume=-1.54 loop_start=167559 loop_end=194039 ampeg_hold=2.9 ampeg_decay=12.75 sample=MP A2 1.flac
+<region> key=45 seq_position=2 tune=2 volume=-1.44 loop_start=176377 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.69 sample=MP A2 2.flac
+<region> key=45 seq_position=3 tune=2 volume=-1.52 loop_start=176383 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.31 sample=MP A2 3.flac
+<region> key=45 seq_position=4 tune=2 volume=-1.41 loop_start=176380 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.59 sample=MP A2 4.flac
+<region> key=46 seq_position=1 tune=3 volume=-1.72 loop_start=176320 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.89 sample=MP A#2 1.flac
+<region> key=46 seq_position=2 tune=3 volume=-1.82 loop_start=176337 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.23 sample=MP A#2 2.flac
+<region> key=46 seq_position=3 tune=3 volume=-1.83 loop_start=176348 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.39 sample=MP A#2 3.flac
+<region> key=46 seq_position=4 tune=3 volume=-1.73 loop_start=176342 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.04 sample=MP A#2 4.flac
+<region> key=47 seq_position=1 tune=4 volume=-1.49 loop_start=176386 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.39 sample=MP B2 1.flac
+<region> key=47 seq_position=2 tune=4 volume=-1.49 loop_start=176391 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.67 sample=MP B2 2.flac
+<region> key=47 seq_position=3 tune=4 volume=-1.54 loop_start=176382 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.3 sample=MP B2 3.flac
+<region> key=47 seq_position=4 tune=4 volume=-1.56 loop_start=176384 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.64 sample=MP B2 4.flac
+<region> key=48 seq_position=1 tune=4 volume=-2.03 loop_start=176172 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.61 sample=MP C3 1.flac
+<region> key=48 seq_position=2 tune=4 volume=-2.11 loop_start=176169 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.19 sample=MP C3 2.flac
+<region> key=48 seq_position=3 tune=3 volume=-1.88 loop_start=176185 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.23 sample=MP C3 3.flac
+<region> key=48 seq_position=4 tune=3 volume=-1.87 loop_start=176174 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.58 sample=MP C3 4.flac
+<region> key=49 seq_position=1 tune=5 volume=-1.75 loop_start=176053 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.47 sample=MP C#3 1.flac
+<region> key=49 seq_position=2 tune=5 volume=-2.05 loop_start=151821 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.05 sample=MP C#3 2.flac
+<region> key=49 seq_position=3 tune=6 volume=-2.06 loop_start=149888 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.51 sample=MP C#3 3.flac
+<region> key=49 seq_position=4 tune=6 volume=-1.95 loop_start=159466 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.97 sample=MP C#3 4.flac
+<region> key=50 seq_position=1 tune=7 volume=-2.3 loop_start=176329 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.02 sample=MP D3 1.flac
+<region> key=50 seq_position=2 tune=7 volume=-2.36 loop_start=136991 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.31 sample=MP D3 2.flac
+<region> key=50 seq_position=3 tune=7 volume=-2.02 loop_start=176329 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.67 sample=MP D3 3.flac
+<region> key=50 seq_position=4 tune=7 volume=-2.15 loop_start=176328 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.82 sample=MP D3 4.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=1 tune=8 volume=-2.33 loop_start=176245 loop_end=202859 ampeg_hold=3.072 ampeg_decay=12.21 sample=MP E3 1.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=2 tune=8 volume=-2.32 loop_start=176250 loop_end=202859 ampeg_hold=3.072 ampeg_decay=11.29 sample=MP E3 2.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=3 tune=8 volume=-2.03 loop_start=176248 loop_end=202859 ampeg_hold=3.072 ampeg_decay=11.26 sample=MP E3 3.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=4 tune=8 volume=-1.93 loop_start=176259 loop_end=202859 ampeg_hold=3.072 ampeg_decay=12.37 sample=MP E3 4.flac
+<region> key=52 seq_position=1 tune=8 volume=-2.33 loop_start=176245 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.52 sample=MP E3 1.flac
+<region> key=52 seq_position=2 tune=8 volume=-2.32 loop_start=176250 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.66 sample=MP E3 2.flac
+<region> key=52 seq_position=3 tune=8 volume=-2.03 loop_start=176248 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.62 sample=MP E3 3.flac
+<region> key=52 seq_position=4 tune=8 volume=-1.93 loop_start=176259 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.67 sample=MP E3 4.flac
+<region> key=53 seq_position=1 tune=8 volume=-3.22 loop_start=136833 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.43 sample=MP F3 1.flac
+<region> key=53 seq_position=2 tune=8 volume=-3.2 loop_start=136830 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17 sample=MP F3 2.flac
+<region> key=53 seq_position=3 tune=8 volume=-3.29 loop_start=137624 loop_end=202859 ampeg_hold=2.9 ampeg_decay=21.6 sample=MP F3 3.flac
+<region> key=53 seq_position=4 tune=8 volume=-3.39 loop_start=136843 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.41 sample=MP F3 4.flac
+<region> key=54 seq_position=1 tune=10 volume=-4.24 loop_start=136872 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.71 sample=MP F#3 1.flac
+<region> key=54 seq_position=2 tune=10 volume=-4.34 loop_start=176229 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.67 sample=MP F#3 2.flac
+<region> key=54 seq_position=3 tune=10 volume=-4.04 loop_start=176229 loop_end=202859 ampeg_hold=2.9 ampeg_decay=21.25 sample=MP F#3 3.flac
+<region> key=54 seq_position=4 tune=10 volume=-3.84 loop_start=176233 loop_end=202859 ampeg_hold=2.9 ampeg_decay=22.96 sample=MP F#3 4.flac
+<region> key=55 seq_position=1 tune=9 volume=-4.13 loop_start=176391 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.1 sample=MP G3 1.flac
+<region> key=55 seq_position=2 tune=9 volume=-4.28 loop_start=176399 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.31 sample=MP G3 2.flac
+<region> key=55 seq_position=3 tune=10 volume=-4.64 loop_start=176399 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.61 sample=MP G3 3.flac
+<region> key=55 seq_position=4 tune=10 volume=-4.75 loop_start=176393 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.88 sample=MP G3 4.flac
+<region> key=56 seq_position=1 tune=10 volume=-4.81 loop_start=176365 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.86 sample=MP G#3 1.flac
+<region> key=56 seq_position=2 tune=11 volume=-4.93 loop_start=176133 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.3 sample=MP G#3 2.flac
+<region> key=56 seq_position=3 tune=11 volume=-4.88 loop_start=176365 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.04 sample=MP G#3 3.flac
+<region> key=56 seq_position=4 tune=11 volume=-4.69 loop_start=176352 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.69 sample=MP G#3 4.flac
+<region> key=57 seq_position=1 tune=11 volume=-4.64 loop_start=163327 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.58 sample=MP A3 1.flac
+<region> key=57 seq_position=2 tune=11 volume=-4.46 loop_start=167772 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.08 sample=MP A3 2.flac
+<region> key=57 seq_position=3 tune=11 volume=-4.77 loop_start=156686 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.68 sample=MP A3 3.flac
+<region> key=57 seq_position=4 tune=11 volume=-4.59 loop_start=160721 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.48 sample=MP A3 4.flac
+<region> key=58 seq_position=1 tune=15 volume=-4.71 loop_start=136847 loop_end=202859 ampeg_hold=2.9 ampeg_decay=5.27 sample=MP A#3 1.flac
+<region> key=58 seq_position=2 tune=14 volume=-4.56 loop_start=136793 loop_end=198449 ampeg_hold=2.9 ampeg_decay=5.56 sample=MP A#3 2.flac
+<region> key=58 seq_position=3 tune=15 volume=-4.71 loop_start=136842 loop_end=202859 ampeg_hold=2.9 ampeg_decay=5.43 sample=MP A#3 3.flac
+<region> key=58 seq_position=4 tune=16 volume=-4.84 loop_start=136778 loop_end=202859 ampeg_hold=2.9 ampeg_decay=5.89 sample=MP A#3 4.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=1 tune=17 volume=-5.42 loop_start=163058 loop_end=202859 ampeg_hold=3.072 ampeg_decay=7.13 sample=MP C4 1.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=2 tune=17 volume=-5.38 loop_start=164255 loop_end=202859 ampeg_hold=3.072 ampeg_decay=7.35 sample=MP C4 2.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=3 tune=16 volume=-5.23 loop_start=164428 loop_end=202859 ampeg_hold=3.072 ampeg_decay=7.48 sample=MP C4 3.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=4 tune=16 volume=-5.73 loop_start=136711 loop_end=202859 ampeg_hold=3.072 ampeg_decay=7.53 sample=MP C4 4.flac
+<region> key=60 seq_position=1 tune=17 volume=-5.42 loop_start=163058 loop_end=202859 ampeg_hold=2.9 ampeg_decay=6.73 sample=MP C4 1.flac
+<region> key=60 seq_position=2 tune=17 volume=-5.38 loop_start=164255 loop_end=202859 ampeg_hold=2.9 ampeg_decay=6.94 sample=MP C4 2.flac
+<region> key=60 seq_position=3 tune=16 volume=-5.23 loop_start=164428 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.06 sample=MP C4 3.flac
+<region> key=60 seq_position=4 tune=16 volume=-5.73 loop_start=136711 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.1 sample=MP C4 4.flac
+<region> key=61 seq_position=1 tune=17 volume=-5.35 loop_start=166558 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.86 sample=MP C#4 1.flac
+<region> key=61 seq_position=2 tune=17 volume=-5.2 loop_start=167358 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.58 sample=MP C#4 2.flac
+<region> key=61 seq_position=3 tune=17 volume=-5.47 loop_start=168488 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.63 sample=MP C#4 3.flac
+<region> key=61 seq_position=4 tune=17 volume=-5.3 loop_start=170739 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.72 sample=MP C#4 4.flac
+<region> key=62 seq_position=1 tune=20 volume=-5.68 loop_start=175820 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.62 sample=MP D4 1.flac
+<region> key=62 seq_position=2 tune=20 volume=-5.57 loop_start=138154 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.75 sample=MP D4 2.flac
+<region> key=62 seq_position=3 tune=20 volume=-5.92 loop_start=136760 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.61 sample=MP D4 3.flac
+<region> key=62 seq_position=4 tune=21 volume=-5.71 loop_start=136738 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.04 sample=MP D4 4.flac
+<region> key=63 seq_position=1 tune=21 volume=-6.42 loop_start=176318 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.77 sample=MP D#4 1.flac
+<region> key=63 seq_position=2 tune=21 volume=-6.53 loop_start=136881 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.44 sample=MP D#4 2.flac
+<region> key=63 seq_position=3 tune=21 volume=-6.09 loop_start=155677 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.74 sample=MP D#4 3.flac
+<region> key=63 seq_position=4 tune=21 volume=-6.27 loop_start=175748 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.15 sample=MP D#4 4.flac
+<region> key=64 seq_position=1 tune=20 volume=-5.6 loop_start=147117 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.27 sample=MP E4 1.flac
+<region> key=64 seq_position=2 tune=20 volume=-4.59 loop_start=142793 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.29 sample=MP E4 2.flac
+<region> key=64 seq_position=3 tune=20 volume=-5.25 loop_start=143875 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.22 sample=MP E4 3.flac
+<region> key=64 seq_position=4 tune=20 volume=-4.69 loop_start=144824 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.17 sample=MP E4 4.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=1 tune=20 volume=-5.6 loop_start=147117 loop_end=202859 ampeg_hold=2.737 ampeg_decay=6.86 sample=MP E4 1.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=2 tune=20 volume=-4.59 loop_start=142793 loop_end=202859 ampeg_hold=2.737 ampeg_decay=6.88 sample=MP E4 2.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=3 tune=20 volume=-5.25 loop_start=143875 loop_end=202859 ampeg_hold=2.737 ampeg_decay=6.81 sample=MP E4 3.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=4 tune=20 volume=-4.69 loop_start=144824 loop_end=202859 ampeg_hold=2.737 ampeg_decay=6.76 sample=MP E4 4.flac
+<region> lokey=66 hikey=66 pitch_keycenter=64 seq_position=1 tune=20 volume=-5.6 loop_start=147117 loop_end=202859 ampeg_hold=2.584 ampeg_decay=6.47 sample=MP E4 1.flac
+<region> lokey=66 hikey=66 pitch_keycenter=64 seq_position=2 tune=20 volume=-4.59 loop_start=142793 loop_end=202859 ampeg_hold=2.584 ampeg_decay=6.49 sample=MP E4 2.flac
+<region> lokey=66 hikey=66 pitch_keycenter=64 seq_position=3 tune=20 volume=-5.25 loop_start=143875 loop_end=202859 ampeg_hold=2.584 ampeg_decay=6.43 sample=MP E4 3.flac
+<region> lokey=66 hikey=66 pitch_keycenter=64 seq_position=4 tune=20 volume=-4.69 loop_start=144824 loop_end=202859 ampeg_hold=2.584 ampeg_decay=6.38 sample=MP E4 4.flac
+<region> lokey=67 hikey=67 pitch_keycenter=64 seq_position=1 tune=20 volume=-5.6 loop_start=147117 loop_end=202859 ampeg_hold=2.439 ampeg_decay=6.11 sample=MP E4 1.flac
+<region> lokey=67 hikey=67 pitch_keycenter=64 seq_position=2 tune=20 volume=-4.59 loop_start=142793 loop_end=202859 ampeg_hold=2.439 ampeg_decay=6.13 sample=MP E4 2.flac
+<region> lokey=67 hikey=67 pitch_keycenter=64 seq_position=3 tune=20 volume=-5.25 loop_start=143875 loop_end=202859 ampeg_hold=2.439 ampeg_decay=6.07 sample=MP E4 3.flac
+<region> lokey=67 hikey=67 pitch_keycenter=64 seq_position=4 tune=20 volume=-4.69 loop_start=144824 loop_end=202859 ampeg_hold=2.439 ampeg_decay=6.03 sample=MP E4 4.flac
+<region> lokey=68 hikey=68 pitch_keycenter=64 seq_position=1 tune=20 volume=-5.6 loop_start=147117 loop_end=202859 ampeg_hold=2.302 ampeg_decay=5.77 sample=MP E4 1.flac
+<region> lokey=68 hikey=68 pitch_keycenter=64 seq_position=2 tune=20 volume=-4.59 loop_start=142793 loop_end=202859 ampeg_hold=2.302 ampeg_decay=5.78 sample=MP E4 2.flac
+<region> lokey=68 hikey=68 pitch_keycenter=64 seq_position=3 tune=20 volume=-5.25 loop_start=143875 loop_end=202859 ampeg_hold=2.302 ampeg_decay=5.73 sample=MP E4 3.flac
+<region> lokey=68 hikey=68 pitch_keycenter=64 seq_position=4 tune=20 volume=-4.69 loop_start=144824 loop_end=202859 ampeg_hold=2.302 ampeg_decay=5.69 sample=MP E4 4.flac
+<region> lokey=69 hikey=69 pitch_keycenter=64 seq_position=1 tune=20 volume=-5.6 loop_start=147117 loop_end=202859 ampeg_hold=2.173 ampeg_decay=5.44 sample=MP E4 1.flac
+<region> lokey=69 hikey=69 pitch_keycenter=64 seq_position=2 tune=20 volume=-4.59 loop_start=142793 loop_end=202859 ampeg_hold=2.173 ampeg_decay=5.46 sample=MP E4 2.flac
+<region> lokey=69 hikey=69 pitch_keycenter=64 seq_position=3 tune=20 volume=-5.25 loop_start=143875 loop_end=202859 ampeg_hold=2.173 ampeg_decay=5.41 sample=MP E4 3.flac
+<region> lokey=69 hikey=69 pitch_keycenter=64 seq_position=4 tune=20 volume=-4.69 loop_start=144824 loop_end=202859 ampeg_hold=2.173 ampeg_decay=5.37 sample=MP E4 4.flac
+<region> lokey=70 hikey=70 pitch_keycenter=64 seq_position=1 tune=20 volume=-5.6 loop_start=147117 loop_end=202859 ampeg_hold=2.051 ampeg_decay=5.14 sample=MP E4 1.flac
+<region> lokey=70 hikey=70 pitch_keycenter=64 seq_position=2 tune=20 volume=-4.59 loop_start=142793 loop_end=202859 ampeg_hold=2.051 ampeg_decay=5.15 sample=MP E4 2.flac
+<region> lokey=70 hikey=70 pitch_keycenter=64 seq_position=3 tune=20 volume=-5.25 loop_start=143875 loop_end=202859 ampeg_hold=2.051 ampeg_decay=5.1 sample=MP E4 3.flac
+<region> lokey=70 hikey=70 pitch_keycenter=64 seq_position=4 tune=20 volume=-4.69 loop_start=144824 loop_end=202859 ampeg_hold=2.051 ampeg_decay=5.07 sample=MP E4 4.flac
+<region> lokey=71 hikey=71 pitch_keycenter=64 seq_position=1 tune=20 volume=-5.6 loop_start=147117 loop_end=202859 ampeg_hold=1.936 ampeg_decay=4.85 sample=MP E4 1.flac
+<region> lokey=71 hikey=71 pitch_keycenter=64 seq_position=2 tune=20 volume=-4.59 loop_start=142793 loop_end=202859 ampeg_hold=1.936 ampeg_decay=4.86 sample=MP E4 2.flac
+<region> lokey=71 hikey=71 pitch_keycenter=64 seq_position=3 tune=20 volume=-5.25 loop_start=143875 loop_end=202859 ampeg_hold=1.936 ampeg_decay=4.82 sample=MP E4 3.flac
+<region> lokey=71 hikey=71 pitch_keycenter=64 seq_position=4 tune=20 volume=-4.69 loop_start=144824 loop_end=202859 ampeg_hold=1.936 ampeg_decay=4.78 sample=MP E4 4.flac
+
+// MF, velocities 73 to 100
+<group>
+lovel=73
+hivel=100
+<region> lokey=16 hikey=16 pitch_keycenter=23 seq_position=1 tune=0 volume=2.04 loop_start=175722 loop_end=202859 ampeg_hold=4.345 ampeg_decay=34.58 sample=MF B0 1.flac
+<region> lokey=16 hikey=16 pitch_keycenter=23 seq_position=2 tune=-2 volume=2.12 loop_start=175717 loop_end=202859 ampeg_hold=4.345 ampeg_decay=34.16 sample=MF B0 2.flac
+<region> lokey=16 hikey=16 pitch_keycenter=23 seq_position=3 tune=-1 volume=2.04 loop_start=175710 loop_end=202859 ampeg_hold=4.345 ampeg_decay=35.61 sample=MF B0 3.flac
+<region> lokey=16 hikey=16 pitch_keycenter=23 seq_position=4 tune=-2 volume=2.01 loop_start=175686 loop_end=202859 ampeg_hold=4.345 ampeg_decay=32.86 sample=MF B0 4.flac
+<region> lokey=17 hikey=17 pitch_keycenter=23 seq_position=1 tune=0 volume=2.04 loop_start=175722 loop_end=202859 ampeg_hold=4.101 ampeg_decay=32.64 sample=MF B0 1.flac
+<region> lokey=17 hikey=17 pitch_keycenter=23 seq_position=2 tune=-2 volume=2.12 loop_start=175717 loop_end=202859 ampeg_hold=4.101 ampeg_decay=32.25 sample=MF B0 2.flac
+<region> lokey=17 hikey=17 pitch_keycenter=23 seq_position=3 tune=-1 volume=2.04 loop_start=175710 loop_end=202859 ampeg_hold=4.101 ampeg_decay=33.61 sample=MF B0 3.flac
+<region> lokey=17 hikey=17 pitch_keycenter=23 seq_position=4 tune=-2 volume=2.01 loop_start=175686 loop_end=202859 ampeg_hold=4.101 ampeg_decay=31.02 sample=MF B0 4.flac
+<region> lokey=18 hikey=18 pitch_keycenter=23 seq_position=1 tune=0 volume=2.04 loop_start=175722 loop_end=202859 ampeg_hold=3.871 ampeg_decay=30.81 sample=MF B0 1.flac
+<region> lokey=18 hikey=18 pitch_keycenter=23 seq_position=2 tune=-2 volume=2.12 loop_start=175717 loop_end=202859 ampeg_hold=3.871 ampeg_decay=30.44 sample=MF B0 2.flac
+<region> lokey=18 hikey=18 pitch_keycenter=23 seq_position=3 tune=-1 volume=2.04 loop_start=175710 loop_end=202859 ampeg_hold=3.871 ampeg_decay=31.72 sample=MF B0 3.flac
+<region> lokey=18 hikey=18 pitch_keycenter=23 seq_position=4 tune=-2 volume=2.01 loop_start=175686 loop_end=202859 ampeg_hold=3.871 ampeg_decay=29.28 sample=MF B0 4.flac
+<region> lokey=19 hikey=19 pitch_keycenter=23 seq_position=1 tune=0 volume=2.04 loop_start=175722 loop_end=202859 ampeg_hold=3.654 ampeg_decay=29.08 sample=MF B0 1.flac
+<region> lokey=19 hikey=19 pitch_keycenter=23 seq_position=2 tune=-2 volume=2.12 loop_start=175717 loop_end=202859 ampeg_hold=3.654 ampeg_decay=28.73 sample=MF B0 2.flac
+<region> lokey=19 hikey=19 pitch_keycenter=23 seq_position=3 tune=-1 volume=2.04 loop_start=175710 loop_end=202859 ampeg_hold=3.654 ampeg_decay=29.94 sample=MF B0 3.flac
+<region> lokey=19 hikey=19 pitch_keycenter=23 seq_position=4 tune=-2 volume=2.01 loop_start=175686 loop_end=202859 ampeg_hold=3.654 ampeg_decay=27.63 sample=MF B0 4.flac
+<region> lokey=20 hikey=20 pitch_keycenter=23 seq_position=1 tune=0 volume=2.04 loop_start=175722 loop_end=202859 ampeg_hold=3.449 ampeg_decay=27.44 sample=MF B0 1.flac
+<region> lokey=20 hikey=20 pitch_keycenter=23 seq_position=2 tune=-2 volume=2.12 loop_start=175717 loop_end=202859 ampeg_hold=3.449 ampeg_decay=27.12 sample=MF B0 2.flac
+<region> lokey=20 hikey=20 pitch_keycenter=23 seq_position=3 tune=-1 volume=2.04 loop_start=175710 loop_end=202859 ampeg_hold=3.449 ampeg_decay=28.26 sample=MF B0 3.flac
+<region> lokey=20 hikey=20 pitch_keycenter=23 seq_position=4 tune=-2 volume=2.01 loop_start=175686 loop_end=202859 ampeg_hold=3.449 ampeg_decay=26.08 sample=MF B0 4.flac
+<region> lokey=21 hikey=21 pitch_keycenter=23 seq_position=1 tune=0 volume=2.04 loop_start=175722 loop_end=202859 ampeg_hold=3.255 ampeg_decay=25.9 sample=MF B0 1.flac
+<region> lokey=21 hikey=21 pitch_keycenter=23 seq_position=2 tune=-2 volume=2.12 loop_start=175717 loop_end=202859 ampeg_hold=3.255 ampeg_decay=25.59 sample=MF B0 2.flac
+<region> lokey=21 hikey=21 pitch_keycenter=23 seq_position=3 tune=-1 volume=2.04 loop_start=175710 loop_end=202859 ampeg_hold=3.255 ampeg_decay=26.68 sample=MF B0 3.flac
+<region> lokey=21 hikey=21 pitch_keycenter=23 seq_position=4 tune=-2 volume=2.01 loop_start=175686 loop_end=202859 ampeg_hold=3.255 ampeg_decay=24.62 sample=MF B0 4.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 seq_position=1 tune=0 volume=2.04 loop_start=175722 loop_end=202859 ampeg_hold=3.072 ampeg_decay=24.45 sample=MF B0 1.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 seq_position=2 tune=-2 volume=2.12 loop_start=175717 loop_end=202859 ampeg_hold=3.072 ampeg_decay=24.16 sample=MF B0 2.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 seq_position=3 tune=-1 volume=2.04 loop_start=175710 loop_end=202859 ampeg_hold=3.072 ampeg_decay=25.18 sample=MF B0 3.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 seq_position=4 tune=-2 volume=2.01 loop_start=175686 loop_end=202859 ampeg_hold=3.072 ampeg_decay=23.24 sample=MF B0 4.flac
+<region> key=23 seq_position=1 tune=0 volume=2.04 loop_start=175722 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.08 sample=MF B0 1.flac
+<region> key=23 seq_position=2 tune=-2 volume=2.12 loop_start=175717 loop_end=202859 ampeg_hold=2.9 ampeg_decay=22.8 sample=MF B0 2.flac
+<region> key=23 seq_position=3 tune=-1 volume=2.04 loop_start=175710 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.77 sample=MF B0 3.flac
+<region> key=23 seq_position=4 tune=-2 volume=2.01 loop_start=175686 loop_end=202859 ampeg_hold=2.9 ampeg_decay=21.93 sample=MF B0 4.flac
+<region> key=24 seq_position=1 tune=-8 volume=2.06 loop_start=175979 loop_end=202859 ampeg_hold=2.9 ampeg_decay=43.9 sample=MF C1 1.flac
+<region> key=24 seq_position=2 tune=-9 volume=2.15 loop_start=175985 loop_end=202859 ampeg_hold=2.9 ampeg_decay=48.05 sample=MF C1 2.flac
+<region> key=24 seq_position=3 tune=-5 volume=2.05 loop_start=175915 loop_end=202859 ampeg_hold=2.9 ampeg_decay=36.1 sample=MF C1 3.flac
+<region> key=24 seq_position=4 tune=-4 volume=1.9 loop_start=175913 loop_end=202859 ampeg_hold=2.9 ampeg_decay=34.58 sample=MF C1 4.flac
+<region> key=25 seq_position=1 tune=-3 volume=1.8 loop_start=176083 loop_end=202859 ampeg_hold=2.9 ampeg_decay=30.01 sample=MF C#1 1.flac
+<region> key=25 seq_position=2 tune=1 volume=1.63 loop_start=176110 loop_end=202859 ampeg_hold=2.9 ampeg_decay=39.39 sample=MF C#1 2.flac
+<region> key=25 seq_position=3 tune=0 volume=1.68 loop_start=176093 loop_end=202859 ampeg_hold=2.9 ampeg_decay=29.35 sample=MF C#1 3.flac
+<region> key=25 seq_position=4 tune=-2 volume=1.48 loop_start=176131 loop_end=202859 ampeg_hold=2.9 ampeg_decay=34.11 sample=MF C#1 4.flac
+<region> key=26 seq_position=1 tune=-2 volume=1.68 loop_start=175200 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.04 sample=MF D1 1.flac
+<region> key=26 seq_position=2 tune=0 volume=1.72 loop_start=142812 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.33 sample=MF D1 2.flac
+<region> key=26 seq_position=3 tune=-2 volume=1.78 loop_start=170823 loop_end=198449 ampeg_hold=2.9 ampeg_decay=11.1 sample=MF D1 3.flac
+<region> key=26 seq_position=4 tune=-1 volume=1.94 loop_start=175249 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.24 sample=MF D1 4.flac
+<region> key=27 seq_position=1 tune=2 volume=2.07 loop_start=163131 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.82 sample=MF D#1 1.flac
+<region> key=27 seq_position=2 tune=0 volume=2.13 loop_start=163156 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.98 sample=MF D#1 2.flac
+<region> key=27 seq_position=3 tune=2 volume=1.96 loop_start=156307 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.84 sample=MF D#1 3.flac
+<region> key=27 seq_position=4 tune=1 volume=2.2 loop_start=158559 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.95 sample=MF D#1 4.flac
+<region> key=28 seq_position=1 tune=-3 volume=1.86 loop_start=162845 loop_end=189629 ampeg_hold=2.9 ampeg_decay=32.83 sample=MF E1 1.flac
+<region> key=28 seq_position=2 tune=-4 volume=2.01 loop_start=176081 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.93 sample=MF E1 2.flac
+<region> key=28 seq_position=3 tune=-4 volume=1.95 loop_start=176097 loop_end=202859 ampeg_hold=2.9 ampeg_decay=39.85 sample=MF E1 3.flac
+<region> key=28 seq_position=4 tune=-3 volume=1.91 loop_start=176065 loop_end=202859 ampeg_hold=2.9 ampeg_decay=22.7 sample=MF E1 4.flac
+<region> key=29 seq_position=1 tune=-6 volume=1.98 loop_start=168567 loop_end=202859 ampeg_hold=2.9 ampeg_decay=24.79 sample=MF F1 1.flac
+<region> key=29 seq_position=2 tune=-6 volume=1.78 loop_start=168549 loop_end=202859 ampeg_hold=2.9 ampeg_decay=21.58 sample=MF F1 2.flac
+<region> key=29 seq_position=3 tune=-5 volume=1.68 loop_start=163526 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.97 sample=MF F1 3.flac
+<region> key=29 seq_position=4 tune=-4 volume=1.67 loop_start=175610 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.49 sample=MF F1 4.flac
+<region> key=30 seq_position=1 tune=-5 volume=1.82 loop_start=176179 loop_end=202859 ampeg_hold=2.9 ampeg_decay=26.49 sample=MF F#1 1.flac
+<region> key=30 seq_position=2 tune=-5 volume=1.97 loop_start=176185 loop_end=202859 ampeg_hold=2.9 ampeg_decay=26.91 sample=MF F#1 2.flac
+<region> key=30 seq_position=3 tune=-3 volume=1.76 loop_start=176188 loop_end=202859 ampeg_hold=2.9 ampeg_decay=30.15 sample=MF F#1 3.flac
+<region> key=30 seq_position=4 tune=-4 volume=2.02 loop_start=176156 loop_end=202859 ampeg_hold=2.9 ampeg_decay=27.04 sample=MF F#1 4.flac
+<region> key=31 seq_position=1 tune=-2 volume=2.04 loop_start=137103 loop_end=202859 ampeg_hold=2.9 ampeg_decay=26.38 sample=MF G1 1.flac
+<region> key=31 seq_position=2 tune=-2 volume=1.88 loop_start=171324 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.7 sample=MF G1 2.flac
+<region> key=31 seq_position=3 tune=-1 volume=2.07 loop_start=156018 loop_end=202859 ampeg_hold=2.9 ampeg_decay=24.3 sample=MF G1 3.flac
+<region> key=31 seq_position=4 tune=-2 volume=2.02 loop_start=137076 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.26 sample=MF G1 4.flac
+<region> key=32 seq_position=1 tune=2 volume=1.44 loop_start=161161 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.63 sample=MF G#1 1.flac
+<region> key=32 seq_position=2 tune=0 volume=1.45 loop_start=140698 loop_end=202859 ampeg_hold=2.9 ampeg_decay=21.03 sample=MF G#1 2.flac
+<region> key=32 seq_position=3 tune=1 volume=1.39 loop_start=141575 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.17 sample=MF G#1 3.flac
+<region> key=32 seq_position=4 tune=0 volume=1.33 loop_start=141546 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.06 sample=MF G#1 4.flac
+<region> key=33 seq_position=1 tune=3 volume=1.18 loop_start=166692 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.92 sample=MF A1 1.flac
+<region> key=33 seq_position=2 tune=2 volume=1.24 loop_start=166671 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.17 sample=MF A1 2.flac
+<region> key=33 seq_position=3 tune=3 volume=1.18 loop_start=165896 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.52 sample=MF A1 3.flac
+<region> key=33 seq_position=4 tune=1 volume=1.25 loop_start=162639 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.1 sample=MF A1 4.flac
+<region> key=34 seq_position=1 tune=-3 volume=1.33 loop_start=176396 loop_end=202859 ampeg_hold=2.9 ampeg_decay=27.71 sample=MF A#1 1.flac
+<region> key=34 seq_position=2 tune=-2 volume=1.05 loop_start=176386 loop_end=202859 ampeg_hold=2.9 ampeg_decay=31.52 sample=MF A#1 2.flac
+<region> key=34 seq_position=3 tune=-2 volume=1.28 loop_start=176378 loop_end=202859 ampeg_hold=2.9 ampeg_decay=31.21 sample=MF A#1 3.flac
+<region> key=34 seq_position=4 tune=-2 volume=1.26 loop_start=176380 loop_end=202859 ampeg_hold=2.9 ampeg_decay=30.48 sample=MF A#1 4.flac
+<region> key=35 seq_position=1 tune=-4 volume=1.42 loop_start=137164 loop_end=202859 ampeg_hold=2.9 ampeg_decay=27.76 sample=MF B1 1.flac
+<region> key=35 seq_position=2 tune=-2 volume=0.95 loop_start=153712 loop_end=180809 ampeg_hold=2.9 ampeg_decay=25.81 sample=MF B1 2.flac
+<region> key=35 seq_position=3 tune=-2 volume=1.39 loop_start=137077 loop_end=202859 ampeg_hold=2.9 ampeg_decay=30.5 sample=MF B1 3.flac
+<region> key=35 seq_position=4 tune=-3 volume=1.24 loop_start=137068 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.86 sample=MF B1 4.flac
+<region> key=36 seq_position=1 tune=1 volume=1.42 loop_start=175914 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.8 sample=MF C2 1.flac
+<region> key=36 seq_position=2 tune=0 volume=1.49 loop_start=175900 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.52 sample=MF C2 2.flac
+<region> key=36 seq_position=3 tune=1 volume=1.32 loop_start=175911 loop_end=202859 ampeg_hold=2.9 ampeg_decay=27.83 sample=MF C2 3.flac
+<region> key=36 seq_position=4 tune=1 volume=1.29 loop_start=175899 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.1 sample=MF C2 4.flac
+<region> key=37 seq_position=1 tune=0 volume=1.07 loop_start=176145 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.72 sample=MF C#2 1.flac
+<region> key=37 seq_position=2 tune=0 volume=0.96 loop_start=176158 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.78 sample=MF C#2 2.flac
+<region> key=37 seq_position=3 tune=0 volume=1.07 loop_start=176142 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.54 sample=MF C#2 3.flac
+<region> key=37 seq_position=4 tune=1 volume=0.73 loop_start=176148 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.99 sample=MF C#2 4.flac
+<region> key=38 seq_position=1 tune=3 volume=0.62 loop_start=175802 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.4 sample=MF D2 1.flac
+<region> key=38 seq_position=2 tune=2 volume=0.71 loop_start=176397 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.47 sample=MF D2 2.flac
+<region> key=38 seq_position=3 tune=2 volume=0.69 loop_start=175806 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.17 sample=MF D2 3.flac
+<region> key=38 seq_position=4 tune=3 volume=0.69 loop_start=175806 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.99 sample=MF D2 4.flac
+<region> key=39 seq_position=1 tune=0 volume=1.17 loop_start=176191 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.43 sample=MF D#2 1.flac
+<region> key=39 seq_position=2 tune=0 volume=1.21 loop_start=176198 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.04 sample=MF D#2 2.flac
+<region> key=39 seq_position=3 tune=1 volume=1.36 loop_start=176184 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.3 sample=MF D#2 3.flac
+<region> key=39 seq_position=4 tune=1 volume=1.23 loop_start=176198 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.16 sample=MF D#2 4.flac
+<region> key=40 seq_position=1 tune=0 volume=0.97 loop_start=176095 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.75 sample=MF E2 1.flac
+<region> key=40 seq_position=2 tune=1 volume=0.97 loop_start=176076 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.23 sample=MF E2 2.flac
+<region> key=40 seq_position=3 tune=0 volume=1.16 loop_start=176093 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.32 sample=MF E2 3.flac
+<region> key=40 seq_position=4 tune=1 volume=1.05 loop_start=176091 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.6 sample=MF E2 4.flac
+<region> key=41 seq_position=1 tune=4 volume=0.51 loop_start=176011 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.46 sample=MF F2 1.flac
+<region> key=41 seq_position=2 tune=4 volume=0.55 loop_start=176027 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14 sample=MF F2 2.flac
+<region> key=41 seq_position=3 tune=4 volume=0.47 loop_start=176025 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.64 sample=MF F2 3.flac
+<region> key=41 seq_position=4 tune=4 volume=0.49 loop_start=176007 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.45 sample=MF F2 4.flac
+<region> key=42 seq_position=1 tune=6 volume=-0.34 loop_start=176075 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.85 sample=MF F#2 1.flac
+<region> key=42 seq_position=2 tune=6 volume=-0.43 loop_start=176077 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.12 sample=MF F#2 2.flac
+<region> key=42 seq_position=3 tune=6 volume=-0.55 loop_start=176068 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.27 sample=MF F#2 3.flac
+<region> key=42 seq_position=4 tune=6 volume=-0.56 loop_start=176061 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.21 sample=MF F#2 4.flac
+<region> key=43 seq_position=1 tune=8 volume=-1.18 loop_start=176175 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.52 sample=MF G2 1.flac
+<region> key=43 seq_position=2 tune=8 volume=-1.29 loop_start=176187 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.69 sample=MF G2 2.flac
+<region> key=43 seq_position=3 tune=8 volume=-1.58 loop_start=176187 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.51 sample=MF G2 3.flac
+<region> key=43 seq_position=4 tune=8 volume=-1.37 loop_start=176192 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.75 sample=MF G2 4.flac
+<region> key=44 seq_position=1 tune=-2 volume=-0.21 loop_start=176126 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.32 sample=MF G#2 1.flac
+<region> key=44 seq_position=2 tune=-2 volume=-1.01 loop_start=176128 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16 sample=MF G#2 2.flac
+<region> key=44 seq_position=3 tune=-2 volume=-1.01 loop_start=176136 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.81 sample=MF G#2 3.flac
+<region> key=44 seq_position=4 tune=-2 volume=-0.98 loop_start=176118 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.12 sample=MF G#2 4.flac
+<region> key=45 seq_position=1 tune=1 volume=-0.87 loop_start=176364 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.8 sample=MF A2 1.flac
+<region> key=45 seq_position=2 tune=2 volume=-0.89 loop_start=176384 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.99 sample=MF A2 2.flac
+<region> key=45 seq_position=3 tune=2 volume=-0.92 loop_start=176378 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.26 sample=MF A2 3.flac
+<region> key=45 seq_position=4 tune=2 volume=-0.95 loop_start=176373 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.47 sample=MF A2 4.flac
+<region> key=46 seq_position=1 tune=0 volume=-1.47 loop_start=176367 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.56 sample=MF A#2 1.flac
+<region> key=46 seq_position=2 tune=0 volume=-1.46 loop_start=176345 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.45 sample=MF A#2 2.flac
+<region> key=46 seq_position=3 tune=1 volume=-1.32 loop_start=176353 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.34 sample=MF A#2 3.flac
+<region> key=46 seq_position=4 tune=1 volume=-1.3 loop_start=176347 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.56 sample=MF A#2 4.flac
+<region> key=47 seq_position=1 tune=2 volume=-1.18 loop_start=176044 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.54 sample=MF B2 1.flac
+<region> key=47 seq_position=2 tune=2 volume=-1.32 loop_start=176043 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.62 sample=MF B2 2.flac
+<region> key=47 seq_position=3 tune=2 volume=-1.26 loop_start=176398 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.48 sample=MF B2 3.flac
+<region> key=47 seq_position=4 tune=3 volume=-1.23 loop_start=176395 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.15 sample=MF B2 4.flac
+<region> key=48 seq_position=1 tune=4 volume=-1.78 loop_start=176170 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.52 sample=MF C3 1.flac
+<region> key=48 seq_position=2 tune=4 volume=-1.88 loop_start=167352 loop_end=194039 ampeg_hold=2.9 ampeg_decay=19.56 sample=MF C3 2.flac
+<region> key=48 seq_position=3 tune=4 volume=-1.88 loop_start=167013 loop_end=194039 ampeg_hold=2.9 ampeg_decay=19.72 sample=MF C3 3.flac
+<region> key=48 seq_position=4 tune=4 volume=-1.99 loop_start=167350 loop_end=194039 ampeg_hold=2.9 ampeg_decay=19.01 sample=MF C3 4.flac
+<region> key=49 seq_position=1 tune=5 volume=-1.79 loop_start=176380 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.2 sample=MF C#3 1.flac
+<region> key=49 seq_position=2 tune=5 volume=-1.73 loop_start=176381 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.3 sample=MF C#3 2.flac
+<region> key=49 seq_position=3 tune=5 volume=-1.73 loop_start=176376 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.37 sample=MF C#3 3.flac
+<region> key=49 seq_position=4 tune=5 volume=-2.13 loop_start=176377 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.25 sample=MF C#3 4.flac
+<region> key=50 seq_position=1 tune=6 volume=-1.91 loop_start=176342 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.84 sample=MF D3 1.flac
+<region> key=50 seq_position=2 tune=6 volume=-1.69 loop_start=176036 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.67 sample=MF D3 2.flac
+<region> key=50 seq_position=3 tune=6 volume=-1.99 loop_start=136711 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.48 sample=MF D3 3.flac
+<region> key=50 seq_position=4 tune=6 volume=-1.97 loop_start=137306 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.84 sample=MF D3 4.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=1 tune=7 volume=-0.66 loop_start=176262 loop_end=202859 ampeg_hold=3.072 ampeg_decay=13.81 sample=MF E3 1.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=2 tune=7 volume=-0.87 loop_start=176268 loop_end=202859 ampeg_hold=3.072 ampeg_decay=15.17 sample=MF E3 2.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=3 tune=7 volume=-0.53 loop_start=176259 loop_end=202859 ampeg_hold=3.072 ampeg_decay=14.44 sample=MF E3 3.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=4 tune=7 volume=-1.18 loop_start=176259 loop_end=202859 ampeg_hold=3.072 ampeg_decay=12.84 sample=MF E3 4.flac
+<region> key=52 seq_position=1 tune=7 volume=-0.66 loop_start=176262 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.04 sample=MF E3 1.flac
+<region> key=52 seq_position=2 tune=7 volume=-0.87 loop_start=176268 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.31 sample=MF E3 2.flac
+<region> key=52 seq_position=3 tune=7 volume=-0.53 loop_start=176259 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.63 sample=MF E3 3.flac
+<region> key=52 seq_position=4 tune=7 volume=-1.18 loop_start=176259 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.12 sample=MF E3 4.flac
+<region> key=53 seq_position=1 tune=8 volume=-1.67 loop_start=136838 loop_end=202859 ampeg_hold=2.9 ampeg_decay=21.01 sample=MF F3 1.flac
+<region> key=53 seq_position=2 tune=8 volume=-2.19 loop_start=136837 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.97 sample=MF F3 2.flac
+<region> key=53 seq_position=3 tune=7 volume=-1.44 loop_start=136822 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.13 sample=MF F3 3.flac
+<region> key=53 seq_position=4 tune=8 volume=-1.93 loop_start=136847 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.98 sample=MF F3 4.flac
+<region> key=54 seq_position=1 tune=8 volume=-2.33 loop_start=176227 loop_end=202859 ampeg_hold=2.9 ampeg_decay=21.12 sample=MF F#3 1.flac
+<region> key=54 seq_position=2 tune=8 volume=-2.32 loop_start=176224 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.31 sample=MF F#3 2.flac
+<region> key=54 seq_position=3 tune=9 volume=-2.06 loop_start=176233 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.13 sample=MF F#3 3.flac
+<region> key=54 seq_position=4 tune=9 volume=-2.37 loop_start=168558 loop_end=202859 ampeg_hold=2.9 ampeg_decay=21.71 sample=MF F#3 4.flac
+<region> key=55 seq_position=1 tune=10 volume=-3.61 loop_start=176146 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.55 sample=MF G3 1.flac
+<region> key=55 seq_position=2 tune=10 volume=-3.65 loop_start=176373 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.39 sample=MF G3 2.flac
+<region> key=55 seq_position=3 tune=9 volume=-3.89 loop_start=176147 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.68 sample=MF G3 3.flac
+<region> key=55 seq_position=4 tune=9 volume=-3.52 loop_start=176147 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.5 sample=MF G3 4.flac
+<region> key=56 seq_position=1 tune=10 volume=-1.99 loop_start=176359 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.5 sample=MF G#3 1.flac
+<region> key=56 seq_position=2 tune=11 volume=-1.94 loop_start=176160 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.01 sample=MF G#3 2.flac
+<region> key=56 seq_position=3 tune=11 volume=-2.01 loop_start=176368 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.26 sample=MF G#3 3.flac
+<region> key=56 seq_position=4 tune=11 volume=-1.9 loop_start=176368 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16 sample=MF G#3 4.flac
+<region> key=57 seq_position=1 tune=11 volume=-3.06 loop_start=160509 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.95 sample=MF A3 1.flac
+<region> key=57 seq_position=2 tune=12 volume=-3.18 loop_start=156872 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.04 sample=MF A3 2.flac
+<region> key=57 seq_position=3 tune=12 volume=-3.22 loop_start=139296 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.86 sample=MF A3 3.flac
+<region> key=57 seq_position=4 tune=11 volume=-2.84 loop_start=159291 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.32 sample=MF A3 4.flac
+<region> key=58 seq_position=1 tune=14 volume=-4.73 loop_start=137611 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.59 sample=MF A#3 1.flac
+<region> key=58 seq_position=2 tune=15 volume=-5.05 loop_start=153199 loop_end=189629 ampeg_hold=2.9 ampeg_decay=6.42 sample=MF A#3 2.flac
+<region> key=58 seq_position=3 tune=15 volume=-5.19 loop_start=136870 loop_end=202859 ampeg_hold=2.9 ampeg_decay=6.73 sample=MF A#3 3.flac
+<region> key=58 seq_position=4 tune=14 volume=-4.46 loop_start=136841 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.89 sample=MF A#3 4.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=1 tune=16 volume=-5.32 loop_start=136869 loop_end=202859 ampeg_hold=3.072 ampeg_decay=7 sample=MF C4 1.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=2 tune=17 volume=-5.38 loop_start=163060 loop_end=202859 ampeg_hold=3.072 ampeg_decay=7.28 sample=MF C4 2.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=3 tune=17 volume=-5.6 loop_start=163731 loop_end=202859 ampeg_hold=3.072 ampeg_decay=7.27 sample=MF C4 3.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=4 tune=17 volume=-5.03 loop_start=162544 loop_end=202859 ampeg_hold=3.072 ampeg_decay=7.37 sample=MF C4 4.flac
+<region> key=60 seq_position=1 tune=16 volume=-5.32 loop_start=136869 loop_end=202859 ampeg_hold=2.9 ampeg_decay=6.61 sample=MF C4 1.flac
+<region> key=60 seq_position=2 tune=17 volume=-5.38 loop_start=163060 loop_end=202859 ampeg_hold=2.9 ampeg_decay=6.87 sample=MF C4 2.flac
+<region> key=60 seq_position=3 tune=17 volume=-5.6 loop_start=163731 loop_end=202859 ampeg_hold=2.9 ampeg_decay=6.86 sample=MF C4 3.flac
+<region> key=60 seq_position=4 tune=17 volume=-5.03 loop_start=162544 loop_end=202859 ampeg_hold=2.9 ampeg_decay=6.95 sample=MF C4 4.flac
+<region> key=61 seq_position=1 tune=17 volume=-6.06 loop_start=166235 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.71 sample=MF C#4 1.flac
+<region> key=61 seq_position=2 tune=17 volume=-6.16 loop_start=166562 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.52 sample=MF C#4 2.flac
+<region> key=61 seq_position=3 tune=17 volume=-6.15 loop_start=166723 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.41 sample=MF C#4 3.flac
+<region> key=61 seq_position=4 tune=17 volume=-5.98 loop_start=176355 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.18 sample=MF C#4 4.flac
+<region> key=62 seq_position=1 tune=19 volume=-6.39 loop_start=175671 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.5 sample=MF D4 1.flac
+<region> key=62 seq_position=2 tune=19 volume=-6.63 loop_start=171888 loop_end=198449 ampeg_hold=2.9 ampeg_decay=9.06 sample=MF D4 2.flac
+<region> key=62 seq_position=3 tune=19 volume=-6.49 loop_start=172804 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.67 sample=MF D4 3.flac
+<region> key=62 seq_position=4 tune=19 volume=-6.5 loop_start=142416 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.52 sample=MF D4 4.flac
+<region> key=63 seq_position=1 tune=23 volume=-6.9 loop_start=176153 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.64 sample=MF D#4 1.flac
+<region> key=63 seq_position=2 tune=22 volume=-7.19 loop_start=176294 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.09 sample=MF D#4 2.flac
+<region> key=63 seq_position=3 tune=22 volume=-7.02 loop_start=176160 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.17 sample=MF D#4 3.flac
+<region> key=63 seq_position=4 tune=22 volume=-7.02 loop_start=171903 loop_end=198449 ampeg_hold=2.9 ampeg_decay=13.04 sample=MF D#4 4.flac
+<region> key=64 seq_position=1 tune=21 volume=-6.78 loop_start=148026 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.76 sample=MF E4 1.flac
+<region> key=64 seq_position=2 tune=21 volume=-6.75 loop_start=146395 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.61 sample=MF E4 2.flac
+<region> key=64 seq_position=3 tune=21 volume=-6.74 loop_start=147225 loop_end=202859 ampeg_hold=2.9 ampeg_decay=5.51 sample=MF E4 3.flac
+<region> key=64 seq_position=4 tune=20 volume=-6.52 loop_start=146428 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.27 sample=MF E4 4.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=1 tune=21 volume=-6.78 loop_start=148026 loop_end=202859 ampeg_hold=2.737 ampeg_decay=7.32 sample=MF E4 1.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=2 tune=21 volume=-6.75 loop_start=146395 loop_end=202859 ampeg_hold=2.737 ampeg_decay=7.19 sample=MF E4 2.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=3 tune=21 volume=-6.74 loop_start=147225 loop_end=202859 ampeg_hold=2.737 ampeg_decay=5.2 sample=MF E4 3.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=4 tune=20 volume=-6.52 loop_start=146428 loop_end=202859 ampeg_hold=2.737 ampeg_decay=6.86 sample=MF E4 4.flac
+<region> lokey=66 hikey=66 pitch_keycenter=64 seq_position=1 tune=21 volume=-6.78 loop_start=148026 loop_end=202859 ampeg_hold=2.584 ampeg_decay=6.91 sample=MF E4 1.flac
+<region> lokey=66 hikey=66 pitch_keycenter=64 seq_position=2 tune=21 volume=-6.75 loop_start=146395 loop_end=202859 ampeg_hold=2.584 ampeg_decay=6.78 sample=MF E4 2.flac
+<region> lokey=66 hikey=66 pitch_keycenter=64 seq_position=3 tune=21 volume=-6.74 loop_start=147225 loop_end=202859 ampeg_hold=2.584 ampeg_decay=4.91 sample=MF E4 3.flac
+<region> lokey=66 hikey=66 pitch_keycenter=64 seq_position=4 tune=20 volume=-6.52 loop_start=146428 loop_end=202859 ampeg_hold=2.584 ampeg_decay=6.47 sample=MF E4 4.flac
+<region> lokey=67 hikey=67 pitch_keycenter=64 seq_position=1 tune=21 volume=-6.78 loop_start=148026 loop_end=202859 ampeg_hold=2.439 ampeg_decay=6.52 sample=MF E4 1.flac
+<region> lokey=67 hikey=67 pitch_keycenter=64 seq_position=2 tune=21 volume=-6.75 loop_start=146395 loop_end=202859 ampeg_hold=2.439 ampeg_decay=6.4 sample=MF E4 2.flac
+<region> lokey=67 hikey=67 pitch_keycenter=64 seq_position=3 tune=21 volume=-6.74 loop_start=147225 loop_end=202859 ampeg_hold=2.439 ampeg_decay=4.63 sample=MF E4 3.flac
+<region> lokey=67 hikey=67 pitch_keycenter=64 seq_position=4 tune=20 volume=-6.52 loop_start=146428 loop_end=202859 ampeg_hold=2.439 ampeg_decay=6.11 sample=MF E4 4.flac
+<region> lokey=68 hikey=68 pitch_keycenter=64 seq_position=1 tune=21 volume=-6.78 loop_start=148026 loop_end=202859 ampeg_hold=2.302 ampeg_decay=6.16 sample=MF E4 1.flac
+<region> lokey=68 hikey=68 pitch_keycenter=64 seq_position=2 tune=21 volume=-6.75 loop_start=146395 loop_end=202859 ampeg_hold=2.302 ampeg_decay=6.04 sample=MF E4 2.flac
+<region> lokey=68 hikey=68 pitch_keycenter=64 seq_position=3 tune=21 volume=-6.74 loop_start=147225 loop_end=202859 ampeg_hold=2.302 ampeg_decay=4.37 sample=MF E4 3.flac
+<region> lokey=68 hikey=68 pitch_keycenter=64 seq_position=4 tune=20 volume=-6.52 loop_start=146428 loop_end=202859 ampeg_hold=2.302 ampeg_decay=5.77 sample=MF E4 4.flac
+<region> lokey=69 hikey=69 pitch_keycenter=64 seq_position=1 tune=21 volume=-6.78 loop_start=148026 loop_end=202859 ampeg_hold=2.173 ampeg_decay=5.81 sample=MF E4 1.flac
+<region> lokey=69 hikey=69 pitch_keycenter=64 seq_position=2 tune=21 volume=-6.75 loop_start=146395 loop_end=202859 ampeg_hold=2.173 ampeg_decay=5.7 sample=MF E4 2.flac
+<region> lokey=69 hikey=69 pitch_keycenter=64 seq_position=3 tune=21 volume=-6.74 loop_start=147225 loop_end=202859 ampeg_hold=2.173 ampeg_decay=4.13 sample=MF E4 3.flac
+<region> lokey=69 hikey=69 pitch_keycenter=64 seq_position=4 tune=20 volume=-6.52 loop_start=146428 loop_end=202859 ampeg_hold=2.173 ampeg_decay=5.44 sample=MF E4 4.flac
+<region> lokey=70 hikey=70 pitch_keycenter=64 seq_position=1 tune=21 volume=-6.78 loop_start=148026 loop_end=202859 ampeg_hold=2.051 ampeg_decay=5.48 sample=MF E4 1.flac
+<region> lokey=70 hikey=70 pitch_keycenter=64 seq_position=2 tune=21 volume=-6.75 loop_start=146395 loop_end=202859 ampeg_hold=2.051 ampeg_decay=5.38 sample=MF E4 2.flac
+<region> lokey=70 hikey=70 pitch_keycenter=64 seq_position=3 tune=21 volume=-6.74 loop_start=147225 loop_end=202859 ampeg_hold=2.051 ampeg_decay=3.9 sample=MF E4 3.flac
+<region> lokey=70 hikey=70 pitch_keycenter=64 seq_position=4 tune=20 volume=-6.52 loop_start=146428 loop_end=202859 ampeg_hold=2.051 ampeg_decay=5.14 sample=MF E4 4.flac
+<region> lokey=71 hikey=71 pitch_keycenter=64 seq_position=1 tune=21 volume=-6.78 loop_start=148026 loop_end=202859 ampeg_hold=1.936 ampeg_decay=5.18 sample=MF E4 1.flac
+<region> lokey=71 hikey=71 pitch_keycenter=64 seq_position=2 tune=21 volume=-6.75 loop_start=146395 loop_end=202859 ampeg_hold=1.936 ampeg_decay=5.08 sample=MF E4 2.flac
+<region> lokey=71 hikey=71 pitch_keycenter=64 seq_position=3 tune=21 volume=-6.74 loop_start=147225 loop_end=202859 ampeg_hold=1.936 ampeg_decay=3.68 sample=MF E4 3.flac
+<region> lokey=71 hikey=71 pitch_keycenter=64 seq_position=4 tune=20 volume=-6.52 loop_start=146428 loop_end=202859 ampeg_hold=1.936 ampeg_decay=4.85 sample=MF E4 4.flac
+
+// F, velocities 101 to 127
+<group>
+lovel=101
+hivel=127
+<region> lokey=16 hikey=16 pitch_keycenter=23 seq_position=1 tune=-3 volume=2.96 loop_start=175702 loop_end=202859 ampeg_hold=4.345 ampeg_decay=26.05 sample=F B0 1.flac
+<region> lokey=16 hikey=16 pitch_keycenter=23 seq_position=2 tune=-5 volume=2.98 loop_start=159982 loop_end=202859 ampeg_hold=4.345 ampeg_decay=40.62 sample=F B0 2.flac
+<region> lokey=16 hikey=16 pitch_keycenter=23 seq_position=3 tune=-4 volume=2.98 loop_start=175696 loop_end=202859 ampeg_hold=4.345 ampeg_decay=34.33 sample=F B0 3.flac
+<region> lokey=16 hikey=16 pitch_keycenter=23 seq_position=4 tune=-5 volume=3.01 loop_start=175723 loop_end=202859 ampeg_hold=4.345 ampeg_decay=32.87 sample=F B0 4.flac
+<region> lokey=17 hikey=17 pitch_keycenter=23 seq_position=1 tune=-3 volume=2.96 loop_start=175702 loop_end=202859 ampeg_hold=4.101 ampeg_decay=24.59 sample=F B0 1.flac
+<region> lokey=17 hikey=17 pitch_keycenter=23 seq_position=2 tune=-5 volume=2.98 loop_start=159982 loop_end=202859 ampeg_hold=4.101 ampeg_decay=38.34 sample=F B0 2.flac
+<region> lokey=17 hikey=17 pitch_keycenter=23 seq_position=3 tune=-4 volume=2.98 loop_start=175696 loop_end=202859 ampeg_hold=4.101 ampeg_decay=32.4 sample=F B0 3.flac
+<region> lokey=17 hikey=17 pitch_keycenter=23 seq_position=4 tune=-5 volume=3.01 loop_start=175723 loop_end=202859 ampeg_hold=4.101 ampeg_decay=31.02 sample=F B0 4.flac
+<region> lokey=18 hikey=18 pitch_keycenter=23 seq_position=1 tune=-3 volume=2.96 loop_start=175702 loop_end=202859 ampeg_hold=3.871 ampeg_decay=23.21 sample=F B0 1.flac
+<region> lokey=18 hikey=18 pitch_keycenter=23 seq_position=2 tune=-5 volume=2.98 loop_start=159982 loop_end=202859 ampeg_hold=3.871 ampeg_decay=36.19 sample=F B0 2.flac
+<region> lokey=18 hikey=18 pitch_keycenter=23 seq_position=3 tune=-4 volume=2.98 loop_start=175696 loop_end=202859 ampeg_hold=3.871 ampeg_decay=30.58 sample=F B0 3.flac
+<region> lokey=18 hikey=18 pitch_keycenter=23 seq_position=4 tune=-5 volume=3.01 loop_start=175723 loop_end=202859 ampeg_hold=3.871 ampeg_decay=29.28 sample=F B0 4.flac
+<region> lokey=19 hikey=19 pitch_keycenter=23 seq_position=1 tune=-3 volume=2.96 loop_start=175702 loop_end=202859 ampeg_hold=3.654 ampeg_decay=21.91 sample=F B0 1.flac
+<region> lokey=19 hikey=19 pitch_keycenter=23 seq_position=2 tune=-5 volume=2.98 loop_start=159982 loop_end=202859 ampeg_hold=3.654 ampeg_decay=34.16 sample=F B0 2.flac
+<region> lokey=19 hikey=19 pitch_keycenter=23 seq_position=3 tune=-4 volume=2.98 loop_start=175696 loop_end=202859 ampeg_hold=3.654 ampeg_decay=28.87 sample=F B0 3.flac
+<region> lokey=19 hikey=19 pitch_keycenter=23 seq_position=4 tune=-5 volume=3.01 loop_start=175723 loop_end=202859 ampeg_hold=3.654 ampeg_decay=27.64 sample=F B0 4.flac
+<region> lokey=20 hikey=20 pitch_keycenter=23 seq_position=1 tune=-3 volume=2.96 loop_start=175702 loop_end=202859 ampeg_hold=3.449 ampeg_decay=20.68 sample=F B0 1.flac
+<region> lokey=20 hikey=20 pitch_keycenter=23 seq_position=2 tune=-5 volume=2.98 loop_start=159982 loop_end=202859 ampeg_hold=3.449 ampeg_decay=32.24 sample=F B0 2.flac
+<region> lokey=20 hikey=20 pitch_keycenter=23 seq_position=3 tune=-4 volume=2.98 loop_start=175696 loop_end=202859 ampeg_hold=3.449 ampeg_decay=27.25 sample=F B0 3.flac
+<region> lokey=20 hikey=20 pitch_keycenter=23 seq_position=4 tune=-5 volume=3.01 loop_start=175723 loop_end=202859 ampeg_hold=3.449 ampeg_decay=26.09 sample=F B0 4.flac
+<region> lokey=21 hikey=21 pitch_keycenter=23 seq_position=1 tune=-3 volume=2.96 loop_start=175702 loop_end=202859 ampeg_hold=3.255 ampeg_decay=19.52 sample=F B0 1.flac
+<region> lokey=21 hikey=21 pitch_keycenter=23 seq_position=2 tune=-5 volume=2.98 loop_start=159982 loop_end=202859 ampeg_hold=3.255 ampeg_decay=30.43 sample=F B0 2.flac
+<region> lokey=21 hikey=21 pitch_keycenter=23 seq_position=3 tune=-4 volume=2.98 loop_start=175696 loop_end=202859 ampeg_hold=3.255 ampeg_decay=25.72 sample=F B0 3.flac
+<region> lokey=21 hikey=21 pitch_keycenter=23 seq_position=4 tune=-5 volume=3.01 loop_start=175723 loop_end=202859 ampeg_hold=3.255 ampeg_decay=24.62 sample=F B0 4.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 seq_position=1 tune=-3 volume=2.96 loop_start=175702 loop_end=202859 ampeg_hold=3.072 ampeg_decay=18.42 sample=F B0 1.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 seq_position=2 tune=-5 volume=2.98 loop_start=159982 loop_end=202859 ampeg_hold=3.072 ampeg_decay=28.73 sample=F B0 2.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 seq_position=3 tune=-4 volume=2.98 loop_start=175696 loop_end=202859 ampeg_hold=3.072 ampeg_decay=24.28 sample=F B0 3.flac
+<region> lokey=22 hikey=22 pitch_keycenter=23 seq_position=4 tune=-5 volume=3.01 loop_start=175723 loop_end=202859 ampeg_hold=3.072 ampeg_decay=23.24 sample=F B0 4.flac
+<region> key=23 seq_position=1 tune=-3 volume=2.96 loop_start=175702 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.39 sample=F B0 1.flac
+<region> key=23 seq_position=2 tune=-5 volume=2.98 loop_start=159982 loop_end=202859 ampeg_hold=2.9 ampeg_decay=27.11 sample=F B0 2.flac
+<region> key=23 seq_position=3 tune=-4 volume=2.98 loop_start=175696 loop_end=202859 ampeg_hold=2.9 ampeg_decay=22.91 sample=F B0 3.flac
+<region> key=23 seq_position=4 tune=-5 volume=3.01 loop_start=175723 loop_end=202859 ampeg_hold=2.9 ampeg_decay=21.94 sample=F B0 4.flac
+<region> key=24 seq_position=1 tune=-16 volume=2.82 loop_start=176065 loop_end=202859 ampeg_hold=2.9 ampeg_decay=29.01 sample=F C1 1.flac
+<region> key=24 seq_position=2 tune=-12 volume=2.91 loop_start=175986 loop_end=202859 ampeg_hold=2.9 ampeg_decay=30.93 sample=F C1 2.flac
+<region> key=24 seq_position=3 tune=-13 volume=2.9 loop_start=175980 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.28 sample=F C1 3.flac
+<region> key=24 seq_position=4 tune=-14 volume=3 loop_start=175966 loop_end=202859 ampeg_hold=2.9 ampeg_decay=36.91 sample=F C1 4.flac
+<region> key=25 seq_position=1 tune=-6 volume=2.97 loop_start=176114 loop_end=202859 ampeg_hold=2.9 ampeg_decay=27.05 sample=F C#1 1.flac
+<region> key=25 seq_position=2 tune=-4 volume=2.4 loop_start=176126 loop_end=202859 ampeg_hold=2.9 ampeg_decay=26.67 sample=F C#1 2.flac
+<region> key=25 seq_position=3 tune=-4 volume=2.46 loop_start=176131 loop_end=202859 ampeg_hold=2.9 ampeg_decay=28.39 sample=F C#1 3.flac
+<region> key=25 seq_position=4 tune=-3 volume=2.79 loop_start=176127 loop_end=202859 ampeg_hold=2.9 ampeg_decay=30.29 sample=F C#1 4.flac
+<region> key=26 seq_position=1 tune=-4 volume=2.38 loop_start=175263 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.12 sample=F D1 1.flac
+<region> key=26 seq_position=2 tune=-5 volume=2.26 loop_start=175265 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.04 sample=F D1 2.flac
+<region> key=26 seq_position=3 tune=-5 volume=2.4 loop_start=175220 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.15 sample=F D1 3.flac
+<region> key=26 seq_position=4 tune=-3 volume=2.43 loop_start=175226 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.86 sample=F D1 4.flac
+<region> key=27 seq_position=1 tune=-9 volume=2.67 loop_start=175724 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.38 sample=F D#1 1.flac
+<region> key=27 seq_position=2 tune=-8 volume=2.87 loop_start=150857 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.21 sample=F D#1 2.flac
+<region> key=27 seq_position=3 tune=-10 volume=2.82 loop_start=150902 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.15 sample=F D#1 3.flac
+<region> key=27 seq_position=4 tune=-8 volume=3 loop_start=175696 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.74 sample=F D#1 4.flac
+<region> key=28 seq_position=1 tune=-6 volume=1.77 loop_start=158973 loop_end=202859 ampeg_hold=2.9 ampeg_decay=29.31 sample=F E1 1.flac
+<region> key=28 seq_position=2 tune=-7 volume=2 loop_start=158965 loop_end=202859 ampeg_hold=2.9 ampeg_decay=29.86 sample=F E1 2.flac
+<region> key=28 seq_position=3 tune=-4 volume=1.77 loop_start=139202 loop_end=185219 ampeg_hold=2.9 ampeg_decay=29.05 sample=F E1 3.flac
+<region> key=28 seq_position=4 tune=-6 volume=1.72 loop_start=142394 loop_end=185219 ampeg_hold=2.9 ampeg_decay=25.41 sample=F E1 4.flac
+<region> key=29 seq_position=1 tune=-9 volume=1.89 loop_start=161514 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19 sample=F F1 1.flac
+<region> key=29 seq_position=2 tune=-10 volume=2.07 loop_start=159542 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.98 sample=F F1 2.flac
+<region> key=29 seq_position=3 tune=-10 volume=2.15 loop_start=158495 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.28 sample=F F1 3.flac
+<region> key=29 seq_position=4 tune=-11 volume=2.42 loop_start=155409 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.94 sample=F F1 4.flac
+<region> key=30 seq_position=1 tune=-10 volume=1.95 loop_start=162000 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.65 sample=F F#1 1.flac
+<region> key=30 seq_position=2 tune=-10 volume=1.98 loop_start=161944 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.7 sample=F F#1 2.flac
+<region> key=30 seq_position=3 tune=-10 volume=2.34 loop_start=161923 loop_end=202859 ampeg_hold=2.9 ampeg_decay=24.97 sample=F F#1 3.flac
+<region> key=30 seq_position=4 tune=-6 volume=2.11 loop_start=161907 loop_end=202859 ampeg_hold=2.9 ampeg_decay=28.36 sample=F F#1 4.flac
+<region> key=31 seq_position=1 tune=-10 volume=2.96 loop_start=137212 loop_end=202859 ampeg_hold=2.9 ampeg_decay=24.05 sample=F G1 1.flac
+<region> key=31 seq_position=2 tune=-7 volume=2.96 loop_start=137210 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.55 sample=F G1 2.flac
+<region> key=31 seq_position=3 tune=-7 volume=2.97 loop_start=137189 loop_end=202859 ampeg_hold=2.9 ampeg_decay=21.05 sample=F G1 3.flac
+<region> key=31 seq_position=4 tune=-6 volume=2.96 loop_start=137146 loop_end=202859 ampeg_hold=2.9 ampeg_decay=24.82 sample=F G1 4.flac
+<region> key=32 seq_position=1 tune=-2 volume=2.24 loop_start=142451 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.95 sample=F G#1 1.flac
+<region> key=32 seq_position=2 tune=-2 volume=2.33 loop_start=142416 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.28 sample=F G#1 2.flac
+<region> key=32 seq_position=3 tune=-4 volume=2.6 loop_start=140790 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.01 sample=F G#1 3.flac
+<region> key=32 seq_position=4 tune=-2 volume=2.24 loop_start=140755 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.21 sample=F G#1 4.flac
+<region> key=33 seq_position=1 tune=-3 volume=1.97 loop_start=165081 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.82 sample=F A1 1.flac
+<region> key=33 seq_position=2 tune=-1 volume=2.33 loop_start=164289 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.38 sample=F A1 2.flac
+<region> key=33 seq_position=3 tune=-2 volume=2.14 loop_start=164282 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.09 sample=F A1 3.flac
+<region> key=33 seq_position=4 tune=0 volume=1.99 loop_start=165078 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.3 sample=F A1 4.flac
+<region> key=34 seq_position=1 tune=-6 volume=2.06 loop_start=176385 loop_end=202859 ampeg_hold=2.9 ampeg_decay=21.41 sample=F A#1 1.flac
+<region> key=34 seq_position=2 tune=-5 volume=2.42 loop_start=176391 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.85 sample=F A#1 2.flac
+<region> key=34 seq_position=3 tune=-5 volume=2.54 loop_start=176400 loop_end=202859 ampeg_hold=2.9 ampeg_decay=28.35 sample=F A#1 3.flac
+<region> key=34 seq_position=4 tune=-6 volume=2.96 loop_start=175668 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.31 sample=F A#1 4.flac
+<region> key=35 seq_position=1 tune=-7 volume=2.98 loop_start=137130 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.35 sample=F B1 1.flac
+<region> key=35 seq_position=2 tune=-9 volume=2.97 loop_start=137139 loop_end=202859 ampeg_hold=2.9 ampeg_decay=21.6 sample=F B1 2.flac
+<region> key=35 seq_position=3 tune=-5 volume=2.97 loop_start=137136 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.24 sample=F B1 3.flac
+<region> key=35 seq_position=4 tune=-5 volume=2.99 loop_start=137152 loop_end=202859 ampeg_hold=2.9 ampeg_decay=28.35 sample=F B1 4.flac
+<region> key=36 seq_position=1 tune=0 volume=2.97 loop_start=148772 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.9 sample=F C2 1.flac
+<region> key=36 seq_position=2 tune=0 volume=2.96 loop_start=175893 loop_end=202859 ampeg_hold=2.9 ampeg_decay=24.01 sample=F C2 2.flac
+<region> key=36 seq_position=3 tune=0 volume=2.88 loop_start=175895 loop_end=202859 ampeg_hold=2.9 ampeg_decay=28.37 sample=F C2 3.flac
+<region> key=36 seq_position=4 tune=0 volume=2.94 loop_start=175892 loop_end=202859 ampeg_hold=2.9 ampeg_decay=22.13 sample=F C2 4.flac
+<region> key=37 seq_position=1 tune=-1 volume=2.7 loop_start=176168 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.4 sample=F C#2 1.flac
+<region> key=37 seq_position=2 tune=-1 volume=2.27 loop_start=176167 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.54 sample=F C#2 2.flac
+<region> key=37 seq_position=3 tune=-2 volume=2.97 loop_start=176152 loop_end=202859 ampeg_hold=2.9 ampeg_decay=25.42 sample=F C#2 3.flac
+<region> key=37 seq_position=4 tune=-2 volume=2.5 loop_start=176161 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.55 sample=F C#2 4.flac
+<region> key=38 seq_position=1 tune=-1 volume=2.98 loop_start=175821 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.96 sample=F D2 1.flac
+<region> key=38 seq_position=2 tune=0 volume=2.98 loop_start=175813 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.82 sample=F D2 2.flac
+<region> key=38 seq_position=3 tune=0 volume=2.97 loop_start=175820 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.12 sample=F D2 3.flac
+<region> key=38 seq_position=4 tune=1 volume=2.99 loop_start=176394 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.91 sample=F D2 4.flac
+<region> key=39 seq_position=1 tune=-1 volume=3.01 loop_start=176213 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.14 sample=F D#2 1.flac
+<region> key=39 seq_position=2 tune=-1 volume=2.99 loop_start=176214 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.34 sample=F D#2 2.flac
+<region> key=39 seq_position=3 tune=-2 volume=3.01 loop_start=176205 loop_end=202859 ampeg_hold=2.9 ampeg_decay=10.08 sample=F D#2 3.flac
+<region> key=39 seq_position=4 tune=0 volume=2.96 loop_start=176207 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.06 sample=F D#2 4.flac
+<region> key=40 seq_position=1 tune=0 volume=3.01 loop_start=176072 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.44 sample=F E2 1.flac
+<region> key=40 seq_position=2 tune=0 volume=2.97 loop_start=176075 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.99 sample=F E2 2.flac
+<region> key=40 seq_position=3 tune=0 volume=3.01 loop_start=176076 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.97 sample=F E2 3.flac
+<region> key=40 seq_position=4 tune=-1 volume=3.01 loop_start=176075 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.33 sample=F E2 4.flac
+<region> key=41 seq_position=1 tune=3 volume=3.01 loop_start=176012 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.13 sample=F F2 1.flac
+<region> key=41 seq_position=2 tune=4 volume=3.01 loop_start=176015 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.23 sample=F F2 2.flac
+<region> key=41 seq_position=3 tune=3 volume=3.01 loop_start=162772 loop_end=189629 ampeg_hold=2.9 ampeg_decay=14.14 sample=F F2 3.flac
+<region> key=41 seq_position=4 tune=4 volume=3.01 loop_start=176024 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.98 sample=F F2 4.flac
+<region> key=42 seq_position=1 tune=4 volume=3.01 loop_start=176077 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.68 sample=F F#2 1.flac
+<region> key=42 seq_position=2 tune=4 volume=3.01 loop_start=176071 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.74 sample=F F#2 2.flac
+<region> key=42 seq_position=3 tune=3 volume=3.01 loop_start=176076 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.26 sample=F F#2 3.flac
+<region> key=42 seq_position=4 tune=4 volume=3.01 loop_start=171657 loop_end=198449 ampeg_hold=2.9 ampeg_decay=12.3 sample=F F#2 4.flac
+<region> key=43 seq_position=1 tune=7 volume=3.01 loop_start=171763 loop_end=198449 ampeg_hold=2.9 ampeg_decay=17.83 sample=F G2 1.flac
+<region> key=43 seq_position=2 tune=8 volume=2.71 loop_start=176169 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.06 sample=F G2 2.flac
+<region> key=43 seq_position=3 tune=8 volume=2.96 loop_start=176165 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.63 sample=F G2 3.flac
+<region> key=43 seq_position=4 tune=8 volume=3.01 loop_start=176170 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.82 sample=F G2 4.flac
+<region> key=44 seq_position=1 tune=-1 volume=2.97 loop_start=176098 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.28 sample=F G#2 1.flac
+<region> key=44 seq_position=2 tune=-2 volume=3.01 loop_start=176112 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.43 sample=F G#2 2.flac
+<region> key=44 seq_position=3 tune=-2 volume=3.01 loop_start=176118 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.22 sample=F G#2 3.flac
+<region> key=44 seq_position=4 tune=-3 volume=3.01 loop_start=176121 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.08 sample=F G#2 4.flac
+<region> key=45 seq_position=1 tune=0 volume=2.69 loop_start=176388 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.2 sample=F A2 1.flac
+<region> key=45 seq_position=2 tune=0 volume=2.7 loop_start=176377 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.95 sample=F A2 2.flac
+<region> key=45 seq_position=3 tune=0 volume=2.98 loop_start=176392 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.36 sample=F A2 3.flac
+<region> key=45 seq_position=4 tune=0 volume=2.22 loop_start=176373 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.54 sample=F A2 4.flac
+<region> key=46 seq_position=1 tune=-4 volume=0.97 loop_start=176031 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.07 sample=F A#2 1.flac
+<region> key=46 seq_position=2 tune=1 volume=1.73 loop_start=176327 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.26 sample=F A#2 2.flac
+<region> key=46 seq_position=3 tune=1 volume=0.95 loop_start=176320 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.77 sample=F A#2 3.flac
+<region> key=46 seq_position=4 tune=0 volume=0.82 loop_start=176343 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.32 sample=F A#2 4.flac
+<region> key=47 seq_position=1 tune=2 volume=0.69 loop_start=176049 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.96 sample=F B2 1.flac
+<region> key=47 seq_position=2 tune=1 volume=1.01 loop_start=176398 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.08 sample=F B2 2.flac
+<region> key=47 seq_position=3 tune=1 volume=1.09 loop_start=176049 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.09 sample=F B2 3.flac
+<region> key=47 seq_position=4 tune=2 volume=1.42 loop_start=176051 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.3 sample=F B2 4.flac
+<region> key=48 seq_position=1 tune=2 volume=0.4 loop_start=136997 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.81 sample=F C3 1.flac
+<region> key=48 seq_position=2 tune=3 volume=0.39 loop_start=176165 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.15 sample=F C3 2.flac
+<region> key=48 seq_position=3 tune=3 volume=0.31 loop_start=136978 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.88 sample=F C3 3.flac
+<region> key=48 seq_position=4 tune=3 volume=0.71 loop_start=136947 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.51 sample=F C3 4.flac
+<region> key=49 seq_position=1 tune=5 volume=0.92 loop_start=176360 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.56 sample=F C#3 1.flac
+<region> key=49 seq_position=2 tune=4 volume=-0.31 loop_start=176395 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.57 sample=F C#3 2.flac
+<region> key=49 seq_position=3 tune=5 volume=-0.55 loop_start=176374 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.32 sample=F C#3 3.flac
+<region> key=49 seq_position=4 tune=5 volume=-0.07 loop_start=176368 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.61 sample=F C#3 4.flac
+<region> key=50 seq_position=1 tune=5 volume=1.85 loop_start=176343 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.17 sample=F D3 1.flac
+<region> key=50 seq_position=2 tune=6 volume=2.25 loop_start=176341 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.09 sample=F D3 2.flac
+<region> key=50 seq_position=3 tune=7 volume=2 loop_start=176330 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.18 sample=F D3 3.flac
+<region> key=50 seq_position=4 tune=6 volume=2.17 loop_start=176327 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.68 sample=F D3 4.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=1 tune=7 volume=1.76 loop_start=176250 loop_end=202859 ampeg_hold=3.072 ampeg_decay=14.27 sample=F E3 1.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=2 tune=7 volume=2.11 loop_start=176244 loop_end=202859 ampeg_hold=3.072 ampeg_decay=16.07 sample=F E3 2.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=3 tune=8 volume=2.23 loop_start=176254 loop_end=202859 ampeg_hold=3.072 ampeg_decay=15.54 sample=F E3 3.flac
+<region> lokey=51 hikey=51 pitch_keycenter=52 seq_position=4 tune=7 volume=1.84 loop_start=176250 loop_end=202859 ampeg_hold=3.072 ampeg_decay=18.03 sample=F E3 4.flac
+<region> key=52 seq_position=1 tune=7 volume=1.76 loop_start=176250 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.47 sample=F E3 1.flac
+<region> key=52 seq_position=2 tune=7 volume=2.11 loop_start=176244 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.17 sample=F E3 2.flac
+<region> key=52 seq_position=3 tune=8 volume=2.23 loop_start=176254 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.67 sample=F E3 3.flac
+<region> key=52 seq_position=4 tune=7 volume=1.84 loop_start=176250 loop_end=202859 ampeg_hold=2.9 ampeg_decay=17.02 sample=F E3 4.flac
+<region> key=53 seq_position=1 tune=8 volume=2.18 loop_start=157409 loop_end=202859 ampeg_hold=2.9 ampeg_decay=23.42 sample=F F3 1.flac
+<region> key=53 seq_position=2 tune=8 volume=2.05 loop_start=136852 loop_end=202859 ampeg_hold=2.9 ampeg_decay=22.2 sample=F F3 2.flac
+<region> key=53 seq_position=3 tune=7 volume=1.36 loop_start=136844 loop_end=202859 ampeg_hold=2.9 ampeg_decay=22.56 sample=F F3 3.flac
+<region> key=53 seq_position=4 tune=8 volume=1.49 loop_start=136826 loop_end=202859 ampeg_hold=2.9 ampeg_decay=19.94 sample=F F3 4.flac
+<region> key=54 seq_position=1 tune=9 volume=0.43 loop_start=176235 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.74 sample=F F#3 1.flac
+<region> key=54 seq_position=2 tune=9 volume=-0.1 loop_start=176235 loop_end=202859 ampeg_hold=2.9 ampeg_decay=21.25 sample=F F#3 2.flac
+<region> key=54 seq_position=3 tune=9 volume=-0.23 loop_start=176238 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.02 sample=F F#3 3.flac
+<region> key=54 seq_position=4 tune=9 volume=0.33 loop_start=176231 loop_end=202859 ampeg_hold=2.9 ampeg_decay=20.12 sample=F F#3 4.flac
+<region> key=55 seq_position=1 tune=9 volume=-0.98 loop_start=176370 loop_end=202859 ampeg_hold=2.9 ampeg_decay=18.04 sample=F G3 1.flac
+<region> key=55 seq_position=2 tune=10 volume=-0.98 loop_start=176370 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.9 sample=F G3 2.flac
+<region> key=55 seq_position=3 tune=9 volume=-1.15 loop_start=169586 loop_end=202859 ampeg_hold=2.9 ampeg_decay=16.27 sample=F G3 3.flac
+<region> key=55 seq_position=4 tune=9 volume=-1.34 loop_start=176150 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.87 sample=F G3 4.flac
+<region> key=56 seq_position=1 tune=11 volume=0.6 loop_start=162706 loop_end=189629 ampeg_hold=2.9 ampeg_decay=15.17 sample=F G#3 1.flac
+<region> key=56 seq_position=2 tune=10 volume=-0.19 loop_start=176366 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.42 sample=F G#3 2.flac
+<region> key=56 seq_position=3 tune=10 volume=0.04 loop_start=176152 loop_end=202859 ampeg_hold=2.9 ampeg_decay=15.2 sample=F G#3 3.flac
+<region> key=56 seq_position=4 tune=10 volume=0.38 loop_start=176365 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.65 sample=F G#3 4.flac
+<region> key=57 seq_position=1 tune=11 volume=0.27 loop_start=171182 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.36 sample=F A3 1.flac
+<region> key=57 seq_position=2 tune=11 volume=0.1 loop_start=163293 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.78 sample=F A3 2.flac
+<region> key=57 seq_position=3 tune=10 volume=0.03 loop_start=157666 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.93 sample=F A3 3.flac
+<region> key=57 seq_position=4 tune=9 volume=0.07 loop_start=160932 loop_end=202859 ampeg_hold=2.9 ampeg_decay=11.73 sample=F A3 4.flac
+<region> key=58 seq_position=1 tune=15 volume=-2.91 loop_start=167905 loop_end=202859 ampeg_hold=2.9 ampeg_decay=6.81 sample=F A#3 1.flac
+<region> key=58 seq_position=2 tune=14 volume=-2.28 loop_start=136815 loop_end=202859 ampeg_hold=2.9 ampeg_decay=6.62 sample=F A#3 2.flac
+<region> key=58 seq_position=3 tune=14 volume=-2.66 loop_start=136791 loop_end=202859 ampeg_hold=2.9 ampeg_decay=6.53 sample=F A#3 3.flac
+<region> key=58 seq_position=4 tune=14 volume=-2.36 loop_start=169264 loop_end=202859 ampeg_hold=2.9 ampeg_decay=6.49 sample=F A#3 4.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=1 tune=16 volume=-3.09 loop_start=163390 loop_end=202859 ampeg_hold=3.072 ampeg_decay=8.1 sample=F C4 1.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=2 tune=18 volume=-3.24 loop_start=163002 loop_end=202859 ampeg_hold=3.072 ampeg_decay=8.38 sample=F C4 2.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=3 tune=18 volume=-3.41 loop_start=168955 loop_end=202859 ampeg_hold=3.072 ampeg_decay=8.11 sample=F C4 3.flac
+<region> lokey=59 hikey=59 pitch_keycenter=60 seq_position=4 tune=16 volume=-2.74 loop_start=164252 loop_end=202859 ampeg_hold=3.072 ampeg_decay=7.16 sample=F C4 4.flac
+<region> key=60 seq_position=1 tune=16 volume=-3.09 loop_start=163390 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.65 sample=F C4 1.flac
+<region> key=60 seq_position=2 tune=18 volume=-3.24 loop_start=163002 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.91 sample=F C4 2.flac
+<region> key=60 seq_position=3 tune=18 volume=-3.41 loop_start=168955 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.65 sample=F C4 3.flac
+<region> key=60 seq_position=4 tune=16 volume=-2.74 loop_start=164252 loop_end=202859 ampeg_hold=2.9 ampeg_decay=6.76 sample=F C4 4.flac
+<region> key=61 seq_position=1 tune=17 volume=-5.56 loop_start=163176 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.52 sample=F C#4 1.flac
+<region> key=61 seq_position=2 tune=19 volume=-5.53 loop_start=168634 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.28 sample=F C#4 2.flac
+<region> key=61 seq_position=3 tune=18 volume=-5.58 loop_start=136865 loop_end=167579 ampeg_hold=2.9 ampeg_decay=8.99 sample=F C#4 3.flac
+<region> key=61 seq_position=4 tune=18 volume=-5.65 loop_start=164309 loop_end=202859 ampeg_hold=2.9 ampeg_decay=8.41 sample=F C#4 4.flac
+<region> key=62 seq_position=1 tune=19 volume=-5.53 loop_start=136777 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.03 sample=F D4 1.flac
+<region> key=62 seq_position=2 tune=21 volume=-5.58 loop_start=173042 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.27 sample=F D4 2.flac
+<region> key=62 seq_position=3 tune=21 volume=-5.25 loop_start=176245 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.48 sample=F D4 3.flac
+<region> key=62 seq_position=4 tune=20 volume=-5.6 loop_start=163323 loop_end=202859 ampeg_hold=2.9 ampeg_decay=9.73 sample=F D4 4.flac
+<region> key=63 seq_position=1 tune=23 volume=-6.34 loop_start=175992 loop_end=202859 ampeg_hold=2.9 ampeg_decay=12.78 sample=F D#4 1.flac
+<region> key=63 seq_position=2 tune=23 volume=-6.21 loop_start=140648 loop_end=202859 ampeg_hold=2.9 ampeg_decay=13.79 sample=F D#4 2.flac
+<region> key=63 seq_position=3 tune=23 volume=-6.07 loop_start=167338 loop_end=194039 ampeg_hold=2.9 ampeg_decay=13.1 sample=F D#4 3.flac
+<region> key=63 seq_position=4 tune=22 volume=-6.23 loop_start=154304 loop_end=202859 ampeg_hold=2.9 ampeg_decay=14.17 sample=F D#4 4.flac
+<region> key=64 seq_position=1 tune=20 volume=-5.86 loop_start=146547 loop_end=202859 ampeg_hold=2.9 ampeg_decay=4.84 sample=F E4 1.flac
+<region> key=64 seq_position=2 tune=20 volume=-6.02 loop_start=146828 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.84 sample=F E4 2.flac
+<region> key=64 seq_position=3 tune=20 volume=-6.21 loop_start=146963 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.68 sample=F E4 3.flac
+<region> key=64 seq_position=4 tune=20 volume=-6.42 loop_start=147345 loop_end=202859 ampeg_hold=2.9 ampeg_decay=7.73 sample=F E4 4.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=1 tune=20 volume=-5.86 loop_start=146547 loop_end=202859 ampeg_hold=2.737 ampeg_decay=4.57 sample=F E4 1.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=2 tune=20 volume=-6.02 loop_start=146828 loop_end=202859 ampeg_hold=2.737 ampeg_decay=7.4 sample=F E4 2.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=3 tune=20 volume=-6.21 loop_start=146963 loop_end=202859 ampeg_hold=2.737 ampeg_decay=7.25 sample=F E4 3.flac
+<region> lokey=65 hikey=65 pitch_keycenter=64 seq_position=4 tune=20 volume=-6.42 loop_start=147345 loop_end=202859 ampeg_hold=2.737 ampeg_decay=7.3 sample=F E4 4.flac
+<region> lokey=66 hikey=66 pitch_keycenter=64 seq_position=1 tune=20 volume=-5.86 loop_start=146547 loop_end=202859 ampeg_hold=2.584 ampeg_decay=4.32 sample=F E4 1.flac
+<region> lokey=66 hikey=66 pitch_keycenter=64 seq_position=2 tune=20 volume=-6.02 loop_start=146828 loop_end=202859 ampeg_hold=2.584 ampeg_decay=6.99 sample=F E4 2.flac
+<region> lokey=66 hikey=66 pitch_keycenter=64 seq_position=3 tune=20 volume=-6.21 loop_start=146963 loop_end=202859 ampeg_hold=2.584 ampeg_decay=6.84 sample=F E4 3.flac
+<region> lokey=66 hikey=66 pitch_keycenter=64 seq_position=4 tune=20 volume=-6.42 loop_start=147345 loop_end=202859 ampeg_hold=2.584 ampeg_decay=6.89 sample=F E4 4.flac
+<region> lokey=67 hikey=67 pitch_keycenter=64 seq_position=1 tune=20 volume=-5.86 loop_start=146547 loop_end=202859 ampeg_hold=2.439 ampeg_decay=4.07 sample=F E4 1.flac
+<region> lokey=67 hikey=67 pitch_keycenter=64 seq_position=2 tune=20 volume=-6.02 loop_start=146828 loop_end=202859 ampeg_hold=2.439 ampeg_decay=6.6 sample=F E4 2.flac
+<region> lokey=67 hikey=67 pitch_keycenter=64 seq_position=3 tune=20 volume=-6.21 loop_start=146963 loop_end=202859 ampeg_hold=2.439 ampeg_decay=6.46 sample=F E4 3.flac
+<region> lokey=67 hikey=67 pitch_keycenter=64 seq_position=4 tune=20 volume=-6.42 loop_start=147345 loop_end=202859 ampeg_hold=2.439 ampeg_decay=6.5 sample=F E4 4.flac
+<region> lokey=68 hikey=68 pitch_keycenter=64 seq_position=1 tune=20 volume=-5.86 loop_start=146547 loop_end=202859 ampeg_hold=2.302 ampeg_decay=3.84 sample=F E4 1.flac
+<region> lokey=68 hikey=68 pitch_keycenter=64 seq_position=2 tune=20 volume=-6.02 loop_start=146828 loop_end=202859 ampeg_hold=2.302 ampeg_decay=6.23 sample=F E4 2.flac
+<region> lokey=68 hikey=68 pitch_keycenter=64 seq_position=3 tune=20 volume=-6.21 loop_start=146963 loop_end=202859 ampeg_hold=2.302 ampeg_decay=6.1 sample=F E4 3.flac
+<region> lokey=68 hikey=68 pitch_keycenter=64 seq_position=4 tune=20 volume=-6.42 loop_start=147345 loop_end=202859 ampeg_hold=2.302 ampeg_decay=6.14 sample=F E4 4.flac
+<region> lokey=69 hikey=69 pitch_keycenter=64 seq_position=1 tune=20 volume=-5.86 loop_start=146547 loop_end=202859 ampeg_hold=2.173 ampeg_decay=3.63 sample=F E4 1.flac
+<region> lokey=69 hikey=69 pitch_keycenter=64 seq_position=2 tune=20 volume=-6.02 loop_start=146828 loop_end=202859 ampeg_hold=2.173 ampeg_decay=5.88 sample=F E4 2.flac
+<region> lokey=69 hikey=69 pitch_keycenter=64 seq_position=3 tune=20 volume=-6.21 loop_start=146963 loop_end=202859 ampeg_hold=2.173 ampeg_decay=5.75 sample=F E4 3.flac
+<region> lokey=69 hikey=69 pitch_keycenter=64 seq_position=4 tune=20 volume=-6.42 loop_start=147345 loop_end=202859 ampeg_hold=2.173 ampeg_decay=5.79 sample=F E4 4.flac
+<region> lokey=70 hikey=70 pitch_keycenter=64 seq_position=1 tune=20 volume=-5.86 loop_start=146547 loop_end=202859 ampeg_hold=2.051 ampeg_decay=3.42 sample=F E4 1.flac
+<region> lokey=70 hikey=70 pitch_keycenter=64 seq_position=2 tune=20 volume=-6.02 loop_start=146828 loop_end=202859 ampeg_hold=2.051 ampeg_decay=5.55 sample=F E4 2.flac
+<region> lokey=70 hikey=70 pitch_keycenter=64 seq_position=3 tune=20 volume=-6.21 loop_start=146963 loop_end=202859 ampeg_hold=2.051 ampeg_decay=5.43 sample=F E4 3.flac
+<region> lokey=70 hikey=70 pitch_keycenter=64 seq_position=4 tune=20 volume=-6.42 loop_start=147345 loop_end=202859 ampeg_hold=2.051 ampeg_decay=5.47 sample=F E4 4.flac
+<region> lokey=71 hikey=71 pitch_keycenter=64 seq_position=1 tune=20 volume=-5.86 loop_start=146547 loop_end=202859 ampeg_hold=1.936 ampeg_decay=3.23 sample=F E4 1.flac
+<region> lokey=71 hikey=71 pitch_keycenter=64 seq_position=2 tune=20 volume=-6.02 loop_start=146828 loop_end=202859 ampeg_hold=1.936 ampeg_decay=5.23 sample=F E4 2.flac
+<region> lokey=71 hikey=71 pitch_keycenter=64 seq_position=3 tune=20 volume=-6.21 loop_start=146963 loop_end=202859 ampeg_hold=1.936 ampeg_decay=5.13 sample=F E4 3.flac
+<region> lokey=71 hikey=71 pitch_keycenter=64 seq_position=4 tune=20 volume=-6.42 loop_start=147345 loop_end=202859 ampeg_hold=1.936 ampeg_decay=5.16 sample=F E4 4.flac

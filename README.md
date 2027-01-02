@@ -128,6 +128,18 @@ recordings are committed nowhere: `piano/recipe.json` names the source's archive
 6. In Phazite, pin the zip's address, size and SHA-256 in `SoundPack::getGrandPianoRelease()`
    (`src/services/SoundPack.cpp`).
 
+## The other packs
+
+`styles/` has a pack for each of many styles of music, `shared/` has packs that fit them all, and `basses/`, `drum-kits/` and `guitars/` are instruments for Phazite's Sampler. Each is downloaded alone, as the piano is. A pack's folder holds its recipe, its `sources.json`, and the `README.txt` and `LICENSE.txt` that go with it, and none of its sounds. [styles/README.md](styles/README.md) lists the packs of sounds. [tools/packs](tools/packs/README.md) makes those, and [tools/instruments](tools/instruments/README.md) the instruments.
+
+GitHub makes the packs that are released, so nobody has to upload them:
+
+1. If a pack is out already, raise `version` and set `date` in its recipe, make it again and listen to what changed. Commit, and bring the commit to `main`.
+2. On GitHub, open **Actions > Make packs > Run workflow**. Name the packs' folders (`styles/house basses`, or `all`), turn on the draft releases, and run it on `main`. It downloads their recordings, makes each pack, checks that it is the one that is committed, and makes a draft release of it with its zip.
+3. Only people who can write to this repository see a draft. Listen to its zip, change its words if you like, and publish it. GitHub then tags the commit that the pack was made from, as in `house-v1` or `basses-v1`. Never replace a released zip.
+
+`tools/release.py` zips a pack, writes its release's page and makes the drafts. The same pack always makes the same zip.
+
 ## Committing
 
 The repository is public, and a commit stays in its history even after a later one deletes a file. Turn on the git hooks once per clone with `git config core.hooksPath .githooks`. They need [gitleaks](https://github.com/gitleaks/gitleaks) 8.19 or newer (Phazite's `tools\setup-windows.cmd` installs it on Windows). Before every commit and push they check that the commit email is a GitHub noreply address, that no file is larger than 5 MiB, that there is no trailing whitespace or leftover conflict marker, and that gitleaks finds no secrets.

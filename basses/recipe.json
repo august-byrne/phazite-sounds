@@ -1,0 +1,45 @@
+{
+ "about": "How Phazite Basses is made: tools/instruments/make.py makes it from this recipe, and tools/instruments/README.md explains the words.",
+ "pack": {"name": "Phazite Basses", "version": 1, "date": "2026-12-30"},
+ "instruments": [
+  {
+   "file": "Electric Bass.sfz",
+   "about": "A five-string electric bass played with the fingers and recorded from its neck pickup: every note of its 21 frets but two that die early on it, plucked at four strengths, four times at each. Held notes ring on until they have died away.",
+   "folder": "Electric",
+   "source": {
+    "title": "Black And Blue Basses", "author": "Drogomir Smolken (Karoryfer Samples)",
+    "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/blob/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/",
+    "download": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.black-and-blue-basses/6e7d674cdb41be7a54dbccb15472401ad01099b9/Samples/darkblack/reg/",
+    "licenceEvidence": "license at that commit: the CC0 1.0 Universal legal code"
+   },
+   "take": "darkblack_{note}_{strength}_rr{take}.wav", "spelled": "c db d eb e f gb g ab a bb b", "octaves_up": 1,
+   "strengths": {"P": ["p", 1], "MP": ["mp", 45], "MF": ["mf", 73], "F": ["f", 101]}, "takes": 4,
+   "notes": ["B0", "E4"], "left_out": ["D#3", "B3"], "keys": ["E0", "B4"],
+   "loudness": -13, "peak": 12, "velocity": 75, "release": 0.2,
+   "start": [0.004, 0.003], "rumble": 18, "faded": [3.5, 5.0],
+   "equalise": [
+    {"notes": ["B0", "D#1"], "strengths": "P MP MF", "bands": [[450, 8, "high"]]},
+    {"notes": ["B0", "D#1"], "strengths": "F", "bands": [[450, 13, "high"]]}
+   ],
+   "ring": {"from": 2.9, "end": 4.6, "shortest": 0.6, "longest": 1.5, "cross": 0.3},
+   "processing": "started 4 ms before the pluck, what is under 18 Hz taken out, the lowest string (B0 to D#1) brightened, its maker's fade undone and a seamless loop made at its end, peaks more than 12 dB over its loudness turned down; 44.1 kHz 16-bit FLAC with triangular dither"
+  },
+  {
+   "file": "Upright Bass.sfz",
+   "about": "An old upright bass with steel strings, plucked: a note every minor third, at four strengths, four times at each.",
+   "folder": "Upright",
+   "source": {
+    "title": "Meatbass", "author": "Drogomir Smolken (Karoryfer Samples), recorded by Ludwik Zamenhof",
+    "url": "https://github.com/sfzinstruments/karoryfer.meatbass/blob/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/",
+    "download": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.meatbass/ac9e859564bda286ab5ec672d00ff1aa2fef2895/Samples/pizz/",
+    "licenceEvidence": "LICENSE at that commit: the CC0 1.0 Universal legal code"
+   },
+   "take": "{note}_{strength}_rr{take}.wav", "spelled": "c db d eb e f gb g ab a bb b",
+   "strengths": {"P": ["vl1", 1], "MP": ["vl2", 45], "MF": ["vl3", 73], "F": ["vl4", 101]}, "takes": 4,
+   "notes": ["A0", "C4"], "every": 3, "keys": ["E0", "G4"],
+   "loudness": -13, "peak": 12, "velocity": 75, "release": 0.3,
+   "start": [0, 0.0007], "rumble": 18, "equalise": [{"notes": ["F#2", "F#2"], "bands": [[65.4, -10, 4]]}], "hum": {"from": "C3", "under": 14, "seconds": 0.3},
+   "processing": "a start faded in over 0.7 ms, what is under 18 Hz taken out, the hum of the body and the other strings turned down under F#2 and under the notes from C3 up, peaks more than 12 dB over its loudness turned down; 44.1 kHz 16-bit FLAC with triangular dither"
+  }
+ ]
+}
