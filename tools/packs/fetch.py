@@ -10,6 +10,7 @@ is there already isn't downloaded again. Use a folder outside this repository, t
 import argparse
 import concurrent.futures
 import hashlib
+import http.client
 import json
 import sys
 import time
@@ -18,6 +19,9 @@ import urllib.request
 from pathlib import Path
 
 import recipes
+
+TRIES = 8  # How often an address is asked before it counts as gone
+BUSY = (429, 503)  # What a server answers that gets too many requests at once
 
 
 def known_hashes(folder):
@@ -34,21 +38,29 @@ def digest(path):
         return hashlib.file_digest(file, "sha256").hexdigest()
 
 
+def pause(error, attempt):
+    """Waits before an address is asked again: as long as its server says, where that gets too many requests at once, and
+    otherwise longer from try to try."""
+    busy = isinstance(error, urllib.error.HTTPError) and error.code in BUSY
+    asked = str(error.headers.get("Retry-After", "")) if busy and error.headers else ""
+    time.sleep(min(int(asked), 300) if asked.isdigit() else min((10 if busy else 1) * 2**attempt, 60))
+
+
 def followed(address, inside):
     """The address of a file, from what a collection answers with that keeps its files in rows: `inside` says where in that
     JSON it stands (README.md, "Recipes")."""
     request = urllib.request.Request(address, headers={"User-Agent": "sound-fetch/1.0"})
-    for attempt in range(5):
+    for attempt in range(TRIES):
         try:
             with urllib.request.urlopen(request, timeout=60) as answer:
                 found = json.load(answer)
             for key in inside.split():
                 found = found[int(key) if isinstance(found, list) else key]
             return str(found)
-        except (OSError, ValueError, LookupError, TypeError) as error:
-            if attempt == 4:
+        except (OSError, http.client.HTTPException, ValueError, LookupError, TypeError) as error:
+            if attempt == TRIES - 1:
                 raise OSError(f"{address}: it didn't answer with a file's address: {error}") from error
-            time.sleep(2**attempt)
+            pause(error, attempt)
 
 
 def download(address, path):
@@ -58,7 +70,7 @@ def download(address, path):
     path.parent.mkdir(parents=True, exist_ok=True)
     partial = path.with_name(path.name + ".partial")
     request = urllib.request.Request(address, headers={"User-Agent": "sound-fetch/1.0"})
-    for attempt in range(5):
+    for attempt in range(TRIES):
         try:
             with urllib.request.urlopen(request, timeout=60) as answer, open(partial, "wb") as file:
                 size, promised = 0, answer.headers.get("Content-Length")
@@ -68,12 +80,12 @@ def download(address, path):
                 raise OSError(f"{size} of {promised} bytes came")
             partial.replace(path)
             return
-        except (OSError, urllib.error.URLError) as error:
+        except (OSError, http.client.HTTPException) as error:
             gone = isinstance(error, urllib.error.HTTPError) and error.code in (401, 403, 404, 410)
-            if gone or attempt == 4:
+            if gone or attempt == TRIES - 1:
                 partial.unlink(missing_ok=True)
                 raise OSError(f"{address}: {error}") from error
-            time.sleep(2**attempt)
+            pause(error, attempt)
 
 
 def main():

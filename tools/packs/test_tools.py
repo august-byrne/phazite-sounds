@@ -871,6 +871,37 @@ class Packs(unittest.TestCase):
             self.assertEqual(recipes.Pack(folder).source("a click")["licenceEvidence"], "https://example.com/click says CC0")
 
 
+class Downloads(unittest.TestCase):
+    """fetch.py"""
+
+    def download(self, *answers):
+        """Downloads four bytes from a server that gives these answers, one at each try: what came, and how long it waited."""
+        class Whole(io.BytesIO):
+            headers = {"Content-Length": "4"}
+        left = list(answers)
+
+        def answer(*_, **__):
+            if isinstance(one := left.pop(0), Exception):
+                raise one
+            return Whole(one)
+        with tempfile.TemporaryDirectory() as folder, mock.patch.object(fetch.urllib.request, "urlopen", answer), mock.patch.object(fetch.time, "sleep") as sleep:
+            try:
+                fetch.download("https://example.com/a.wav", Path(folder) / "new" / "a.wav")
+                came = (Path(folder) / "new" / "a.wav").read_bytes()
+            except OSError:
+                came = [path.name for path in (Path(folder) / "new").iterdir()]
+        return came, [call.args[0] for call in sleep.call_args_list]
+
+    def test_a_busy_server_is_asked_again_when_it_says(self):
+        def refused(code, **headers):
+            return fetch.urllib.error.HTTPError("https://example.com/a.wav", code, "No", headers and {"Retry-After": headers["after"]}, io.BytesIO())
+        self.assertEqual(self.download(b"RIFF"), (b"RIFF", []))
+        self.assertEqual(self.download(refused(429, after="7"), refused(503), OSError("cut off"), b"RI", fetch.http.client.IncompleteRead(b"RI"), b"RIFF"), (b"RIFF", [7, 20, 4, 8, 16]))
+        self.assertEqual(self.download(refused(429, after="86400"), b"RIFF"), (b"RIFF", [300]))  # No longer than five minutes
+        self.assertEqual(self.download(refused(404)), ([], []))  # What is gone stays gone, and nothing of it is left here
+        self.assertEqual(self.download(*[OSError("cut off")] * fetch.TRIES), ([], [1, 2, 4, 8, 16, 32, 60]))
+
+
 class InstrumentPacks(unittest.TestCase):
     """Recipes that play an instrument of one of this repository's instrument packs, with a small one of its own: three
     tones, a soft one and two strong ones, stand in for a guitar's recordings."""
