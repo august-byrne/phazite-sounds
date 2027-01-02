@@ -1,0 +1,191 @@
+# SPDX-License-Identifier: CC0-1.0
+# Makes packs on GitHub's computers, as anyone can on their own (tools/packs/README.md, tools/instruments/README.md): it
+# downloads their recordings, each checked against the SHA-256 in sources.json, makes every sound from its recipe, checks
+# the packs and zips them. The zips stay on the run's page for two weeks.
+#
+# Start it by hand to release packs (Actions > Make packs > Run workflow, on main, with "draft" on): then it makes a draft
+# release of each pack too, which nobody else sees until the repository's owner publishes it (tools/release.py). A change
+# to this file or to that script tries all of it on its own branch, and releases nothing.
+# Actions are pinned to full commit hashes, so a moved tag can't change what runs.
+name: Make packs
+
+on:
+  workflow_dispatch:
+    inputs:
+      packs:
+        description: The packs' folders, with spaces between them (styles/house basses), or all
+        default: all
+        required: true
+      draft:
+        description: Make a draft release of each (on main only)
+        type: boolean
+        default: false
+  push:
+    branches-ignore: [main]
+    paths: [.github/workflows/make-packs.yml, tools/release.py]
+
+permissions:
+  contents: read
+
+concurrency: # a newer push to the same branch cancels the run that is still going; one started by hand goes on
+  group: make-packs-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'push' }}
+
+jobs:
+  plan:
+    name: Plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      instruments: ${{ steps.plan.outputs.instruments }}
+      sounds: ${{ steps.plan.outputs.sounds }}
+      asked: ${{ steps.plan.outputs.asked }}
+    steps:
+      - name: Releases are made from main
+        if: inputs.draft && github.ref != 'refs/heads/main'
+        run: |
+          echo "::error::A release is made of what is on main: start this job there, or with \"draft\" off."
+          exit 1
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Which packs to make
+        id: plan
+        env:
+          PACKS: ${{ inputs.packs || 'all' }}
+        run: |
+          python3 tools/release.py plan "$PACKS" >> "$GITHUB_OUTPUT"
+          cat "$GITHUB_OUTPUT"
+
+  instruments:
+    name: ${{ matrix.pack.name }}
+    needs: plan
+    if: needs.plan.outputs.instruments != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        pack: ${{ fromJSON(needs.plan.outputs.instruments) }}
+    env:
+      FOLDER: ${{ matrix.pack.folder }}
+      NAME: ${{ matrix.pack.name }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up the tools
+        run: |
+          python3 -m venv "$RUNNER_TEMP/tools"
+          "$RUNNER_TEMP/tools/bin/pip" install --quiet --only-binary :all: -r tools/packs/requirements.txt
+
+      - name: Download the recordings and make the pack
+        run: '"$RUNNER_TEMP/tools/bin/python" tools/instruments/make.py "$FOLDER" "$RUNNER_TEMP/sources" "$RUNNER_TEMP/made"'
+
+      - name: It is the pack that is committed here
+        run: git diff --exit-code
+
+      - name: It is whole, and every recording is CC0 and listed
+        run: |
+          python3 tools/instruments/check.py "$FOLDER" --made "$RUNNER_TEMP/made/$NAME"
+          pwsh tools/check-pack.ps1 "$RUNNER_TEMP/made/$NAME"
+
+      - name: Zip it
+        run: |
+          python3 tools/release.py zip "$FOLDER" "$RUNNER_TEMP/made" "$RUNNER_TEMP/zips"
+          python3 tools/release.py page "$FOLDER" "$RUNNER_TEMP/zips" >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: instruments-${{ matrix.pack.short }}
+          path: ${{ runner.temp }}/zips/*.zip
+          if-no-files-found: error
+          compression-level: 0 # it is a zip already
+          retention-days: 14
+
+  sounds:
+    name: ${{ matrix.pack.name }}
+    needs: [plan, instruments]
+    if: ${{ !failure() && !cancelled() && needs.plan.outputs.sounds != '[]' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        pack: ${{ fromJSON(needs.plan.outputs.sounds) }}
+    env:
+      FOLDER: ${{ matrix.pack.folder }}
+      NAME: ${{ matrix.pack.name }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up the tools
+        run: |
+          python3 -m venv "$RUNNER_TEMP/tools"
+          "$RUNNER_TEMP/tools/bin/pip" install --quiet --only-binary :all: -r tools/packs/requirements.txt
+
+      - name: Take the instruments that it plays
+        if: matrix.pack.plays
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: instruments-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/instruments
+
+      - name: Download the recordings
+        run: |
+          mkdir -p "$RUNNER_TEMP/sources" "$RUNNER_TEMP/instruments"
+          find "$RUNNER_TEMP/instruments" -name '*.zip' -exec unzip -q '{}' -d "$RUNNER_TEMP/sources" ';' -delete
+          python3 tools/packs/fetch.py "$FOLDER" "$RUNNER_TEMP/sources"
+
+      - name: Make the pack
+        run: '"$RUNNER_TEMP/tools/bin/python" tools/packs/render.py "$FOLDER" "$RUNNER_TEMP/sources" "$RUNNER_TEMP/made" --jobs 4'
+
+      - name: It is the pack that is committed here
+        run: git diff --exit-code
+
+      - name: It is whole, and every sound is CC0 and listed
+        run: pwsh tools/check-pack.ps1 "$RUNNER_TEMP/made/$NAME"
+
+      - name: Zip it
+        run: |
+          python3 tools/release.py zip "$FOLDER" "$RUNNER_TEMP/made" "$RUNNER_TEMP/zips"
+          python3 tools/release.py page "$FOLDER" "$RUNNER_TEMP/zips" >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: sounds-${{ matrix.pack.short }}
+          path: ${{ runner.temp }}/zips/*.zip
+          if-no-files-found: error
+          compression-level: 0 # it is a zip already
+          retention-days: 14
+
+  release:
+    name: Draft releases
+    needs: [plan, instruments, sounds]
+    if: ${{ inputs.draft && !failure() && !cancelled() }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: write # makes the drafts
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Take the zips
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          merge-multiple: true
+          path: ${{ runner.temp }}/zips
+
+      - name: Make the drafts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ASKED: ${{ needs.plan.outputs.asked }}
+        run: python3 tools/release.py draft "$ASKED" "$RUNNER_TEMP/zips"

@@ -27,7 +27,7 @@ They make every pack in `styles/` and `shared/` from its `recipes.json` and from
 
 The same recipe always makes the same file, as every random choice is seeded with the sound's own name: changing one sound leaves the others as they are. Another processor or another version of the packages can change the last bit of some samples, which no one can hear.
 
-To release a pack, zip its folder with `phazite_soundkit --zip`, tag and publish it as the main README says for the piano, and never replace a released zip.
+GitHub makes the packs that are released, as the [main README](../../README.md#the-other-packs) says. A released zip is never replaced.
 
 ## Adding a pack
 

@@ -435,6 +435,14 @@ class Names(unittest.TestCase):
             with self.subTest(name):
                 self.assertRegex(" ".join(named(name, bpm=132)), "keeps a tempo")
 
+    def test_the_list_of_packs_tells_each_packs_sounds(self):
+        packs = [SimpleNamespace(folder=check.REPOSITORY / "styles" / "house", pack={"name": "Phazite House"}, sounds=[{}, {}])]
+        found = lambda text: list(check.look_at_list(text, packs))
+        self.assertEqual(found("| Phazite House | `styles/house` | 2 |\n"), [])
+        self.assertRegex(found("| Phazite House | `styles/house` | 3 |\n")[0], "needs the line .* 2 ")
+        self.assertRegex(found("")[0], "needs the line")
+        self.assertRegex(found("| Phazite House | `styles/house` | 2 |\n| Phazite Polka | `styles/polka` | 9 |\n")[0], "no pack in styles/polka")
+
 
 class Recipes(unittest.TestCase):
     """recipes.py"""

@@ -27,7 +27,7 @@ The same recipe always makes the same files. Once a recording has been used, `so
 
 Packs of sounds can play these instruments too: the ones that do have `"pack": "guitars"` in their `recipes.json` (`tools/packs/README.md`). After a change to an instrument, render their sounds that play it again.
 
-To release a pack, zip its folder with `phazite_soundkit --zip`, tag and publish it as the main README says for the piano (as `basses-v1`, `drum-kits-v1` or `guitars-v1`), and never replace a released zip.
+GitHub makes the packs that are released, as the [main README](../../README.md#the-other-packs) says. A released zip is never replaced.
 
 ## What a pack's instrument is like
 

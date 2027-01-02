@@ -8,7 +8,8 @@ every push), with Python alone and without any recording:
  - every sound's name says what its folder holds and nothing else, fits every computer, and tells a loop's tempo;
  - sources.json is the one that these recipes make: every sound, with every recording it is made from, each as CC0 1.0
    with a title, an author, an https link, the evidence of its licence and the downloaded file's SHA-256;
- - README.txt and the CC0 legal code go with the pack, and no sound is committed.
+ - README.txt and the CC0 legal code go with the pack, and no sound is committed;
+ - styles/README.md lists every pack, with as many sounds as it has.
 """
 import json
 import re
@@ -111,18 +112,31 @@ def look_at_files(folder):
             yield f"{path.relative_to(folder)}: sounds aren't committed: make the pack into a folder outside the repository"
 
 
+def look_at_list(text, packs):
+    """What is wrong in the list of packs in styles/README.md."""
+    listed = {folder: (name, int(sounds)) for name, folder, sounds in re.findall(r"^\| (Phazite [^|]+) \| `([^`]+)` \| (\d+) \|$", text, re.M)}
+    right = {pack.folder.resolve().relative_to(REPOSITORY).as_posix(): (pack.pack["name"], len(pack.sounds)) for pack in packs}
+    for folder, (name, sounds) in right.items():
+        if listed.get(folder) != (name, sounds):
+            yield f"styles/README.md: the list of packs needs the line | {name} | `{folder}` | {sounds} |"
+    for folder in listed.keys() - right.keys():
+        yield f"styles/README.md: there is no pack in {folder}"
+
+
 def main():
     folders = [Path(name) for name in sys.argv[1:]] or sorted(file.parent for place in PLACES for file in (REPOSITORY / place).rglob("recipes.json"))
-    problems = [] if folders else ["There is no pack in " + " or ".join(PLACES)]
+    problems, packs = [] if folders else ["There is no pack in " + " or ".join(PLACES)], []
     for folder in folders:
         try:
-            pack = recipes.Pack(folder)
+            packs.append(pack := recipes.Pack(folder))
             found = [*look_at_names(pack), *look_at_collections(pack), *look_at_sources(pack), *look_at_files(folder)]
         except recipes.Mistake as mistake:
             found = [str(mistake)]
         problems += [f"{folder.name}: {problem}" for problem in found]
         if not found:
             print(f"{pack.pack['name']}: {len(pack.sounds)} sounds from {len(pack.all_takes())} recordings, every one CC0 and listed with where it came from.")
+    if len(packs) == len(folders) and not sys.argv[1:]:
+        problems += look_at_list((REPOSITORY / "styles" / "README.md").read_text(encoding="utf-8"), packs)
     if problems:
         sys.exit("\n".join(problems))
 

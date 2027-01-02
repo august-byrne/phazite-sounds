@@ -2,24 +2,24 @@
 
 Phazite Sounds, in `pack/`, is a small starter pack for every kind of music. Each folder here is a pack of its own for one style, downloaded alone, so that people get the sounds they want and no others. `shared/` has packs that fit every style.
 
-A folder holds what makes a pack and says where it comes from, and no sounds: `recipes.json` (how each sound is made), `sources.json` (the CC0 recordings behind each, which the renderer writes), and the `README.txt` and `LICENSE.txt` that go with the pack. Its `STYLES.md`, which stays here, says how the songs of each style in the pack are put together: tempo, drums with their patterns, bass, chords, voices, instruments and form, where that was read, and which loops and sounds of the pack follow it. Read it before you change a pack, and change it with the pack. [tools/packs](../tools/packs/README.md) makes the packs and explains the recipes.
+A folder holds what makes a pack and says where it comes from, and no sounds: `recipes.json` (how each sound is made), `sources.json` (the CC0 recordings behind each, which the renderer writes), and the `README.txt` and `LICENSE.txt` that go with the pack. Its `STYLES.md`, which stays here, says how the songs of each style in the pack are put together: tempo, drums with their patterns, bass, chords, voices, instruments and form, where that was read, and which loops and sounds of the pack follow it. Read it before you change a pack, and change it with the pack. [tools/packs](../tools/packs/README.md) makes the packs and explains the recipes. Those that are out are on the [releases page](https://github.com/august-byrne/phazite-sounds/releases); the [main README](../README.md#the-other-packs) says how they get there.
 
-| Pack | Folder | Sounds | State |
-|---|---|---|---|
-| Phazite Cinematic | `styles/cinematic` | 276 | Made, not released |
-| Phazite Retrowave | `styles/retrowave` | 189 | Made, not released |
-| Phazite Latin and Afro | `styles/latin-afro` | 383 | Made, not released |
-| Phazite Techno | `styles/techno` | 240 | Made, not released |
-| Phazite DnB | `styles/drum-and-bass` | 275 | Made, not released |
-| Phazite Textures | `shared/textures` | 156 | Made, not released |
-| Phazite House | `styles/house` | 410 | Made, not released |
-| Phazite Hip-Hop | `styles/hip-hop` | 349 | Made, not released |
-| Phazite Trap | `styles/trap` | 287 | Made, not released |
-| Phazite Live Band | `styles/live-band` | 448 | Made, not released |
-| Phazite Dubstep | `styles/dubstep` | 297 | Made, not released |
-| Phazite Trance | `styles/trance` | 308 | Made, not released |
-| Phazite Future | `styles/future-bass` | 333 | Made, not released |
-| Phazite RnB | `styles/rnb` | 427 | Made, not released |
+| Pack | Folder | Sounds |
+|---|---|---|
+| Phazite Cinematic | `styles/cinematic` | 276 |
+| Phazite Retrowave | `styles/retrowave` | 189 |
+| Phazite Latin and Afro | `styles/latin-afro` | 382 |
+| Phazite Techno | `styles/techno` | 239 |
+| Phazite DnB | `styles/drum-and-bass` | 273 |
+| Phazite Textures | `shared/textures` | 156 |
+| Phazite House | `styles/house` | 406 |
+| Phazite Hip-Hop | `styles/hip-hop` | 347 |
+| Phazite Trap | `styles/trap` | 284 |
+| Phazite Live Band | `styles/live-band` | 448 |
+| Phazite Dubstep | `styles/dubstep` | 292 |
+| Phazite Trance | `styles/trance` | 307 |
+| Phazite Future | `styles/future-bass` | 330 |
+| Phazite RnB | `styles/rnb` | 421 |
 
 Phazite House holds its relatives too: UK garage, bass house, G-house and UK bass.
 
