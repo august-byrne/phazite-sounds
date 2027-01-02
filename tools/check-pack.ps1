@@ -6,11 +6,12 @@
 #  - every sound taken from a collection names its sources: title, author, an https link, the evidence of its
 #    licence, and the downloaded file's SHA-256;
 #  - every sound is a FLAC file, no file is larger than 5 MiB, and README.txt and the CC0 legal code go with the pack.
+# The sounds aren't committed: -ListOnly checks the list and the texts alone, where no pack was rendered (CI).
 # Run it from the repository's folder:
-#   Windows: powershell -NoProfile -ExecutionPolicy Bypass -File tools\check-pack.ps1 [<a pack's folder>]
-#   Linux, macOS: pwsh tools/check-pack.ps1 [<a pack's folder>]
+#   Windows: powershell -NoProfile -ExecutionPolicy Bypass -File tools\check-pack.ps1 [<a pack's folder>] [-ListOnly]
+#   Linux, macOS: pwsh tools/check-pack.ps1 [<a pack's folder>] [-ListOnly]
 # Works with Windows PowerShell 5.1 and PowerShell 7.
-param([string] $Folder = 'pack')
+param([string] $Folder = 'pack', [switch] $ListOnly)
 $ErrorActionPreference = 'Stop'
 $repository = Split-Path -Parent $PSScriptRoot
 $pack = if ([System.IO.Path]::IsPathRooted($Folder)) { $Folder.TrimEnd('\', '/') } else { Join-Path $repository $Folder }
@@ -93,7 +94,7 @@ foreach ($item in Get-ChildItem -LiteralPath $pack -Recurse -File) {
 }
 
 foreach ($file in $listed) {
-    if (-not $present.Contains($file)) { $problems.Add("$file is listed in sources.json but isn't in pack/.") }
+    if (-not $ListOnly -and -not $present.Contains($file)) { $problems.Add("$file is listed in sources.json but isn't in pack/.") }
 }
 
 foreach ($name in 'README.txt', 'LICENSE.txt') {
