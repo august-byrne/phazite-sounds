@@ -22,6 +22,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 import zipfile
 from pathlib import Path
 
@@ -229,15 +230,18 @@ def draft(releases, out, commit):
             words.write_text(page(release, file), encoding="utf-8", newline="\n")
             gh("release", "create", release.tag, str(file), "--repo", GITHUB, "--draft", "--target", commit, "--title", release.title, "--notes-file", str(words))
         print(f"{release.title}: {'finished' if release.tag in begun else 'drafted'}", flush=True)
-    made, wrong = on_github(), []
-    for release in releases:
-        file, found = files[release.tag], made.get(release.tag, [])
-        right = [(release.file, file.stat().st_size, f"sha256:{digest(file)}", "uploaded")]
-        if len(found) != 1 or not found[0]["draft"] or [tuple(asset[word] for word in ("name", "size", "digest", "state")) for asset in found[0]["assets"]] != right:
-            wrong.append(f"The draft of {release.title} isn't whole. Run this job again: it goes on with the one it began.")
-    if wrong:
-        stop(*wrong)
-    return [(release, made[release.tag][0]["html_url"]) for release in releases]
+    right = {release.tag: [(release.file, files[release.tag].stat().st_size, f"sha256:{digest(files[release.tag])}", "uploaded")] for release in releases}
+
+    def whole(found):
+        """Whether GitHub has one draft of a release, with the right file and no other."""
+        return len(found) == 1 and found[0]["draft"] and [tuple(asset[word] for word in ("name", "size", "digest", "state")) for asset in found[0]["assets"]] == right[found[0]["tag_name"]]
+
+    for seconds in (0, 10, 30, 60):  # Its list may lag behind what was just made
+        time.sleep(seconds)
+        made = on_github()
+        if not (broken := [release.title for release in releases if not whole(made.get(release.tag, []))]):
+            return [(release, made[release.tag][0]["html_url"]) for release in releases]
+    stop(*(f"The draft of {title} isn't whole. Run this job again: it goes on with the one it began." for title in broken))
 
 
 def main():

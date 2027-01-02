@@ -130,14 +130,17 @@ class Pages(Tests):
 
 
 class GitHub:
-    """Stands in for GitHub and its command line: it has releases and tags, and does what release.py asks of them."""
+    """Stands in for GitHub and its command line: it has releases and tags, and does what release.py asks of them. It may
+    lose a release's file, and its list may lag behind what it was asked for."""
 
-    def __init__(self, *releases, tags=(), loses=""):
-        self.releases, self.tags, self.loses, self.asked = list(releases), list(tags), loses, []
+    def __init__(self, *releases, tags=(), loses="", lags=0):
+        self.releases, self.tags, self.loses, self.lags, self.asked = list(releases), list(tags), loses, lags, []
 
     def __call__(self, *words):
         if words[0] == "api":
-            return "\n".join(self.tags if "/tags?" in words[2] else map(json.dumps, self.releases)) + "\n"
+            late = bool(self.asked) and self.lags > 0
+            self.lags -= late
+            return "\n".join(self.tags if "/tags?" in words[2] else map(json.dumps, self.releases[: -1 if late else None])) + "\n"
         _, what, tag, file, *options = words
         self.asked.append((what, tag))
         asset = {"name": Path(file).name, "size": Path(file).stat().st_size, "digest": f"sha256:{release.digest(file)}", "state": "uploaded"}
@@ -160,7 +163,7 @@ class Drafts(Tests):
         releases = [release.Release(folder) for folder in folders]
         for one in releases:
             (self.folder / one.file).write_bytes(one.file.encode() * 9)
-        with mock.patch.object(release, "gh", github), contextlib.redirect_stdout(io.StringIO()):
+        with mock.patch.object(release, "gh", github), mock.patch.object(release.time, "sleep") as self.sleep, contextlib.redirect_stdout(io.StringIO()):
             return [(one.tag, address) for one, address in release.draft(releases, self.folder, COMMIT)]
 
     def test_each_pack_gets_a_draft_with_its_zip_and_its_page(self):
@@ -196,7 +199,13 @@ class Drafts(Tests):
         self.assertEqual(github.asked, [])
 
     def test_a_draft_whose_file_is_missing_is_told(self):
-        self.assertIn("The draft of Phazite House 1 isn't whole", self.stopped(self.drafted, GitHub(loses="house-v1")))
+        said = self.stopped(self.drafted, GitHub(loses="house-v1"))
+        self.assertIn("The draft of Phazite House 1 isn't whole", said)
+        self.assertNotIn("Basses", said)
+
+    def test_a_draft_that_the_list_shows_later_is_waited_for(self):
+        self.assertEqual([tag for tag, _ in self.drafted(GitHub(lags=2))], ["basses-v1", "house-v1"])
+        self.assertEqual([call.args[0] for call in self.sleep.call_args_list], [0, 10, 30])
 
     def test_every_zip_must_be_there(self):
         with mock.patch.object(release, "gh", GitHub()):
